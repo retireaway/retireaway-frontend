@@ -10,13 +10,8 @@
     "logo": "/images/st-james-place-logo.jpg",
     "coverImage": "/images/st-james-place-hq.jpg",
     "partnered": false,
-    "languages": [
-      "English"
-    ],
-    "tags": [
-      "Finance",
-      "Wealth Management"
-    ],
+    "languages": ["English"],
+    "tags": ["Finance", "Wealth Management"],
     "overview": {
       "contents": [
         {
@@ -45,7 +40,7 @@
         }
       ]
     },
-    "destination": "uk"
+    "country": "uk"
   },
   {
     "id": "22ab9864-14f1-4f51-a829-586ccc8df323",
@@ -58,15 +53,8 @@
     "logo": "/images/thai-visa-centre-logo.jpg",
     "coverImage": "/images/thai-visa-centre-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Thai"
-    ],
-    "tags": [
-      "Visa",
-      "Immigration",
-      "Retirement Visa"
-    ],
+    "languages": ["English", "Thai"],
+    "tags": ["Visa", "Immigration", "Retirement Visa"],
     "overview": {
       "contents": [
         {
@@ -83,7 +71,7 @@
         }
       ]
     },
-    "destination": "thailand"
+    "country": "thailand"
   },
   {
     "id": "dcf1df82-b45e-44aa-b183-ff04cb908d6b",
@@ -96,14 +84,8 @@
     "logo": "/images/expat-tax-thailand-logo.jpg",
     "coverImage": "/images/expat-tax-thailand-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Thai"
-    ],
-    "tags": [
-      "Tax",
-      "Financial Planning"
-    ],
+    "languages": ["English", "Thai"],
+    "tags": ["Tax", "Financial Planning"],
     "overview": {
       "contents": [
         {
@@ -116,7 +98,7 @@
         }
       ]
     },
-    "destination": "thailand"
+    "country": "thailand"
   },
   {
     "id": "a4b3c15c-d916-435b-9576-e7a865821bdc",
@@ -129,15 +111,8 @@
     "logo": "/images/fresh-portugal-logo.jpg",
     "coverImage": "/images/fresh-portugal-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Portuguese"
-    ],
-    "tags": [
-      "Tax Planning",
-      "Immigration",
-      "Golden Visa"
-    ],
+    "languages": ["English", "Portuguese"],
+    "tags": ["Tax Planning", "Immigration", "Golden Visa"],
     "overview": {
       "contents": [
         {
@@ -154,7 +129,7 @@
         }
       ]
     },
-    "destination": "portugal"
+    "country": "portugal"
   },
   {
     "id": "cb345716-a5c2-4709-b343-6d4015b88f2a",
@@ -167,15 +142,8 @@
     "logo": "/images/lamares-capela-logo.jpg",
     "coverImage": "/images/lamares-capela-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Portuguese"
-    ],
-    "tags": [
-      "Law Firm",
-      "Immigration",
-      "Golden Visa"
-    ],
+    "languages": ["English", "Portuguese"],
+    "tags": ["Law Firm", "Immigration", "Golden Visa"],
     "overview": {
       "contents": [
         {
@@ -188,7 +156,7 @@
         }
       ]
     },
-    "destination": "portugal"
+    "country": "portugal"
   },
   {
     "id": "adbdf303-9297-472f-a885-2d405c8fee88",
@@ -201,17 +169,8 @@
     "logo": "/images/balcells-group-logo.jpg",
     "coverImage": "/images/balcells-group-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Spanish",
-      "Catalan",
-      "Russian"
-    ],
-    "tags": [
-      "Immigration Law",
-      "Tax Advisory",
-      "Real Estate"
-    ],
+    "languages": ["English", "Spanish", "Catalan", "Russian"],
+    "tags": ["Immigration Law", "Tax Advisory", "Real Estate"],
     "overview": {
       "contents": [
         {
@@ -224,7 +183,7 @@
         }
       ]
     },
-    "destination": "spain"
+    "country": "spain"
   },
   {
     "id": "dd5ded00-60e1-44b7-9b78-099aa9f017f1",
@@ -237,15 +196,8 @@
     "logo": "/images/moving2madrid-logo.jpg",
     "coverImage": "/images/moving2madrid-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Spanish"
-    ],
-    "tags": [
-      "Real Estate",
-      "Relocation",
-      "Property Investment"
-    ],
+    "languages": ["English", "Spanish"],
+    "tags": ["Real Estate", "Relocation", "Property Investment"],
     "overview": {
       "contents": [
         {
@@ -258,7 +210,7 @@
         }
       ]
     },
-    "destination": "spain"
+    "country": "spain"
   },
   {
     "id": "19fcbf0c-389b-46be-8c05-51a67f40f645",
@@ -271,15 +223,8 @@
     "logo": "/images/varnavas-law-firm-logo.jpg",
     "coverImage": "/images/varnavas-law-firm-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Greek"
-    ],
-    "tags": [
-      "Golden Visa",
-      "Investment Migration",
-      "Real Estate"
-    ],
+    "languages": ["English", "Greek"],
+    "tags": ["Golden Visa", "Investment Migration", "Real Estate"],
     "overview": {
       "contents": [
         {
@@ -292,7 +237,7 @@
         }
       ]
     },
-    "destination": "greece"
+    "country": "greece"
   },
   {
     "id": "0234d7a6-48ac-4294-9190-9300e942dd58",
@@ -305,15 +250,8 @@
     "logo": "/images/hellenic-relocation-logo.jpg",
     "coverImage": "/images/hellenic-relocation-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Greek"
-    ],
-    "tags": [
-      "Relocation Services",
-      "Expatriate Support",
-      "Consulting"
-    ],
+    "languages": ["English", "Greek"],
+    "tags": ["Relocation Services", "Expatriate Support", "Consulting"],
     "overview": {
       "contents": [
         {
@@ -326,7 +264,7 @@
         }
       ]
     },
-    "destination": "greece"
+    "country": "greece"
   },
   {
     "id": "f3e59b8b-329a-4937-8cf7-7fda64c707c5",
@@ -339,16 +277,8 @@
     "logo": "/images/iki-links-logo.jpg",
     "coverImage": "/images/iki-links-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Malay",
-      "Japanese"
-    ],
-    "tags": [
-      "MM2H Visa",
-      "Lifestyle Consulting",
-      "Relocation"
-    ],
+    "languages": ["English", "Malay", "Japanese"],
+    "tags": ["MM2H Visa", "Lifestyle Consulting", "Relocation"],
     "overview": {
       "contents": [
         {
@@ -361,7 +291,7 @@
         }
       ]
     },
-    "destination": "malaysia"
+    "country": "malaysia"
   },
   {
     "id": "38f95187-f904-497e-a5cf-090e933b303b",
@@ -374,15 +304,8 @@
     "logo": "/images/panama-relocation-tours-logo.jpg",
     "coverImage": "/images/panama-relocation-tours-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Spanish"
-    ],
-    "tags": [
-      "Tours",
-      "Relocation Guide",
-      "Expats"
-    ],
+    "languages": ["English", "Spanish"],
+    "tags": ["Tours", "Relocation Guide", "Expats"],
     "overview": {
       "contents": [
         {
@@ -395,7 +318,7 @@
         }
       ]
     },
-    "destination": "panama"
+    "country": "panama"
   },
   {
     "id": "f103adb9-9ae0-4a7e-b4ca-c813cbbb5b50",
@@ -408,15 +331,8 @@
     "logo": "/images/legalys-panama-logo.jpg",
     "coverImage": "/images/legalys-panama-cover.jpg",
     "partnered": false,
-    "languages": [
-      "English",
-      "Spanish"
-    ],
-    "tags": [
-      "Immigration",
-      "Visas",
-      "Law Firm"
-    ],
+    "languages": ["English", "Spanish"],
+    "tags": ["Immigration", "Visas", "Law Firm"],
     "overview": {
       "contents": [
         {
@@ -429,6 +345,6 @@
         }
       ]
     },
-    "destination": "panama"
+    "country": "panama"
   }
 ]

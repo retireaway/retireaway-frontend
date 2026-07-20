@@ -1,20 +1,12 @@
 import * as Lucide from "lucide-react";
 import * as React from "react";
 import * as Wouter from "wouter";
+import type { SpecialistT } from "#/types/specialist";
 
-type Specialist = {
-  id: string;
-  slug: string;
-  name: string;
-  description: string;
-  coverImage: string;
-  tags: string[];
-};
-
-export function SpecialistCard({ specialist }: { specialist: Specialist }) {
+export function SpecialistCard({ specialist }: { specialist: SpecialistT }) {
   return (
     <article className="flex h-114 flex-col overflow-hidden rounded-md bg-primary/10">
-      <div className="relative h-54 overflow-hidden bg-white">
+      <div className="relative h-54 overflow-hidden bg-neutral-100">
         <img
           alt={specialist.name}
           src={specialist.coverImage}
@@ -37,7 +29,7 @@ export function SpecialistCard({ specialist }: { specialist: Specialist }) {
       </div>
 
       <div className="flex grow flex-col p-4">
-        <h4 className="line-clamp-3 text-base leading-tight font-semibold tracking-tight text-neutral-900 lg:text-xl">
+        <h4 className="line-clamp-3 text-lg leading-tight font-semibold tracking-tight text-neutral-900 lg:text-xl">
           {specialist.name}
         </h4>
 
@@ -56,7 +48,7 @@ export function SpecialistCard({ specialist }: { specialist: Specialist }) {
 
         <div className="h-2" />
 
-        <p className="line-clamp-4 text-xs leading-relaxed text-neutral-700 lg:text-sm">
+        <p className="line-clamp-4 text-sm leading-relaxed text-neutral-700">
           {specialist.description}
         </p>
 
@@ -67,7 +59,7 @@ export function SpecialistCard({ specialist }: { specialist: Specialist }) {
           className="contents"
         >
           <div className="flex w-min cursor-pointer flex-row items-center justify-center gap-1 rounded-s-full rounded-e-full border border-primary bg-primary px-3 py-2 shadow-md lg:px-4">
-            <span className="text-xs font-medium whitespace-nowrap text-white lg:text-sm">
+            <span className="text-sm font-medium whitespace-nowrap text-white">
               Read more
             </span>
           </div>
