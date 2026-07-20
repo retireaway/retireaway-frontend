@@ -1,0 +1,434 @@
+[
+  {
+    "id": "e8e195f2-9cb7-4a64-b040-59a68bebfcf1",
+    "slug": "sjp",
+    "name": "St. James's Place plc",
+    "url": "https://www.sjp.co.uk",
+    "telephone": "01268 44 7445",
+    "location": "Cirencester, England, UK",
+    "description": "St. James's Place plc (SJP) is the UK's largest wealth management company, managing over £220 billion in client assets for nearly one million clients. Founded in 1991 by Sir Mark Weinberg, Mike Wilson, and Lord Jacob Rothschild, the Gloucestershire-headquartered firm has grown to become a dominant force in the UK's financial advice and wealth management sector. As a FTSE 100 company listed on the London Stock Exchange, SJP is widely recognized for its robust corporate foundation, regulatory compliance, and a long-standing reputation for financial stability.",
+    "logo": "/images/st-james-place-logo.jpg",
+    "coverImage": "/images/st-james-place-hq.jpg",
+    "partnered": false,
+    "languages": [
+      "English"
+    ],
+    "tags": [
+      "Finance",
+      "Wealth Management"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "St. James's Place",
+          "body": "St. James's Place plc (SJP) is the UK's largest wealth management company, managing over £220 billion in client assets for nearly one million clients. Founded in 1991 by Sir Mark Weinberg, Mike Wilson, and Lord Jacob Rothschild, the Gloucestershire-headquartered firm has grown to become a dominant force in the UK's financial advice and wealth management sector. As a FTSE 100 company listed on the London Stock Exchange, SJP is widely recognized for its robust corporate foundation, regulatory compliance, and a long-standing reputation for financial stability."
+        },
+        {
+          "title": "Personalised Relationship-Based Advice",
+          "body": "At the heart of SJP's business model is the St. James's Place Partnership, a dedicated network of nearly 5,000 partner advisers. Rather than offering transactional online advice, SJP prioritizes long-term, relationship-based, and face-to-face financial planning. This model is designed to provide clients with a designated personal adviser who understands their individual circumstances, family dynamics, and long-term financial goals, bringing a high level of reassurance and clarity to complex wealth decisions."
+        },
+        {
+          "title": "The 'Manager of Managers' Philosophy",
+          "body": "SJP operates under a 'manager of managers' investment approach. Rather than employing in-house fund managers, SJP’s internal Investment Committee is responsible for researching, selecting, and monitoring elite third-party fund managers from across the globe. This structure allows them to build highly diversified, institutional-grade portfolios and dynamically replace underperforming managers without causing tax implications or administrative burdens for the client. While the advice model is restricted to SJP's own range of funds, this curated selection represents a diverse array of global strategies overseen by industry-leading professionals."
+        },
+        {
+          "title": "Holistic Financial Planning",
+          "body": "St. James's Place offers a comprehensive suite of services that extend far beyond simple investment management. Their holistic planning covers retirement planning, pension consolidation, inheritance tax mitigation, intergenerational wealth transfer, trust administration, and cash management. This broad scope is highly valued by clients who want to ensure their wealth is structured tax-efficiently and passed on smoothly to the next generation under the guidance of a single, expert advisory relationship."
+        },
+        {
+          "title": "Modernized Fees and Transparency",
+          "body": "In alignment with the FCA's Consumer Duty regulations, St. James's Place introduced a modernized fee structure in August 2025. This updated model significantly improves transparency by clearly separating adviser fees, product charges, and underlying fund management costs. Crucially, SJP abolished early withdrawal exit fees for new investments and introduced a cap on initial advice fees. This transition aligns SJP with modern industry standards, offering new clients a clean, transparent charging framework while maintaining the premium level of personal guidance they are known for."
+        },
+        {
+          "title": "Client Security and Peace of Mind",
+          "body": "Client security and satisfaction remain central to SJP's offering. SJP is fully regulated by the FCA and PRA, with client assets securely held by independent custodians and protected under the Financial Services Compensation Scheme (FSCS). Their commitment to service is reflected in a strong 4.5 out of 5 Trustpilot rating, with clients consistently praising the professionalism, accessibility, and friendliness of their advisers. For retirees and wealth-builders seeking peace of mind and structured financial guidance, SJP represents a trusted and highly stable partner."
+        }
+      ]
+    },
+    "destination": "uk"
+  },
+  {
+    "id": "22ab9864-14f1-4f51-a829-586ccc8df323",
+    "slug": "thai-visa-centre",
+    "name": "Thai Visa Centre",
+    "url": "https://thaivisacentre.com/",
+    "telephone": "+66 2 331 4509",
+    "location": "Bangkok, Thailand",
+    "description": "Thai Visa Centre is a highly rated visa agency based in Bangkok, specializing in Retirement Visas, Destination Thailand Visas (DTV), Long Term Resident (LTR) visas, Elite Visas, and marriage visas. Known for transparent pricing and simplifying the bureaucracy of Thai immigration.",
+    "logo": "/images/thai-visa-centre-logo.jpg",
+    "coverImage": "/images/thai-visa-centre-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Thai"
+    ],
+    "tags": [
+      "Visa",
+      "Immigration",
+      "Retirement Visa"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Comprehensive Visa Services",
+          "body": "Thai Visa Centre is a highly rated visa agency based in Bangkok, Thailand, with a physical walk-in office at The Pretium Bangna. Operating for almost two decades, they specialize in a wide range of visa services including Retirement Visas, Destination Thailand Visas (DTV), Long Term Resident (LTR) visas, Elite Visas, marriage visas, and standard 90-day reporting."
+        },
+        {
+          "title": "VIP Alternative to Bureaucracy",
+          "body": "They are a private agency acting as an intermediary to navigate the complexities of Thai immigration smoothly, marketing their service as a stress-free VIP alternative to dealing directly with government offices. They provide in-person assistance at Immigration offices and manage 90-day reporting."
+        },
+        {
+          "title": "Stellar Reputation",
+          "body": "They boast a 5.0 score aggregated from over 4,000 verified reviews. They claim to have served hundreds of thousands of expats and maintain a massive digital community. They offer walk-in consultations, home visits, and a convenient door-to-door passport pickup and delivery service."
+        }
+      ]
+    },
+    "destination": "thailand"
+  },
+  {
+    "id": "dcf1df82-b45e-44aa-b183-ff04cb908d6b",
+    "slug": "expat-tax-thailand",
+    "name": "Expat Tax Thailand",
+    "url": "https://www.expattaxthailand.com/",
+    "telephone": "+66 6 1264 9339",
+    "location": "Thailand",
+    "description": "Expat Tax Thailand is a specialist firm focusing on the tax obligations for foreign residents in Thailand. They provide critical guidance on Thai tax residency, foreign-sourced income, and Double Taxation Agreements (DTAs).",
+    "logo": "/images/expat-tax-thailand-logo.jpg",
+    "coverImage": "/images/expat-tax-thailand-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Thai"
+    ],
+    "tags": [
+      "Tax",
+      "Financial Planning"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Tax Residency Experts",
+          "body": "Expat Tax Thailand focuses on the tax obligations for foreign residents in Thailand. As of 2024, if you stay in Thailand for 180 days or more in a calendar year, you are considered a tax resident. This means that both Thai-sourced income and any foreign-sourced income remitted into Thailand in the same year it was earned will be subject to Thai personal income tax."
+        },
+        {
+          "title": "Navigating New Tax Laws",
+          "body": "With recent significant changes and strict remittance rules, Expat Tax Thailand guides expats through the new regulations, helps determine how Double Taxation Agreements (DTAs) may apply, and assists with filing requirements such as forms P.N.D. 90 or 91."
+        }
+      ]
+    },
+    "destination": "thailand"
+  },
+  {
+    "id": "a4b3c15c-d916-435b-9576-e7a865821bdc",
+    "slug": "fresh-portugal",
+    "name": "FRESH Portugal (Fisher & Associados)",
+    "url": "https://fresh-legal.com/",
+    "telephone": "+351 300 509 095",
+    "location": "Lisbon, Portugal",
+    "description": "FRESH Portugal is a premier international law firm and legal advisory headquartered in Lisbon, specializing in cross-border tax issues, immigration, and real estate for expats, particularly from the US and UK.",
+    "logo": "/images/fresh-portugal-logo.jpg",
+    "coverImage": "/images/fresh-portugal-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "tags": [
+      "Tax Planning",
+      "Immigration",
+      "Golden Visa"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Premier International Law Firm",
+          "body": "FRESH Legal Group, also known as FRESH Portugal, is a premier international law firm and legal advisory headquartered in Lisbon, Portugal, regulated by the Portuguese Bar Association. Founded by Zeev Fisher, the firm caters to high-net-worth individuals, expats, and successful entrepreneurs from the U.S., UK, and other parts of the world."
+        },
+        {
+          "title": "One Stop Shop",
+          "body": "The firm operates as a 'One Stop Shop,' combining legal and tax expertise. Their core services encompass Tax Planning (including NHR 2.0/IFICI), Immigration (Golden Visa applications), Estate Planning, Corporate & Investment, and Real Estate."
+        },
+        {
+          "title": "Educational Outreach",
+          "body": "FRESH Portugal maintains a strong educational presence on YouTube, breaking down complex legal and financial frameworks into actionable advice for the expat community, specifically covering taxation updates and estate planning strategies."
+        }
+      ]
+    },
+    "destination": "portugal"
+  },
+  {
+    "id": "cb345716-a5c2-4709-b343-6d4015b88f2a",
+    "slug": "lamares-capela",
+    "name": "Lamares, Capela e Associados",
+    "url": "https://www.lamarescapela.pt/",
+    "telephone": "+351 211 622 190",
+    "location": "Lisbon, Portugal",
+    "description": "Lamares, Capela & Associados (LACA) is a prominent Portuguese law firm recognized for its deep specialization in Immigration Law, Citizenship, and Real Estate.",
+    "logo": "/images/lamares-capela-logo.jpg",
+    "coverImage": "/images/lamares-capela-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "tags": [
+      "Law Firm",
+      "Immigration",
+      "Golden Visa"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Deep Specialization in Immigration",
+          "body": "Lamares, Capela & Associados (LACA) is a prominent Portuguese law firm based in Lisbon. Founded in 2019 by lawyers Ana Sofia Lamares and Diogo Capela, the firm is widely recognized for assisting foreign nationals with obtaining Portuguese citizenship, Golden Visas, and various residence permits (such as D7 and D8 visas)."
+        },
+        {
+          "title": "Comprehensive Legal Support",
+          "body": "Beyond immigration, LACA has expanded its practice areas to offer comprehensive legal support in Corporate, Real Estate, and Tax law. They adopt a highly practical, client-focused, and technology-forward approach to legal services."
+        }
+      ]
+    },
+    "destination": "portugal"
+  },
+  {
+    "id": "adbdf303-9297-472f-a885-2d405c8fee88",
+    "slug": "balcells-group",
+    "name": "Balcells Group",
+    "url": "https://balcellsgroup.com/",
+    "telephone": "+34 934 683 454",
+    "location": "Barcelona, Spain",
+    "description": "Balcells Group is a highly prominent international law firm headquartered in Barcelona, specializing in corporate immigration, tax advisory, and real estate services tailored for expats in Spain.",
+    "logo": "/images/balcells-group-logo.jpg",
+    "coverImage": "/images/balcells-group-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Spanish",
+      "Catalan",
+      "Russian"
+    ],
+    "tags": [
+      "Immigration Law",
+      "Tax Advisory",
+      "Real Estate"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Multidisciplinary Approach",
+          "body": "Balcells Group is a Barcelona-based international law firm that was founded in 2013. It offers comprehensive legal services specifically tailored for expats, foreign individuals, and international companies relocating to or currently operating in Spain. The firm is notable for its multidisciplinary approach, offering a centralized point of contact for numerous bureaucratic procedures."
+        },
+        {
+          "title": "Core Expat Services",
+          "body": "Services include Immigration Law (Digital Nomad Visa, Non-Lucrative Visa, Golden Visa), Tax & Accounting Services for expats and freelancers, Business Legal Services, and Real Estate Law. They simplify Spain's notoriously complex bureaucratic processes for foreigners."
+        }
+      ]
+    },
+    "destination": "spain"
+  },
+  {
+    "id": "dd5ded00-60e1-44b7-9b78-099aa9f017f1",
+    "slug": "moving2madrid",
+    "name": "Moving2Madrid",
+    "url": "https://moving2madrid.com/",
+    "telephone": "",
+    "location": "Madrid, Spain",
+    "description": "Moving2Madrid is a specialized real estate and relocation service designed primarily for international clients, acting as personal property shoppers in Madrid.",
+    "logo": "/images/moving2madrid-logo.jpg",
+    "coverImage": "/images/moving2madrid-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "tags": [
+      "Real Estate",
+      "Relocation",
+      "Property Investment"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Personal Property Shopper",
+          "body": "Moving2Madrid acts as a personal property shopper and provides comprehensive services tailored to non-locals. Unlike traditional real estate agencies that represent sellers, Moving2Madrid is exclusively dedicated to buyers and tenants. They act as the only property search company in Madrid created 'by world citizens for world citizens.'"
+        },
+        {
+          "title": "End-to-End Relocation Logistics",
+          "body": "Their all-inclusive Property Search Package handles all physical logistical 'soft landings,' including home hunting, school selection, and utility setup. They help clients secure the best rentals or property investments, aiming to ensure safe investments with money-saving guarantees."
+        }
+      ]
+    },
+    "destination": "spain"
+  },
+  {
+    "id": "19fcbf0c-389b-46be-8c05-51a67f40f645",
+    "slug": "varnavas-law-firm",
+    "name": "Varnavas Law Firm",
+    "url": "https://varnavas.gr/",
+    "telephone": "+30 210 361 5750",
+    "location": "Athens, Greece",
+    "description": "Varnavas Law Firm is a premier, Athens-based international law firm holding over 45 years of specialized experience in investment migration, specifically the Greek Golden Visa.",
+    "logo": "/images/varnavas-law-firm-logo.jpg",
+    "coverImage": "/images/varnavas-law-firm-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Greek"
+    ],
+    "tags": [
+      "Golden Visa",
+      "Investment Migration",
+      "Real Estate"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Golden Visa Leaders",
+          "body": "Established in 1978 and based in Athens, Greece, Varnavas Law Firm is widely recognized as a leading law firm for obtaining the Greek Golden Visa and navigating investment migration law. They provide integrated consultancy and legal services tailored for high-net-worth individuals."
+        },
+        {
+          "title": "Cross-Border Expertise",
+          "body": "The firm's services encompass cross-border transactions, tax planning, real estate law, and immigration procedures. They feature a dedicated investment desk guiding clients through real estate purchases, term deposits, and legal tax-incentive planning."
+        }
+      ]
+    },
+    "destination": "greece"
+  },
+  {
+    "id": "0234d7a6-48ac-4294-9190-9300e942dd58",
+    "slug": "hellenic-relocation",
+    "name": "Hellenic Relocation",
+    "url": "https://www.hellenicrelocation.com/",
+    "telephone": "",
+    "location": "Greece",
+    "description": "Hellenic Relocation is a dedicated destination management provider specializing in coordinating structural lifestyle transitions for foreign families and professionals moving to Greece.",
+    "logo": "/images/hellenic-relocation-logo.jpg",
+    "coverImage": "/images/hellenic-relocation-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Greek"
+    ],
+    "tags": [
+      "Relocation Services",
+      "Expatriate Support",
+      "Consulting"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "End-to-End Relocation Services",
+          "body": "Hellenic Relocation is a premier private company offering professional relocation services for individuals, families, and businesses moving to Greece. Their comprehensive support covers every essential aspect of international moving, starting from initial consulting and customized logistics planning to settling into a new home."
+        },
+        {
+          "title": "Holistic Support Package",
+          "body": "Key services include extensive legal and administrative support, securing residence permits, registering for the Greek tax number (AFM), home search support, lease negotiations, school placement, and household storage. By acting as a central point of contact, they minimize the stress associated with moving."
+        }
+      ]
+    },
+    "destination": "greece"
+  },
+  {
+    "id": "f3e59b8b-329a-4937-8cf7-7fda64c707c5",
+    "slug": "iki-links",
+    "name": "IKI Links",
+    "url": "https://ikilinks.com/en/mm2hvisa-en/",
+    "telephone": "",
+    "location": "Johor Bahru, Malaysia",
+    "description": "IKI LINKS Sdn. Bhd. is a comprehensive lifestyle consulting group based in Malaysia, specializing in providing end-to-end relocation support and long-term visa applications.",
+    "logo": "/images/iki-links-logo.jpg",
+    "coverImage": "/images/iki-links-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Malay",
+      "Japanese"
+    ],
+    "tags": [
+      "MM2H Visa",
+      "Lifestyle Consulting",
+      "Relocation"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Lifestyle Consulting in Malaysia",
+          "body": "IKI LINKS Sdn. Bhd. is a comprehensive lifestyle consulting group based in Johor Bahru, Malaysia. Since 2010, they have been specializing in providing end-to-end relocation support for individuals and families moving to Malaysia. Their primary focus includes long-term visa applications, educational migration, and local real estate services."
+        },
+        {
+          "title": "MM2H Long-Stay Visa Support",
+          "body": "As a government-licensed agent, IKI LINKS provides highly specialized support for the Malaysia My Second Home (MM2H) visa program. Their support spans the entire lifecycle of the visa, from the initial application—managing complex requirements like fixed deposit placement and medical check-ups—to eventual renewals."
+        }
+      ]
+    },
+    "destination": "malaysia"
+  },
+  {
+    "id": "38f95187-f904-497e-a5cf-090e933b303b",
+    "slug": "panama-relocation-tours",
+    "name": "Panama Relocation Tours",
+    "url": "https://panamarelocationtours.com/",
+    "telephone": "",
+    "location": "Panama",
+    "description": "Panama Relocation Tours offers comprehensive, all-inclusive, multi-day tours for individuals and retirees interested in moving to Panama, providing an immersive insider's perspective.",
+    "logo": "/images/panama-relocation-tours-logo.jpg",
+    "coverImage": "/images/panama-relocation-tours-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "tags": [
+      "Tours",
+      "Relocation Guide",
+      "Expats"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Immersive Relocation Tours",
+          "body": "Founded in 2010 by Jackie Lange, Panama Relocation Tours offers comprehensive, all-inclusive, multi-day tours (typically 6-8 days) for individuals and retirees interested in moving to Panama. The tours traverse various cities and neighborhoods, providing an immersive, insider's perspective on daily expat life."
+        },
+        {
+          "title": "Educational and Practical",
+          "body": "The tours are highly educational, focusing on practical logistics such as navigating the healthcare system, opening bank accounts, finding rental properties, and applying for residency visas. They also provide 'The Complete Panama Relocation Guide' for self-guided movers and grant access to a network of trusted local contacts."
+        }
+      ]
+    },
+    "destination": "panama"
+  },
+  {
+    "id": "f103adb9-9ae0-4a7e-b4ca-c813cbbb5b50",
+    "slug": "legalys-panama",
+    "name": "Legalys Panamá",
+    "url": "https://panama.legalys.com/en",
+    "telephone": "",
+    "location": "Panama City, Panama",
+    "description": "Legalys is a prominent law firm located in Panama City specializing exclusively in immigration and labor law, heavily emphasizing LegalTech for transparent processes.",
+    "logo": "/images/legalys-panama-logo.jpg",
+    "coverImage": "/images/legalys-panama-cover.jpg",
+    "partnered": false,
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "tags": [
+      "Immigration",
+      "Visas",
+      "Law Firm"
+    ],
+    "overview": {
+      "contents": [
+        {
+          "title": "Immigration and Labor Law Exclusive",
+          "body": "Legalys is a prominent law firm located in Panama City that specializes exclusively in immigration and labor law. They focus on helping individuals, families, and corporations seamlessly relocate to Panama, handling visa programs like the Friendly Nations Visa, Pensionado (Retiree) Visa, and Digital Nomad Visa."
+        },
+        {
+          "title": "Driven by LegalTech",
+          "body": "A defining characteristic of Legalys is its heavy emphasis on 'LegalTech.' The firm provides an online platform and mobile app where clients can monitor their application status 24/7, complete forms, and communicate directly with their legal team. They offer highly transparent online quoting tools for calculating immigration costs."
+        }
+      ]
+    },
+    "destination": "panama"
+  }
+]

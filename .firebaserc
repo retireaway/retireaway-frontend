@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "default": "retireaway-dev",
+    "dev": "retireaway-dev"
+  },
+  "targets": {
+    "retireaway-dev": {
+      "hosting": {
+        "frontend": [
+          "retireaway-dev-frontend"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

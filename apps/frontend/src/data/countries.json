@@ -1,0 +1,5920 @@
+[
+  {
+    "id": "australia",
+    "name": "Australia",
+    "description": "Australia combines excellent healthcare, safety, and outdoor lifestyle with diverse landscapes from Great Barrier Reef to Outback. Cities like Brisbane and Melbourne offer culture and amenities. However, costs are very high, and residency is extremely difficult for retirees without family ties. The country's remote location means long-distance travel to elsewhere. Australia suits those with existing citizenship or family sponsorship seeking English-speaking stability, outdoor lifestyle, and don't mind high costs and distance from other continents.",
+    "region": "Oceania",
+    "subregion": "Pacific",
+    "topCities": [
+      "brisbane",
+      "melbourne",
+      "perth"
+    ],
+    "similarDestinations": [
+      "new-zealand",
+      "canada",
+      "united-kingdom"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3850,
+      "couple": 5000
+    },
+    "tags": [
+      "Top Healthcare",
+      "Warm Weather",
+      "Safe",
+      "English Spoken",
+      "Beach Living",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 76,
+    "lifeExpectancyAfter65": 85,
+    "populationDensity": "Spacious",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "World-Class Healthcare",
+        "description": "Medicare provides excellent public healthcare with an option for private cover."
+      },
+      {
+        "title": "Outdoor Lifestyle",
+        "description": "Endless beaches, national parks, and a culture centered around outdoor activities."
+      },
+      {
+        "title": "High Safety Standards",
+        "description": "Consistently ranks as one of the safest countries globally with low crime rates."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Cost of Living",
+        "description": "Housing and everyday expenses are significantly higher than global averages."
+      },
+      {
+        "title": "Geographic Isolation",
+        "description": "Long and expensive flights are required to visit family in the Americas or Europe."
+      },
+      {
+        "title": "Strict Visa Rules",
+        "description": "Retiring in Australia is incredibly difficult without existing family ties or significant investment."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "au",
+    "cities": [
+      {
+        "name": "Brisbane",
+        "description": "Warm climate city with outdoor lifestyle"
+      },
+      {
+        "name": "Melbourne",
+        "description": "Cultural city with healthcare excellence"
+      },
+      {
+        "name": "Perth",
+        "description": "Isolated city with beaches and sunshine"
+      }
+    ]
+  },
+  {
+    "id": "austria",
+    "name": "Austria",
+    "description": "Austria delivers exceptional quality of life with world-class healthcare, stunning Alpine scenery, and cultural richness from Vienna to Salzburg. The country is extremely safe with excellent infrastructure, but costs are high, particularly in cities. Residency requires substantial income proof and private health insurance. The bureaucracy is efficient but thorough. German language skills are important outside Vienna. For retirees prioritizing safety, healthcare, and European cultural heritage who can afford premium costs, Austria is ideal.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "vienna",
+      "salzburg",
+      "innsbruck"
+    ],
+    "similarDestinations": [
+      "switzerland",
+      "germany",
+      "denmark"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3400,
+      "couple": 4300
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 73,
+    "lifeExpectancyAfter65": 82,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Exceptional Infrastructure",
+        "description": "Highly efficient public transport and well-maintained public spaces."
+      },
+      {
+        "title": "Rich Cultural Heritage",
+        "description": "World-renowned classical music, arts, and historic architecture."
+      },
+      {
+        "title": "Top-Tier Healthcare",
+        "description": "Accessible and extremely high-quality medical facilities."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Taxes",
+        "description": "Considerable tax rates on income and goods."
+      },
+      {
+        "title": "Language Barrier",
+        "description": "Fluency in German is highly recommended outside major cities."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "at",
+    "cities": [
+      {
+        "name": "Innsbruck",
+        "description": "Mountain city for active, scenic living"
+      },
+      {
+        "name": "Salzburg",
+        "description": "Cultural alpine city with music heritage"
+      },
+      {
+        "name": "Vienna",
+        "description": "Exceptionally livable city with world-class healthcare"
+      }
+    ]
+  },
+  {
+    "id": "belize",
+    "name": "Belize",
+    "description": "Belize offers Caribbean living with English as the official language, making it accessible for American retirees. The Qualified Retired Persons program provides residency benefits. From Ambergris Caye's diving to mainland jungle, the country offers natural beauty. However, healthcare is limited, requiring trips to Mexico or the US for serious treatment. Infrastructure is basic, and costs are higher than other Central American countries. Belize suits those seeking English-speaking Caribbean lifestyle who don't mind limited services and can access healthcare elsewhere.",
+    "region": "Americas",
+    "subregion": "Central America & Caribbean",
+    "topCities": [
+      "ambergris-caye",
+      "placencia",
+      "caye-caulker"
+    ],
+    "similarDestinations": [
+      "costa-rica",
+      "panama",
+      "dominican-republic"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 2000,
+      "couple": 2500
+    },
+    "tags": [
+      "Low Cost",
+      "Warm Weather",
+      "Safe",
+      "English Spoken",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 84,
+    "lifeExpectancyAfter65": 93,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Relaxed",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Tax-Friendly",
+        "grade": "B"
+      },
+      "infrastructure": {
+        "label": "Adequate",
+        "grade": "D"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "English as Official Language",
+        "description": "No language barrier for English speakers makes transitioning easy."
+      },
+      {
+        "title": "QRP Retirement Program",
+        "description": "The Qualified Retired Persons program offers major tax exemptions and benefits."
+      },
+      {
+        "title": "Caribbean Lifestyle",
+        "description": "Access to beautiful reefs, beaches, and a slow-paced lifestyle."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Limited Healthcare Infrastructure",
+        "description": "Complex medical issues often require traveling to neighboring countries."
+      },
+      {
+        "title": "High Import Taxes",
+        "description": "Imported goods, including vehicles and electronics, can be very expensive."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "bz",
+    "cities": [
+      {
+        "name": "Ambergris Caye",
+        "description": "Island expat hub with diving"
+      },
+      {
+        "name": "Caye Caulker",
+        "description": "Laid-back island lifestyle"
+      },
+      {
+        "name": "Placencia",
+        "description": "Quiet beach village"
+      }
+    ]
+  },
+  {
+    "id": "canada",
+    "name": "Canada",
+    "description": "Canada offers universal healthcare, stunning natural beauty, and multicultural cities from Vancouver to Halifax. The country is extremely safe with excellent infrastructure and quality of life. However, costs are very high, particularly for housing in major cities. Long, cold winters challenge many retirees. Residency is difficult without family sponsorship or significant investment. Canada appeals to those seeking North American stability, nature access, and don't mind cold weather, but immigration barriers and costs limit accessibility for many retirees.",
+    "region": "Americas",
+    "subregion": "North America",
+    "topCities": [
+      "victoria",
+      "vancouver",
+      "halifax"
+    ],
+    "similarDestinations": [
+      "united-kingdom",
+      "australia",
+      "new-zealand"
+    ],
+    "climate": "Cold",
+    "expenditure": {
+      "single": 3300,
+      "couple": 4300
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 74,
+    "lifeExpectancyAfter65": 83,
+    "populationDensity": "Spacious",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Challenging",
+        "grade": "D"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Universal Healthcare System",
+        "description": "Publicly funded healthcare ensures access to essential medical services."
+      },
+      {
+        "title": "Stunning Natural Beauty",
+        "description": "Access to massive national parks, lakes, and diverse landscapes."
+      },
+      {
+        "title": "Multicultural and Welcoming",
+        "description": "A highly diverse society known for its politeness and safety."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Harsh Winters",
+        "description": "Many regions experience long, extremely cold, and snowy winters."
+      },
+      {
+        "title": "High Cost of Living",
+        "description": "Housing markets in major cities are among the most expensive globally."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "ca",
+    "cities": [
+      {
+        "name": "Halifax",
+        "description": "Affordable maritime city with charm"
+      },
+      {
+        "name": "Vancouver",
+        "description": "Coastal metropolis with nature access"
+      },
+      {
+        "name": "Victoria",
+        "description": "Mild climate city popular with retirees"
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "name": "Chile",
+    "description": "Chile offers South America's most developed economy with good healthcare, stunning landscapes from Atacama Desert to Patagonia, and excellent wine. Santiago provides modern urban living, while smaller cities offer better value. Residency requires proof of income. Costs are moderate to high by Latin American standards. Recent social unrest and constitutional debates have created some uncertainty. Chile suits those seeking developed South American living with geographic diversity, political stability, and don't need tropical climate or ultra-low costs.",
+    "region": "Americas",
+    "subregion": "South America",
+    "topCities": [
+      "santiago",
+      "valparaiso",
+      "la-serena"
+    ],
+    "similarDestinations": [
+      "uruguay",
+      "portugal",
+      "spain"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 2500,
+      "couple": 3150
+    },
+    "tags": [
+      "Warm Weather",
+      "Safe",
+      "Large Expat Communities"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 73,
+    "lifeExpectancyAfter65": 82,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "High",
+        "grade": "C"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Modern Infrastructure",
+        "description": "Boasts some of the most advanced infrastructure and internet speeds in South America."
+      },
+      {
+        "title": "Diverse Geography",
+        "description": "Incredible landscapes ranging from the Atacama Desert to Patagonian glaciers."
+      },
+      {
+        "title": "High Standard of Living",
+        "description": "Offers a highly developed economy and strong public services."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Cost of Living",
+        "description": "One of the more expensive countries in Latin America."
+      },
+      {
+        "title": "Earthquake Risk",
+        "description": "Highly active seismic zone requiring adaptation to frequent tremors."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "cl",
+    "cities": [
+      {
+        "name": "La Serena",
+        "description": "Relaxed coastal city"
+      },
+      {
+        "name": "Santiago",
+        "description": "Modern capital with mountain views"
+      },
+      {
+        "name": "Valparaíso",
+        "description": "Colorful port city"
+      }
+    ]
+  },
+  {
+    "id": "colombia",
+    "name": "Colombia",
+    "description": "Colombia has transformed from its troubled past, with cities like Medellín and Bogotá offering modern amenities, eternal spring climate, and low costs. Cartagena provides Caribbean beaches. Healthcare is excellent in major cities at affordable prices. The retirement visa is straightforward. While safety has improved dramatically, caution is still needed in some areas. Colombia suits retirees seeking affordable Latin American living with excellent climate, improving infrastructure, and vibrant culture, who exercise reasonable precautions.",
+    "region": "Americas",
+    "subregion": "South America",
+    "topCities": [
+      "medellin",
+      "bogota",
+      "cartagena"
+    ],
+    "similarDestinations": [
+      "ecuador",
+      "mexico",
+      "dominican-republic"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 1800,
+      "couple": 2400
+    },
+    "tags": [
+      "Low Cost",
+      "Tropical Paradise",
+      "Warm Weather",
+      "Large Expat Communities",
+      "Mountain Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 74,
+    "lifeExpectancyAfter65": 83,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Affordable Cost of Living",
+        "description": "Your retirement savings will stretch significantly further here."
+      },
+      {
+        "title": "Excellent Healthcare",
+        "description": "Major cities have world-class hospitals with affordable care."
+      },
+      {
+        "title": "Diverse Climates",
+        "description": "From the eternal spring of Medellín to the tropical heat of Cartagena."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Security Concerns",
+        "description": "While much safer now, some regions and neighborhoods still require caution."
+      },
+      {
+        "title": "Language Barrier",
+        "description": "Spanish is essential; very few locals speak fluent English."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "co",
+    "cities": [
+      {
+        "name": "Bogotá",
+        "description": "High-altitude capital with culture"
+      },
+      {
+        "name": "Cartagena",
+        "description": "Historic Caribbean coastal city"
+      },
+      {
+        "name": "Medellín",
+        "description": "Spring-climate city with innovation"
+      }
+    ]
+  },
+  {
+    "id": "costa-rica",
+    "name": "Costa Rica",
+    "description": "Costa Rica stands out for its stable democracy, eco-friendly focus, and \"Pura Vida\" lifestyle. The country offers excellent healthcare through both public and private systems, making it a top medical tourism destination. With its Pensionado visa requiring just $1,000 monthly income, tropical climate, and strong English-speaking expat communities in areas like the Central Valley and Guanacaste, Costa Rica provides a peaceful retirement with easy access to beaches, mountains, and rainforests.",
+    "region": "Americas",
+    "subregion": "Central America & Caribbean",
+    "topCities": [
+      "escazu",
+      "atenas",
+      "tamarindo"
+    ],
+    "similarDestinations": [
+      "panama",
+      "mexico",
+      "belize"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 2250,
+      "couple": 2750
+    },
+    "tags": [
+      "Low Cost",
+      "Tropical Paradise",
+      "Top Healthcare",
+      "Safe",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 81,
+    "lifeExpectancyAfter65": 90,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Basic Available",
+    "crowds": "Relaxed",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Pura Vida Lifestyle",
+        "description": "A relaxed, happy culture focused on well-being and nature."
+      },
+      {
+        "title": "High-Quality Healthcare",
+        "description": "Both the public (Caja) and private systems are excellent and affordable."
+      },
+      {
+        "title": "Political Stability",
+        "description": "A peaceful democracy with no standing army."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Rising Costs",
+        "description": "It is the most expensive country in Central America."
+      },
+      {
+        "title": "Infrastructure Issues",
+        "description": "Roads can be rough, and power or water outages occur occasionally."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "cr",
+    "cities": [
+      {
+        "name": "Atenas",
+        "description": "Mild climate town known for year-round spring weather"
+      },
+      {
+        "name": "Escazú",
+        "description": "Upscale suburb near San José with excellent private healthcare"
+      },
+      {
+        "name": "Tamarindo",
+        "description": "Beach town with expats, surf culture, and relaxed living"
+      }
+    ]
+  },
+  {
+    "id": "croatia",
+    "name": "Croatia",
+    "description": "Croatia has emerged as a retirement destination offering stunning Adriatic coastline, medieval towns, and improved infrastructure since joining the EU. Cities like Split and Dubrovnik, along with the Istrian peninsula, attract retirees seeking Mediterranean living at lower costs than Italy or France. Healthcare is adequate in major cities, and the temporary residence permit is accessible for EU citizens. The country's natural beauty, growing expat community, and position as a travel hub make it increasingly popular.",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "topCities": [
+      "split",
+      "dubrovnik",
+      "rovinj"
+    ],
+    "similarDestinations": [
+      "montenegro",
+      "greece",
+      "slovenia"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 2000,
+      "couple": 2500
+    },
+    "tags": [
+      "Warm Weather",
+      "Safe",
+      "Large Expat Communities",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 70,
+    "lifeExpectancyAfter65": 79,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Commonly Used",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Stunning Coastline",
+        "description": "Beautiful islands and clear waters along the Adriatic Sea."
+      },
+      {
+        "title": "Safe Environment",
+        "description": "Very low crime rates make it extremely safe for residents."
+      },
+      {
+        "title": "Affordable European Living",
+        "description": "Lower cost of living compared to Western European countries."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Bureaucracy",
+        "description": "Navigating visas, property buying, and administrative tasks can be slow."
+      },
+      {
+        "title": "Language Difficulty",
+        "description": "Croatian is notoriously difficult for English speakers to learn."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "hr",
+    "cities": [
+      {
+        "name": "Dubrovnik",
+        "description": "Scenic walled city with strong tourism appeal"
+      },
+      {
+        "name": "Rovinj",
+        "description": "Charming seaside town with Italian flair"
+      },
+      {
+        "name": "Split",
+        "description": "Historic coastal city with island access"
+      }
+    ]
+  },
+  {
+    "id": "cyprus",
+    "name": "Cyprus",
+    "description": "Cyprus combines Mediterranean climate, English colonial heritage, and EU membership, making it accessible for European retirees. The island offers good healthcare, particularly in cities like Paphos and Limassol, which host large expat communities. Various visa options and favorable tax treatment for foreign pensions attract retirees. While the divided island has political complexities, the southern Republic of Cyprus provides stability, beautiful beaches, and a relaxed pace of life with lower costs than many EU countries.",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "topCities": [
+      "paphos",
+      "limassol",
+      "nicosia"
+    ],
+    "similarDestinations": [
+      "malta",
+      "greece",
+      "portugal"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 2250,
+      "couple": 2850
+    },
+    "tags": [
+      "Warm Weather",
+      "Safe",
+      "Large Expat Communities",
+      "English Spoken",
+      "Beach Living",
+      "Tax Friendly"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 81,
+    "lifeExpectancyAfter65": 90,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Tax-Friendly",
+        "grade": "B"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Favorable Tax Regime",
+        "description": "Excellent tax benefits for foreign retirees, including zero tax on foreign pensions."
+      },
+      {
+        "title": "Widespread English",
+        "description": "English is widely spoken, making daily life and business easy."
+      },
+      {
+        "title": "Mediterranean Climate",
+        "description": "Over 300 days of sunshine a year."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Island Isolation",
+        "description": "Travel to mainland Europe requires flights; limited local product variety."
+      },
+      {
+        "title": "Geopolitical Division",
+        "description": "The island remains politically divided, though it rarely affects daily safety."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "cy",
+    "cities": [
+      {
+        "name": "Limassol",
+        "description": "Modern coastal city with healthcare and amenities"
+      },
+      {
+        "name": "Nicosia",
+        "description": "Capital with urban living and services"
+      },
+      {
+        "name": "Paphos",
+        "description": "Popular retiree town with beaches and expat services"
+      }
+    ]
+  },
+  {
+    "id": "czech-republic",
+    "name": "Czech Republic",
+    "description": "The Czech Republic offers Central European charm with excellent infrastructure, good healthcare, and reasonable costs compared to Western Europe. Prague is a beautiful capital, while smaller cities like Brno offer authentic experiences. The country's position in the heart of Europe enables easy travel. Beer culture, castles, and a temperate climate add appeal. Residency requires proof of accommodation and income. While the expat community is smaller outside Prague and Czech language helps, the country provides stability and quality of life.",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "topCities": [
+      "prague",
+      "brno",
+      "cesky-krumlov"
+    ],
+    "similarDestinations": [
+      "austria",
+      "germany",
+      "slovenia"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 2250,
+      "couple": 2850
+    },
+    "tags": [
+      "Safe",
+      "Low Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 78,
+    "lifeExpectancyAfter65": 87,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Central Location",
+        "description": "Perfect base for traveling around Europe easily by train."
+      },
+      {
+        "title": "Affordable Healthcare",
+        "description": "High-quality medical care at a fraction of Western costs."
+      },
+      {
+        "title": "Rich History",
+        "description": "Stunning architecture and deep cultural roots."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Cold Winters",
+        "description": "Winters can be long, gray, and quite cold."
+      },
+      {
+        "title": "Language Barrier",
+        "description": "Czech is complex, and English proficiency drops outside Prague."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "cz",
+    "cities": [
+      {
+        "name": "Brno",
+        "description": "University city with lower costs than Prague"
+      },
+      {
+        "name": "Český Krumlov",
+        "description": "Fairytale town with historic charm"
+      },
+      {
+        "name": "Prague",
+        "description": "Beautiful capital with culture and healthcare"
+      }
+    ]
+  },
+  {
+    "id": "denmark",
+    "name": "Denmark",
+    "description": "Denmark consistently ranks among the world's happiest countries, offering exceptional healthcare, safety, and quality of life. The hygge lifestyle emphasizes coziness and contentment. Copenhagen and Aarhus provide urban amenities, while smaller towns offer charm. Costs are very high, and taxes are among Europe's highest. English is widely spoken. Residency requires substantial financial resources. The climate is cool and often overcast. Denmark suits retirees seeking world-class services, social stability, and don't mind premium costs or Nordic weather.",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "topCities": [
+      "copenhagen",
+      "aarhus",
+      "odense"
+    ],
+    "similarDestinations": [
+      "sweden",
+      "norway",
+      "netherlands"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3850,
+      "couple": 5000
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 83,
+    "lifeExpectancyAfter65": 92,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "High Quality of Life",
+        "description": "Consistently ranks at the top for happiness and social support."
+      },
+      {
+        "title": "Excellent Public Services",
+        "description": "Flawless infrastructure, healthcare, and public transport."
+      },
+      {
+        "title": "Safe and Secure",
+        "description": "One of the safest countries in the world with minimal crime."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Extremely High Cost",
+        "description": "Taxes and daily living expenses are among the highest globally."
+      },
+      {
+        "title": "Dark Winters",
+        "description": "Short days and long, gloomy winters can be challenging."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "dk",
+    "cities": [
+      {
+        "name": "Aarhus",
+        "description": "Youthful city with culture and innovation"
+      },
+      {
+        "name": "Copenhagen",
+        "description": "Safe, modern capital with excellent services"
+      },
+      {
+        "name": "Odense",
+        "description": "Quiet historic town with lower costs"
+      }
+    ]
+  },
+  {
+    "id": "dominican-republic",
+    "name": "Dominican Republic",
+    "description": "The Dominican Republic offers Caribbean lifestyle with low costs, warm culture, and straightforward residency. Beach towns like Punta Cana and coastal cities provide tropical living. Healthcare is concentrated in major tourist areas and the capital. English is limited, and infrastructure varies significantly. Hurricane season and inconsistent utilities pose challenges. The DR suits retirees seeking affordable Caribbean beaches, don't mind developing infrastructure, and can navigate with limited English while exercising reasonable security precautions.",
+    "region": "Americas",
+    "subregion": "Central America & Caribbean",
+    "topCities": [
+      "punta-cana",
+      "santo-domingo",
+      "puerto-plata"
+    ],
+    "similarDestinations": [
+      "belize",
+      "mexico",
+      "colombia"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 1800,
+      "couple": 2400
+    },
+    "tags": [
+      "Low Cost",
+      "Warm Weather",
+      "Large Expat Communities",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 70,
+    "lifeExpectancyAfter65": 79,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Easy Residency",
+        "description": "Fast-track residency programs available for retirees with guaranteed income."
+      },
+      {
+        "title": "Tropical Paradise",
+        "description": "Beautiful beaches and a warm climate year-round."
+      },
+      {
+        "title": "Affordable Living",
+        "description": "Housing and local food are very inexpensive."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Infrastructure Gaps",
+        "description": "Frequent power outages and inconsistent water supply in some areas."
+      },
+      {
+        "title": "Safety Concerns",
+        "description": "Petty crime and traffic accidents are common."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "do",
+    "cities": [
+      {
+        "name": "Puerto Plata",
+        "description": "Affordable coastal city"
+      },
+      {
+        "name": "Punta Cana",
+        "description": "Resort area with expat enclaves"
+      },
+      {
+        "name": "Santo Domingo",
+        "description": "Historic capital with urban life"
+      }
+    ]
+  },
+  {
+    "id": "ecuador",
+    "name": "Ecuador",
+    "description": "Ecuador offers extremely low costs, mild highland climates in cities like Cuenca and Quito, and Pacific coast beaches. The retirement visa requires just $1,350 monthly income. Dollarization eliminates currency risk. Healthcare is good in major cities. The country's small size makes diverse landscapes accessible. While political instability and crime in some areas pose concerns, Ecuador suits budget-conscious retirees seeking affordable Andean living with established expat communities and don't mind some developing-world challenges.",
+    "region": "Americas",
+    "subregion": "South America",
+    "topCities": [
+      "cuenca",
+      "quito",
+      "loja"
+    ],
+    "similarDestinations": [
+      "colombia",
+      "mexico",
+      "panama"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 1600,
+      "couple": 2150
+    },
+    "tags": [
+      "Low Cost",
+      "Top Healthcare",
+      "Safe",
+      "Mountain Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 75,
+    "lifeExpectancyAfter65": 84,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Minimal",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Low Cost of Living",
+        "description": "Rent, food, and healthcare are extremely affordable."
+      },
+      {
+        "title": "Uses US Dollar",
+        "description": "No currency exchange fluctuations to worry about for Americans."
+      },
+      {
+        "title": "Diverse Environments",
+        "description": "Choose between the Andes, the Amazon, or the Pacific Coast."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Variable Infrastructure",
+        "description": "Internet and utilities can be unreliable outside major cities."
+      },
+      {
+        "title": "Altitude Issues",
+        "description": "Popular cities like Quito and Cuenca are high altitude, which can affect health."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "ec",
+    "cities": [
+      {
+        "name": "Cuenca",
+        "description": "Popular expat city with mild climate"
+      },
+      {
+        "name": "Loja",
+        "description": "Quiet city with low costs"
+      },
+      {
+        "name": "Quito",
+        "description": "Andean capital with historic center"
+      }
+    ]
+  },
+  {
+    "id": "finland",
+    "name": "Finland",
+    "description": "Finland provides excellent healthcare, safety, and education systems with a unique Nordic culture. The country emphasizes saunas, nature, and design. While English is widely spoken, the Finnish language is challenging. Long, dark winters contrast with beautiful summers. Costs are very high, and the expat community is smaller than in neighboring countries. Residency requires financial proof. Finland appeals to retirees seeking quiet, safe, and highly developed living who embrace Nordic lifestyle and don't mind the extreme seasonal variation.",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "topCities": [
+      "helsinki",
+      "tampere",
+      "turku"
+    ],
+    "similarDestinations": [
+      "sweden",
+      "norway",
+      "denmark"
+    ],
+    "climate": "Cold",
+    "expenditure": {
+      "single": 3300,
+      "couple": 4300
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken",
+      "Low Crowds",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 78,
+    "lifeExpectancyAfter65": 87,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Tranquil",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Challenging",
+        "grade": "D"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "World's Happiest Country",
+        "description": "A strong social safety net, excellent healthcare, and pristine nature."
+      },
+      {
+        "title": "Safety and Cleanliness",
+        "description": "Incredibly safe streets and excellent environmental quality."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Harsh Climate",
+        "description": "Long, dark, and freezing winters."
+      },
+      {
+        "title": "High Taxes",
+        "description": "A heavy tax burden and high cost of living."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "fi",
+    "cities": [
+      {
+        "name": "Helsinki",
+        "description": "Modern capital with design and safety"
+      },
+      {
+        "name": "Tampere",
+        "description": "Industrial city with lakes and culture"
+      },
+      {
+        "name": "Turku",
+        "description": "Historic coastal city with archipelago"
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "name": "France",
+    "description": "France provides world-class healthcare, exceptional infrastructure, and unparalleled cultural richness. From the Mediterranean coast to rural villages, retirees enjoy excellent cuisine, wine regions, and easy travel throughout Europe. The cost of living is high, particularly in Paris, but smaller cities like Bordeaux and Lyon offer better value. The Visiteur visa allows retirees with adequate income to settle. While taxes are substantial, the quality of life and healthcare system are among the world's best.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "nice",
+      "bordeaux",
+      "lyon"
+    ],
+    "similarDestinations": [
+      "switzerland",
+      "germany",
+      "austria"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 2850,
+      "couple": 3600
+    },
+    "tags": [
+      "Top Healthcare",
+      "Warm Weather",
+      "Safe"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 66,
+    "lifeExpectancyAfter65": 75,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Commonly Used",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "High",
+        "grade": "C"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Top-Tier Healthcare",
+        "description": "The French healthcare system is considered one of the best in the world."
+      },
+      {
+        "title": "Culinary Excellence",
+        "description": "World-class food, wine, and dining culture."
+      },
+      {
+        "title": "Varied Geography",
+        "description": "From the Alps to the Riviera, there are landscapes for everyone."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Complex Bureaucracy",
+        "description": "Administrivia can be notoriously slow and complicated."
+      },
+      {
+        "title": "Language Expectation",
+        "description": "Speaking French is practically required for integration and daily tasks."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "fr",
+    "cities": [
+      {
+        "name": "Bordeaux",
+        "description": "Elegant wine city with culture and livability"
+      },
+      {
+        "name": "Lyon",
+        "description": "Food capital with strong healthcare and transport"
+      },
+      {
+        "name": "Nice",
+        "description": "Mediterranean city with healthcare and coastal lifestyle"
+      }
+    ]
+  },
+  {
+    "id": "georgia",
+    "name": "Georgia",
+    "description": "Georgia offers one of the world's easiest residency processes with extremely low costs and a growing digital nomad and expat community. Tbilisi combines old-world charm with modern cafes, while Batumi offers Black Sea beaches. The territorial tax system is very favorable, and the cost of living is among Europe's lowest. Healthcare is adequate but not world-class. Political stability has improved, though regional tensions exist. Georgia suits adventurous retirees seeking value, easy residency, and a unique cultural experience at the Europe-Asia crossroads.",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "topCities": [
+      "tbilisi",
+      "batumi",
+      "kutaisi"
+    ],
+    "similarDestinations": [
+      "turkey",
+      "montenegro",
+      "tunisia"
+    ],
+    "climate": "Mixed",
+    "expenditure": {
+      "single": 1400,
+      "couple": 1900
+    },
+    "tags": [
+      "Low Cost",
+      "Easy Residency",
+      "Tax Friendly"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 83,
+    "lifeExpectancyAfter65": 92,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Commonly Used",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Very Easy",
+        "grade": "A"
+      },
+      "taxEnvironment": {
+        "label": "Very Tax-Friendly",
+        "grade": "A"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Extremely Affordable",
+        "description": "One of the most cost-effective countries for expats in Europe/Asia."
+      },
+      {
+        "title": "Easy Visas",
+        "description": "Many nationalities can stay for a full year without a visa."
+      },
+      {
+        "title": "Rich Food and Wine",
+        "description": "Ancient wine-making traditions and delicious local cuisine."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Language Barrier",
+        "description": "Georgian is a unique and difficult language with its own alphabet."
+      },
+      {
+        "title": "Geopolitical Tensions",
+        "description": "Proximity to conflict zones can create uncertainty."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "ge",
+    "cities": [
+      {
+        "name": "Batumi",
+        "description": "Black Sea resort city with modern development"
+      },
+      {
+        "name": "Kutaisi",
+        "description": "Quiet historic city with low costs"
+      },
+      {
+        "name": "Tbilisi",
+        "description": "Affordable capital with culture and easy residency"
+      }
+    ]
+  },
+  {
+    "id": "germany",
+    "name": "Germany",
+    "description": "Germany provides robust infrastructure, excellent healthcare, and efficient public services across diverse regions from Bavaria to the North Sea coast. Major cities offer culture and amenities, while smaller towns provide better value. Residency for non-EU retirees requires financial proof and health insurance. Costs are moderate to high, and bureaucracy is thorough but organized. German language skills significantly improve the experience. The country's stability, central European location, and high living standards attract retirees seeking reliability and quality.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "munich",
+      "hamburg",
+      "freiburg"
+    ],
+    "similarDestinations": [
+      "austria",
+      "netherlands",
+      "switzerland"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3150,
+      "couple": 4000
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 75,
+    "lifeExpectancyAfter65": 84,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "High",
+        "grade": "C"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Economic Stability",
+        "description": "A powerhouse economy with robust infrastructure."
+      },
+      {
+        "title": "Central European Location",
+        "description": "Easy access to travel throughout the continent."
+      },
+      {
+        "title": "Excellent Healthcare",
+        "description": "World-class medical facilities and comprehensive health insurance."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Taxes and Costs",
+        "description": "Significant deductions for taxes and social contributions."
+      },
+      {
+        "title": "Rigid Bureaucracy",
+        "description": "Rule-following is strict, and paperwork is heavy."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "de",
+    "cities": [
+      {
+        "name": "Freiburg",
+        "description": "Eco-friendly city near Black Forest"
+      },
+      {
+        "name": "Hamburg",
+        "description": "Maritime city with culture and green spaces"
+      },
+      {
+        "name": "Munich",
+        "description": "Wealthy city with strong healthcare and services"
+      }
+    ]
+  },
+  {
+    "id": "greece",
+    "name": "Greece",
+    "description": "Greece offers retirees a slower-paced Mediterranean lifestyle with rich history, stunning islands, and excellent cuisine. While the country faced economic challenges in recent years, it has stabilized and offers good value compared to other EU nations. The Golden Visa program provides residency through property investment. Healthcare is adequate in major cities, and the climate is ideal. Islands like Crete and Rhodes, along with mainland areas, provide diverse options for retirees seeking authentic European living.",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "topCities": [
+      "athens",
+      "crete",
+      "rhodes"
+    ],
+    "similarDestinations": [
+      "italy",
+      "portugal",
+      "croatia"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 2000,
+      "couple": 2550
+    },
+    "tags": [
+      "Warm Weather",
+      "Safe",
+      "Beach Living",
+      "Large Expat Communities"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 81,
+    "lifeExpectancyAfter65": 90,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Commonly Used",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Mediterranean Lifestyle",
+        "description": "Incredible food, relaxed pace, and beautiful islands."
+      },
+      {
+        "title": "Golden Visa Program",
+        "description": "Residency available through real estate investment."
+      },
+      {
+        "title": "Affordability",
+        "description": "Lower cost of living compared to most Western European countries."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Bureaucratic Hurdles",
+        "description": "Public services and administrative tasks can be slow and disorganized."
+      },
+      {
+        "title": "Economic Volatility",
+        "description": "Lingering effects of past economic crises can impact infrastructure."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "gr",
+    "cities": [
+      {
+        "name": "Athens",
+        "description": "Historic capital with culture, healthcare, and amenities"
+      },
+      {
+        "name": "Crete",
+        "description": "Large island offering beaches, towns, and affordable living"
+      },
+      {
+        "name": "Rhodes",
+        "description": "Sunny island with relaxed pace and history"
+      }
+    ]
+  },
+  {
+    "id": "indonesia",
+    "name": "Indonesia",
+    "description": "Indonesia, particularly Bali, offers very low costs, tropical beauty, and a growing expat community. Ubud provides culture and nature, while Sanur offers beach living. The retirement visa requires proof of income and property rental. Healthcare is adequate in tourist areas but limited elsewhere. Infrastructure is developing, and English is limited outside expat zones. Indonesia suits retirees seeking tropical lifestyle, affordability, and immersion in a unique culture, though developing infrastructure and bureaucratic challenges require flexibility.",
+    "region": "Asia",
+    "subregion": "Southeast Asia",
+    "topCities": [
+      "bali",
+      "jakarta",
+      "yogyakarta"
+    ],
+    "similarDestinations": [
+      "thailand",
+      "vietnam",
+      "philippines"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 1650,
+      "couple": 2150
+    },
+    "tags": [
+      "Low Cost",
+      "Tropical Paradise",
+      "Warm Weather",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 76,
+    "lifeExpectancyAfter65": 85,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Tropical Climate",
+        "description": "Warm weather year-round with beautiful beaches (e.g., Bali)."
+      },
+      {
+        "title": "Low Cost of Living",
+        "description": "Housing, food, and domestic help are very affordable."
+      },
+      {
+        "title": "Warm Culture",
+        "description": "Locals are known for their hospitality and friendliness."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Traffic and Congestion",
+        "description": "Major areas suffer from severe traffic and poor road infrastructure."
+      },
+      {
+        "title": "Complex Property Laws",
+        "description": "Foreigners cannot easily own land outright."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "id",
+    "cities": [
+      {
+        "name": "Bali",
+        "description": "Spiritual island with expat lifestyle"
+      },
+      {
+        "name": "Jakarta",
+        "description": "Massive capital with amenities"
+      },
+      {
+        "name": "Yogyakarta",
+        "description": "Cultural city with low costs"
+      }
+    ]
+  },
+  {
+    "id": "ireland",
+    "name": "Ireland",
+    "description": "Ireland combines English language, EU membership, and strong cultural ties to the UK and US. The country offers good healthcare, safety, and a welcoming culture. Dublin provides urban amenities, while rural areas offer beautiful landscapes. Costs are high, particularly for housing, and the weather is often rainy. Residency for non-EU retirees requires substantial income proof. Ireland appeals to English speakers seeking an EU base with familiar language and culture, despite higher costs and challenging weather.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "dublin",
+      "cork",
+      "galway"
+    ],
+    "similarDestinations": [
+      "united-kingdom",
+      "canada",
+      "netherlands"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3300,
+      "couple": 4300
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 73,
+    "lifeExpectancyAfter65": 82,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "English Speaking",
+        "description": "No language barrier makes integration seamless."
+      },
+      {
+        "title": "Friendly Locals",
+        "description": "Renowned for its welcoming communities and vibrant pub culture."
+      },
+      {
+        "title": "Beautiful Scenery",
+        "description": "Lush green landscapes and dramatic coastlines."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Cost of Living",
+        "description": "Housing shortages have driven rent and property prices exceptionally high."
+      },
+      {
+        "title": "Rainy Weather",
+        "description": "Expect frequent rain and overcast skies year-round."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "ie",
+    "cities": [
+      {
+        "name": "Cork",
+        "description": "Friendly city with lower costs"
+      },
+      {
+        "name": "Dublin",
+        "description": "Cultural capital with healthcare access"
+      },
+      {
+        "name": "Galway",
+        "description": "Artistic coastal town with charm"
+      }
+    ]
+  },
+  {
+    "id": "italy",
+    "name": "Italy",
+    "description": "Italy captivates retirees with its world-renowned culture, cuisine, and lifestyle. From Tuscany's rolling hills to Sicily's coastal beauty, the country offers diverse settings. Healthcare is excellent through the public system, and quality of life is exceptional. The Elective Residency Visa allows retirees with sufficient passive income to settle. While bureaucracy can be challenging and costs are higher in major cities, smaller towns offer better value. Learning Italian significantly enhances the experience.",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "topCities": [
+      "florence",
+      "rome",
+      "lake-como"
+    ],
+    "similarDestinations": [
+      "spain",
+      "france",
+      "portugal"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 2500,
+      "couple": 3150
+    },
+    "tags": [
+      "Warm Weather",
+      "Safe",
+      "Large Expat Communities",
+      "Top Healthcare"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 70,
+    "lifeExpectancyAfter65": 79,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "La Dolce Vita",
+        "description": "Unmatched history, art, and culinary traditions."
+      },
+      {
+        "title": "Excellent Healthcare",
+        "description": "The public healthcare system is highly ranked globally."
+      },
+      {
+        "title": "Elective Residence Visa",
+        "description": "A specific visa path designed for retirees with passive income."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Heavy Bureaucracy",
+        "description": "Navigating Italian red tape requires extreme patience."
+      },
+      {
+        "title": "Economic Disparity",
+        "description": "The South is cheaper but lacks the infrastructure of the more expensive North."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "it",
+    "cities": [
+      {
+        "name": "Florence",
+        "description": "Cultural city with art, walkability, and healthcare"
+      },
+      {
+        "name": "Lake Como",
+        "description": "Scenic lakeside living with premium European lifestyle"
+      },
+      {
+        "name": "Rome",
+        "description": "Historic capital with top hospitals and vibrant lifestyle"
+      }
+    ]
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "description": "Japan offers the world's highest life expectancy, exceptional safety, and advanced healthcare and infrastructure. From Tokyo's modernity to Kyoto's temples, the country blends tradition and innovation. However, residency is very difficult without work or family ties, costs are high, and English is limited outside major tourist areas. The aging society means excellent elder care. Japan suits those with language skills, cultural interest, or family connections seeking safety and longevity, but significant barriers limit accessibility for most foreign retirees.",
+    "region": "Asia",
+    "subregion": "East Asia",
+    "topCities": [
+      "tokyo",
+      "osaka",
+      "fukuoka"
+    ],
+    "similarDestinations": [
+      "south-korea",
+      "taiwan",
+      "singapore"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3150,
+      "couple": 4000
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "Premium Cost",
+      "Limited English"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 67,
+    "lifeExpectancyAfter65": 76,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Established",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Exceptional Safety",
+        "description": "One of the safest countries in the world with minimal crime."
+      },
+      {
+        "title": "World-Class Infrastructure",
+        "description": "Incredibly reliable public transport and pristine public spaces."
+      },
+      {
+        "title": "High-Quality Healthcare",
+        "description": "Excellent medical care and a focus on preventative health."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Language Barrier",
+        "description": "English is not widely spoken outside of tourist areas."
+      },
+      {
+        "title": "Difficult Immigration",
+        "description": "Obtaining permanent residency as a retiree without working is very hard."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "jp",
+    "cities": [
+      {
+        "name": "Fukuoka",
+        "description": "Affordable city with relaxed pace"
+      },
+      {
+        "name": "Osaka",
+        "description": "Lively city with food culture"
+      },
+      {
+        "name": "Tokyo",
+        "description": "Ultra-modern megacity with top healthcare"
+      }
+    ]
+  },
+  {
+    "id": "malaysia",
+    "name": "Malaysia",
+    "description": "Malaysia delivers first-world infrastructure at developing-world prices, making it an exceptional value destination. The MM2H visa program, while recently restructured with higher requirements, still attracts retirees seeking a multicultural environment where English is widely spoken. Penang and Kuala Lumpur offer excellent private healthcare, modern shopping centers, and diverse cuisine blending Malay, Chinese, and Indian influences. The tropical climate and position as a regional travel hub add to its appeal.",
+    "region": "Asia",
+    "subregion": "Southeast Asia",
+    "topCities": [
+      "penang",
+      "kuala-lumpur",
+      "langkawi"
+    ],
+    "similarDestinations": [
+      "thailand",
+      "vietnam",
+      "philippines"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 2000,
+      "couple": 2500
+    },
+    "tags": [
+      "Low Cost",
+      "Tropical Paradise",
+      "Easy Residency",
+      "Large Expat Communities",
+      "English Spoken"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 66,
+    "lifeExpectancyAfter65": 75,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Very Tax-Friendly",
+        "grade": "A"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "MM2H Visa",
+        "description": "The Malaysia My Second Home program offers long-term visas for retirees."
+      },
+      {
+        "title": "English is Widespread",
+        "description": "Widely spoken, making daily life and business very easy."
+      },
+      {
+        "title": "Affordable Healthcare",
+        "description": "High-quality, English-speaking medical professionals at low costs."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Hot and Humid",
+        "description": "The tropical climate can be oppressively sticky year-round."
+      },
+      {
+        "title": "Changing Visa Rules",
+        "description": "The government has recently altered MM2H requirements, causing uncertainty."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "my",
+    "cities": [
+      {
+        "name": "Kuala Lumpur",
+        "description": "Modern capital with world-class amenities and hospitals"
+      },
+      {
+        "name": "Langkawi",
+        "description": "Relaxed island living with beaches and low taxes"
+      },
+      {
+        "name": "Penang",
+        "description": "Cultural island with excellent food and affordable healthcare"
+      }
+    ]
+  },
+  {
+    "id": "malta",
+    "name": "Malta",
+    "description": "Malta offers English-speaking EU residency on a Mediterranean island with year-round sunshine. The country's strong healthcare system, low crime rates, and strategic location between Europe and Africa make it attractive. Various residency programs cater to retirees, though costs have risen significantly. The dense population means less space, but excellent connectivity to Europe, tax benefits for foreign pensioners, and a thriving expat community in areas like Sliema make Malta appealing for those seeking an island lifestyle.",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "topCities": [
+      "sliema",
+      "st-julians",
+      "gozo"
+    ],
+    "similarDestinations": [
+      "cyprus",
+      "greece",
+      "portugal"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 2750,
+      "couple": 3600
+    },
+    "tags": [
+      "Warm Weather",
+      "Safe",
+      "English Spoken",
+      "Beach Living",
+      "Tax Friendly"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 66,
+    "lifeExpectancyAfter65": 75,
+    "populationDensity": "Very Dense",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "High",
+        "grade": "C"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Tax-Friendly",
+        "grade": "B"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "A",
+    "pros": [
+      {
+        "title": "English Speaking",
+        "description": "English is an official language alongside Maltese."
+      },
+      {
+        "title": "Great Healthcare",
+        "description": "Excellent medical facilities and low-cost private care."
+      },
+      {
+        "title": "Sunny Climate",
+        "description": "One of the best climates in Europe with over 300 days of sun."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Overcrowding",
+        "description": "It is a tiny, densely populated island with heavy traffic."
+      },
+      {
+        "title": "High Cost of Living",
+        "description": "Property and rent prices have surged in recent years."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "mt",
+    "cities": [
+      {
+        "name": "Gozo",
+        "description": "Quiet island offering slower pace and nature"
+      },
+      {
+        "name": "Sliema",
+        "description": "Waterfront expat hub with services and amenities"
+      },
+      {
+        "name": "St Julian’s",
+        "description": "Lively coastal area with dining and expats"
+      }
+    ]
+  },
+  {
+    "id": "mexico",
+    "name": "Mexico",
+    "description": "Mexico combines affordability with proximity to North America, making it ideal for retirees seeking a lower cost of living without sacrificing modern amenities. From colonial cities like San Miguel de Allende to beach towns like Puerto Vallarta, the country offers diverse lifestyle options. Strong expat networks, improving healthcare facilities, and straightforward residency options through the Temporary Resident Visa make Mexico increasingly popular, though Spanish language skills enhance the experience.",
+    "region": "Americas",
+    "subregion": "North America",
+    "topCities": [
+      "merida",
+      "puerto-vallarta",
+      "san-miguel-de-allende"
+    ],
+    "similarDestinations": [
+      "costa-rica",
+      "panama",
+      "colombia"
+    ],
+    "climate": "Mixed",
+    "expenditure": {
+      "single": 2000,
+      "couple": 2500
+    },
+    "tags": [
+      "Low Cost",
+      "Warm Weather",
+      "Safe",
+      "Large Expat Communities",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 83,
+    "lifeExpectancyAfter65": 92,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Minimal",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Proximity to the US/Canada",
+        "description": "Easy and cheap flights back home."
+      },
+      {
+        "title": "Affordable Cost of Living",
+        "description": "Excellent value for housing, food, and entertainment."
+      },
+      {
+        "title": "High-Quality Private Healthcare",
+        "description": "Modern hospitals in expat areas at a fraction of US costs."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Security Issues",
+        "description": "While expat areas are generally safe, cartel violence affects parts of the country."
+      },
+      {
+        "title": "Bureaucracy",
+        "description": "Dealing with government offices and banking can be slow and frustrating."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "mx",
+    "cities": [
+      {
+        "name": "Mérida",
+        "description": "Safe colonial city with low costs and strong expat base"
+      },
+      {
+        "name": "Puerto Vallarta",
+        "description": "Popular beach town with healthcare and vibrant expat scene"
+      },
+      {
+        "name": "San Miguel de Allende",
+        "description": "Charming colonial town with arts and retirees"
+      }
+    ]
+  },
+  {
+    "id": "montenegro",
+    "name": "Montenegro",
+    "description": "Montenegro provides Adriatic coastline beauty at a fraction of Croatia's cost, with emerging appeal for retirees. The Bay of Kotor offers stunning scenery, while coastal towns like Budva provide beaches and amenities. Residency is relatively straightforward, and the country uses the euro despite not being in the EU. Healthcare is developing, with better options in coastal areas. While infrastructure is improving and the expat community is small but growing, Montenegro suits adventurous retirees seeking value and natural beauty.",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "topCities": [
+      "kotor",
+      "budva",
+      "tivat"
+    ],
+    "similarDestinations": [
+      "croatia",
+      "greece",
+      "turkey"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 1650,
+      "couple": 2150
+    },
+    "tags": [
+      "Low Cost",
+      "Safe",
+      "Warm Weather",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 77,
+    "lifeExpectancyAfter65": 86,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Limited",
+    "englishUsage": "Commonly Used",
+    "crowds": "Relaxed",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Tax-Friendly",
+        "grade": "B"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Stunning Scenery",
+        "description": "Incredible mountains meeting the clear Adriatic sea."
+      },
+      {
+        "title": "Low Taxes",
+        "description": "One of the lowest income and corporate tax rates in Europe."
+      },
+      {
+        "title": "Affordable Property",
+        "description": "Real estate is cheaper than neighboring Croatia."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Developing Infrastructure",
+        "description": "Roads and public services are still catching up to Western standards."
+      },
+      {
+        "title": "Language Barrier",
+        "description": "Montenegrin is difficult, and English is less common among older locals."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "me",
+    "cities": [
+      {
+        "name": "Budva",
+        "description": "Lively beach town with growing expat presence"
+      },
+      {
+        "name": "Kotor",
+        "description": "Dramatic bay town with historic old city"
+      },
+      {
+        "name": "Tivat",
+        "description": "Modern marina town with upscale living"
+      }
+    ]
+  },
+  {
+    "id": "morocco",
+    "name": "Morocco",
+    "description": "Morocco offers North African culture with proximity to Europe, low costs, and diverse landscapes from Atlas Mountains to Sahara Desert. Cities like Marrakech and coastal Agadir attract retirees. French is widely spoken alongside Arabic. Healthcare is adequate in cities. Residency is straightforward with proof of income. The culture is more conservative than Europe. Morocco suits adventurous retirees seeking exotic yet accessible living with low costs, rich culture, and easy European access, who can adapt to different cultural norms.",
+    "region": "Middle East & North Africa",
+    "subregion": "North Africa",
+    "topCities": [
+      "marrakech",
+      "rabat",
+      "agadir"
+    ],
+    "similarDestinations": [
+      "tunisia",
+      "turkey",
+      "spain"
+    ],
+    "climate": "Arid",
+    "expenditure": {
+      "single": 1400,
+      "couple": 1900
+    },
+    "tags": [
+      "Low Cost",
+      "Warm Weather"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 77,
+    "lifeExpectancyAfter65": 86,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Exotic Culture",
+        "description": "Rich history, beautiful architecture, and vibrant markets."
+      },
+      {
+        "title": "Proximity to Europe",
+        "description": "Just a short ferry ride or flight to Spain and Western Europe."
+      },
+      {
+        "title": "Low Cost of Living",
+        "description": "Very affordable housing and local goods."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Cultural Adjustment",
+        "description": "A conservative society that requires adapting to local customs."
+      },
+      {
+        "title": "Healthcare Gaps",
+        "description": "Quality medical care is mostly limited to major cities."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "ma",
+    "cities": [
+      {
+        "name": "Agadir",
+        "description": "Modern beach resort city"
+      },
+      {
+        "name": "Marrakech",
+        "description": "Cultural city with markets and history"
+      },
+      {
+        "name": "Rabat",
+        "description": "Calm capital with coastal feel"
+      }
+    ]
+  },
+  {
+    "id": "netherlands",
+    "name": "Netherlands",
+    "description": "The Netherlands offers exceptional infrastructure, world-class healthcare, and English proficiency throughout the country. Cities like Amsterdam and Utrecht provide culture and amenities, though costs are very high. The flat landscape is bicycle-friendly, and the country's small size makes everything accessible. Residency for non-EU retirees is possible with adequate income proof. While the weather is often gray and rainy, the quality of services, safety, and international connectivity attract retirees who prioritize modern efficiency and don't mind the climate.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "amsterdam",
+      "utrecht",
+      "haarlem"
+    ],
+    "similarDestinations": [
+      "denmark",
+      "sweden",
+      "germany"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3600,
+      "couple": 4600
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 81,
+    "lifeExpectancyAfter65": 90,
+    "populationDensity": "Very Dense",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Excellent Infrastructure",
+        "description": "World-class public transport and cycling networks."
+      },
+      {
+        "title": "High English Proficiency",
+        "description": "Almost everyone speaks fluent English."
+      },
+      {
+        "title": "Top-Tier Healthcare",
+        "description": "A highly regulated and excellent healthcare system."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Cost of Living",
+        "description": "Housing is incredibly expensive and in short supply."
+      },
+      {
+        "title": "High Taxes",
+        "description": "Significant tax burden on income and wealth."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "nl",
+    "cities": [
+      {
+        "name": "Amsterdam",
+        "description": "International city with culture and healthcare"
+      },
+      {
+        "name": "Haarlem",
+        "description": "Charming town near Amsterdam"
+      },
+      {
+        "name": "Utrecht",
+        "description": "Compact historic city with high livability"
+      }
+    ]
+  },
+  {
+    "id": "new-zealand",
+    "name": "New Zealand",
+    "description": "New Zealand offers stunning landscapes, excellent healthcare, and a relaxed pace of life in one of the world's safest countries. From Auckland to Queenstown, the country provides both urban amenities and pristine nature. Costs are high, and residency is challenging without family ties or substantial investment. The remote location means long travel times. New Zealand appeals to those with ties or significant wealth seeking peaceful, safe, and beautiful English-speaking environment, despite high costs and isolation.",
+    "region": "Oceania",
+    "subregion": "Pacific",
+    "topCities": [
+      "auckland",
+      "wellington",
+      "tauranga"
+    ],
+    "similarDestinations": [
+      "australia",
+      "canada",
+      "ireland"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3300,
+      "couple": 4300
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken",
+      "Low Crowds",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 74,
+    "lifeExpectancyAfter65": 83,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Tranquil",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Spectacular Nature",
+        "description": "Unmatched landscapes perfect for outdoor enthusiasts."
+      },
+      {
+        "title": "Safe and Peaceful",
+        "description": "Consistently ranked as one of the safest nations globally."
+      },
+      {
+        "title": "Relaxed Lifestyle",
+        "description": "A laid-back culture with friendly locals."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Extremely Isolated",
+        "description": "Far from the rest of the world, making international travel costly."
+      },
+      {
+        "title": "High Living Costs",
+        "description": "Housing and everyday goods are very expensive."
+      },
+      {
+        "title": "Strict Immigration",
+        "description": "Retirement visas are very costly and difficult to obtain."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "nz",
+    "cities": [
+      {
+        "name": "Auckland",
+        "description": "Largest city with coastal living"
+      },
+      {
+        "name": "Tauranga",
+        "description": "Sunny beach city popular with retirees"
+      },
+      {
+        "name": "Wellington",
+        "description": "Compact capital with culture"
+      }
+    ]
+  },
+  {
+    "id": "norway",
+    "name": "Norway",
+    "description": "Norway offers breathtaking fjords, excellent healthcare, and one of the world's highest living standards, but at a cost that's among the globe's highest. Cities like Oslo and Bergen combine urban amenities with nature access. English is widely spoken. The climate is surprisingly mild along the coast but features long winter darkness. Residency for non-EU retirees is challenging without family ties. Norway suits wealthy retirees seeking pristine nature, safety, and world-class services who can afford premium pricing.",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "topCities": [
+      "oslo",
+      "bergen",
+      "trondheim"
+    ],
+    "similarDestinations": [
+      "sweden",
+      "denmark",
+      "switzerland"
+    ],
+    "climate": "Cold",
+    "expenditure": {
+      "single": 4150,
+      "couple": 5400
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 66,
+    "lifeExpectancyAfter65": 75,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Unrivaled Nature",
+        "description": "Fjords, mountains, and the Northern Lights."
+      },
+      {
+        "title": "High Quality of Life",
+        "description": "Excellent public services, safety, and cleanliness."
+      },
+      {
+        "title": "Strong Healthcare",
+        "description": "Universal public healthcare is exceptional."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Astronomical Costs",
+        "description": "One of the most expensive countries in the world to live in."
+      },
+      {
+        "title": "Cold, Dark Winters",
+        "description": "Winters are severe and daylight is minimal."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "no",
+    "cities": [
+      {
+        "name": "Bergen",
+        "description": "Rainy coastal city near fjords"
+      },
+      {
+        "name": "Oslo",
+        "description": "Wealthy capital with nature access"
+      },
+      {
+        "name": "Trondheim",
+        "description": "Historic university city with relaxed pace"
+      }
+    ]
+  },
+  {
+    "id": "oman",
+    "name": "Oman",
+    "description": "Oman offers a calmer alternative to Dubai with good healthcare, exceptional safety, and stunning landscapes from desert to coast. Muscat provides modern amenities while maintaining traditional culture. Costs are moderate to high, and residency requires property investment or company sponsorship. English is widely spoken. Summer heat is extreme. The smaller expat community is tight-knit. Oman suits those seeking safe Middle Eastern living with traditional culture and natural beauty, without Dubai's intensity and at somewhat lower costs.",
+    "region": "Middle East & North Africa",
+    "subregion": "Middle East",
+    "topCities": [
+      "muscat",
+      "salalah",
+      "sohar"
+    ],
+    "similarDestinations": [
+      "united-arab-emirates",
+      "cyprus",
+      "malta"
+    ],
+    "climate": "Arid",
+    "expenditure": {
+      "single": 2850,
+      "couple": 3600
+    },
+    "tags": [
+      "Safe",
+      "Warm Weather",
+      "English Spoken",
+      "Tax Friendly",
+      "Low Crowds"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 73,
+    "lifeExpectancyAfter65": 82,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Relaxed",
+    "ratings": {
+      "affordability": {
+        "label": "High",
+        "grade": "C"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Very Tax-Friendly",
+        "grade": "A"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Challenging",
+        "grade": "D"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "High Safety",
+        "description": "Extremely low crime rates and a peaceful society."
+      },
+      {
+        "title": "Tax-Free Income",
+        "description": "No personal income tax."
+      },
+      {
+        "title": "Modern Infrastructure",
+        "description": "Excellent roads and modern amenities."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Extreme Heat",
+        "description": "Summers are blisteringly hot."
+      },
+      {
+        "title": "Conservative Culture",
+        "description": "Strict adherence to Islamic laws and customs is required."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "om",
+    "cities": [
+      {
+        "name": "Muscat",
+        "description": "Clean capital with traditional culture"
+      },
+      {
+        "name": "Salalah",
+        "description": "Green monsoon city with cooler climate"
+      },
+      {
+        "name": "Sohar",
+        "description": "Industrial coastal city"
+      }
+    ]
+  },
+  {
+    "id": "panama",
+    "name": "Panama",
+    "description": "Panama offers one of the world's most attractive retirement visa programs through its Pensionado visa, providing significant discounts on healthcare, entertainment, and transportation. The dollarized economy eliminates currency risk, while the territorial tax system means foreign income isn't taxed. From the cosmopolitan Panama City to the mountain retreat of Boquete and beach towns along both coasts, Panama provides modern infrastructure, good healthcare, and a strategic location connecting North and South America.",
+    "region": "Americas",
+    "subregion": "Central America & Caribbean",
+    "topCities": [
+      "panama-city",
+      "boquete",
+      "coronado"
+    ],
+    "similarDestinations": [
+      "costa-rica",
+      "mexico",
+      "belize"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 2250,
+      "couple": 3000
+    },
+    "tags": [
+      "Low Cost",
+      "Easy Residency",
+      "Tax Friendly",
+      "Warm Weather"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 72,
+    "lifeExpectancyAfter65": 81,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Basic Available",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Very Easy",
+        "grade": "A"
+      },
+      "taxEnvironment": {
+        "label": "Very Tax-Friendly",
+        "grade": "A"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Pensionado Program",
+        "description": "One of the best retiree visa programs in the world with massive discounts."
+      },
+      {
+        "title": "US Dollar Economy",
+        "description": "Uses the US Dollar, eliminating currency exchange risks."
+      },
+      {
+        "title": "First-World Capital",
+        "description": "Panama City offers excellent healthcare, dining, and shopping."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Humid Climate",
+        "description": "The weather is hot and humid year-round, with a long rainy season."
+      },
+      {
+        "title": "Bureaucratic Inefficiency",
+        "description": "Customer service and paperwork can be frustratingly slow."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "pa",
+    "cities": [
+      {
+        "name": "Boquete",
+        "description": "Cool-climate mountain town popular with retirees"
+      },
+      {
+        "name": "Coronado",
+        "description": "Quiet beach community near Panama City"
+      },
+      {
+        "name": "Panama City",
+        "description": "Modern capital with skyscrapers, healthcare, and conveniences"
+      }
+    ]
+  },
+  {
+    "id": "philippines",
+    "name": "Philippines",
+    "description": "The Philippines combines very low costs with English as an official language and American cultural influence from its colonial history. The Special Resident Retiree Visa is straightforward with a $10,000-50,000 deposit. From Manila's urban energy to Cebu's beaches and Baguio's mountain climate, the country offers diversity. Healthcare is adequate in cities but limited elsewhere. Tropical storms and developing infrastructure pose challenges. The Philippines suits English-speaking retirees seeking affordability, beach lifestyle, and don't mind developing-world conditions.",
+    "region": "Asia",
+    "subregion": "Southeast Asia",
+    "topCities": [
+      "cebu",
+      "dumaguete",
+      "davao"
+    ],
+    "similarDestinations": [
+      "malaysia",
+      "thailand",
+      "vietnam"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 1750,
+      "couple": 2150
+    },
+    "tags": [
+      "Low Cost",
+      "Tropical Paradise",
+      "Warm Weather",
+      "Large Expat Communities",
+      "English Spoken",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 73,
+    "lifeExpectancyAfter65": 82,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Tax-Friendly",
+        "grade": "B"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Low Cost of Living",
+        "description": "A comfortable lifestyle is achievable on a very modest budget."
+      },
+      {
+        "title": "Widespread English",
+        "description": "English is an official language, making communication easy."
+      },
+      {
+        "title": "Friendly Locals",
+        "description": "Famous for the warmth and hospitality of the Filipino people."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Poor Infrastructure",
+        "description": "Traffic, slow internet, and frequent power outages in some areas."
+      },
+      {
+        "title": "Natural Disasters",
+        "description": "Prone to typhoons and earthquakes."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "ph",
+    "cities": [
+      {
+        "name": "Cebu",
+        "description": "Island city with expats and healthcare"
+      },
+      {
+        "name": "Davao",
+        "description": "Affordable southern city with nature"
+      },
+      {
+        "name": "Dumaguete",
+        "description": "Small university town popular with retirees"
+      }
+    ]
+  },
+  {
+    "id": "portugal",
+    "name": "Portugal",
+    "description": "Portugal has become one of Europe's most popular retirement destinations, offering excellent healthcare, a stable political environment, and a welcoming expat community. With its Mediterranean climate, affordable cost of living compared to other Western European countries, and easy visa access through programs like the D7 and Golden Visa, Portugal provides an ideal balance of quality of life and value.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "lisbon",
+      "porto",
+      "lagos"
+    ],
+    "similarDestinations": [
+      "spain",
+      "italy",
+      "greece"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 2250,
+      "couple": 2750
+    },
+    "tags": [
+      "Low Cost",
+      "Warm Weather",
+      "Safe",
+      "Large Expat Communities",
+      "Tax Friendly"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 76,
+    "lifeExpectancyAfter65": 85,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Commonly Used",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Affordability",
+        "description": "One of the most affordable countries in Western Europe."
+      },
+      {
+        "title": "Safety",
+        "description": "Consistently ranks in the top 10 safest countries globally."
+      },
+      {
+        "title": "D7 Visa",
+        "description": "An accessible visa program specifically tailored for retirees with passive income."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Bureaucracy",
+        "description": "Administrative processes are notoriously slow and complicated."
+      },
+      {
+        "title": "Winter Chill",
+        "description": "Houses often lack central heating, making winters feel colder indoors."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "pt",
+    "cities": [
+      {
+        "name": "Lagos",
+        "description": "Relaxed Algarve town with beaches and sunny retirement lifestyle"
+      },
+      {
+        "name": "Lisbon",
+        "description": "Coastal capital with culture, history, healthcare, and strong expat life"
+      },
+      {
+        "name": "Porto",
+        "description": "Charming riverside city with wine culture and lower living costs"
+      }
+    ]
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore",
+    "description": "Singapore offers world-class healthcare, exceptional safety, and first-world infrastructure in a tropical city-state where English is an official language. The country combines Asian and Western cultures with excellent connectivity to the region. However, costs rival Switzerland's, humidity is constant, and residency is extremely difficult without significant investment or family ties. Singapore suits wealthy retirees seeking urban Asian hub with English language and maximum efficiency, but prohibitive costs and limited retirement visa options restrict accessibility.",
+    "region": "Asia",
+    "subregion": "Southeast Asia",
+    "topCities": [
+      "central-area",
+      "east-coast",
+      "sentosa"
+    ],
+    "similarDestinations": [
+      "united-arab-emirates",
+      "switzerland",
+      "netherlands"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 4500,
+      "couple": 5750
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "Warm Weather",
+      "English Spoken",
+      "Premium Cost",
+      "Tropical Paradise"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 74,
+    "lifeExpectancyAfter65": 83,
+    "populationDensity": "Very Dense",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "Very Tax-Friendly",
+        "grade": "A"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Challenging",
+        "grade": "D"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "World-Class Healthcare",
+        "description": "Some of the best medical facilities and doctors in the world."
+      },
+      {
+        "title": "Safety and Cleanliness",
+        "description": "Incredibly safe, spotless streets, and highly efficient transport."
+      },
+      {
+        "title": "English Speaking",
+        "description": "English is the primary language of business and daily life."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Extremely Expensive",
+        "description": "Rent, cars, and cost of living are among the highest in the world."
+      },
+      {
+        "title": "Strict Laws",
+        "description": "Rigid rules and severe penalties for minor infractions."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "sg",
+    "cities": [
+      {
+        "name": "Central Area",
+        "description": "Dense urban core with premium services"
+      },
+      {
+        "name": "East Coast",
+        "description": "Residential seaside living"
+      },
+      {
+        "name": "Sentosa",
+        "description": "Resort island with luxury living"
+      }
+    ]
+  },
+  {
+    "id": "slovenia",
+    "name": "Slovenia",
+    "description": "Slovenia offers Central European quality at reasonable costs, with excellent safety, clean cities, and good healthcare. This small country combines Alpine beauty around Lake Bled with Adriatic coast access. Ljubljana is one of Europe's most livable capitals. While the expat community is smaller than in Mediterranean hotspots, the country's stability, efficient infrastructure, and position at the crossroads of Europe make it appealing for retirees seeking a quieter, highly developed destination.",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "topCities": [
+      "ljubljana",
+      "bled",
+      "piran"
+    ],
+    "similarDestinations": [
+      "austria",
+      "czech-republic",
+      "germany"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 2250,
+      "couple": 2850
+    },
+    "tags": [
+      "Safe",
+      "Low Crowds"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 77,
+    "lifeExpectancyAfter65": 86,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Tranquil",
+    "ratings": {
+      "affordability": {
+        "label": "High",
+        "grade": "C"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Natural Beauty",
+        "description": "Stunning alpine scenery, lakes, and a small but beautiful coastline."
+      },
+      {
+        "title": "High Safety",
+        "description": "Very low crime rates and a peaceful environment."
+      },
+      {
+        "title": "Central Location",
+        "description": "Easy access to Italy, Austria, and Croatia."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Language Difficulty",
+        "description": "Slovenian is hard to learn, and less English is spoken by older generations."
+      },
+      {
+        "title": "High Taxes",
+        "description": "Significant tax burden compared to other Eastern European countries."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "si",
+    "cities": [
+      {
+        "name": "Bled",
+        "description": "Alpine lake town with tranquility and scenery"
+      },
+      {
+        "name": "Ljubljana",
+        "description": "Clean, green capital with relaxed pace"
+      },
+      {
+        "name": "Piran",
+        "description": "Small coastal town with Venetian charm"
+      }
+    ]
+  },
+  {
+    "id": "south-korea",
+    "name": "South Korea",
+    "description": "South Korea combines modern cities, excellent healthcare, and advanced infrastructure with rich cultural heritage. Seoul offers cosmopolitan living, while smaller cities provide more traditional experiences. Costs are moderate to high, and residency is challenging without work or family ties. English is limited outside international areas. The country's safety, technology, and cuisine appeal to those interested in East Asian culture, but language barriers, limited retirement visa options, and dense urban living limit appeal for typical retirees.",
+    "region": "Asia",
+    "subregion": "East Asia",
+    "topCities": [
+      "seoul",
+      "busan",
+      "jeju-island"
+    ],
+    "similarDestinations": [
+      "japan",
+      "taiwan",
+      "singapore"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 2850,
+      "couple": 3600
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "Premium Cost",
+      "Limited English"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 78,
+    "lifeExpectancyAfter65": 87,
+    "populationDensity": "Very Dense",
+    "retirementCommunity": "Established",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "High",
+        "grade": "C"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Exceptional Healthcare",
+        "description": "Fast, high-quality, and highly affordable medical care."
+      },
+      {
+        "title": "Modern Convenience",
+        "description": "Incredible public transport, fast internet, and 24/7 services."
+      },
+      {
+        "title": "Very Safe",
+        "description": "Extremely low crime rates."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Language Barrier",
+        "description": "Korean is essential for daily life; English is not widely spoken."
+      },
+      {
+        "title": "Air Quality",
+        "description": "Periodic issues with fine dust pollution (yellow dust)."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "kr",
+    "cities": [
+      {
+        "name": "Busan",
+        "description": "Coastal city with beaches"
+      },
+      {
+        "name": "Jeju Island",
+        "description": "Volcanic island with mild climate"
+      },
+      {
+        "name": "Seoul",
+        "description": "High-tech capital with excellent hospitals"
+      }
+    ]
+  },
+  {
+    "id": "spain",
+    "name": "Spain",
+    "description": "Spain offers retirees a vibrant Mediterranean lifestyle with world-class healthcare, rich cultural heritage, and diverse climate zones from coastal beaches to mountain retreats. The country's well-developed infrastructure, strong expat communities particularly along the Costa del Sol and Costa Blanca, and excellent cuisine make it a top choice. While taxes are higher than some alternatives, the quality of life and accessibility throughout Europe provide exceptional value.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "valencia",
+      "malaga",
+      "alicante"
+    ],
+    "similarDestinations": [
+      "portugal",
+      "italy",
+      "france"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 2500,
+      "couple": 3150
+    },
+    "tags": [
+      "Warm Weather",
+      "Large Expat Communities",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 67,
+    "lifeExpectancyAfter65": 76,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Commonly Used",
+    "crowds": "Tourist-Heavy",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "D"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Excellent Healthcare",
+        "description": "The public health system is ranked among the best in the world."
+      },
+      {
+        "title": "Non-Lucrative Visa",
+        "description": "A straightforward visa path for non-EU retirees."
+      },
+      {
+        "title": "Vibrant Culture",
+        "description": "Incredible food, rich history, and a relaxed, social lifestyle."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Bureaucratic Delays",
+        "description": "Getting paperwork done requires extreme patience."
+      },
+      {
+        "title": "Summer Heat",
+        "description": "Southern Spain experiences intense, scorching summers."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "es",
+    "cities": [
+      {
+        "name": "Alicante",
+        "description": "Relaxed seaside city with affordable Mediterranean living"
+      },
+      {
+        "name": "Málaga",
+        "description": "Sunny Costa del Sol hub with strong expat community"
+      },
+      {
+        "name": "Valencia",
+        "description": "Affordable coastal city blending beaches, culture, and modern living"
+      }
+    ]
+  },
+  {
+    "id": "sri-lanka",
+    "name": "Sri Lanka",
+    "description": "Sri Lanka offers tropical beauty, low costs, and cultural richness from Colombo's coast to Kandy's hills. The retirement visa requires $1,500 monthly income. English is commonly spoken given British colonial heritage. However, the country has faced economic crisis and political instability, with recent shortages and currency issues. Healthcare is adequate in cities. Sri Lanka suits adventurous retirees seeking affordability and culture who can tolerate economic uncertainty and developing infrastructure.",
+    "region": "Asia",
+    "subregion": "South Asia",
+    "topCities": [
+      "colombo",
+      "galle",
+      "kandy"
+    ],
+    "similarDestinations": [
+      "turkey",
+      "tunisia",
+      "indonesia"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 1400,
+      "couple": 1900
+    },
+    "tags": [
+      "Low Cost",
+      "Tropical Paradise",
+      "Warm Weather",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 76,
+    "lifeExpectancyAfter65": 85,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Unstable",
+        "grade": "D"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Unstable",
+        "grade": "D"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Ultra-Low Cost of Living",
+        "description": "Extremely affordable housing, food, and services."
+      },
+      {
+        "title": "Natural Beauty",
+        "description": "Gorgeous beaches, tea plantations, and abundant wildlife."
+      },
+      {
+        "title": "Warm Climate",
+        "description": "Tropical weather year-round."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Economic Instability",
+        "description": "Recent economic crises have caused shortages of essential goods."
+      },
+      {
+        "title": "Infrastructure Issues",
+        "description": "Roads and public transport can be chaotic and slow."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "lk",
+    "cities": [
+      {
+        "name": "Colombo",
+        "description": "Coastal capital with services"
+      },
+      {
+        "name": "Galle",
+        "description": "Historic seaside town"
+      },
+      {
+        "name": "Kandy",
+        "description": "Hill city with cooler climate"
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "name": "Sweden",
+    "description": "Sweden combines high living standards with stunning natural beauty from Stockholm's archipelago to Lapland's wilderness. The healthcare system is excellent, and English proficiency is nearly universal. Costs and taxes are very high, but the quality of services and infrastructure justify them for many. Long, dark winters are challenging, but summers are beautiful. Residency for non-EU retirees requires financial proof. The country's stability, environmental consciousness, and quality of life appeal to those who can afford it and enjoy Nordic culture.",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "topCities": [
+      "stockholm",
+      "gothenburg",
+      "malmo"
+    ],
+    "similarDestinations": [
+      "norway",
+      "denmark",
+      "finland"
+    ],
+    "climate": "Cold",
+    "expenditure": {
+      "single": 3500,
+      "couple": 4500
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 81,
+    "lifeExpectancyAfter65": 90,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "High Standard of Living",
+        "description": "Excellent social benefits, healthcare, and public services."
+      },
+      {
+        "title": "Beautiful Nature",
+        "description": "Access to archipelagos, forests, and pristine lakes."
+      },
+      {
+        "title": "English Proficiency",
+        "description": "Almost the entire population speaks fluent English."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Cost of Living",
+        "description": "Taxes, dining, and alcohol are very expensive."
+      },
+      {
+        "title": "Harsh Winters",
+        "description": "Long, dark, and freezing winters can affect mental health."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "se",
+    "cities": [
+      {
+        "name": "Gothenburg",
+        "description": "Laid-back coastal city with industry"
+      },
+      {
+        "name": "Malmö",
+        "description": "Diverse city connected to Europe"
+      },
+      {
+        "name": "Stockholm",
+        "description": "Scenic capital spread across islands"
+      }
+    ]
+  },
+  {
+    "id": "switzerland",
+    "name": "Switzerland",
+    "description": "Switzerland offers exceptional quality across all metrics: world-class healthcare, stunning Alpine scenery, safety, and infrastructure. The country's stability, cleanliness, and efficiency are unmatched. However, costs are the world's highest, with even modest living requiring substantial resources. Four language regions provide diversity. Residency is extremely difficult without significant wealth or family ties. Switzerland suits wealthy retirees who prioritize absolute quality, safety, and beauty, and can afford premium costs in arguably the world's most expensive country.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "zurich",
+      "geneva",
+      "lugano"
+    ],
+    "similarDestinations": [
+      "austria",
+      "france",
+      "germany"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 5000,
+      "couple": 6250
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "Premium Cost",
+      "Mountain Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 71,
+    "lifeExpectancyAfter65": 80,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Unmatched Safety",
+        "description": "One of the safest and most politically stable countries in the world."
+      },
+      {
+        "title": "World-Class Healthcare",
+        "description": "Exceptional medical facilities and rapid care."
+      },
+      {
+        "title": "Stunning Scenery",
+        "description": "The Alps, pristine lakes, and immaculate towns."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Astronomical Costs",
+        "description": "One of the highest costs of living in the world."
+      },
+      {
+        "title": "Strict Social Rules",
+        "description": "Highly regulated society with strict rules about noise and conduct."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "ch",
+    "cities": [
+      {
+        "name": "Geneva",
+        "description": "International city with diplomacy and services"
+      },
+      {
+        "name": "Lugano",
+        "description": "Italian-speaking lakeside city"
+      },
+      {
+        "name": "Zurich",
+        "description": "Financial hub with top healthcare"
+      }
+    ]
+  },
+  {
+    "id": "taiwan",
+    "name": "Taiwan",
+    "description": "Taiwan offers excellent healthcare at affordable prices, very high safety, and friendly people in a democratic society. Taipei provides modern urban living, while smaller cities offer better value. The retirement visa requires $100,000+ in assets. English is limited outside Taipei. The subtropical climate brings hot, humid summers and mild winters. Taiwan suits those seeking safe, affordable Asian living with excellent healthcare and democratic values, though language barriers and limited expat community outside Taipei pose challenges.",
+    "region": "Asia",
+    "subregion": "East Asia",
+    "topCities": [
+      "taipei",
+      "taichung",
+      "kaohsiung"
+    ],
+    "similarDestinations": [
+      "south-korea",
+      "japan",
+      "singapore"
+    ],
+    "climate": "Subtropical",
+    "expenditure": {
+      "single": 2250,
+      "couple": 2850
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "Low Cost",
+      "Limited English"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 80,
+    "lifeExpectancyAfter65": 89,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Established",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Moderate",
+        "grade": "B"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Top-Tier Healthcare",
+        "description": "National Health Insurance is world-class and incredibly affordable."
+      },
+      {
+        "title": "Friendly Locals",
+        "description": "Renowned for being incredibly welcoming to foreigners."
+      },
+      {
+        "title": "Safety",
+        "description": "Extremely low crime rates and safe streets at all hours."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Language Barrier",
+        "description": "Mandarin Chinese is essential outside of Taipei."
+      },
+      {
+        "title": "Geopolitical Tensions",
+        "description": "Ongoing political tensions with mainland China."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "tw",
+    "cities": [
+      {
+        "name": "Kaohsiung",
+        "description": "Southern port city with warmth"
+      },
+      {
+        "name": "Taichung",
+        "description": "Pleasant city with lower costs"
+      },
+      {
+        "name": "Taipei",
+        "description": "Modern capital with outstanding healthcare"
+      }
+    ]
+  },
+  {
+    "id": "thailand",
+    "name": "Thailand",
+    "description": "Thailand has long been Southeast Asia's premier retirement destination, offering an unbeatable combination of low living costs, excellent private healthcare, and welcoming culture. Cities like Chiang Mai and beach destinations like Phuket host thriving expat communities. The retirement visa requires proof of 800,000 baht in a Thai bank account or 65,000 baht monthly income. While political instability has been a concern, day-to-day life remains peaceful, and the infrastructure continues improving.",
+    "region": "Asia",
+    "subregion": "Southeast Asia",
+    "topCities": [
+      "chiang-mai",
+      "bangkok",
+      "phuket"
+    ],
+    "similarDestinations": [
+      "malaysia",
+      "vietnam",
+      "philippines"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 2000,
+      "couple": 2500
+    },
+    "tags": [
+      "Low Cost",
+      "Tropical Paradise",
+      "Warm Weather",
+      "Large Expat Communities",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 76,
+    "lifeExpectancyAfter65": 85,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Basic Available",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Affordable Luxury",
+        "description": "High standard of living, dining, and housing at low costs."
+      },
+      {
+        "title": "Excellent Private Healthcare",
+        "description": "World-class international hospitals that are highly affordable."
+      },
+      {
+        "title": "Retirement Visas",
+        "description": "Straightforward 1-year renewable retirement visas for over 50s."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Traffic and Pollution",
+        "description": "Bangkok and Chiang Mai suffer from severe traffic and seasonal smog."
+      },
+      {
+        "title": "Property Ownership",
+        "description": "Foreigners cannot own land outright, only condos."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "th",
+    "cities": [
+      {
+        "name": "Bangkok",
+        "description": "Dynamic capital with top private hospitals"
+      },
+      {
+        "name": "Chiang Mai",
+        "description": "Cultural northern city with low costs and retirees"
+      },
+      {
+        "name": "Phuket",
+        "description": "Beach island with resorts and large expat population"
+      }
+    ]
+  },
+  {
+    "id": "tunisia",
+    "name": "Tunisia",
+    "description": "Tunisia offers Mediterranean coastline, Roman ruins, and low costs in a relatively stable North African country. Coastal cities like Sousse and Hammamet provide beach living. Healthcare is adequate but not world-class. French is commonly spoken. Political changes since the Arab Spring have brought challenges. Residency requires proof of income. Tunisia suits budget-conscious retirees seeking Mediterranean climate and culture at low cost with African flavor, who can tolerate developing infrastructure and some political uncertainty.",
+    "region": "Middle East & North Africa",
+    "subregion": "North Africa",
+    "topCities": [
+      "tunis",
+      "sousse",
+      "hammamet"
+    ],
+    "similarDestinations": [
+      "morocco",
+      "turkey",
+      "greece"
+    ],
+    "climate": "Mediterranean",
+    "expenditure": {
+      "single": 1400,
+      "couple": 1900
+    },
+    "tags": [
+      "Low Cost",
+      "Warm Weather",
+      "Beach Living",
+      "Low Crowds"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 84,
+    "lifeExpectancyAfter65": 93,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Moderate",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Very Low Cost",
+        "description": "One of the cheapest Mediterranean destinations."
+      },
+      {
+        "title": "Pleasant Climate",
+        "description": "Warm Mediterranean weather and beautiful coastlines."
+      },
+      {
+        "title": "French Spoken",
+        "description": "Easy transition for French speakers."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Economic Volatility",
+        "description": "Struggling economy and high unemployment."
+      },
+      {
+        "title": "Bureaucracy",
+        "description": "Heavy red tape and inefficient government services."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "tn",
+    "cities": [
+      {
+        "name": "Hammamet",
+        "description": "Quiet resort town with beaches"
+      },
+      {
+        "name": "Sousse",
+        "description": "Affordable coastal city"
+      },
+      {
+        "name": "Tunis",
+        "description": "Cultural capital with Mediterranean access"
+      }
+    ]
+  },
+  {
+    "id": "turkey",
+    "name": "Turkey",
+    "description": "Turkey straddles Europe and Asia, offering diverse landscapes from Mediterranean beaches to cosmopolitan Istanbul. The cost of living is exceptionally low, private healthcare is good in major cities, and residency permits are straightforward. However, significant economic instability with high inflation and currency volatility poses risks. Political changes have also created uncertainty. Cities like Antalya and coastal areas attract retirees, but careful financial planning is essential given the lira's fluctuations and evolving political landscape.",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "topCities": [
+      "antalya",
+      "istanbul",
+      "izmir"
+    ],
+    "similarDestinations": [
+      "tunisia",
+      "morocco",
+      "sri-lanka"
+    ],
+    "climate": "Mixed",
+    "expenditure": {
+      "single": 1400,
+      "couple": 1900
+    },
+    "tags": [
+      "Low Cost",
+      "Warm Weather",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 83,
+    "lifeExpectancyAfter65": 92,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Established",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Unstable",
+        "grade": "D"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Unstable",
+        "grade": "D"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Low Cost of Living",
+        "description": "Favorable exchange rates make it highly affordable."
+      },
+      {
+        "title": "Rich History and Food",
+        "description": "Incredible culture, historical sites, and cuisine."
+      },
+      {
+        "title": "High-Quality Private Healthcare",
+        "description": "Modern private hospitals at very reasonable prices."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Economic Instability",
+        "description": "High inflation and a volatile currency."
+      },
+      {
+        "title": "Language Barrier",
+        "description": "Turkish is required for dealing with bureaucracy and outside tourist zones."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "tr",
+    "cities": [
+      {
+        "name": "Antalya",
+        "description": "Affordable Mediterranean city with private hospitals"
+      },
+      {
+        "name": "Istanbul",
+        "description": "Cultural мегacity bridging Europe and Asia"
+      },
+      {
+        "name": "Izmir",
+        "description": "Liberal coastal city with relaxed lifestyle"
+      }
+    ]
+  },
+  {
+    "id": "united-arab-emirates",
+    "name": "United Arab Emirates",
+    "description": "The UAE, particularly Dubai and Abu Dhabi, offers modern infrastructure, excellent healthcare, and exceptional safety with year-round sunshine. The multicultural environment includes large expat populations. However, costs are very high, the heat is extreme in summer, and residency requires property investment ($200,000+) or company sponsorship. The culture is conservative compared to Western countries. The UAE suits those seeking modern Middle Eastern luxury with safety and efficiency, who can afford high costs and adapt to cultural norms.",
+    "region": "Middle East & North Africa",
+    "subregion": "Middle East",
+    "topCities": [
+      "dubai",
+      "abu-dhabi",
+      "ras-al-khaimah"
+    ],
+    "similarDestinations": [
+      "singapore",
+      "oman",
+      "switzerland"
+    ],
+    "climate": "Arid",
+    "expenditure": {
+      "single": 4000,
+      "couple": 5250
+    },
+    "tags": [
+      "Safe",
+      "Warm Weather",
+      "English Spoken",
+      "Tax Friendly",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 76,
+    "lifeExpectancyAfter65": 85,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "Very Tax-Friendly",
+        "grade": "A"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Challenging",
+        "grade": "D"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Tax-Free Living",
+        "description": "No personal income tax."
+      },
+      {
+        "title": "Luxury and Convenience",
+        "description": "World-class amenities, shopping, and infrastructure."
+      },
+      {
+        "title": "High Safety",
+        "description": "Strict laws result in extremely low crime rates."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Cost of Living",
+        "description": "Rent, schooling, and leisure activities are very expensive."
+      },
+      {
+        "title": "Extreme Summer Heat",
+        "description": "Temperatures are unbearable for outdoor activities in the summer."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "ae",
+    "cities": [
+      {
+        "name": "Abu Dhabi",
+        "description": "Calm capital with premium services"
+      },
+      {
+        "name": "Dubai",
+        "description": "Luxury city with safety and healthcare"
+      },
+      {
+        "name": "Ras Al Khaimah",
+        "description": "Quieter emirate with lower costs"
+      }
+    ]
+  },
+  {
+    "id": "united-kingdom",
+    "name": "United Kingdom",
+    "description": "The UK offers familiar English-speaking environment with world-class healthcare through the NHS, though waiting times can be long. From London's culture to Scottish Highlands' beauty, the country provides diversity. Post-Brexit, residency for non-UK citizens has become more challenging, requiring significant income or investment. Costs are high, particularly in the southeast. The weather is often gray. The UK suits those with existing ties or citizenship seeking familiarity, despite higher costs and more challenging immigration compared to pre-Brexit times.",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "topCities": [
+      "edinburgh",
+      "bath",
+      "cornwall"
+    ],
+    "similarDestinations": [
+      "ireland",
+      "canada",
+      "australia"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 3500,
+      "couple": 4500
+    },
+    "tags": [
+      "Top Healthcare",
+      "Safe",
+      "English Spoken",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 84,
+    "lifeExpectancyAfter65": 93,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Thriving Hub",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Very Stable",
+        "grade": "A"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "High",
+        "grade": "C"
+      },
+      "economy": {
+        "label": "Very Stable",
+        "grade": "A"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Rich History and Culture",
+        "description": "Endless historical sites, museums, and arts."
+      },
+      {
+        "title": "No Language Barrier",
+        "description": "Easy integration for English speakers."
+      },
+      {
+        "title": "NHS Access",
+        "description": "Access to the National Health Service for legal residents."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Cost of Living",
+        "description": "Particularly expensive in London and the South East."
+      },
+      {
+        "title": "Gloomy Weather",
+        "description": "Frequent rain and lack of sunshine, especially in winter."
+      },
+      {
+        "title": "Strict Immigration",
+        "description": "Post-Brexit, it is very difficult to get a retirement visa without family ties."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "gb",
+    "cities": [
+      {
+        "name": "Bath",
+        "description": "Elegant spa town with heritage"
+      },
+      {
+        "name": "Cornwall",
+        "description": "Scenic coastal living with slower pace"
+      },
+      {
+        "name": "Edinburgh",
+        "description": "Historic capital with strong culture"
+      }
+    ]
+  },
+  {
+    "id": "united-states",
+    "name": "United States",
+    "description": "The US offers incredible diversity from Florida beaches to Arizona deserts, with world-class healthcare facilities and infrastructure. However, healthcare costs are the world's highest without employer coverage, and the system is complex. Residency without family ties requires substantial investment through EB-5 visas ($800,000+). Costs vary dramatically by region. The US suits those with existing citizenship, family ties, or substantial wealth seeking familiar environment, but prohibitive healthcare costs and immigration barriers limit appeal for foreign retirees.",
+    "region": "Americas",
+    "subregion": "North America",
+    "topCities": [
+      "sarasota",
+      "scottsdale",
+      "san-diego"
+    ],
+    "similarDestinations": [
+      "canada",
+      "australia",
+      "united-kingdom"
+    ],
+    "climate": "Mixed",
+    "expenditure": {
+      "single": 4000,
+      "couple": 5250
+    },
+    "tags": [
+      "Top Healthcare",
+      "English Spoken",
+      "Premium Cost"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 66,
+    "lifeExpectancyAfter65": 75,
+    "populationDensity": "Moderate",
+    "retirementCommunity": "Established",
+    "englishUsage": "Widely Spoken",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Difficult",
+        "grade": "D"
+      },
+      "taxEnvironment": {
+        "label": "High Tax",
+        "grade": "D"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Very High",
+        "grade": "D"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Incredible Diversity",
+        "description": "A vast range of climates, landscapes, and lifestyles."
+      },
+      {
+        "title": "High-Quality Medical Care",
+        "description": "Home to some of the world's best doctors and medical facilities."
+      },
+      {
+        "title": "Convenience",
+        "description": "Unmatched consumer choices, delivery services, and amenities."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Exorbitant Healthcare Costs",
+        "description": "Medical care is prohibitively expensive without excellent insurance."
+      },
+      {
+        "title": "High Cost of Living",
+        "description": "Desirable retirement locations are often very expensive."
+      },
+      {
+        "title": "Safety Variances",
+        "description": "Crime rates vary wildly depending on the city and neighborhood."
+      }
+    ],
+    "internationalLiving": false,
+    "code": "us",
+    "cities": [
+      {
+        "name": "San Diego",
+        "description": "Coastal city with mild climate"
+      },
+      {
+        "name": "Sarasota",
+        "description": "Florida retirement hub with beaches"
+      },
+      {
+        "name": "Scottsdale",
+        "description": "Desert city with golf and healthcare"
+      }
+    ]
+  },
+  {
+    "id": "uruguay",
+    "name": "Uruguay",
+    "description": "Uruguay offers South American living with European feel, stable democracy, and progressive social policies. Montevideo provides urban amenities, while Punta del Este offers beach lifestyle. The country has good healthcare, low crime, and straightforward residency. Costs are moderate, higher than most Latin American countries but offering corresponding quality. The temperate climate brings four seasons. Uruguay suits retirees seeking safe, stable South American living with European cultural influence and don't need tropical weather or ultra-low costs.",
+    "region": "Americas",
+    "subregion": "South America",
+    "topCities": [
+      "montevideo",
+      "punta-del-este",
+      "colonia-del-sacramento"
+    ],
+    "similarDestinations": [
+      "chile",
+      "portugal",
+      "spain"
+    ],
+    "climate": "Temperate",
+    "expenditure": {
+      "single": 2500,
+      "couple": 3150
+    },
+    "tags": [
+      "Low Cost",
+      "Warm Weather",
+      "Safe",
+      "Large Expat Communities",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 67,
+    "lifeExpectancyAfter65": 76,
+    "populationDensity": "Comfortable",
+    "retirementCommunity": "Established",
+    "englishUsage": "Commonly Used",
+    "crowds": "Relaxed",
+    "ratings": {
+      "affordability": {
+        "label": "High",
+        "grade": "C"
+      },
+      "healthcareQuality": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "personalSafety": {
+        "label": "Very Safe",
+        "grade": "A"
+      },
+      "politicalStability": {
+        "label": "Stable",
+        "grade": "B"
+      },
+      "visaEase": {
+        "label": "Easy",
+        "grade": "B"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Very Good",
+        "grade": "A"
+      },
+      "weatherComfort": {
+        "label": "Comfortable",
+        "grade": "B"
+      },
+      "healthcareCost": {
+        "label": "Low",
+        "grade": "B"
+      },
+      "economy": {
+        "label": "Stable",
+        "grade": "B"
+      }
+    },
+    "grade": "B",
+    "pros": [
+      {
+        "title": "Political Stability",
+        "description": "One of the safest and most democratic nations in Latin America."
+      },
+      {
+        "title": "Easy Residency",
+        "description": "A straightforward path to residency and eventually citizenship."
+      },
+      {
+        "title": "High Quality of Life",
+        "description": "Good infrastructure, clean water, and a relaxed pace."
+      }
+    ],
+    "cons": [
+      {
+        "title": "High Cost of Living",
+        "description": "The most expensive country in South America for daily goods and energy."
+      },
+      {
+        "title": "Quiet Winters",
+        "description": "Beach towns become ghost towns during the winter months."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "uy",
+    "cities": [
+      {
+        "name": "Colonia del Sacramento",
+        "description": "Charming historic town"
+      },
+      {
+        "name": "Montevideo",
+        "description": "Calm capital with European feel"
+      },
+      {
+        "name": "Punta del Este",
+        "description": "Resort beach town"
+      }
+    ]
+  },
+  {
+    "id": "vietnam",
+    "name": "Vietnam",
+    "description": "Vietnam offers extremely low costs, improving healthcare in major cities, and French colonial charm alongside rapid development. From Hanoi's culture to Da Nang's beaches and Ho Chi Minh City's energy, the country provides diversity. The temporary residence visa is accessible for retirees. English is limited, and infrastructure varies significantly between cities and rural areas. Vietnam suits adventurous retirees seeking affordability and Asian immersion who don't mind developing infrastructure and can navigate with limited English.",
+    "region": "Asia",
+    "subregion": "Southeast Asia",
+    "topCities": [
+      "da-nang",
+      "ho-chi-minh-city",
+      "hanoi"
+    ],
+    "similarDestinations": [
+      "thailand",
+      "philippines",
+      "indonesia"
+    ],
+    "climate": "Tropical",
+    "expenditure": {
+      "single": 1650,
+      "couple": 2150
+    },
+    "tags": [
+      "Low Cost",
+      "Tropical Paradise",
+      "Warm Weather",
+      "Easy Residency",
+      "Beach Living"
+    ],
+    "inflationRate": 0.025,
+    "lifeExpectancy": 69,
+    "lifeExpectancyAfter65": 78,
+    "populationDensity": "Dense",
+    "retirementCommunity": "Growing Scene",
+    "englishUsage": "Minimal",
+    "crowds": "Very Crowded",
+    "ratings": {
+      "affordability": {
+        "label": "Low",
+        "grade": "A"
+      },
+      "healthcareQuality": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "personalSafety": {
+        "label": "Safe",
+        "grade": "B"
+      },
+      "politicalStability": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "visaEase": {
+        "label": "Moderate",
+        "grade": "C"
+      },
+      "taxEnvironment": {
+        "label": "Moderate Tax",
+        "grade": "C"
+      },
+      "infrastructure": {
+        "label": "Good",
+        "grade": "B"
+      },
+      "weatherComfort": {
+        "label": "Ideal",
+        "grade": "A"
+      },
+      "healthcareCost": {
+        "label": "Very Low",
+        "grade": "A"
+      },
+      "economy": {
+        "label": "Moderate",
+        "grade": "C"
+      }
+    },
+    "grade": "C",
+    "pros": [
+      {
+        "title": "Extremely Low Cost",
+        "description": "A high-end lifestyle is available for a fraction of Western costs."
+      },
+      {
+        "title": "Delicious Cuisine",
+        "description": "World-renowned street food and fresh local produce."
+      },
+      {
+        "title": "Beautiful Landscapes",
+        "description": "From bustling cities to tranquil beaches and mountains."
+      }
+    ],
+    "cons": [
+      {
+        "title": "Visa Difficulties",
+        "description": "No official retirement visa, meaning expats must rely on tourist or business visas."
+      },
+      {
+        "title": "Traffic and Pollution",
+        "description": "Major cities have chaotic traffic and significant air pollution."
+      }
+    ],
+    "internationalLiving": true,
+    "code": "vn",
+    "cities": [
+      {
+        "name": "Da Nang",
+        "description": "Coastal city with beaches and affordability"
+      },
+      {
+        "name": "Hanoi",
+        "description": "Historic capital with culture"
+      },
+      {
+        "name": "Ho Chi Minh City",
+        "description": "Dynamic economic hub"
+      }
+    ]
+  }
+]

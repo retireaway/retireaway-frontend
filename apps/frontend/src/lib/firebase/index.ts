@@ -1,0 +1,137 @@
+import { assert } from "chai";
+import * as Auth from "firebase/auth";
+import * as Firebase from "firebase/app";
+import * as Firestore from "firebase/firestore";
+
+export async function init(): Promise<Firebase.FirebaseApp> {
+  const response = await fetch("/__/firebase/init.json");
+  assert.isOk(response.ok, "failed to fetch firebase config");
+  const json: unknown = await response.json();
+  const config = json as Record<string, string>;
+  return Firebase.initializeApp(config);
+}
+
+export async function initAuth(): Promise<Auth.Auth> {
+  const auth = Auth.getAuth();
+
+  if (import.meta.env.DEV) {
+    Auth.connectAuthEmulator(auth, "http://127.0.0.1:9099");
+  }
+
+  await auth.authStateReady();
+  return auth;
+}
+
+export function initDb(): Firestore.Firestore {
+  const firestore = Firestore.getFirestore();
+
+  if (import.meta.env.DEV) {
+    Firestore.connectFirestoreEmulator(firestore, "127.0.0.1", 8080);
+  }
+
+  return firestore;
+}
+
+export async function sendLink(email: string): Promise<void> {
+  const settings: Auth.ActionCodeSettings = {
+    url: `https://localhost:5173/auth/verify`,
+    handleCodeInApp: true,
+  };
+
+  await Auth.sendSignInLinkToEmail(auth, email, settings);
+}
+
+export async function verify(
+  email: string,
+  url: string,
+): Promise<Auth.UserCredential> {
+  const message = "unexpected authentication method";
+  assert.isOk(Auth.isSignInWithEmailLink(auth, url), message);
+  return Auth.signInWithEmailLink(auth, email, url);
+}
+
+type OnboardData = {
+  readonly name: string;
+};
+
+export async function onboard(uid: string, data: OnboardData): Promise<void> {
+  const documentRef = Firestore.doc(firestore, "profiles", uid);
+  return Firestore.setDoc(documentRef, data);
+}
+
+export async function signOut(): Promise<void> {
+  return Auth.signOut(auth);
+}
+
+export const app = await init();
+export const auth = await initAuth();
+export const firestore = initDb();
+
+type Profile = {
+  readonly name: string;
+};
+
+type NotAuthenticated = {
+  readonly tag: "NotAuthenticated";
+};
+
+type Loading = {
+  readonly tag: "Loading";
+};
+
+type Authenticated = {
+  readonly tag: "Authenticated";
+  readonly uid: string;
+  readonly email: string;
+  readonly profile: undefined | Profile;
+};
+
+export type Session = NotAuthenticated | Loading | Authenticated;
+
+type ObserverFn = (session: Session) => void;
+export function subscribeSession(observer: ObserverFn): () => void {
+  let unsubscribeProfile: Firestore.Unsubscribe | undefined;
+
+  const unsubscribeAuth = Auth.onAuthStateChanged(auth, (user) => {
+    if (user === null) {
+      observer({ tag: "NotAuthenticated" });
+      unsubscribeProfile?.();
+      return undefined;
+    }
+
+    observer({ tag: "Loading" });
+
+    const profileRef = Firestore.doc(firestore, "profiles", user.uid);
+
+    unsubscribeProfile?.();
+    unsubscribeProfile = Firestore.onSnapshot(
+      profileRef,
+      (snapshot) => {
+        const { uid, email } = user;
+        assert.isNotNull(email);
+
+        const profile = snapshot.exists()
+          ? (snapshot.data() as Profile)
+          : undefined;
+
+        observer({
+          tag: "Authenticated",
+          uid,
+          email,
+          profile,
+        });
+
+        return undefined;
+      },
+      () => {
+        observer({ tag: "NotAuthenticated" });
+        unsubscribeProfile?.();
+      },
+    );
+  });
+
+  return () => {
+    unsubscribeAuth();
+    unsubscribeProfile?.();
+  };
+}

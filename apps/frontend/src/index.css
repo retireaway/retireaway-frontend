@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@import "@fontsource-variable/roboto-mono/wght.css";
+
+@import "@fontsource/poppins/100.css";
+@import "@fontsource/poppins/200.css";
+@import "@fontsource/poppins/300.css";
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/poppins/700.css";
+@import "@fontsource/poppins/800.css";
+@import "@fontsource/poppins/900.css";
+
+/* eslint-disable-next-line css/no-invalid-at-rules */
+@theme {
+  --font-sora: "Sora Variable", sans-serif;
+  --font-roboto-mono: "Roboto Mono Variable", monospace;
+  --color-primary: #005f55;
+  --color-il-blue: #002c4e;
+  --color-il-yellow: #fbe232;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
