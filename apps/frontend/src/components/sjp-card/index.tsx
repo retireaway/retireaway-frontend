@@ -1,6 +1,6 @@
 export function SjpCard() {
   return (
-    <div className="relative">
+    <div className="relative overflow-hidden">
       <div className="relative w-76 border border-neutral-200 bg-neutral-50 p-6 shadow-xl">
         <h3 className="font-serif text-4xl font-extrabold tracking-tight text-neutral-900">
           Looking for <br />

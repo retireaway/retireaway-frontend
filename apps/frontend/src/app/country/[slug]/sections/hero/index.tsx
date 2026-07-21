@@ -1,8 +1,13 @@
 import * as Lucide from "lucide-react";
+import * as React from "react";
 import type { CountryT } from "#/types/country";
 import { ICONS } from "#/config";
+import { useSession } from "#/contexts/session";
+import { remove, save } from "#/lib/firebase";
 
 export function Hero({ country }: { country: CountryT }) {
+  const session = useSession();
+
   const formatter = new Intl.NumberFormat("en-US", {
     style: "currency",
     currency: "USD",
@@ -71,7 +76,13 @@ export function Hero({ country }: { country: CountryT }) {
         </div>
 
         <div className="hidden gap-1 lg:flex">
-          <ButtonSave />
+          {session.tag === "Authenticated" && session.profile !== undefined && (
+            <ButtonToggleCountry
+              id={country.id}
+              uid={session.uid}
+              isSaved={Object.hasOwn(session.profile.saved, country.id)}
+            />
+          )}
           <ButtonShare />
           <ButtonCompare />
         </div>
@@ -81,9 +92,15 @@ export function Hero({ country }: { country: CountryT }) {
         <div className="h-4" />
 
         <div className="flex gap-1">
-          <ButtonCompare />
-          <ButtonSave />
+          {session.tag === "Authenticated" && session.profile !== undefined && (
+            <ButtonToggleCountry
+              id={country.id}
+              uid={session.uid}
+              isSaved={Object.hasOwn(session.profile.saved, country.id)}
+            />
+          )}
           <ButtonShare />
+          <ButtonCompare />
         </div>
       </div>
     </div>
@@ -112,10 +129,69 @@ export function Chip({
   );
 }
 
-function ButtonSave() {
+export function ButtonToggleCountry({
+  uid,
+  id,
+  isSaved,
+}: {
+  uid: string;
+  id: string;
+  isSaved: boolean;
+}) {
+  type State = "Initial" | "Pending";
+
+  const [status, setStatus] = React.useState<State>("Initial");
+
+  if (status === "Pending") {
+    return (
+      <button
+        disabled
+        type="button"
+        className="flex flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white p-2"
+      >
+        <Lucide.LoaderCircle className="size-4 animate-spin stroke-neutral-800" />
+      </button>
+    );
+  }
+
+  if (isSaved) {
+    return (
+      <button
+        type="button"
+        onClick={() => {
+          setStatus("Pending");
+          setTimeout(() => {
+            remove(uid, id)
+              .catch(() => {
+                console.error("Failed to remove country from saved");
+              })
+              .finally(() => {
+                setStatus("Initial");
+              });
+          }, 2000);
+        }}
+        className="flex flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white p-2"
+      >
+        <Lucide.Heart className="size-4 fill-red-500 stroke-neutral-800" />
+      </button>
+    );
+  }
+
   return (
     <button
       type="button"
+      onClick={() => {
+        setStatus("Pending");
+        setTimeout(() => {
+          save(uid, id, "Country")
+            .catch(() => {
+              console.error("Failed to save country");
+            })
+            .finally(() => {
+              setStatus("Initial");
+            });
+        }, 2000);
+      }}
       className="flex flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white p-2"
     >
       <Lucide.Heart className="size-4 stroke-neutral-800" />

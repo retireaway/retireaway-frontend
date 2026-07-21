@@ -9,7 +9,7 @@ export function MatchmakerCard({ country }: { country: CountryT }) {
         <div className="relative">
           <img
             className="absolute top-0 left-0 size-full -rotate-3 rounded-md object-cover object-center shadow-lg"
-            src={`/images/countries/${country.id}/${country.id}.webp`}
+            src={`/images/countries/${country.slug}/${country.slug}.webp`}
           />
         </div>
         <div className="py-2">

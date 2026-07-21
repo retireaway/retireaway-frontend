@@ -1,20 +1,13 @@
 [
   {
-    "id": "australia",
+    "id": "78ea8352-1304-4a86-b73c-2d64f34715da",
+    "slug": "australia",
     "name": "Australia",
     "description": "Australia combines excellent healthcare, safety, and outdoor lifestyle with diverse landscapes from Great Barrier Reef to Outback. Cities like Brisbane and Melbourne offer culture and amenities. However, costs are very high, and residency is extremely difficult for retirees without family ties. The country's remote location means long-distance travel to elsewhere. Australia suits those with existing citizenship or family sponsorship seeking English-speaking stability, outdoor lifestyle, and don't mind high costs and distance from other continents.",
     "region": "Oceania",
     "subregion": "Pacific",
-    "topCities": [
-      "brisbane",
-      "melbourne",
-      "perth"
-    ],
-    "similarDestinations": [
-      "new-zealand",
-      "canada",
-      "united-kingdom"
-    ],
+    "topCities": ["brisbane", "melbourne", "perth"],
+    "similarDestinations": ["new-zealand", "canada", "united-kingdom"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3850,
@@ -124,31 +117,20 @@
     ]
   },
   {
-    "id": "austria",
+    "id": "0f66cd8c-0554-462d-91e8-755dc5b983de",
+    "slug": "austria",
     "name": "Austria",
     "description": "Austria delivers exceptional quality of life with world-class healthcare, stunning Alpine scenery, and cultural richness from Vienna to Salzburg. The country is extremely safe with excellent infrastructure, but costs are high, particularly in cities. Residency requires substantial income proof and private health insurance. The bureaucracy is efficient but thorough. German language skills are important outside Vienna. For retirees prioritizing safety, healthcare, and European cultural heritage who can afford premium costs, Austria is ideal.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "vienna",
-      "salzburg",
-      "innsbruck"
-    ],
-    "similarDestinations": [
-      "switzerland",
-      "germany",
-      "denmark"
-    ],
+    "topCities": ["vienna", "salzburg", "innsbruck"],
+    "similarDestinations": ["switzerland", "germany", "denmark"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3400,
       "couple": 4300
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "Premium Cost"
-    ],
+    "tags": ["Top Healthcare", "Safe", "Premium Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 73,
     "lifeExpectancyAfter65": 82,
@@ -241,21 +223,14 @@
     ]
   },
   {
-    "id": "belize",
+    "id": "a9d341c6-aead-42f9-b741-b34da6810cb9",
+    "slug": "belize",
     "name": "Belize",
     "description": "Belize offers Caribbean living with English as the official language, making it accessible for American retirees. The Qualified Retired Persons program provides residency benefits. From Ambergris Caye's diving to mainland jungle, the country offers natural beauty. However, healthcare is limited, requiring trips to Mexico or the US for serious treatment. Infrastructure is basic, and costs are higher than other Central American countries. Belize suits those seeking English-speaking Caribbean lifestyle who don't mind limited services and can access healthcare elsewhere.",
     "region": "Americas",
     "subregion": "Central America & Caribbean",
-    "topCities": [
-      "ambergris-caye",
-      "placencia",
-      "caye-caulker"
-    ],
-    "similarDestinations": [
-      "costa-rica",
-      "panama",
-      "dominican-republic"
-    ],
+    "topCities": ["ambergris-caye", "placencia", "caye-caulker"],
+    "similarDestinations": ["costa-rica", "panama", "dominican-republic"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2000,
@@ -360,32 +335,20 @@
     ]
   },
   {
-    "id": "canada",
+    "id": "21de26f0-b7f7-41a5-b763-742de35b6fe3",
+    "slug": "canada",
     "name": "Canada",
     "description": "Canada offers universal healthcare, stunning natural beauty, and multicultural cities from Vancouver to Halifax. The country is extremely safe with excellent infrastructure and quality of life. However, costs are very high, particularly for housing in major cities. Long, cold winters challenge many retirees. Residency is difficult without family sponsorship or significant investment. Canada appeals to those seeking North American stability, nature access, and don't mind cold weather, but immigration barriers and costs limit accessibility for many retirees.",
     "region": "Americas",
     "subregion": "North America",
-    "topCities": [
-      "victoria",
-      "vancouver",
-      "halifax"
-    ],
-    "similarDestinations": [
-      "united-kingdom",
-      "australia",
-      "new-zealand"
-    ],
+    "topCities": ["victoria", "vancouver", "halifax"],
+    "similarDestinations": ["united-kingdom", "australia", "new-zealand"],
     "climate": "Cold",
     "expenditure": {
       "single": 3300,
       "couple": 4300
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "English Spoken",
-      "Premium Cost"
-    ],
+    "tags": ["Top Healthcare", "Safe", "English Spoken", "Premium Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 74,
     "lifeExpectancyAfter65": 83,
@@ -478,31 +441,20 @@
     ]
   },
   {
-    "id": "chile",
+    "id": "dd99088a-4850-4c15-a5bb-b9d0c2c8c7f8",
+    "slug": "chile",
     "name": "Chile",
     "description": "Chile offers South America's most developed economy with good healthcare, stunning landscapes from Atacama Desert to Patagonia, and excellent wine. Santiago provides modern urban living, while smaller cities offer better value. Residency requires proof of income. Costs are moderate to high by Latin American standards. Recent social unrest and constitutional debates have created some uncertainty. Chile suits those seeking developed South American living with geographic diversity, political stability, and don't need tropical climate or ultra-low costs.",
     "region": "Americas",
     "subregion": "South America",
-    "topCities": [
-      "santiago",
-      "valparaiso",
-      "la-serena"
-    ],
-    "similarDestinations": [
-      "uruguay",
-      "portugal",
-      "spain"
-    ],
+    "topCities": ["santiago", "valparaiso", "la-serena"],
+    "similarDestinations": ["uruguay", "portugal", "spain"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2500,
       "couple": 3150
     },
-    "tags": [
-      "Warm Weather",
-      "Safe",
-      "Large Expat Communities"
-    ],
+    "tags": ["Warm Weather", "Safe", "Large Expat Communities"],
     "inflationRate": 0.025,
     "lifeExpectancy": 73,
     "lifeExpectancyAfter65": 82,
@@ -595,21 +547,14 @@
     ]
   },
   {
-    "id": "colombia",
+    "id": "02595ea7-697c-435c-ac16-21b687c65e4d",
+    "slug": "colombia",
     "name": "Colombia",
     "description": "Colombia has transformed from its troubled past, with cities like Medellín and Bogotá offering modern amenities, eternal spring climate, and low costs. Cartagena provides Caribbean beaches. Healthcare is excellent in major cities at affordable prices. The retirement visa is straightforward. While safety has improved dramatically, caution is still needed in some areas. Colombia suits retirees seeking affordable Latin American living with excellent climate, improving infrastructure, and vibrant culture, who exercise reasonable precautions.",
     "region": "Americas",
     "subregion": "South America",
-    "topCities": [
-      "medellin",
-      "bogota",
-      "cartagena"
-    ],
-    "similarDestinations": [
-      "ecuador",
-      "mexico",
-      "dominican-republic"
-    ],
+    "topCities": ["medellin", "bogota", "cartagena"],
+    "similarDestinations": ["ecuador", "mexico", "dominican-republic"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1800,
@@ -714,21 +659,14 @@
     ]
   },
   {
-    "id": "costa-rica",
+    "id": "115c014f-41a2-4e7c-8917-872d6d31e088",
+    "slug": "costa-rica",
     "name": "Costa Rica",
     "description": "Costa Rica stands out for its stable democracy, eco-friendly focus, and \"Pura Vida\" lifestyle. The country offers excellent healthcare through both public and private systems, making it a top medical tourism destination. With its Pensionado visa requiring just $1,000 monthly income, tropical climate, and strong English-speaking expat communities in areas like the Central Valley and Guanacaste, Costa Rica provides a peaceful retirement with easy access to beaches, mountains, and rainforests.",
     "region": "Americas",
     "subregion": "Central America & Caribbean",
-    "topCities": [
-      "escazu",
-      "atenas",
-      "tamarindo"
-    ],
-    "similarDestinations": [
-      "panama",
-      "mexico",
-      "belize"
-    ],
+    "topCities": ["escazu", "atenas", "tamarindo"],
+    "similarDestinations": ["panama", "mexico", "belize"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2250,
@@ -833,32 +771,20 @@
     ]
   },
   {
-    "id": "croatia",
+    "id": "a040a145-6da3-45c5-bd97-82462490a056",
+    "slug": "croatia",
     "name": "Croatia",
     "description": "Croatia has emerged as a retirement destination offering stunning Adriatic coastline, medieval towns, and improved infrastructure since joining the EU. Cities like Split and Dubrovnik, along with the Istrian peninsula, attract retirees seeking Mediterranean living at lower costs than Italy or France. Healthcare is adequate in major cities, and the temporary residence permit is accessible for EU citizens. The country's natural beauty, growing expat community, and position as a travel hub make it increasingly popular.",
     "region": "Europe",
     "subregion": "Southern Europe",
-    "topCities": [
-      "split",
-      "dubrovnik",
-      "rovinj"
-    ],
-    "similarDestinations": [
-      "montenegro",
-      "greece",
-      "slovenia"
-    ],
+    "topCities": ["split", "dubrovnik", "rovinj"],
+    "similarDestinations": ["montenegro", "greece", "slovenia"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2000,
       "couple": 2500
     },
-    "tags": [
-      "Warm Weather",
-      "Safe",
-      "Large Expat Communities",
-      "Beach Living"
-    ],
+    "tags": ["Warm Weather", "Safe", "Large Expat Communities", "Beach Living"],
     "inflationRate": 0.025,
     "lifeExpectancy": 70,
     "lifeExpectancyAfter65": 79,
@@ -951,21 +877,14 @@
     ]
   },
   {
-    "id": "cyprus",
+    "id": "2f1c4d36-aece-4dc0-a8f7-98356e04ae8c",
+    "slug": "cyprus",
     "name": "Cyprus",
     "description": "Cyprus combines Mediterranean climate, English colonial heritage, and EU membership, making it accessible for European retirees. The island offers good healthcare, particularly in cities like Paphos and Limassol, which host large expat communities. Various visa options and favorable tax treatment for foreign pensions attract retirees. While the divided island has political complexities, the southern Republic of Cyprus provides stability, beautiful beaches, and a relaxed pace of life with lower costs than many EU countries.",
     "region": "Europe",
     "subregion": "Southern Europe",
-    "topCities": [
-      "paphos",
-      "limassol",
-      "nicosia"
-    ],
-    "similarDestinations": [
-      "malta",
-      "greece",
-      "portugal"
-    ],
+    "topCities": ["paphos", "limassol", "nicosia"],
+    "similarDestinations": ["malta", "greece", "portugal"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2250,
@@ -1071,30 +990,20 @@
     ]
   },
   {
-    "id": "czech-republic",
+    "id": "3692a82f-dee5-4a72-9ea7-4271f863a9b6",
+    "slug": "czech-republic",
     "name": "Czech Republic",
     "description": "The Czech Republic offers Central European charm with excellent infrastructure, good healthcare, and reasonable costs compared to Western Europe. Prague is a beautiful capital, while smaller cities like Brno offer authentic experiences. The country's position in the heart of Europe enables easy travel. Beer culture, castles, and a temperate climate add appeal. Residency requires proof of accommodation and income. While the expat community is smaller outside Prague and Czech language helps, the country provides stability and quality of life.",
     "region": "Europe",
     "subregion": "Eastern Europe",
-    "topCities": [
-      "prague",
-      "brno",
-      "cesky-krumlov"
-    ],
-    "similarDestinations": [
-      "austria",
-      "germany",
-      "slovenia"
-    ],
+    "topCities": ["prague", "brno", "cesky-krumlov"],
+    "similarDestinations": ["austria", "germany", "slovenia"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2250,
       "couple": 2850
     },
-    "tags": [
-      "Safe",
-      "Low Cost"
-    ],
+    "tags": ["Safe", "Low Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 78,
     "lifeExpectancyAfter65": 87,
@@ -1187,32 +1096,20 @@
     ]
   },
   {
-    "id": "denmark",
+    "id": "4911e7e1-fb0c-45f7-9b04-52a290984e1b",
+    "slug": "denmark",
     "name": "Denmark",
     "description": "Denmark consistently ranks among the world's happiest countries, offering exceptional healthcare, safety, and quality of life. The hygge lifestyle emphasizes coziness and contentment. Copenhagen and Aarhus provide urban amenities, while smaller towns offer charm. Costs are very high, and taxes are among Europe's highest. English is widely spoken. Residency requires substantial financial resources. The climate is cool and often overcast. Denmark suits retirees seeking world-class services, social stability, and don't mind premium costs or Nordic weather.",
     "region": "Europe",
     "subregion": "Northern Europe",
-    "topCities": [
-      "copenhagen",
-      "aarhus",
-      "odense"
-    ],
-    "similarDestinations": [
-      "sweden",
-      "norway",
-      "netherlands"
-    ],
+    "topCities": ["copenhagen", "aarhus", "odense"],
+    "similarDestinations": ["sweden", "norway", "netherlands"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3850,
       "couple": 5000
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "English Spoken",
-      "Premium Cost"
-    ],
+    "tags": ["Top Healthcare", "Safe", "English Spoken", "Premium Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 83,
     "lifeExpectancyAfter65": 92,
@@ -1305,21 +1202,14 @@
     ]
   },
   {
-    "id": "dominican-republic",
+    "id": "cfb6a551-f8ae-4b3d-b1f8-821818d039e3",
+    "slug": "dominican-republic",
     "name": "Dominican Republic",
     "description": "The Dominican Republic offers Caribbean lifestyle with low costs, warm culture, and straightforward residency. Beach towns like Punta Cana and coastal cities provide tropical living. Healthcare is concentrated in major tourist areas and the capital. English is limited, and infrastructure varies significantly. Hurricane season and inconsistent utilities pose challenges. The DR suits retirees seeking affordable Caribbean beaches, don't mind developing infrastructure, and can navigate with limited English while exercising reasonable security precautions.",
     "region": "Americas",
     "subregion": "Central America & Caribbean",
-    "topCities": [
-      "punta-cana",
-      "santo-domingo",
-      "puerto-plata"
-    ],
-    "similarDestinations": [
-      "belize",
-      "mexico",
-      "colombia"
-    ],
+    "topCities": ["punta-cana", "santo-domingo", "puerto-plata"],
+    "similarDestinations": ["belize", "mexico", "colombia"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1800,
@@ -1423,32 +1313,20 @@
     ]
   },
   {
-    "id": "ecuador",
+    "id": "783fb7d1-0915-415c-bb68-bda3f9a42771",
+    "slug": "ecuador",
     "name": "Ecuador",
     "description": "Ecuador offers extremely low costs, mild highland climates in cities like Cuenca and Quito, and Pacific coast beaches. The retirement visa requires just $1,350 monthly income. Dollarization eliminates currency risk. Healthcare is good in major cities. The country's small size makes diverse landscapes accessible. While political instability and crime in some areas pose concerns, Ecuador suits budget-conscious retirees seeking affordable Andean living with established expat communities and don't mind some developing-world challenges.",
     "region": "Americas",
     "subregion": "South America",
-    "topCities": [
-      "cuenca",
-      "quito",
-      "loja"
-    ],
-    "similarDestinations": [
-      "colombia",
-      "mexico",
-      "panama"
-    ],
+    "topCities": ["cuenca", "quito", "loja"],
+    "similarDestinations": ["colombia", "mexico", "panama"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1600,
       "couple": 2150
     },
-    "tags": [
-      "Low Cost",
-      "Top Healthcare",
-      "Safe",
-      "Mountain Living"
-    ],
+    "tags": ["Low Cost", "Top Healthcare", "Safe", "Mountain Living"],
     "inflationRate": 0.025,
     "lifeExpectancy": 75,
     "lifeExpectancyAfter65": 84,
@@ -1541,21 +1419,14 @@
     ]
   },
   {
-    "id": "finland",
+    "id": "284e1750-4273-4a83-99d5-a8f7dac2c721",
+    "slug": "finland",
     "name": "Finland",
     "description": "Finland provides excellent healthcare, safety, and education systems with a unique Nordic culture. The country emphasizes saunas, nature, and design. While English is widely spoken, the Finnish language is challenging. Long, dark winters contrast with beautiful summers. Costs are very high, and the expat community is smaller than in neighboring countries. Residency requires financial proof. Finland appeals to retirees seeking quiet, safe, and highly developed living who embrace Nordic lifestyle and don't mind the extreme seasonal variation.",
     "region": "Europe",
     "subregion": "Northern Europe",
-    "topCities": [
-      "helsinki",
-      "tampere",
-      "turku"
-    ],
-    "similarDestinations": [
-      "sweden",
-      "norway",
-      "denmark"
-    ],
+    "topCities": ["helsinki", "tampere", "turku"],
+    "similarDestinations": ["sweden", "norway", "denmark"],
     "climate": "Cold",
     "expenditure": {
       "single": 3300,
@@ -1656,31 +1527,20 @@
     ]
   },
   {
-    "id": "france",
+    "id": "7fba532c-7cd4-418b-b09c-24522fe5bf79",
+    "slug": "france",
     "name": "France",
     "description": "France provides world-class healthcare, exceptional infrastructure, and unparalleled cultural richness. From the Mediterranean coast to rural villages, retirees enjoy excellent cuisine, wine regions, and easy travel throughout Europe. The cost of living is high, particularly in Paris, but smaller cities like Bordeaux and Lyon offer better value. The Visiteur visa allows retirees with adequate income to settle. While taxes are substantial, the quality of life and healthcare system are among the world's best.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "nice",
-      "bordeaux",
-      "lyon"
-    ],
-    "similarDestinations": [
-      "switzerland",
-      "germany",
-      "austria"
-    ],
+    "topCities": ["nice", "bordeaux", "lyon"],
+    "similarDestinations": ["switzerland", "germany", "austria"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2850,
       "couple": 3600
     },
-    "tags": [
-      "Top Healthcare",
-      "Warm Weather",
-      "Safe"
-    ],
+    "tags": ["Top Healthcare", "Warm Weather", "Safe"],
     "inflationRate": 0.025,
     "lifeExpectancy": 66,
     "lifeExpectancyAfter65": 75,
@@ -1773,31 +1633,20 @@
     ]
   },
   {
-    "id": "georgia",
+    "id": "5b824e1e-09ac-413b-bf03-3c6aa1c79119",
+    "slug": "georgia",
     "name": "Georgia",
     "description": "Georgia offers one of the world's easiest residency processes with extremely low costs and a growing digital nomad and expat community. Tbilisi combines old-world charm with modern cafes, while Batumi offers Black Sea beaches. The territorial tax system is very favorable, and the cost of living is among Europe's lowest. Healthcare is adequate but not world-class. Political stability has improved, though regional tensions exist. Georgia suits adventurous retirees seeking value, easy residency, and a unique cultural experience at the Europe-Asia crossroads.",
     "region": "Europe",
     "subregion": "Eastern Europe",
-    "topCities": [
-      "tbilisi",
-      "batumi",
-      "kutaisi"
-    ],
-    "similarDestinations": [
-      "turkey",
-      "montenegro",
-      "tunisia"
-    ],
+    "topCities": ["tbilisi", "batumi", "kutaisi"],
+    "similarDestinations": ["turkey", "montenegro", "tunisia"],
     "climate": "Mixed",
     "expenditure": {
       "single": 1400,
       "couple": 1900
     },
-    "tags": [
-      "Low Cost",
-      "Easy Residency",
-      "Tax Friendly"
-    ],
+    "tags": ["Low Cost", "Easy Residency", "Tax Friendly"],
     "inflationRate": 0.025,
     "lifeExpectancy": 83,
     "lifeExpectancyAfter65": 92,
@@ -1890,30 +1739,20 @@
     ]
   },
   {
-    "id": "germany",
+    "id": "a9562103-edf8-4285-a314-779d37ed770b",
+    "slug": "germany",
     "name": "Germany",
     "description": "Germany provides robust infrastructure, excellent healthcare, and efficient public services across diverse regions from Bavaria to the North Sea coast. Major cities offer culture and amenities, while smaller towns provide better value. Residency for non-EU retirees requires financial proof and health insurance. Costs are moderate to high, and bureaucracy is thorough but organized. German language skills significantly improve the experience. The country's stability, central European location, and high living standards attract retirees seeking reliability and quality.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "munich",
-      "hamburg",
-      "freiburg"
-    ],
-    "similarDestinations": [
-      "austria",
-      "netherlands",
-      "switzerland"
-    ],
+    "topCities": ["munich", "hamburg", "freiburg"],
+    "similarDestinations": ["austria", "netherlands", "switzerland"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3150,
       "couple": 4000
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe"
-    ],
+    "tags": ["Top Healthcare", "Safe"],
     "inflationRate": 0.025,
     "lifeExpectancy": 75,
     "lifeExpectancyAfter65": 84,
@@ -2006,32 +1845,20 @@
     ]
   },
   {
-    "id": "greece",
+    "id": "ab54d8d8-2db4-4485-b0ca-d9ea6bb49674",
+    "slug": "greece",
     "name": "Greece",
     "description": "Greece offers retirees a slower-paced Mediterranean lifestyle with rich history, stunning islands, and excellent cuisine. While the country faced economic challenges in recent years, it has stabilized and offers good value compared to other EU nations. The Golden Visa program provides residency through property investment. Healthcare is adequate in major cities, and the climate is ideal. Islands like Crete and Rhodes, along with mainland areas, provide diverse options for retirees seeking authentic European living.",
     "region": "Europe",
     "subregion": "Southern Europe",
-    "topCities": [
-      "athens",
-      "crete",
-      "rhodes"
-    ],
-    "similarDestinations": [
-      "italy",
-      "portugal",
-      "croatia"
-    ],
+    "topCities": ["athens", "crete", "rhodes"],
+    "similarDestinations": ["italy", "portugal", "croatia"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2000,
       "couple": 2550
     },
-    "tags": [
-      "Warm Weather",
-      "Safe",
-      "Beach Living",
-      "Large Expat Communities"
-    ],
+    "tags": ["Warm Weather", "Safe", "Beach Living", "Large Expat Communities"],
     "inflationRate": 0.025,
     "lifeExpectancy": 81,
     "lifeExpectancyAfter65": 90,
@@ -2124,32 +1951,20 @@
     ]
   },
   {
-    "id": "indonesia",
+    "id": "5a099ba2-ae8a-43cd-91c0-cb76e9f91475",
+    "slug": "indonesia",
     "name": "Indonesia",
     "description": "Indonesia, particularly Bali, offers very low costs, tropical beauty, and a growing expat community. Ubud provides culture and nature, while Sanur offers beach living. The retirement visa requires proof of income and property rental. Healthcare is adequate in tourist areas but limited elsewhere. Infrastructure is developing, and English is limited outside expat zones. Indonesia suits retirees seeking tropical lifestyle, affordability, and immersion in a unique culture, though developing infrastructure and bureaucratic challenges require flexibility.",
     "region": "Asia",
     "subregion": "Southeast Asia",
-    "topCities": [
-      "bali",
-      "jakarta",
-      "yogyakarta"
-    ],
-    "similarDestinations": [
-      "thailand",
-      "vietnam",
-      "philippines"
-    ],
+    "topCities": ["bali", "jakarta", "yogyakarta"],
+    "similarDestinations": ["thailand", "vietnam", "philippines"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1650,
       "couple": 2150
     },
-    "tags": [
-      "Low Cost",
-      "Tropical Paradise",
-      "Warm Weather",
-      "Beach Living"
-    ],
+    "tags": ["Low Cost", "Tropical Paradise", "Warm Weather", "Beach Living"],
     "inflationRate": 0.025,
     "lifeExpectancy": 76,
     "lifeExpectancyAfter65": 85,
@@ -2225,7 +2040,7 @@
       }
     ],
     "internationalLiving": true,
-    "code": "id",
+    "code": "slug",
     "cities": [
       {
         "name": "Bali",
@@ -2242,31 +2057,20 @@
     ]
   },
   {
-    "id": "ireland",
+    "id": "595838e5-7ca9-4e4f-b931-9429cdd97bb1",
+    "slug": "ireland",
     "name": "Ireland",
     "description": "Ireland combines English language, EU membership, and strong cultural ties to the UK and US. The country offers good healthcare, safety, and a welcoming culture. Dublin provides urban amenities, while rural areas offer beautiful landscapes. Costs are high, particularly for housing, and the weather is often rainy. Residency for non-EU retirees requires substantial income proof. Ireland appeals to English speakers seeking an EU base with familiar language and culture, despite higher costs and challenging weather.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "dublin",
-      "cork",
-      "galway"
-    ],
-    "similarDestinations": [
-      "united-kingdom",
-      "canada",
-      "netherlands"
-    ],
+    "topCities": ["dublin", "cork", "galway"],
+    "similarDestinations": ["united-kingdom", "canada", "netherlands"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3300,
       "couple": 4300
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "English Spoken"
-    ],
+    "tags": ["Top Healthcare", "Safe", "English Spoken"],
     "inflationRate": 0.025,
     "lifeExpectancy": 73,
     "lifeExpectancyAfter65": 82,
@@ -2359,21 +2163,14 @@
     ]
   },
   {
-    "id": "italy",
+    "id": "8c286b45-9c95-4ea9-9d1e-c052810b35f8",
+    "slug": "italy",
     "name": "Italy",
     "description": "Italy captivates retirees with its world-renowned culture, cuisine, and lifestyle. From Tuscany's rolling hills to Sicily's coastal beauty, the country offers diverse settings. Healthcare is excellent through the public system, and quality of life is exceptional. The Elective Residency Visa allows retirees with sufficient passive income to settle. While bureaucracy can be challenging and costs are higher in major cities, smaller towns offer better value. Learning Italian significantly enhances the experience.",
     "region": "Europe",
     "subregion": "Southern Europe",
-    "topCities": [
-      "florence",
-      "rome",
-      "lake-como"
-    ],
-    "similarDestinations": [
-      "spain",
-      "france",
-      "portugal"
-    ],
+    "topCities": ["florence", "rome", "lake-como"],
+    "similarDestinations": ["spain", "france", "portugal"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2500,
@@ -2477,32 +2274,20 @@
     ]
   },
   {
-    "id": "japan",
+    "id": "ba3b2a32-dfc9-43fb-9893-b9790d9cbaaa",
+    "slug": "japan",
     "name": "Japan",
     "description": "Japan offers the world's highest life expectancy, exceptional safety, and advanced healthcare and infrastructure. From Tokyo's modernity to Kyoto's temples, the country blends tradition and innovation. However, residency is very difficult without work or family ties, costs are high, and English is limited outside major tourist areas. The aging society means excellent elder care. Japan suits those with language skills, cultural interest, or family connections seeking safety and longevity, but significant barriers limit accessibility for most foreign retirees.",
     "region": "Asia",
     "subregion": "East Asia",
-    "topCities": [
-      "tokyo",
-      "osaka",
-      "fukuoka"
-    ],
-    "similarDestinations": [
-      "south-korea",
-      "taiwan",
-      "singapore"
-    ],
+    "topCities": ["tokyo", "osaka", "fukuoka"],
+    "similarDestinations": ["south-korea", "taiwan", "singapore"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3150,
       "couple": 4000
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "Premium Cost",
-      "Limited English"
-    ],
+    "tags": ["Top Healthcare", "Safe", "Premium Cost", "Limited English"],
     "inflationRate": 0.025,
     "lifeExpectancy": 67,
     "lifeExpectancyAfter65": 76,
@@ -2595,21 +2380,14 @@
     ]
   },
   {
-    "id": "malaysia",
+    "id": "7a0f8eff-0ca7-447f-be3e-61f055bad10a",
+    "slug": "malaysia",
     "name": "Malaysia",
     "description": "Malaysia delivers first-world infrastructure at developing-world prices, making it an exceptional value destination. The MM2H visa program, while recently restructured with higher requirements, still attracts retirees seeking a multicultural environment where English is widely spoken. Penang and Kuala Lumpur offer excellent private healthcare, modern shopping centers, and diverse cuisine blending Malay, Chinese, and Indian influences. The tropical climate and position as a regional travel hub add to its appeal.",
     "region": "Asia",
     "subregion": "Southeast Asia",
-    "topCities": [
-      "penang",
-      "kuala-lumpur",
-      "langkawi"
-    ],
-    "similarDestinations": [
-      "thailand",
-      "vietnam",
-      "philippines"
-    ],
+    "topCities": ["penang", "kuala-lumpur", "langkawi"],
+    "similarDestinations": ["thailand", "vietnam", "philippines"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2000,
@@ -2714,21 +2492,14 @@
     ]
   },
   {
-    "id": "malta",
+    "id": "20578948-a636-4530-a259-05bb4cd26437",
+    "slug": "malta",
     "name": "Malta",
     "description": "Malta offers English-speaking EU residency on a Mediterranean island with year-round sunshine. The country's strong healthcare system, low crime rates, and strategic location between Europe and Africa make it attractive. Various residency programs cater to retirees, though costs have risen significantly. The dense population means less space, but excellent connectivity to Europe, tax benefits for foreign pensioners, and a thriving expat community in areas like Sliema make Malta appealing for those seeking an island lifestyle.",
     "region": "Europe",
     "subregion": "Southern Europe",
-    "topCities": [
-      "sliema",
-      "st-julians",
-      "gozo"
-    ],
-    "similarDestinations": [
-      "cyprus",
-      "greece",
-      "portugal"
-    ],
+    "topCities": ["sliema", "st-julians", "gozo"],
+    "similarDestinations": ["cyprus", "greece", "portugal"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2750,
@@ -2833,21 +2604,14 @@
     ]
   },
   {
-    "id": "mexico",
+    "id": "1c55e5c1-36a5-4177-9cc4-fbb5c6b690d0",
+    "slug": "mexico",
     "name": "Mexico",
     "description": "Mexico combines affordability with proximity to North America, making it ideal for retirees seeking a lower cost of living without sacrificing modern amenities. From colonial cities like San Miguel de Allende to beach towns like Puerto Vallarta, the country offers diverse lifestyle options. Strong expat networks, improving healthcare facilities, and straightforward residency options through the Temporary Resident Visa make Mexico increasingly popular, though Spanish language skills enhance the experience.",
     "region": "Americas",
     "subregion": "North America",
-    "topCities": [
-      "merida",
-      "puerto-vallarta",
-      "san-miguel-de-allende"
-    ],
-    "similarDestinations": [
-      "costa-rica",
-      "panama",
-      "colombia"
-    ],
+    "topCities": ["merida", "puerto-vallarta", "san-miguel-de-allende"],
+    "similarDestinations": ["costa-rica", "panama", "colombia"],
     "climate": "Mixed",
     "expenditure": {
       "single": 2000,
@@ -2952,32 +2716,20 @@
     ]
   },
   {
-    "id": "montenegro",
+    "id": "fc6fb4b5-303c-4212-8dac-be9a55c54fa8",
+    "slug": "montenegro",
     "name": "Montenegro",
     "description": "Montenegro provides Adriatic coastline beauty at a fraction of Croatia's cost, with emerging appeal for retirees. The Bay of Kotor offers stunning scenery, while coastal towns like Budva provide beaches and amenities. Residency is relatively straightforward, and the country uses the euro despite not being in the EU. Healthcare is developing, with better options in coastal areas. While infrastructure is improving and the expat community is small but growing, Montenegro suits adventurous retirees seeking value and natural beauty.",
     "region": "Europe",
     "subregion": "Southern Europe",
-    "topCities": [
-      "kotor",
-      "budva",
-      "tivat"
-    ],
-    "similarDestinations": [
-      "croatia",
-      "greece",
-      "turkey"
-    ],
+    "topCities": ["kotor", "budva", "tivat"],
+    "similarDestinations": ["croatia", "greece", "turkey"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 1650,
       "couple": 2150
     },
-    "tags": [
-      "Low Cost",
-      "Safe",
-      "Warm Weather",
-      "Beach Living"
-    ],
+    "tags": ["Low Cost", "Safe", "Warm Weather", "Beach Living"],
     "inflationRate": 0.025,
     "lifeExpectancy": 77,
     "lifeExpectancyAfter65": 86,
@@ -3070,30 +2822,20 @@
     ]
   },
   {
-    "id": "morocco",
+    "id": "6558e747-5b7d-4ef7-9eb8-f2865a7f6121",
+    "slug": "morocco",
     "name": "Morocco",
     "description": "Morocco offers North African culture with proximity to Europe, low costs, and diverse landscapes from Atlas Mountains to Sahara Desert. Cities like Marrakech and coastal Agadir attract retirees. French is widely spoken alongside Arabic. Healthcare is adequate in cities. Residency is straightforward with proof of income. The culture is more conservative than Europe. Morocco suits adventurous retirees seeking exotic yet accessible living with low costs, rich culture, and easy European access, who can adapt to different cultural norms.",
     "region": "Middle East & North Africa",
     "subregion": "North Africa",
-    "topCities": [
-      "marrakech",
-      "rabat",
-      "agadir"
-    ],
-    "similarDestinations": [
-      "tunisia",
-      "turkey",
-      "spain"
-    ],
+    "topCities": ["marrakech", "rabat", "agadir"],
+    "similarDestinations": ["tunisia", "turkey", "spain"],
     "climate": "Arid",
     "expenditure": {
       "single": 1400,
       "couple": 1900
     },
-    "tags": [
-      "Low Cost",
-      "Warm Weather"
-    ],
+    "tags": ["Low Cost", "Warm Weather"],
     "inflationRate": 0.025,
     "lifeExpectancy": 77,
     "lifeExpectancyAfter65": 86,
@@ -3186,32 +2928,20 @@
     ]
   },
   {
-    "id": "netherlands",
+    "id": "b9450c55-b403-4d9a-a0ca-41cb36dfb1be",
+    "slug": "netherlands",
     "name": "Netherlands",
     "description": "The Netherlands offers exceptional infrastructure, world-class healthcare, and English proficiency throughout the country. Cities like Amsterdam and Utrecht provide culture and amenities, though costs are very high. The flat landscape is bicycle-friendly, and the country's small size makes everything accessible. Residency for non-EU retirees is possible with adequate income proof. While the weather is often gray and rainy, the quality of services, safety, and international connectivity attract retirees who prioritize modern efficiency and don't mind the climate.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "amsterdam",
-      "utrecht",
-      "haarlem"
-    ],
-    "similarDestinations": [
-      "denmark",
-      "sweden",
-      "germany"
-    ],
+    "topCities": ["amsterdam", "utrecht", "haarlem"],
+    "similarDestinations": ["denmark", "sweden", "germany"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3600,
       "couple": 4600
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "English Spoken",
-      "Premium Cost"
-    ],
+    "tags": ["Top Healthcare", "Safe", "English Spoken", "Premium Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 81,
     "lifeExpectancyAfter65": 90,
@@ -3304,21 +3034,14 @@
     ]
   },
   {
-    "id": "new-zealand",
+    "id": "ec575cf5-2935-49ca-bbd4-00b3d99675f8",
+    "slug": "new-zealand",
     "name": "New Zealand",
     "description": "New Zealand offers stunning landscapes, excellent healthcare, and a relaxed pace of life in one of the world's safest countries. From Auckland to Queenstown, the country provides both urban amenities and pristine nature. Costs are high, and residency is challenging without family ties or substantial investment. The remote location means long travel times. New Zealand appeals to those with ties or significant wealth seeking peaceful, safe, and beautiful English-speaking environment, despite high costs and isolation.",
     "region": "Oceania",
     "subregion": "Pacific",
-    "topCities": [
-      "auckland",
-      "wellington",
-      "tauranga"
-    ],
-    "similarDestinations": [
-      "australia",
-      "canada",
-      "ireland"
-    ],
+    "topCities": ["auckland", "wellington", "tauranga"],
+    "similarDestinations": ["australia", "canada", "ireland"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3300,
@@ -3427,32 +3150,20 @@
     ]
   },
   {
-    "id": "norway",
+    "id": "77a40fc9-9dd4-44a8-be3b-6a8530d55a6a",
+    "slug": "norway",
     "name": "Norway",
     "description": "Norway offers breathtaking fjords, excellent healthcare, and one of the world's highest living standards, but at a cost that's among the globe's highest. Cities like Oslo and Bergen combine urban amenities with nature access. English is widely spoken. The climate is surprisingly mild along the coast but features long winter darkness. Residency for non-EU retirees is challenging without family ties. Norway suits wealthy retirees seeking pristine nature, safety, and world-class services who can afford premium pricing.",
     "region": "Europe",
     "subregion": "Northern Europe",
-    "topCities": [
-      "oslo",
-      "bergen",
-      "trondheim"
-    ],
-    "similarDestinations": [
-      "sweden",
-      "denmark",
-      "switzerland"
-    ],
+    "topCities": ["oslo", "bergen", "trondheim"],
+    "similarDestinations": ["sweden", "denmark", "switzerland"],
     "climate": "Cold",
     "expenditure": {
       "single": 4150,
       "couple": 5400
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "English Spoken",
-      "Premium Cost"
-    ],
+    "tags": ["Top Healthcare", "Safe", "English Spoken", "Premium Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 66,
     "lifeExpectancyAfter65": 75,
@@ -3545,21 +3256,14 @@
     ]
   },
   {
-    "id": "oman",
+    "id": "2318e2c7-e383-4bba-9fe2-c0a724a989c1",
+    "slug": "oman",
     "name": "Oman",
     "description": "Oman offers a calmer alternative to Dubai with good healthcare, exceptional safety, and stunning landscapes from desert to coast. Muscat provides modern amenities while maintaining traditional culture. Costs are moderate to high, and residency requires property investment or company sponsorship. English is widely spoken. Summer heat is extreme. The smaller expat community is tight-knit. Oman suits those seeking safe Middle Eastern living with traditional culture and natural beauty, without Dubai's intensity and at somewhat lower costs.",
     "region": "Middle East & North Africa",
     "subregion": "Middle East",
-    "topCities": [
-      "muscat",
-      "salalah",
-      "sohar"
-    ],
-    "similarDestinations": [
-      "united-arab-emirates",
-      "cyprus",
-      "malta"
-    ],
+    "topCities": ["muscat", "salalah", "sohar"],
+    "similarDestinations": ["united-arab-emirates", "cyprus", "malta"],
     "climate": "Arid",
     "expenditure": {
       "single": 2850,
@@ -3664,32 +3368,20 @@
     ]
   },
   {
-    "id": "panama",
+    "id": "ffcf219a-d68a-428f-b621-395778157d06",
+    "slug": "panama",
     "name": "Panama",
     "description": "Panama offers one of the world's most attractive retirement visa programs through its Pensionado visa, providing significant discounts on healthcare, entertainment, and transportation. The dollarized economy eliminates currency risk, while the territorial tax system means foreign income isn't taxed. From the cosmopolitan Panama City to the mountain retreat of Boquete and beach towns along both coasts, Panama provides modern infrastructure, good healthcare, and a strategic location connecting North and South America.",
     "region": "Americas",
     "subregion": "Central America & Caribbean",
-    "topCities": [
-      "panama-city",
-      "boquete",
-      "coronado"
-    ],
-    "similarDestinations": [
-      "costa-rica",
-      "mexico",
-      "belize"
-    ],
+    "topCities": ["panama-city", "boquete", "coronado"],
+    "similarDestinations": ["costa-rica", "mexico", "belize"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2250,
       "couple": 3000
     },
-    "tags": [
-      "Low Cost",
-      "Easy Residency",
-      "Tax Friendly",
-      "Warm Weather"
-    ],
+    "tags": ["Low Cost", "Easy Residency", "Tax Friendly", "Warm Weather"],
     "inflationRate": 0.025,
     "lifeExpectancy": 72,
     "lifeExpectancyAfter65": 81,
@@ -3782,21 +3474,14 @@
     ]
   },
   {
-    "id": "philippines",
+    "id": "e31f59fd-24e7-49c9-9b43-c6250042ed6f",
+    "slug": "philippines",
     "name": "Philippines",
     "description": "The Philippines combines very low costs with English as an official language and American cultural influence from its colonial history. The Special Resident Retiree Visa is straightforward with a $10,000-50,000 deposit. From Manila's urban energy to Cebu's beaches and Baguio's mountain climate, the country offers diversity. Healthcare is adequate in cities but limited elsewhere. Tropical storms and developing infrastructure pose challenges. The Philippines suits English-speaking retirees seeking affordability, beach lifestyle, and don't mind developing-world conditions.",
     "region": "Asia",
     "subregion": "Southeast Asia",
-    "topCities": [
-      "cebu",
-      "dumaguete",
-      "davao"
-    ],
-    "similarDestinations": [
-      "malaysia",
-      "thailand",
-      "vietnam"
-    ],
+    "topCities": ["cebu", "dumaguete", "davao"],
+    "similarDestinations": ["malaysia", "thailand", "vietnam"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1750,
@@ -3902,21 +3587,14 @@
     ]
   },
   {
-    "id": "portugal",
+    "id": "358b60c1-ed98-4733-9a21-37d7673aac10",
+    "slug": "portugal",
     "name": "Portugal",
     "description": "Portugal has become one of Europe's most popular retirement destinations, offering excellent healthcare, a stable political environment, and a welcoming expat community. With its Mediterranean climate, affordable cost of living compared to other Western European countries, and easy visa access through programs like the D7 and Golden Visa, Portugal provides an ideal balance of quality of life and value.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "lisbon",
-      "porto",
-      "lagos"
-    ],
-    "similarDestinations": [
-      "spain",
-      "italy",
-      "greece"
-    ],
+    "topCities": ["lisbon", "porto", "lagos"],
+    "similarDestinations": ["spain", "italy", "greece"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2250,
@@ -4021,16 +3699,13 @@
     ]
   },
   {
-    "id": "singapore",
+    "id": "befecb2b-4a90-47bc-84c3-ccf031b6d550",
+    "slug": "singapore",
     "name": "Singapore",
     "description": "Singapore offers world-class healthcare, exceptional safety, and first-world infrastructure in a tropical city-state where English is an official language. The country combines Asian and Western cultures with excellent connectivity to the region. However, costs rival Switzerland's, humidity is constant, and residency is extremely difficult without significant investment or family ties. Singapore suits wealthy retirees seeking urban Asian hub with English language and maximum efficiency, but prohibitive costs and limited retirement visa options restrict accessibility.",
     "region": "Asia",
     "subregion": "Southeast Asia",
-    "topCities": [
-      "central-area",
-      "east-coast",
-      "sentosa"
-    ],
+    "topCities": ["central-area", "east-coast", "sentosa"],
     "similarDestinations": [
       "united-arab-emirates",
       "switzerland",
@@ -4141,30 +3816,20 @@
     ]
   },
   {
-    "id": "slovenia",
+    "id": "6646be9b-edcc-4bf9-b65d-1463e5b5bfe1",
+    "slug": "slovenia",
     "name": "Slovenia",
     "description": "Slovenia offers Central European quality at reasonable costs, with excellent safety, clean cities, and good healthcare. This small country combines Alpine beauty around Lake Bled with Adriatic coast access. Ljubljana is one of Europe's most livable capitals. While the expat community is smaller than in Mediterranean hotspots, the country's stability, efficient infrastructure, and position at the crossroads of Europe make it appealing for retirees seeking a quieter, highly developed destination.",
     "region": "Europe",
     "subregion": "Southern Europe",
-    "topCities": [
-      "ljubljana",
-      "bled",
-      "piran"
-    ],
-    "similarDestinations": [
-      "austria",
-      "czech-republic",
-      "germany"
-    ],
+    "topCities": ["ljubljana", "bled", "piran"],
+    "similarDestinations": ["austria", "czech-republic", "germany"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2250,
       "couple": 2850
     },
-    "tags": [
-      "Safe",
-      "Low Crowds"
-    ],
+    "tags": ["Safe", "Low Crowds"],
     "inflationRate": 0.025,
     "lifeExpectancy": 77,
     "lifeExpectancyAfter65": 86,
@@ -4257,32 +3922,20 @@
     ]
   },
   {
-    "id": "south-korea",
+    "id": "ddde0293-345d-4f8f-af5b-42affd4ff791",
+    "slug": "south-korea",
     "name": "South Korea",
     "description": "South Korea combines modern cities, excellent healthcare, and advanced infrastructure with rich cultural heritage. Seoul offers cosmopolitan living, while smaller cities provide more traditional experiences. Costs are moderate to high, and residency is challenging without work or family ties. English is limited outside international areas. The country's safety, technology, and cuisine appeal to those interested in East Asian culture, but language barriers, limited retirement visa options, and dense urban living limit appeal for typical retirees.",
     "region": "Asia",
     "subregion": "East Asia",
-    "topCities": [
-      "seoul",
-      "busan",
-      "jeju-island"
-    ],
-    "similarDestinations": [
-      "japan",
-      "taiwan",
-      "singapore"
-    ],
+    "topCities": ["seoul", "busan", "jeju-island"],
+    "similarDestinations": ["japan", "taiwan", "singapore"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2850,
       "couple": 3600
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "Premium Cost",
-      "Limited English"
-    ],
+    "tags": ["Top Healthcare", "Safe", "Premium Cost", "Limited English"],
     "inflationRate": 0.025,
     "lifeExpectancy": 78,
     "lifeExpectancyAfter65": 87,
@@ -4375,31 +4028,20 @@
     ]
   },
   {
-    "id": "spain",
+    "id": "c6337ba7-9013-4416-b290-a2ca7ca6019f",
+    "slug": "spain",
     "name": "Spain",
     "description": "Spain offers retirees a vibrant Mediterranean lifestyle with world-class healthcare, rich cultural heritage, and diverse climate zones from coastal beaches to mountain retreats. The country's well-developed infrastructure, strong expat communities particularly along the Costa del Sol and Costa Blanca, and excellent cuisine make it a top choice. While taxes are higher than some alternatives, the quality of life and accessibility throughout Europe provide exceptional value.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "valencia",
-      "malaga",
-      "alicante"
-    ],
-    "similarDestinations": [
-      "portugal",
-      "italy",
-      "france"
-    ],
+    "topCities": ["valencia", "malaga", "alicante"],
+    "similarDestinations": ["portugal", "italy", "france"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2500,
       "couple": 3150
     },
-    "tags": [
-      "Warm Weather",
-      "Large Expat Communities",
-      "Beach Living"
-    ],
+    "tags": ["Warm Weather", "Large Expat Communities", "Beach Living"],
     "inflationRate": 0.025,
     "lifeExpectancy": 67,
     "lifeExpectancyAfter65": 76,
@@ -4492,32 +4134,20 @@
     ]
   },
   {
-    "id": "sri-lanka",
+    "id": "4078b891-fe4c-4740-a98a-ab20a8c04ab5",
+    "slug": "sri-lanka",
     "name": "Sri Lanka",
     "description": "Sri Lanka offers tropical beauty, low costs, and cultural richness from Colombo's coast to Kandy's hills. The retirement visa requires $1,500 monthly income. English is commonly spoken given British colonial heritage. However, the country has faced economic crisis and political instability, with recent shortages and currency issues. Healthcare is adequate in cities. Sri Lanka suits adventurous retirees seeking affordability and culture who can tolerate economic uncertainty and developing infrastructure.",
     "region": "Asia",
     "subregion": "South Asia",
-    "topCities": [
-      "colombo",
-      "galle",
-      "kandy"
-    ],
-    "similarDestinations": [
-      "turkey",
-      "tunisia",
-      "indonesia"
-    ],
+    "topCities": ["colombo", "galle", "kandy"],
+    "similarDestinations": ["turkey", "tunisia", "indonesia"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1400,
       "couple": 1900
     },
-    "tags": [
-      "Low Cost",
-      "Tropical Paradise",
-      "Warm Weather",
-      "Beach Living"
-    ],
+    "tags": ["Low Cost", "Tropical Paradise", "Warm Weather", "Beach Living"],
     "inflationRate": 0.025,
     "lifeExpectancy": 76,
     "lifeExpectancyAfter65": 85,
@@ -4610,32 +4240,20 @@
     ]
   },
   {
-    "id": "sweden",
+    "id": "88afc108-a9e3-47fb-a3a1-f622fa7fbe9b",
+    "slug": "sweden",
     "name": "Sweden",
     "description": "Sweden combines high living standards with stunning natural beauty from Stockholm's archipelago to Lapland's wilderness. The healthcare system is excellent, and English proficiency is nearly universal. Costs and taxes are very high, but the quality of services and infrastructure justify them for many. Long, dark winters are challenging, but summers are beautiful. Residency for non-EU retirees requires financial proof. The country's stability, environmental consciousness, and quality of life appeal to those who can afford it and enjoy Nordic culture.",
     "region": "Europe",
     "subregion": "Northern Europe",
-    "topCities": [
-      "stockholm",
-      "gothenburg",
-      "malmo"
-    ],
-    "similarDestinations": [
-      "norway",
-      "denmark",
-      "finland"
-    ],
+    "topCities": ["stockholm", "gothenburg", "malmo"],
+    "similarDestinations": ["norway", "denmark", "finland"],
     "climate": "Cold",
     "expenditure": {
       "single": 3500,
       "couple": 4500
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "English Spoken",
-      "Premium Cost"
-    ],
+    "tags": ["Top Healthcare", "Safe", "English Spoken", "Premium Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 81,
     "lifeExpectancyAfter65": 90,
@@ -4728,32 +4346,20 @@
     ]
   },
   {
-    "id": "switzerland",
+    "id": "6dcfbad5-057e-448e-95ec-10f3ce44a901",
+    "slug": "switzerland",
     "name": "Switzerland",
     "description": "Switzerland offers exceptional quality across all metrics: world-class healthcare, stunning Alpine scenery, safety, and infrastructure. The country's stability, cleanliness, and efficiency are unmatched. However, costs are the world's highest, with even modest living requiring substantial resources. Four language regions provide diversity. Residency is extremely difficult without significant wealth or family ties. Switzerland suits wealthy retirees who prioritize absolute quality, safety, and beauty, and can afford premium costs in arguably the world's most expensive country.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "zurich",
-      "geneva",
-      "lugano"
-    ],
-    "similarDestinations": [
-      "austria",
-      "france",
-      "germany"
-    ],
+    "topCities": ["zurich", "geneva", "lugano"],
+    "similarDestinations": ["austria", "france", "germany"],
     "climate": "Temperate",
     "expenditure": {
       "single": 5000,
       "couple": 6250
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "Premium Cost",
-      "Mountain Living"
-    ],
+    "tags": ["Top Healthcare", "Safe", "Premium Cost", "Mountain Living"],
     "inflationRate": 0.025,
     "lifeExpectancy": 71,
     "lifeExpectancyAfter65": 80,
@@ -4846,32 +4452,20 @@
     ]
   },
   {
-    "id": "taiwan",
+    "id": "8a9fc76d-a68d-4f48-ad0b-dfd277b7e626",
+    "slug": "taiwan",
     "name": "Taiwan",
     "description": "Taiwan offers excellent healthcare at affordable prices, very high safety, and friendly people in a democratic society. Taipei provides modern urban living, while smaller cities offer better value. The retirement visa requires $100,000+ in assets. English is limited outside Taipei. The subtropical climate brings hot, humid summers and mild winters. Taiwan suits those seeking safe, affordable Asian living with excellent healthcare and democratic values, though language barriers and limited expat community outside Taipei pose challenges.",
     "region": "Asia",
     "subregion": "East Asia",
-    "topCities": [
-      "taipei",
-      "taichung",
-      "kaohsiung"
-    ],
-    "similarDestinations": [
-      "south-korea",
-      "japan",
-      "singapore"
-    ],
+    "topCities": ["taipei", "taichung", "kaohsiung"],
+    "similarDestinations": ["south-korea", "japan", "singapore"],
     "climate": "Subtropical",
     "expenditure": {
       "single": 2250,
       "couple": 2850
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "Low Cost",
-      "Limited English"
-    ],
+    "tags": ["Top Healthcare", "Safe", "Low Cost", "Limited English"],
     "inflationRate": 0.025,
     "lifeExpectancy": 80,
     "lifeExpectancyAfter65": 89,
@@ -4964,21 +4558,14 @@
     ]
   },
   {
-    "id": "thailand",
+    "id": "e35fbf58-1413-473c-914a-4fe28b57af04",
+    "slug": "thailand",
     "name": "Thailand",
     "description": "Thailand has long been Southeast Asia's premier retirement destination, offering an unbeatable combination of low living costs, excellent private healthcare, and welcoming culture. Cities like Chiang Mai and beach destinations like Phuket host thriving expat communities. The retirement visa requires proof of 800,000 baht in a Thai bank account or 65,000 baht monthly income. While political instability has been a concern, day-to-day life remains peaceful, and the infrastructure continues improving.",
     "region": "Asia",
     "subregion": "Southeast Asia",
-    "topCities": [
-      "chiang-mai",
-      "bangkok",
-      "phuket"
-    ],
-    "similarDestinations": [
-      "malaysia",
-      "vietnam",
-      "philippines"
-    ],
+    "topCities": ["chiang-mai", "bangkok", "phuket"],
+    "similarDestinations": ["malaysia", "vietnam", "philippines"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2000,
@@ -5083,32 +4670,20 @@
     ]
   },
   {
-    "id": "tunisia",
+    "id": "7d6d5208-e3e3-4987-8969-ac29f9768add",
+    "slug": "tunisia",
     "name": "Tunisia",
     "description": "Tunisia offers Mediterranean coastline, Roman ruins, and low costs in a relatively stable North African country. Coastal cities like Sousse and Hammamet provide beach living. Healthcare is adequate but not world-class. French is commonly spoken. Political changes since the Arab Spring have brought challenges. Residency requires proof of income. Tunisia suits budget-conscious retirees seeking Mediterranean climate and culture at low cost with African flavor, who can tolerate developing infrastructure and some political uncertainty.",
     "region": "Middle East & North Africa",
     "subregion": "North Africa",
-    "topCities": [
-      "tunis",
-      "sousse",
-      "hammamet"
-    ],
-    "similarDestinations": [
-      "morocco",
-      "turkey",
-      "greece"
-    ],
+    "topCities": ["tunis", "sousse", "hammamet"],
+    "similarDestinations": ["morocco", "turkey", "greece"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 1400,
       "couple": 1900
     },
-    "tags": [
-      "Low Cost",
-      "Warm Weather",
-      "Beach Living",
-      "Low Crowds"
-    ],
+    "tags": ["Low Cost", "Warm Weather", "Beach Living", "Low Crowds"],
     "inflationRate": 0.025,
     "lifeExpectancy": 84,
     "lifeExpectancyAfter65": 93,
@@ -5201,31 +4776,20 @@
     ]
   },
   {
-    "id": "turkey",
+    "id": "6bf6c4f8-d75f-44e5-a39c-f08adeb7cefe",
+    "slug": "turkey",
     "name": "Turkey",
     "description": "Turkey straddles Europe and Asia, offering diverse landscapes from Mediterranean beaches to cosmopolitan Istanbul. The cost of living is exceptionally low, private healthcare is good in major cities, and residency permits are straightforward. However, significant economic instability with high inflation and currency volatility poses risks. Political changes have also created uncertainty. Cities like Antalya and coastal areas attract retirees, but careful financial planning is essential given the lira's fluctuations and evolving political landscape.",
     "region": "Europe",
     "subregion": "Southern Europe",
-    "topCities": [
-      "antalya",
-      "istanbul",
-      "izmir"
-    ],
-    "similarDestinations": [
-      "tunisia",
-      "morocco",
-      "sri-lanka"
-    ],
+    "topCities": ["antalya", "istanbul", "izmir"],
+    "similarDestinations": ["tunisia", "morocco", "sri-lanka"],
     "climate": "Mixed",
     "expenditure": {
       "single": 1400,
       "couple": 1900
     },
-    "tags": [
-      "Low Cost",
-      "Warm Weather",
-      "Beach Living"
-    ],
+    "tags": ["Low Cost", "Warm Weather", "Beach Living"],
     "inflationRate": 0.025,
     "lifeExpectancy": 83,
     "lifeExpectancyAfter65": 92,
@@ -5318,21 +4882,14 @@
     ]
   },
   {
-    "id": "united-arab-emirates",
+    "id": "0b32786b-b534-4689-93df-5237ef417cbd",
+    "slug": "united-arab-emirates",
     "name": "United Arab Emirates",
     "description": "The UAE, particularly Dubai and Abu Dhabi, offers modern infrastructure, excellent healthcare, and exceptional safety with year-round sunshine. The multicultural environment includes large expat populations. However, costs are very high, the heat is extreme in summer, and residency requires property investment ($200,000+) or company sponsorship. The culture is conservative compared to Western countries. The UAE suits those seeking modern Middle Eastern luxury with safety and efficiency, who can afford high costs and adapt to cultural norms.",
     "region": "Middle East & North Africa",
     "subregion": "Middle East",
-    "topCities": [
-      "dubai",
-      "abu-dhabi",
-      "ras-al-khaimah"
-    ],
-    "similarDestinations": [
-      "singapore",
-      "oman",
-      "switzerland"
-    ],
+    "topCities": ["dubai", "abu-dhabi", "ras-al-khaimah"],
+    "similarDestinations": ["singapore", "oman", "switzerland"],
     "climate": "Arid",
     "expenditure": {
       "single": 4000,
@@ -5437,32 +4994,20 @@
     ]
   },
   {
-    "id": "united-kingdom",
+    "id": "838def18-d01f-4f70-a011-17ea2af2fd33",
+    "slug": "united-kingdom",
     "name": "United Kingdom",
     "description": "The UK offers familiar English-speaking environment with world-class healthcare through the NHS, though waiting times can be long. From London's culture to Scottish Highlands' beauty, the country provides diversity. Post-Brexit, residency for non-UK citizens has become more challenging, requiring significant income or investment. Costs are high, particularly in the southeast. The weather is often gray. The UK suits those with existing ties or citizenship seeking familiarity, despite higher costs and more challenging immigration compared to pre-Brexit times.",
     "region": "Europe",
     "subregion": "Western Europe",
-    "topCities": [
-      "edinburgh",
-      "bath",
-      "cornwall"
-    ],
-    "similarDestinations": [
-      "ireland",
-      "canada",
-      "australia"
-    ],
+    "topCities": ["edinburgh", "bath", "cornwall"],
+    "similarDestinations": ["ireland", "canada", "australia"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3500,
       "couple": 4500
     },
-    "tags": [
-      "Top Healthcare",
-      "Safe",
-      "English Spoken",
-      "Premium Cost"
-    ],
+    "tags": ["Top Healthcare", "Safe", "English Spoken", "Premium Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 84,
     "lifeExpectancyAfter65": 93,
@@ -5559,31 +5104,20 @@
     ]
   },
   {
-    "id": "united-states",
+    "id": "6a9937e3-c56a-4f55-a0d2-f478bc1a30d1",
+    "slug": "united-states",
     "name": "United States",
     "description": "The US offers incredible diversity from Florida beaches to Arizona deserts, with world-class healthcare facilities and infrastructure. However, healthcare costs are the world's highest without employer coverage, and the system is complex. Residency without family ties requires substantial investment through EB-5 visas ($800,000+). Costs vary dramatically by region. The US suits those with existing citizenship, family ties, or substantial wealth seeking familiar environment, but prohibitive healthcare costs and immigration barriers limit appeal for foreign retirees.",
     "region": "Americas",
     "subregion": "North America",
-    "topCities": [
-      "sarasota",
-      "scottsdale",
-      "san-diego"
-    ],
-    "similarDestinations": [
-      "canada",
-      "australia",
-      "united-kingdom"
-    ],
+    "topCities": ["sarasota", "scottsdale", "san-diego"],
+    "similarDestinations": ["canada", "australia", "united-kingdom"],
     "climate": "Mixed",
     "expenditure": {
       "single": 4000,
       "couple": 5250
     },
-    "tags": [
-      "Top Healthcare",
-      "English Spoken",
-      "Premium Cost"
-    ],
+    "tags": ["Top Healthcare", "English Spoken", "Premium Cost"],
     "inflationRate": 0.025,
     "lifeExpectancy": 66,
     "lifeExpectancyAfter65": 75,
@@ -5680,21 +5214,14 @@
     ]
   },
   {
-    "id": "uruguay",
+    "id": "bd910638-c193-4c85-b66a-28ad0bd09da0",
+    "slug": "uruguay",
     "name": "Uruguay",
     "description": "Uruguay offers South American living with European feel, stable democracy, and progressive social policies. Montevideo provides urban amenities, while Punta del Este offers beach lifestyle. The country has good healthcare, low crime, and straightforward residency. Costs are moderate, higher than most Latin American countries but offering corresponding quality. The temperate climate brings four seasons. Uruguay suits retirees seeking safe, stable South American living with European cultural influence and don't need tropical weather or ultra-low costs.",
     "region": "Americas",
     "subregion": "South America",
-    "topCities": [
-      "montevideo",
-      "punta-del-este",
-      "colonia-del-sacramento"
-    ],
-    "similarDestinations": [
-      "chile",
-      "portugal",
-      "spain"
-    ],
+    "topCities": ["montevideo", "punta-del-este", "colonia-del-sacramento"],
+    "similarDestinations": ["chile", "portugal", "spain"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2500,
@@ -5799,21 +5326,14 @@
     ]
   },
   {
-    "id": "vietnam",
+    "id": "7b9602a8-8b51-40ff-a2e5-21c89f2e5ee9",
+    "slug": "vietnam",
     "name": "Vietnam",
     "description": "Vietnam offers extremely low costs, improving healthcare in major cities, and French colonial charm alongside rapid development. From Hanoi's culture to Da Nang's beaches and Ho Chi Minh City's energy, the country provides diversity. The temporary residence visa is accessible for retirees. English is limited, and infrastructure varies significantly between cities and rural areas. Vietnam suits adventurous retirees seeking affordability and Asian immersion who don't mind developing infrastructure and can navigate with limited English.",
     "region": "Asia",
     "subregion": "Southeast Asia",
-    "topCities": [
-      "da-nang",
-      "ho-chi-minh-city",
-      "hanoi"
-    ],
-    "similarDestinations": [
-      "thailand",
-      "philippines",
-      "indonesia"
-    ],
+    "topCities": ["da-nang", "ho-chi-minh-city", "hanoi"],
+    "similarDestinations": ["thailand", "philippines", "indonesia"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1650,

@@ -1,14 +1,14 @@
 import * as React from "react";
 import * as Lucide from "lucide-react";
-import type { ResourceT } from "#/types/resource";
+import type { ResourceCountryT } from "#/types/resource-country";
+import type { ResourceSpecialistT } from "#/types/resource-specialist";
 
-export function ResourceCard({
-  resource,
-  countryId,
-}: {
-  resource: ResourceT;
-  countryId: string;
-}) {
+type T = Omit<
+  ResourceCountryT & ResourceSpecialistT,
+  "countries" | "specialists"
+>;
+
+export function ResourceCard({ resource }: { resource: T }) {
   const formatter = new Intl.DateTimeFormat(undefined, {
     month: "short",
     year: "numeric",
@@ -30,7 +30,7 @@ export function ResourceCard({
           ></iframe>
         ) : (
           <img
-            src={`/images/countries/${countryId}/${countryId}.webp`}
+            src={resource.image}
             alt={resource.title}
             className="absolute top-0 left-0 size-full object-cover object-center"
           />
@@ -84,21 +84,30 @@ export function ResourceCard({
         <div className="h-4" />
 
         <div className="flex items-center gap-1">
-          {resource.platform === "YouTube" ? (
+          <a
+            key={resource.url}
+            href={resource.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <div className="flex w-min flex-row items-center justify-center gap-1 rounded-s-full rounded-e-full border border-neutral-600 bg-white px-3 py-2 outline outline-primary">
-              <Lucide.Play className="size-3.5 fill-amber-300 stroke-neutral-800" />
-              <span className="text-xs font-medium whitespace-nowrap text-neutral-900">
-                Watch video
-              </span>
+              {resource.platform === "YouTube" ? (
+                <>
+                  <Lucide.Play className="size-3.5 fill-amber-300 stroke-neutral-800" />
+                  <span className="text-xs font-medium whitespace-nowrap text-neutral-900">
+                    Watch video
+                  </span>
+                </>
+              ) : (
+                <>
+                  <span className="text-xs font-medium whitespace-nowrap text-neutral-900">
+                    Read more
+                  </span>
+                  <Lucide.ArrowRight className="size-4 stroke-primary" />
+                </>
+              )}
             </div>
-          ) : (
-            <div className="flex w-min flex-row items-center justify-center gap-1 rounded-s-full rounded-e-full border border-neutral-600 bg-white px-3 py-2 outline outline-primary">
-              <span className="text-xs font-medium whitespace-nowrap text-neutral-900">
-                Read more
-              </span>
-              <Lucide.ArrowRight className="size-4 stroke-primary" />
-            </div>
-          )}
+          </a>
 
           <div className="grow" />
 

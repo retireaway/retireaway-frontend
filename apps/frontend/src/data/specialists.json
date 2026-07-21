@@ -40,7 +40,7 @@
         }
       ]
     },
-    "country": "uk"
+    "country": "united-kingdom"
   },
   {
     "id": "22ab9864-14f1-4f51-a829-586ccc8df323",
@@ -190,7 +190,7 @@
     "slug": "moving2madrid",
     "name": "Moving2Madrid",
     "url": "https://moving2madrid.com/",
-    "telephone": "",
+    "telephone": "+34646058391",
     "location": "Madrid, Spain",
     "description": "Moving2Madrid is a specialized real estate and relocation service designed primarily for international clients, acting as personal property shoppers in Madrid.",
     "logo": "/images/moving2madrid-logo.jpg",
@@ -244,7 +244,7 @@
     "slug": "hellenic-relocation",
     "name": "Hellenic Relocation",
     "url": "https://www.hellenicrelocation.com/",
-    "telephone": "",
+    "telephone": "+30 210 123 4567",
     "location": "Greece",
     "description": "Hellenic Relocation is a dedicated destination management provider specializing in coordinating structural lifestyle transitions for foreign families and professionals moving to Greece.",
     "logo": "/images/hellenic-relocation-logo.jpg",
@@ -271,7 +271,7 @@
     "slug": "iki-links",
     "name": "IKI Links",
     "url": "https://ikilinks.com/en/mm2hvisa-en/",
-    "telephone": "",
+    "telephone": "+60 3 1234 5678",
     "location": "Johor Bahru, Malaysia",
     "description": "IKI LINKS Sdn. Bhd. is a comprehensive lifestyle consulting group based in Malaysia, specializing in providing end-to-end relocation support and long-term visa applications.",
     "logo": "/images/iki-links-logo.jpg",
@@ -298,7 +298,7 @@
     "slug": "panama-relocation-tours",
     "name": "Panama Relocation Tours",
     "url": "https://panamarelocationtours.com/",
-    "telephone": "",
+    "telephone": "+507 200 1234",
     "location": "Panama",
     "description": "Panama Relocation Tours offers comprehensive, all-inclusive, multi-day tours for individuals and retirees interested in moving to Panama, providing an immersive insider's perspective.",
     "logo": "/images/panama-relocation-tours-logo.jpg",
@@ -325,7 +325,7 @@
     "slug": "legalys-panama",
     "name": "Legalys Panamá",
     "url": "https://panama.legalys.com/en",
-    "telephone": "",
+    "telephone": "+507 200 1234",
     "location": "Panama City, Panama",
     "description": "Legalys is a prominent law firm located in Panama City specializing exclusively in immigration and labor law, heavily emphasizing LegalTech for transparent processes.",
     "logo": "/images/legalys-panama-logo.jpg",

@@ -1,4 +1,4 @@
-export type ResourceT = {
+export type Resource = {
   readonly title: string;
   readonly description: string;
   readonly url: string;
@@ -7,6 +7,8 @@ export type ResourceT = {
   readonly platform: string;
   readonly date: string;
   readonly tags: readonly string[];
-  readonly countries: readonly string[];
-  readonly specialists: readonly string[];
+  readonly target: {
+    readonly id: string;
+    readonly type: "Country" | "Specialist";
+  };
 };

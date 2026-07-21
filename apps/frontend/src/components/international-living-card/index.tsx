@@ -6,7 +6,7 @@ export function InternationalLivingCard({ country }: { country: CountryT }) {
   return (
     <a
       target="_blank"
-      href={`https://www.internationalliving.com/countries/${country.id}`}
+      href={`https://www.internationalliving.com/countries/${country.slug}`}
     >
       <div className="grid grid-cols-[6fr_4fr] gap-4 rounded-lg border border-neutral-400 p-4 shadow-md">
         <div>
@@ -34,7 +34,7 @@ export function InternationalLivingCard({ country }: { country: CountryT }) {
         <div className="flex flex-col gap-4">
           <div className="relative grow overflow-hidden rounded-md border border-neutral-200 bg-neutral-50">
             <img
-              src={`/images/countries/${country.id}/${country.id}-il.webp`}
+              src={`/images/countries/${country.slug}/${country.slug}.webp`}
               className="absolute top-0 left-0 size-full object-cover object-center"
             />
           </div>

@@ -307,7 +307,7 @@ function CountryCard({ country }: { country: CountryT }) {
     <div className="grid grid-cols-[40px_auto] gap-2">
       <div className="relative aspect-square overflow-hidden rounded-full border border-neutral-800 bg-neutral-50">
         <img
-          src={`/images/countries/${country.id}/${country.id}.webp`}
+          src={`/images/countries/${country.slug}/${country.slug}.webp`}
           alt={country.name}
           className="top-0 left-0 size-full object-cover object-center"
         />

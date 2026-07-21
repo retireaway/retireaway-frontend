@@ -56,7 +56,12 @@ type OnboardData = {
 
 export async function onboard(uid: string, data: OnboardData): Promise<void> {
   const documentRef = Firestore.doc(firestore, "profiles", uid);
-  return Firestore.setDoc(documentRef, data);
+  return Firestore.setDoc(documentRef, {
+    name: data.name,
+    saved: {},
+    updatedAt: Firestore.serverTimestamp(),
+    createdAt: Firestore.serverTimestamp(),
+  });
 }
 
 export async function signOut(): Promise<void> {
@@ -67,8 +72,17 @@ export const app = await init();
 export const auth = await initAuth();
 export const firestore = initDb();
 
+type SavedType = "Country" | "Specialist" | "Resource";
+type SavedMetadata = {
+  readonly createdAt: number;
+  readonly type: SavedType;
+};
+
 type Profile = {
   readonly name: string;
+  readonly saved: Readonly<Record<string, SavedMetadata>>;
+  readonly updatedAt: number;
+  readonly createdAt: number;
 };
 
 type NotAuthenticated = {
@@ -134,4 +148,27 @@ export function subscribeSession(observer: ObserverFn): () => void {
     unsubscribeAuth();
     unsubscribeProfile?.();
   };
+}
+
+export async function save(
+  uid: string,
+  id: string,
+  type: SavedType,
+): Promise<void> {
+  const documentRef = Firestore.doc(firestore, "profiles", uid);
+  return Firestore.updateDoc(documentRef, {
+    updatedAt: Firestore.serverTimestamp(),
+    [`saved.${id}`]: {
+      type,
+      createdAt: Firestore.serverTimestamp(),
+    },
+  });
+}
+
+export async function remove(uid: string, id: string): Promise<void> {
+  const documentRef = Firestore.doc(firestore, "profiles", uid);
+  return Firestore.updateDoc(documentRef, {
+    updatedAt: Firestore.serverTimestamp(),
+    [`saved.${id}`]: Firestore.deleteField(),
+  });
 }

@@ -25,11 +25,8 @@ export function Country() {
         <Gallery country={country} />
         <div className="px-4 lg:hidden">
           <div className="h-4" />
-
           <MatchmakerCard country={country} />
-
           <div className="h-4" />
-
           <InternationalLivingCard country={country} />
         </div>
         <Navigation />
@@ -42,13 +39,10 @@ export function Country() {
             <div className="h-12" />
             <CostBreakdown country={country} />
           </div>
-
           <div className="relative hidden lg:block">
             <div className="sticky top-18">
               <MatchmakerCard country={country} />
-
               <div className="h-4" />
-
               <InternationalLivingCard country={country} />
             </div>
           </div>

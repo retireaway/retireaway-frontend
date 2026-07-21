@@ -5,7 +5,7 @@ import type { SpecialistT } from "#/types/specialist";
 
 export function SpecialistCard({ specialist }: { specialist: SpecialistT }) {
   return (
-    <article className="flex h-114 flex-col overflow-hidden rounded-md bg-primary/10">
+    <article className="flex h-116 flex-col overflow-hidden rounded-md bg-primary/10 lg:h-120">
       <div className="relative h-54 overflow-hidden bg-neutral-100">
         <img
           alt={specialist.name}

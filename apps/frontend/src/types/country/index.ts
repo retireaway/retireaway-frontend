@@ -1,5 +1,6 @@
 export type CountryT = {
   readonly id: string;
+  readonly slug: string;
   readonly name: string;
   readonly description: string;
   readonly region: string;

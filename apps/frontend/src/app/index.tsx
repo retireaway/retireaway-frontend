@@ -5,7 +5,8 @@ import { Verify } from "#/app/auth/verify";
 import { Onboard } from "#/app/user/onboard";
 import { Dashboard } from "#/app/user/dashboard";
 import { SessionContext } from "#/contexts/session";
-import { Country } from "#/app/country/[id]";
+import { Country } from "#/app/country/[slug]";
+import { Specialist } from "#/app/specialist/[slug]";
 
 export function App() {
   return (
@@ -35,8 +36,12 @@ export function App() {
           <Dashboard />
         </Wouter.Route>
 
-        <Wouter.Route path="/country/:id">
+        <Wouter.Route path="/country/:slug">
           <Country />
+        </Wouter.Route>
+
+        <Wouter.Route path="/specialist/:slug">
+          <Specialist />
         </Wouter.Route>
       </Wouter.Router>
     </SessionContext>
