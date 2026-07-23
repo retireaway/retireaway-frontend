@@ -1,12 +1,8 @@
 import * as Lucide from "lucide-react";
-import * as React from "react";
 import type { SpecialistT } from "#/types/specialist";
-import { useSession } from "#/contexts/session";
-import { remove, save } from "#/lib/firebase";
+import { useToggleSave } from "#/hooks";
 
 export function Hero({ specialist }: { specialist: SpecialistT }) {
-  const session = useSession();
-
   return (
     <div className="grid grid-cols-1 gap-4 px-6 lg:grid-cols-[min-content_auto_min-content] lg:gap-6 lg:p-0">
       <div className="relative hidden aspect-square h-32 overflow-hidden rounded-md border border-neutral-300 bg-neutral-50 lg:block">
@@ -37,13 +33,7 @@ export function Hero({ specialist }: { specialist: SpecialistT }) {
       </div>
       <div className="flex items-start gap-1">
         <ButtonShare />
-        {session.tag === "Authenticated" && session.profile !== undefined && (
-          <ButtonToggleSpecialist
-            uid={session.uid}
-            id={specialist.id}
-            isSaved={Object.hasOwn(session.profile.saved, specialist.id)}
-          />
-        )}
+        <ButtonToggleSpecialist id={specialist.id} />
       </div>
     </div>
   );
@@ -78,75 +68,36 @@ function TagChip({ text }: { text: string }) {
   );
 }
 
-export function ButtonToggleSpecialist({
-  uid,
-  id,
-  isSaved,
-}: {
-  uid: string;
-  id: string;
-  isSaved: boolean;
-}) {
-  type State = "Initial" | "Pending";
+export function ButtonToggleSpecialist({ id }: { id: string }) {
+  const [isSaved, loading, toggle] = useToggleSave(id, "Specialist");
 
-  const [status, setStatus] = React.useState<State>("Initial");
-
-  if (status === "Pending") {
+  if (loading) {
     return (
       <button
         disabled
         type="button"
-        className="flex flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white px-3 py-2"
+        className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white"
       >
         <Lucide.LoaderCircle className="size-5 animate-spin stroke-neutral-800" />
-        <span className="text-sm font-normal text-neutral-800">Loading</span>
       </button>
     );
   }
 
-  if (isSaved) {
-    return (
-      <button
-        type="button"
-        onClick={() => {
-          setStatus("Pending");
-          setTimeout(() => {
-            remove(uid, id)
-              .catch(() => {
-                console.error("Failed to remove specialist from saved");
-              })
-              .finally(() => {
-                setStatus("Initial");
-              });
-          }, 2000);
-        }}
-        className="flex flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white px-3 py-2"
-      >
-        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
-        <span className="text-sm font-normal text-neutral-800">Saved</span>
-      </button>
-    );
+  if (isSaved === undefined) {
+    return undefined;
   }
 
   return (
     <button
       type="button"
-      onClick={() => {
-        setStatus("Pending");
-        setTimeout(() => {
-          save(uid, id, "Specialist")
-            .catch(() => {
-              console.error("Failed to save specialist");
-            })
-            .finally(() => {
-              setStatus("Initial");
-            });
-        }, 2000);
-      }}
-      className="flex flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white px-3 py-2"
+      onClick={toggle}
+      className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white"
     >
-      <Lucide.Heart className="size-5 stroke-neutral-800" />
-      <span className="text-sm font-normal text-neutral-800">Save</span>
+      {isSaved ? (
+        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
+      ) : (
+        <Lucide.Heart className="size-5 stroke-neutral-800" />
+      )}
     </button>
   );
 }
@@ -155,7 +106,7 @@ function ButtonShare() {
   return (
     <button
       type="button"
-      className="flex size-9.5 items-center justify-center rounded-full border border-neutral-600 bg-white"
+      className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white"
     >
       <Lucide.Share className="size-4 stroke-neutral-800" />
     </button>

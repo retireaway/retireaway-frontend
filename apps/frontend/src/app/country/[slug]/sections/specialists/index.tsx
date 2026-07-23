@@ -4,7 +4,7 @@ import { SpecialistCard } from "#/components/specialist-card";
 import SPECIALISTS from "#/data/specialists.json" with { type: "json" };
 
 export function Specialists({ country }: { country: CountryT }) {
-  const related = SPECIALISTS.filter((s) => s.country === country.id);
+  const related = SPECIALISTS.filter((s) => s.country === country.slug);
 
   if (related.length === 0) return null;
 

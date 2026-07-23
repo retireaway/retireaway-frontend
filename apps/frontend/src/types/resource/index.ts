@@ -1,4 +1,6 @@
-export type Resource = {
+export type ResourceT = {
+  readonly id: string;
+  readonly slug: string;
   readonly title: string;
   readonly description: string;
   readonly url: string;

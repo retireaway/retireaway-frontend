@@ -1,14 +1,9 @@
 import * as React from "react";
 import * as Lucide from "lucide-react";
-import type { ResourceCountryT } from "#/types/resource-country";
-import type { ResourceSpecialistT } from "#/types/resource-specialist";
+import type { ResourceT } from "#/types/resource";
+import { useToggleSave } from "#/hooks";
 
-type T = Omit<
-  ResourceCountryT & ResourceSpecialistT,
-  "countries" | "specialists"
->;
-
-export function ResourceCard({ resource }: { resource: T }) {
+export function ResourceCard({ resource }: { resource: ResourceT }) {
   const formatter = new Intl.DateTimeFormat(undefined, {
     month: "short",
     year: "numeric",
@@ -111,21 +106,53 @@ export function ResourceCard({ resource }: { resource: T }) {
 
           <div className="grow" />
 
-          <button type="button" className="contents">
-            <div className="flex size-8 items-center justify-center rounded-full border border-neutral-600">
-              <Lucide.Share2 className="size-4 stroke-neutral-600" />
-            </div>
+          <button
+            type="button"
+
+            className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-900 bg-white"
+          >
+            <Lucide.Share2 className="size-5 stroke-neutral-600" />
           </button>
 
-          <button type="button" className="contents">
-            <div className="flex size-8 items-center justify-center rounded-full border border-neutral-600">
-              <Lucide.Heart className="size-4 stroke-neutral-600" />
-            </div>
-          </button>
+          <ButtonToggleResource id={resource.id} />
         </div>
 
         <div className="h-2" />
       </div>
     </article>
+  );
+}
+
+export function ButtonToggleResource({ id }: { id: string }) {
+  const [isSaved, loading, toggle] = useToggleSave(id, "Resource");
+
+  if (loading) {
+    return (
+      <button
+        disabled
+        type="button"
+        className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-900 bg-white"
+      >
+        <Lucide.LoaderCircle className="size-5 animate-spin stroke-neutral-800" />
+      </button>
+    );
+  }
+
+  if (isSaved === undefined) {
+    return undefined;
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={toggle}
+      className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-900 bg-white"
+    >
+      {isSaved ? (
+        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
+      ) : (
+        <Lucide.Heart className="size-5 stroke-neutral-800" />
+      )}
+    </button>
   );
 }

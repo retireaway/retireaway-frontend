@@ -7,6 +7,7 @@ import { Dashboard } from "#/app/user/dashboard";
 import { SessionContext } from "#/contexts/session";
 import { Country } from "#/app/country/[slug]";
 import { Specialist } from "#/app/specialist/[slug]";
+import { Explore } from "#/app/explore";
 
 export function App() {
   return (
@@ -18,6 +19,10 @@ export function App() {
 
         <Wouter.Route path="/home">
           <Home />
+        </Wouter.Route>
+
+        <Wouter.Route path="/explore">
+          <Explore />
         </Wouter.Route>
 
         <Wouter.Route path="/auth/login">

@@ -8,4 +8,13 @@ export const ICONS = new Map<string, Lucide.LucideIcon>([
   ["Cold", Lucide.Snowflake],
   ["Arid", Lucide.Sun],
   ["Mixed", Lucide.Globe],
+  ["Cost", Lucide.Tag],
+  ["Health", Lucide.HeartPulse],
+  ["Safety", Lucide.ShieldCheck],
+  ["Stability", Lucide.Globe],
+  ["Visa", Lucide.FileText],
+  ["Tax", Lucide.HandCoins],
+  ["Infrastructure", Lucide.HardHat],
+  ["Weather", Lucide.CloudSun],
+  ["Economy", Lucide.TrendingUp],
 ]);

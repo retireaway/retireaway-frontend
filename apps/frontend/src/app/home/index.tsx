@@ -74,7 +74,7 @@ function HeroCardStack() {
             <div className="h-full w-full overflow-hidden rounded-md border border-neutral-300 bg-white p-3 shadow-xl shadow-neutral-200/50">
               <div className="relative h-[55%] w-full overflow-hidden rounded-sm bg-neutral-100">
                 <img
-                  src={`/images/countries/${country.id}/${country.id}.webp`}
+                  src={`/images/countries/${country.slug}/${country.slug}.webp`}
                   alt={country.name}
                   className="absolute inset-0 h-full w-full object-cover"
                 />

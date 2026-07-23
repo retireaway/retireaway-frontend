@@ -2,9 +2,11 @@ import { assert } from "chai";
 import * as React from "react";
 import * as Wouter from "wouter";
 import type { CountryT } from "#/types/country";
-import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import type { SpecialistT } from "#/types/specialist";
+import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import SPECIALISTS from "#/data/specialists.json" with { type: "json" };
+import { useSession } from "#/contexts/session";
+import { remove, save } from "#/lib/firebase";
 
 export function useParametersCountry(): CountryT {
   const { slug } = Wouter.useParams();
@@ -30,4 +32,103 @@ export function useParametersSpecialist(): SpecialistT {
   }, [slug]);
 
   return specialist;
+}
+
+type T = "Country" | "Specialist" | "Resource";
+export function useToggleSave(id: string, type: T) {
+  const session = useSession();
+  const [loading, setLoading] = React.useState<boolean>(false);
+
+  const isSaved = React.useMemo(() => {
+    if (session.tag !== "Authenticated") {
+      return undefined;
+    }
+
+    if (session.profile === undefined) {
+      return undefined;
+    }
+
+    return Object.hasOwn(session.profile.saved, id);
+  }, [id, session]);
+
+  function toggle() {
+    if (
+      session.tag !== "Authenticated" ||
+      session.profile === undefined ||
+      isSaved === undefined
+    ) {
+      return undefined;
+    }
+
+    setLoading(true);
+
+    setTimeout(() => {
+      (isSaved ? remove(session.uid, id) : save(session.uid, id, type))
+        .catch(() => {
+          const operation = isSaved ? "Remove" : "Save";
+          console.error(`operation:${operation},type:${type},target:${id}`);
+        })
+        .finally(() => {
+          setLoading(false);
+        });
+    }, 1000);
+  }
+
+  return [isSaved, loading, toggle] as const;
+}
+
+export function useCountryFilters() {
+  const [parameters, setParameters] = Wouter.useSearchParams();
+
+  const affordability = parameters.get("affordability") ?? undefined;
+  const climate = parameters.get("climate") ?? undefined;
+  const english = parameters.get("english") ?? undefined;
+  const healthcare = parameters.get("healthcare") ?? undefined;
+  const infrastructure = parameters.get("infrastructure") ?? undefined;
+  const region = parameters.get("region") ?? undefined;
+  const safety = parameters.get("safety") ?? undefined;
+  const tags = parameters.getAll("tag") ?? undefined;
+  const tax = parameters.get("tax") ?? undefined;
+  const visa = parameters.get("visa") ?? undefined;
+  const single = parameters.get("single") ?? undefined;
+  const couple = parameters.get("couple") ?? undefined;
+  const budgetType = parameters.get("budget-type") ?? undefined;
+  const budgetAmount = parameters.get("budget-amount") ?? undefined;
+
+  function reset() {
+    parameters.delete("affordability");
+    parameters.delete("infrastructure");
+    parameters.delete("climate");
+    parameters.delete("couple");
+    parameters.delete("healthcare");
+    parameters.delete("region");
+    parameters.delete("safety");
+    parameters.delete("single");
+    parameters.delete("tag");
+    parameters.delete("tax");
+    parameters.delete("visa");
+    parameters.delete("english");
+    parameters.delete("budget-type");
+    parameters.delete("budget-amount");
+    setParameters(parameters);
+  }
+
+  return [
+    {
+      affordability,
+      climate,
+      english,
+      healthcare,
+      infrastructure,
+      region,
+      safety,
+      tags,
+      tax,
+      visa,
+      single,
+      couple,
+      budget: { type: budgetType, amount: budgetAmount },
+    } as const,
+    reset,
+  ] as const;
 }

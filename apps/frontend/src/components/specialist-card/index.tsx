@@ -2,6 +2,7 @@ import * as Lucide from "lucide-react";
 import * as React from "react";
 import * as Wouter from "wouter";
 import type { SpecialistT } from "#/types/specialist";
+import { useToggleSave } from "#/hooks";
 
 export function SpecialistCard({ specialist }: { specialist: SpecialistT }) {
   return (
@@ -15,16 +16,12 @@ export function SpecialistCard({ specialist }: { specialist: SpecialistT }) {
 
         <div className="absolute top-0 left-0 flex w-full justify-end gap-0.5 p-2">
           <button type="button" className="contents">
-            <div className="flex size-8 items-center justify-center rounded-full border border-neutral-800 bg-white lg:size-9">
-              <Lucide.Share2 className="size-4 stroke-neutral-800 lg:size-5" />
+            <div className="flex size-9 items-center justify-center rounded-full border border-neutral-800 bg-white">
+              <Lucide.Share2 className="size-5 stroke-neutral-800" />
             </div>
           </button>
 
-          <button type="button" className="contents">
-            <div className="flex size-8 items-center justify-center rounded-full border border-neutral-800 bg-white lg:size-9">
-              <Lucide.Heart className="size-4 stroke-neutral-800 lg:size-5" />
-            </div>
-          </button>
+          <ButtonToggleSpecialist id={specialist.id} />
         </div>
       </div>
 
@@ -66,5 +63,39 @@ export function SpecialistCard({ specialist }: { specialist: SpecialistT }) {
         </Wouter.Link>
       </div>
     </article>
+  );
+}
+
+export function ButtonToggleSpecialist({ id }: { id: string }) {
+  const [isSaved, loading, toggle] = useToggleSave(id, "Specialist");
+
+  if (loading) {
+    return (
+      <button
+        disabled
+        type="button"
+        className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-900 bg-white"
+      >
+        <Lucide.LoaderCircle className="size-5 animate-spin stroke-neutral-800" />
+      </button>
+    );
+  }
+
+  if (isSaved === undefined) {
+    return undefined;
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={toggle}
+      className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-900 bg-white"
+    >
+      {isSaved ? (
+        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
+      ) : (
+        <Lucide.Heart className="size-5 stroke-neutral-800" />
+      )}
+    </button>
   );
 }

@@ -4,6 +4,7 @@ export type CountryT = {
   readonly name: string;
   readonly description: string;
   readonly region: string;
+  readonly tags: readonly string[];
   readonly subregion: string;
   readonly climate: string;
   readonly expenditure: {
@@ -15,13 +16,7 @@ export type CountryT = {
   readonly populationDensity: string;
   readonly retirementCommunity: string;
   readonly englishUsage: string;
-  readonly ratings: Record<
-    string,
-    {
-      readonly label: string;
-      readonly grade: string;
-    }
-  >;
+  readonly ratings: Readonly<Record<RatingKey, RatingValue>>;
   readonly pros: Readonly<
     Array<{
       readonly title: string;
@@ -41,3 +36,20 @@ export type CountryT = {
     }>
   >;
 };
+
+export type RatingValue = Readonly<{
+  label: string;
+  grade: string;
+}>;
+
+export type RatingKey =
+  | "affordability"
+  | "healthcareQuality"
+  | "personalSafety"
+  | "politicalStability"
+  | "visaEase"
+  | "taxEnvironment"
+  | "infrastructure"
+  | "weatherComfort"
+  | "healthcareCost"
+  | "economy";

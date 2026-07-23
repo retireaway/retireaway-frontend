@@ -28,13 +28,11 @@ export function RelatedSpecialists({
       <ScrollArea.Root className="">
         <ScrollArea.Viewport className="snap-x snap-mandatory">
           <ScrollArea.Content className="flex gap-4">
-            {related.map((s) => {
-              return (
+            {related.map((s) => (
                 <div key={s.id} className="w-76 shrink-0 snap-start lg:w-88">
                   <SpecialistCard specialist={s} />
                 </div>
-              );
-            })}
+              ))}
           </ScrollArea.Content>
         </ScrollArea.Viewport>
       </ScrollArea.Root>
