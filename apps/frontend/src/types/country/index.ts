@@ -2,6 +2,7 @@ export type CountryT = {
   readonly id: string;
   readonly slug: string;
   readonly name: string;
+  readonly code: string;
   readonly description: string;
   readonly region: string;
   readonly tags: readonly string[];
@@ -11,8 +12,10 @@ export type CountryT = {
     readonly single: number;
     readonly couple: number;
   };
+  readonly similarCountries: readonly string[];
   readonly inflationRate: number;
   readonly lifeExpectancy: number;
+  readonly lifeExpectancyAfter65: number;
   readonly populationDensity: string;
   readonly retirementCommunity: string;
   readonly englishUsage: string;

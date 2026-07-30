@@ -1,6 +1,8 @@
 import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
+import { Dialog } from "@base-ui/react/dialog";
 import { useSession } from "#/contexts/session";
+import { sidebarDialogHandle } from "#/components/sidebar/handle";
 
 export function Topbar() {
   const session = useSession();
@@ -9,7 +11,7 @@ export function Topbar() {
     <>
       <div className="h-15" />
 
-      <div className="fixed top-0 left-0 z-10 w-full border-b border-neutral-200 bg-white">
+      <div className="fixed top-0 left-0 z-20 w-full border-b border-neutral-200 bg-white">
         <nav className="mx-auto grid h-15 max-w-280 grow grid-cols-[min-content_auto_min-content] gap-8 px-6">
           <Wouter.Link href="/" className="contents">
             <div className="flex items-center justify-start">
@@ -29,9 +31,9 @@ export function Topbar() {
               <Lucide.Sparkles className="size-5 fill-amber-400 stroke-neutral-900" />
             </Wouter.Link>
 
-            <button type="button" className="">
-              <Lucide.TextAlignJustify className="size-5 text-neutral-900" />
-            </button>
+            <Dialog.Trigger handle={sidebarDialogHandle}>
+              <Lucide.Menu className="size-5 text-neutral-900" />
+            </Dialog.Trigger>
           </div>
 
           <div className="hidden items-center justify-end gap-8 lg:flex">

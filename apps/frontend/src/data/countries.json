@@ -7,7 +7,7 @@
     "region": "Oceania",
     "subregion": "Pacific",
     "topCities": ["brisbane", "melbourne", "perth"],
-    "similarDestinations": ["new-zealand", "canada", "united-kingdom"],
+    "similarCountries": ["new-zealand", "canada", "united-kingdom"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3850,
@@ -124,7 +124,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["vienna", "salzburg", "innsbruck"],
-    "similarDestinations": ["switzerland", "germany", "denmark"],
+    "similarCountries": ["switzerland", "germany", "denmark"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3400,
@@ -230,7 +230,7 @@
     "region": "Americas",
     "subregion": "Central America & Caribbean",
     "topCities": ["ambergris-caye", "placencia", "caye-caulker"],
-    "similarDestinations": ["costa-rica", "panama", "dominican-republic"],
+    "similarCountries": ["costa-rica", "panama", "dominican-republic"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2000,
@@ -342,7 +342,7 @@
     "region": "Americas",
     "subregion": "North America",
     "topCities": ["victoria", "vancouver", "halifax"],
-    "similarDestinations": ["united-kingdom", "australia", "new-zealand"],
+    "similarCountries": ["united-kingdom", "australia", "new-zealand"],
     "climate": "Cold",
     "expenditure": {
       "single": 3300,
@@ -448,7 +448,7 @@
     "region": "Americas",
     "subregion": "South America",
     "topCities": ["santiago", "valparaiso", "la-serena"],
-    "similarDestinations": ["uruguay", "portugal", "spain"],
+    "similarCountries": ["uruguay", "portugal", "spain"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2500,
@@ -554,7 +554,7 @@
     "region": "Americas",
     "subregion": "South America",
     "topCities": ["medellin", "bogota", "cartagena"],
-    "similarDestinations": ["ecuador", "mexico", "dominican-republic"],
+    "similarCountries": ["ecuador", "mexico", "dominican-republic"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1800,
@@ -666,7 +666,7 @@
     "region": "Americas",
     "subregion": "Central America & Caribbean",
     "topCities": ["escazu", "atenas", "tamarindo"],
-    "similarDestinations": ["panama", "mexico", "belize"],
+    "similarCountries": ["panama", "mexico", "belize"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2250,
@@ -778,7 +778,7 @@
     "region": "Europe",
     "subregion": "Southern Europe",
     "topCities": ["split", "dubrovnik", "rovinj"],
-    "similarDestinations": ["montenegro", "greece", "slovenia"],
+    "similarCountries": ["montenegro", "greece", "slovenia"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2000,
@@ -884,7 +884,7 @@
     "region": "Europe",
     "subregion": "Southern Europe",
     "topCities": ["paphos", "limassol", "nicosia"],
-    "similarDestinations": ["malta", "greece", "portugal"],
+    "similarCountries": ["malta", "greece", "portugal"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2250,
@@ -997,7 +997,7 @@
     "region": "Europe",
     "subregion": "Eastern Europe",
     "topCities": ["prague", "brno", "cesky-krumlov"],
-    "similarDestinations": ["austria", "germany", "slovenia"],
+    "similarCountries": ["austria", "germany", "slovenia"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2250,
@@ -1103,7 +1103,7 @@
     "region": "Europe",
     "subregion": "Northern Europe",
     "topCities": ["copenhagen", "aarhus", "odense"],
-    "similarDestinations": ["sweden", "norway", "netherlands"],
+    "similarCountries": ["sweden", "norway", "netherlands"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3850,
@@ -1209,7 +1209,7 @@
     "region": "Americas",
     "subregion": "Central America & Caribbean",
     "topCities": ["punta-cana", "santo-domingo", "puerto-plata"],
-    "similarDestinations": ["belize", "mexico", "colombia"],
+    "similarCountries": ["belize", "mexico", "colombia"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1800,
@@ -1320,7 +1320,7 @@
     "region": "Americas",
     "subregion": "South America",
     "topCities": ["cuenca", "quito", "loja"],
-    "similarDestinations": ["colombia", "mexico", "panama"],
+    "similarCountries": ["colombia", "mexico", "panama"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1600,
@@ -1426,7 +1426,7 @@
     "region": "Europe",
     "subregion": "Northern Europe",
     "topCities": ["helsinki", "tampere", "turku"],
-    "similarDestinations": ["sweden", "norway", "denmark"],
+    "similarCountries": ["sweden", "norway", "denmark"],
     "climate": "Cold",
     "expenditure": {
       "single": 3300,
@@ -1534,7 +1534,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["nice", "bordeaux", "lyon"],
-    "similarDestinations": ["switzerland", "germany", "austria"],
+    "similarCountries": ["switzerland", "germany", "austria"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2850,
@@ -1640,7 +1640,7 @@
     "region": "Europe",
     "subregion": "Eastern Europe",
     "topCities": ["tbilisi", "batumi", "kutaisi"],
-    "similarDestinations": ["turkey", "montenegro", "tunisia"],
+    "similarCountries": ["turkey", "montenegro", "tunisia"],
     "climate": "Mixed",
     "expenditure": {
       "single": 1400,
@@ -1746,7 +1746,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["munich", "hamburg", "freiburg"],
-    "similarDestinations": ["austria", "netherlands", "switzerland"],
+    "similarCountries": ["austria", "netherlands", "switzerland"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3150,
@@ -1852,7 +1852,7 @@
     "region": "Europe",
     "subregion": "Southern Europe",
     "topCities": ["athens", "crete", "rhodes"],
-    "similarDestinations": ["italy", "portugal", "croatia"],
+    "similarCountries": ["italy", "portugal", "croatia"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2000,
@@ -1958,7 +1958,7 @@
     "region": "Asia",
     "subregion": "Southeast Asia",
     "topCities": ["bali", "jakarta", "yogyakarta"],
-    "similarDestinations": ["thailand", "vietnam", "philippines"],
+    "similarCountries": ["thailand", "vietnam", "philippines"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1650,
@@ -2040,7 +2040,7 @@
       }
     ],
     "internationalLiving": true,
-    "code": "slug",
+    "code": "id",
     "cities": [
       {
         "name": "Bali",
@@ -2064,7 +2064,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["dublin", "cork", "galway"],
-    "similarDestinations": ["united-kingdom", "canada", "netherlands"],
+    "similarCountries": ["united-kingdom", "canada", "netherlands"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3300,
@@ -2170,7 +2170,7 @@
     "region": "Europe",
     "subregion": "Southern Europe",
     "topCities": ["florence", "rome", "lake-como"],
-    "similarDestinations": ["spain", "france", "portugal"],
+    "similarCountries": ["spain", "france", "portugal"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2500,
@@ -2281,7 +2281,7 @@
     "region": "Asia",
     "subregion": "East Asia",
     "topCities": ["tokyo", "osaka", "fukuoka"],
-    "similarDestinations": ["south-korea", "taiwan", "singapore"],
+    "similarCountries": ["south-korea", "taiwan", "singapore"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3150,
@@ -2387,7 +2387,7 @@
     "region": "Asia",
     "subregion": "Southeast Asia",
     "topCities": ["penang", "kuala-lumpur", "langkawi"],
-    "similarDestinations": ["thailand", "vietnam", "philippines"],
+    "similarCountries": ["thailand", "vietnam", "philippines"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2000,
@@ -2499,7 +2499,7 @@
     "region": "Europe",
     "subregion": "Southern Europe",
     "topCities": ["sliema", "st-julians", "gozo"],
-    "similarDestinations": ["cyprus", "greece", "portugal"],
+    "similarCountries": ["cyprus", "greece", "portugal"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2750,
@@ -2611,7 +2611,7 @@
     "region": "Americas",
     "subregion": "North America",
     "topCities": ["merida", "puerto-vallarta", "san-miguel-de-allende"],
-    "similarDestinations": ["costa-rica", "panama", "colombia"],
+    "similarCountries": ["costa-rica", "panama", "colombia"],
     "climate": "Mixed",
     "expenditure": {
       "single": 2000,
@@ -2723,7 +2723,7 @@
     "region": "Europe",
     "subregion": "Southern Europe",
     "topCities": ["kotor", "budva", "tivat"],
-    "similarDestinations": ["croatia", "greece", "turkey"],
+    "similarCountries": ["croatia", "greece", "turkey"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 1650,
@@ -2829,7 +2829,7 @@
     "region": "Middle East & North Africa",
     "subregion": "North Africa",
     "topCities": ["marrakech", "rabat", "agadir"],
-    "similarDestinations": ["tunisia", "turkey", "spain"],
+    "similarCountries": ["tunisia", "turkey", "spain"],
     "climate": "Arid",
     "expenditure": {
       "single": 1400,
@@ -2935,7 +2935,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["amsterdam", "utrecht", "haarlem"],
-    "similarDestinations": ["denmark", "sweden", "germany"],
+    "similarCountries": ["denmark", "sweden", "germany"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3600,
@@ -3041,7 +3041,7 @@
     "region": "Oceania",
     "subregion": "Pacific",
     "topCities": ["auckland", "wellington", "tauranga"],
-    "similarDestinations": ["australia", "canada", "ireland"],
+    "similarCountries": ["australia", "canada", "ireland"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3300,
@@ -3157,7 +3157,7 @@
     "region": "Europe",
     "subregion": "Northern Europe",
     "topCities": ["oslo", "bergen", "trondheim"],
-    "similarDestinations": ["sweden", "denmark", "switzerland"],
+    "similarCountries": ["sweden", "denmark", "switzerland"],
     "climate": "Cold",
     "expenditure": {
       "single": 4150,
@@ -3263,7 +3263,7 @@
     "region": "Middle East & North Africa",
     "subregion": "Middle East",
     "topCities": ["muscat", "salalah", "sohar"],
-    "similarDestinations": ["united-arab-emirates", "cyprus", "malta"],
+    "similarCountries": ["united-arab-emirates", "cyprus", "malta"],
     "climate": "Arid",
     "expenditure": {
       "single": 2850,
@@ -3375,7 +3375,7 @@
     "region": "Americas",
     "subregion": "Central America & Caribbean",
     "topCities": ["panama-city", "boquete", "coronado"],
-    "similarDestinations": ["costa-rica", "mexico", "belize"],
+    "similarCountries": ["costa-rica", "mexico", "belize"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2250,
@@ -3481,7 +3481,7 @@
     "region": "Asia",
     "subregion": "Southeast Asia",
     "topCities": ["cebu", "dumaguete", "davao"],
-    "similarDestinations": ["malaysia", "thailand", "vietnam"],
+    "similarCountries": ["malaysia", "thailand", "vietnam"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1750,
@@ -3594,7 +3594,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["lisbon", "porto", "lagos"],
-    "similarDestinations": ["spain", "italy", "greece"],
+    "similarCountries": ["spain", "italy", "greece"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2250,
@@ -3706,11 +3706,7 @@
     "region": "Asia",
     "subregion": "Southeast Asia",
     "topCities": ["central-area", "east-coast", "sentosa"],
-    "similarDestinations": [
-      "united-arab-emirates",
-      "switzerland",
-      "netherlands"
-    ],
+    "similarCountries": ["united-arab-emirates", "switzerland", "netherlands"],
     "climate": "Tropical",
     "expenditure": {
       "single": 4500,
@@ -3823,7 +3819,7 @@
     "region": "Europe",
     "subregion": "Southern Europe",
     "topCities": ["ljubljana", "bled", "piran"],
-    "similarDestinations": ["austria", "czech-republic", "germany"],
+    "similarCountries": ["austria", "czech-republic", "germany"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2250,
@@ -3929,7 +3925,7 @@
     "region": "Asia",
     "subregion": "East Asia",
     "topCities": ["seoul", "busan", "jeju-island"],
-    "similarDestinations": ["japan", "taiwan", "singapore"],
+    "similarCountries": ["japan", "taiwan", "singapore"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2850,
@@ -4035,7 +4031,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["valencia", "malaga", "alicante"],
-    "similarDestinations": ["portugal", "italy", "france"],
+    "similarCountries": ["portugal", "italy", "france"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 2500,
@@ -4141,7 +4137,7 @@
     "region": "Asia",
     "subregion": "South Asia",
     "topCities": ["colombo", "galle", "kandy"],
-    "similarDestinations": ["turkey", "tunisia", "indonesia"],
+    "similarCountries": ["turkey", "tunisia", "indonesia"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1400,
@@ -4247,7 +4243,7 @@
     "region": "Europe",
     "subregion": "Northern Europe",
     "topCities": ["stockholm", "gothenburg", "malmo"],
-    "similarDestinations": ["norway", "denmark", "finland"],
+    "similarCountries": ["norway", "denmark", "finland"],
     "climate": "Cold",
     "expenditure": {
       "single": 3500,
@@ -4353,7 +4349,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["zurich", "geneva", "lugano"],
-    "similarDestinations": ["austria", "france", "germany"],
+    "similarCountries": ["austria", "france", "germany"],
     "climate": "Temperate",
     "expenditure": {
       "single": 5000,
@@ -4459,7 +4455,7 @@
     "region": "Asia",
     "subregion": "East Asia",
     "topCities": ["taipei", "taichung", "kaohsiung"],
-    "similarDestinations": ["south-korea", "japan", "singapore"],
+    "similarCountries": ["south-korea", "japan", "singapore"],
     "climate": "Subtropical",
     "expenditure": {
       "single": 2250,
@@ -4565,7 +4561,7 @@
     "region": "Asia",
     "subregion": "Southeast Asia",
     "topCities": ["chiang-mai", "bangkok", "phuket"],
-    "similarDestinations": ["malaysia", "vietnam", "philippines"],
+    "similarCountries": ["malaysia", "vietnam", "philippines"],
     "climate": "Tropical",
     "expenditure": {
       "single": 2000,
@@ -4677,7 +4673,7 @@
     "region": "Middle East & North Africa",
     "subregion": "North Africa",
     "topCities": ["tunis", "sousse", "hammamet"],
-    "similarDestinations": ["morocco", "turkey", "greece"],
+    "similarCountries": ["morocco", "turkey", "greece"],
     "climate": "Mediterranean",
     "expenditure": {
       "single": 1400,
@@ -4783,7 +4779,7 @@
     "region": "Europe",
     "subregion": "Southern Europe",
     "topCities": ["antalya", "istanbul", "izmir"],
-    "similarDestinations": ["tunisia", "morocco", "sri-lanka"],
+    "similarCountries": ["tunisia", "morocco", "sri-lanka"],
     "climate": "Mixed",
     "expenditure": {
       "single": 1400,
@@ -4889,7 +4885,7 @@
     "region": "Middle East & North Africa",
     "subregion": "Middle East",
     "topCities": ["dubai", "abu-dhabi", "ras-al-khaimah"],
-    "similarDestinations": ["singapore", "oman", "switzerland"],
+    "similarCountries": ["singapore", "oman", "switzerland"],
     "climate": "Arid",
     "expenditure": {
       "single": 4000,
@@ -5001,7 +4997,7 @@
     "region": "Europe",
     "subregion": "Western Europe",
     "topCities": ["edinburgh", "bath", "cornwall"],
-    "similarDestinations": ["ireland", "canada", "australia"],
+    "similarCountries": ["ireland", "canada", "australia"],
     "climate": "Temperate",
     "expenditure": {
       "single": 3500,
@@ -5111,7 +5107,7 @@
     "region": "Americas",
     "subregion": "North America",
     "topCities": ["sarasota", "scottsdale", "san-diego"],
-    "similarDestinations": ["canada", "australia", "united-kingdom"],
+    "similarCountries": ["canada", "australia", "united-kingdom"],
     "climate": "Mixed",
     "expenditure": {
       "single": 4000,
@@ -5221,7 +5217,7 @@
     "region": "Americas",
     "subregion": "South America",
     "topCities": ["montevideo", "punta-del-este", "colonia-del-sacramento"],
-    "similarDestinations": ["chile", "portugal", "spain"],
+    "similarCountries": ["chile", "portugal", "spain"],
     "climate": "Temperate",
     "expenditure": {
       "single": 2500,
@@ -5333,7 +5329,7 @@
     "region": "Asia",
     "subregion": "Southeast Asia",
     "topCities": ["da-nang", "ho-chi-minh-city", "hanoi"],
-    "similarDestinations": ["thailand", "philippines", "indonesia"],
+    "similarCountries": ["thailand", "philippines", "indonesia"],
     "climate": "Tropical",
     "expenditure": {
       "single": 1650,

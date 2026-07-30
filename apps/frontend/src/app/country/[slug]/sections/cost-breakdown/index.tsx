@@ -126,7 +126,7 @@ export function CostBreakdown({ country }: { country: CountryT }) {
         <div className="h-4" />
 
         <Wouter.Link
-          href={`/calculator/${country.id}`}
+          href={`/calculator/${country.slug}`}
           className="mx-4 w-min border-b border-neutral-700 text-sm font-semibold whitespace-nowrap text-neutral-700"
         >
           Find your retirement costs

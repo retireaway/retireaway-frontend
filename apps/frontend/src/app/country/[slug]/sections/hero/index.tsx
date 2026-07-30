@@ -1,7 +1,8 @@
 import * as Lucide from "lucide-react";
 import type { CountryT } from "#/types/country";
 import { ICONS } from "#/config";
-import { useToggleSave } from "#/hooks";
+import { useParametersCountry, useToggleSave } from "#/hooks";
+import { useCompare } from "#/contexts/compare";
 
 export function Hero({ country }: { country: CountryT }) {
   const formatter = new Intl.NumberFormat("en-US", {
@@ -142,9 +143,9 @@ export function ButtonToggleCountry({ id }: { id: string }) {
       className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white"
     >
       {isSaved ? (
-        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 fill-amber-300 stroke-neutral-800" />
       ) : (
-        <Lucide.Heart className="size-5 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 stroke-neutral-800" />
       )}
     </button>
   );
@@ -162,9 +163,42 @@ function ButtonShare() {
 }
 
 function ButtonCompare() {
+  const compare = useCompare();
+  const country = useParametersCountry();
+
+  console.log(compare.isCountrySelected(country.id));
+
+  if (compare.isCountrySelected(country.id)) {
+    return (
+      <button
+        type="button"
+        onClick={() => {
+          compare.toggleCountry(country);
+        }}
+        className="flex h-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-primary/10 px-3"
+      >
+        <div className="relative">
+          <Lucide.GitCompareArrows className="size-4 stroke-neutral-900" />
+          <div className="absolute -top-1.5 -right-1.5 flex size-2.5 items-center justify-center rounded-full bg-amber-300">
+            <p className="text-[8px] text-neutral-800">
+              {compare.selectedCountries.length}
+            </p>
+          </div>
+        </div>
+
+        <span className="text-xs font-semibold tracking-tight text-neutral-800">
+          Compare
+        </span>
+      </button>
+    );
+  }
+
   return (
     <button
       type="button"
+      onClick={() => {
+        compare.toggleCountry(country);
+      }}
       className="flex h-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white px-3"
     >
       <Lucide.GitCompareArrows className="size-4 stroke-neutral-800" />

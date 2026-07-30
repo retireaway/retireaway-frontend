@@ -9,8 +9,8 @@ import { useSession } from "#/contexts/session";
 import { remove, save } from "#/lib/firebase";
 
 export function useParametersCountry(): CountryT {
-  const { slug } = Wouter.useParams();
-  assert.isDefined(slug, "missing paramter :slug");
+  const { country: slug } = Wouter.useParams();
+  assert.isDefined(slug, "missing paramter :country");
 
   const country: CountryT = React.useMemo(() => {
     const country = COUNTRIES.find((item) => item.slug === slug);
@@ -131,4 +131,38 @@ export function useCountryFilters() {
     } as const,
     reset,
   ] as const;
+}
+
+type UserResponseT = {
+  expenditure: number;
+  currentAge: number;
+  retirementAge: number;
+  retirementDuration: number;
+  sourceCountry: CountryT;
+  targetCountry: CountryT;
+  headCount: "single" | "couple";
+  currentSavings: number;
+};
+
+export function useParametersCalculatorResponses(): UserResponseT {
+  const [parameters] = Wouter.useSearchParams();
+
+  const q = parameters.get("q");
+
+  assert.isNotNull(q, "calculator response search parameter (q) is null");
+
+  const base64 = decodeURIComponent(q);
+  const json = atob(base64);
+  const data = JSON.parse(json) as Record<string, string>;
+
+  return {
+    expenditure: Number(data["expenditure"]),
+    currentAge: Number(data["currentAge"]),
+    retirementAge: Number(data["retirementAge"]),
+    retirementDuration: Number(data["retirementDuration"]),
+    sourceCountry: COUNTRIES.find((i) => i.id === data["sourceCountry"])!,
+    targetCountry: COUNTRIES.find((i) => i.id === data["targetCountry"])!,
+    headCount: data["headCount"] as "single" | "couple",
+    currentSavings: Number(data["currentSavings"] ?? 0),
+  };
 }

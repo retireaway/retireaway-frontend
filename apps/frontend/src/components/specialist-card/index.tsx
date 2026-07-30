@@ -92,9 +92,9 @@ export function ButtonToggleSpecialist({ id }: { id: string }) {
       className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-900 bg-white"
     >
       {isSaved ? (
-        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 fill-amber-300 stroke-neutral-800" />
       ) : (
-        <Lucide.Heart className="size-5 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 stroke-neutral-800" />
       )}
     </button>
   );

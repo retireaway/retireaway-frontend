@@ -79,12 +79,7 @@ export function ResourceCard({ resource }: { resource: ResourceT }) {
         <div className="h-4" />
 
         <div className="flex items-center gap-1">
-          <a
-            key={resource.url}
-            href={resource.url}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href={resource.url} target="_blank" rel="noopener noreferrer">
             <div className="flex w-min flex-row items-center justify-center gap-1 rounded-s-full rounded-e-full border border-neutral-600 bg-white px-3 py-2 outline outline-primary">
               {resource.platform === "YouTube" ? (
                 <>
@@ -149,9 +144,9 @@ export function ButtonToggleResource({ id }: { id: string }) {
       className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-900 bg-white"
     >
       {isSaved ? (
-        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 fill-amber-300 stroke-neutral-800" />
       ) : (
-        <Lucide.Heart className="size-5 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 stroke-neutral-800" />
       )}
     </button>
   );

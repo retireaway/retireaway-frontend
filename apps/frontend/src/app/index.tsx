@@ -8,47 +8,84 @@ import { SessionContext } from "#/contexts/session";
 import { Country } from "#/app/country/[slug]";
 import { Specialist } from "#/app/specialist/[slug]";
 import { Explore } from "#/app/explore";
+import { Matchmaker } from "#/app/matchmaker";
+import { MatchmakerResults } from "#/app/matchmaker/results";
+import { Compare } from "#/app/compare";
+import { MatchmakerContext } from "#/contexts/matchmaker";
+import { CompareContext } from "#/contexts/compare";
+import { CompareButton } from "#/components/comparebar";
+import { Calculator } from "#/app/calculator/[country]";
+import { CalculatorResults } from "#/app/calculator/[country]/results";
+import SidebarDialog from "#/components/sidebar";
 
 export function App() {
   return (
     <SessionContext>
-      <Wouter.Router base="/">
-        <Wouter.Route path="/">
-          <Wouter.Redirect to="/home" replace />
-        </Wouter.Route>
+      <MatchmakerContext>
+        <CompareContext>
+          <Wouter.Router base="/">
+            <Wouter.Route path="/">
+              <Wouter.Redirect to="/home" replace />
+            </Wouter.Route>
 
-        <Wouter.Route path="/home">
-          <Home />
-        </Wouter.Route>
+            <Wouter.Route path="/home">
+              <Home />
+            </Wouter.Route>
 
-        <Wouter.Route path="/explore">
-          <Explore />
-        </Wouter.Route>
+            <Wouter.Route path="/explore">
+              <Explore />
+            </Wouter.Route>
 
-        <Wouter.Route path="/auth/login">
-          <Login />
-        </Wouter.Route>
+            <Wouter.Route path="/auth/login">
+              <Login />
+            </Wouter.Route>
 
-        <Wouter.Route path="/auth/verify">
-          <Verify />
-        </Wouter.Route>
+            <Wouter.Route path="/auth/verify">
+              <Verify />
+            </Wouter.Route>
 
-        <Wouter.Route path="/user/onboard">
-          <Onboard />
-        </Wouter.Route>
+            <Wouter.Route path="/user/onboard">
+              <Onboard />
+            </Wouter.Route>
 
-        <Wouter.Route path="/user/dashboard">
-          <Dashboard />
-        </Wouter.Route>
+            <Wouter.Route path="/user/dashboard">
+              <Dashboard />
+            </Wouter.Route>
 
-        <Wouter.Route path="/country/:slug">
-          <Country />
-        </Wouter.Route>
+            <Wouter.Route path="/country/:country">
+              <Country />
+            </Wouter.Route>
 
-        <Wouter.Route path="/specialist/:slug">
-          <Specialist />
-        </Wouter.Route>
-      </Wouter.Router>
+            <Wouter.Route path="/specialist/:slug">
+              <Specialist />
+            </Wouter.Route>
+
+            <Wouter.Route path="/compare">
+              <Compare />
+            </Wouter.Route>
+
+            <Wouter.Route path="/matchmaker">
+              <Matchmaker />
+            </Wouter.Route>
+
+            <Wouter.Route path="/matchmaker/results">
+              <MatchmakerResults />
+            </Wouter.Route>
+
+            <Wouter.Route path="/calculator/:country">
+              <Calculator />
+            </Wouter.Route>
+
+            <Wouter.Route path="/calculator/:country/results">
+              <CalculatorResults />
+            </Wouter.Route>
+          </Wouter.Router>
+
+          <CompareButton />
+
+          <SidebarDialog />
+        </CompareContext>
+      </MatchmakerContext>
     </SessionContext>
   );
 }

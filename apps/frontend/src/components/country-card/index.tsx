@@ -1,11 +1,12 @@
-import React from "react";
 import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
 import type { CountryT } from "#/types/country";
 import { useToggleSave } from "#/hooks";
 import { ICONS } from "#/config";
+import { useCompare } from "#/contexts/compare";
 
 export function CountryCard({ country }: { country: CountryT }) {
+  const compare = useCompare();
   const formatter = new Intl.NumberFormat("en-US", {
     minimumFractionDigits: 0,
     maximumFractionDigits: 0,
@@ -13,17 +14,13 @@ export function CountryCard({ country }: { country: CountryT }) {
     currency: "USD",
   });
 
-  const [isSelected, setIsSelected] = React.useState(false);
-
-  function toggleIsSelected() {
-    setIsSelected((value) => !value);
-  }
+  const isSelected = compare.isCountrySelected(country.id);
 
   return (
     <article
-      className={`relative overflow-hidden rounded-md border p-2 outline-2 ${
+      className={`relative overflow-hidden rounded-md border p-2 outline-3 ${
         isSelected
-          ? "border-accent outline-accent"
+          ? "border-primary/70 outline-primary/20"
           : "border-neutral-300 bg-white outline-transparent"
       }`}
     >
@@ -35,29 +32,7 @@ export function CountryCard({ country }: { country: CountryT }) {
           alt={`scenic image of ${country.name}`}
         />
         <div className="absolute top-2 right-2 flex flex-row items-center justify-center gap-0.5">
-          {isSelected ? (
-            <button
-              type="button"
-              onClick={toggleIsSelected}
-              className="border-accent bg-accent flex flex-row items-center gap-1 rounded-s-full rounded-e-full border px-3 py-2 transition-all active:scale-95"
-            >
-              <Lucide.Check className="size-3.5 stroke-white" />
-              <span className="text-xs leading-none font-bold text-white">
-                Compare
-              </span>
-            </button>
-          ) : (
-            <button
-              type="button"
-              onClick={toggleIsSelected}
-              className="flex flex-row items-center gap-1 rounded-s-full rounded-e-full border border-neutral-400 bg-white px-3 py-2 transition-all hover:bg-neutral-50 active:scale-95"
-            >
-              <Lucide.GitCompareArrows className="size-3.5 text-neutral-700" />
-              <span className="text-xs leading-none font-bold text-neutral-700">
-                Compare
-              </span>
-            </button>
-          )}
+          <ButtonCompare country={country} />
 
           <ButtonToggleCountry id={country.id} />
         </div>
@@ -84,7 +59,7 @@ export function CountryCard({ country }: { country: CountryT }) {
 
         <div className="group/calculator relative mb-4 flex flex-col gap-3 rounded-lg border border-neutral-200 p-3 transition-all hover:border-primary/30 hover:bg-primary/5">
           <Wouter.Link
-            href={`/calculator/${country.id}`}
+            href={`/calculator/${country.slug}`}
             className="absolute inset-0 z-10"
           />
 
@@ -197,9 +172,9 @@ export function ButtonToggleCountry({ id }: { id: string }) {
       className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white"
     >
       {isSaved ? (
-        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 fill-amber-300 stroke-neutral-800" />
       ) : (
-        <Lucide.Heart className="size-5 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 stroke-neutral-800" />
       )}
     </button>
   );
@@ -266,5 +241,49 @@ export function CountryCardList({
         </li>
       ))}
     </ul>
+  );
+}
+
+function ButtonCompare({ country }: { country: CountryT }) {
+  const compare = useCompare();
+
+  if (compare.isCountrySelected(country.id)) {
+    return (
+      <button
+        type="button"
+        onClick={() => {
+          compare.toggleCountry(country);
+        }}
+        className="flex h-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-primary-light px-3"
+      >
+        <div className="relative">
+          <Lucide.GitCompareArrows className="size-4 stroke-neutral-900" />
+          <div className="absolute -top-1.5 -right-1.5 flex size-2.5 items-center justify-center rounded-full bg-amber-300">
+            <p className="text-[8px] text-neutral-800">
+              {compare.selectedCountries.length}
+            </p>
+          </div>
+        </div>
+
+        <span className="text-xs font-semibold tracking-tight text-neutral-800">
+          Compare
+        </span>
+      </button>
+    );
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={() => {
+        compare.toggleCountry(country);
+      }}
+      className="flex h-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white px-3"
+    >
+      <Lucide.GitCompareArrows className="size-4 stroke-neutral-800" />
+      <span className="text-xs font-semibold tracking-tight text-neutral-800">
+        Compare
+      </span>
+    </button>
   );
 }

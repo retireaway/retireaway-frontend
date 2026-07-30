@@ -17,6 +17,7 @@
   --font-sora: "Sora Variable", sans-serif;
   --font-roboto-mono: "Roboto Mono Variable", monospace;
   --color-primary: #005f55;
+  --color-primary-light: #e5efee;
   --color-il-blue: #002c4e;
   --color-il-yellow: #fbe232;
   --color-accent: #e74c3c;
@@ -24,6 +25,7 @@
 
 body {
   font-family: "Poppins", sans-serif;
+  position: relative;
 }
 
 .scrollbar-none::-webkit-scrollbar {
@@ -33,4 +35,8 @@ body {
 .scrollbar-none {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
 }
