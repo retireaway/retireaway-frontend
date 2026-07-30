@@ -4,8 +4,8 @@ import type { SpecialistT } from "#/types/specialist";
 export function About({ specialist }: { specialist: SpecialistT }) {
   return (
     <>
-      {specialist.overview.contents.map((section, idx) => (
-        <React.Fragment key={idx}>
+      {specialist.overview.contents.map((section) => (
+        <React.Fragment key={section.title}>
           <Paragraph title={section.title} body={section.body} />
           <div className="h-8" />
         </React.Fragment>

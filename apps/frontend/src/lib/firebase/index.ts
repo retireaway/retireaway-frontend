@@ -34,7 +34,7 @@ export function initDb(): Firestore.Firestore {
 
 export async function sendLink(email: string): Promise<void> {
   const settings: Auth.ActionCodeSettings = {
-    url: `https://localhost:5173/auth/verify`,
+    url: globalThis.location.origin,
     handleCodeInApp: true,
   };
 

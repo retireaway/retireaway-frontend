@@ -45,12 +45,6 @@ export function MatchmakerResults() {
               {results.slice(0, 16).map((result) => {
                 const { country, score, matchedCriteria } = result;
 
-                console.log(score);
-
-                const matchedPros = CRITERIA.filter((c) =>
-                  matchedCriteria.includes(c.slug),
-                ).map((c) => c.pro);
-
                 const unmatchedCons = CRITERIA.filter(
                   (c) =>
                     selectedCriteriaSlugs.some((_) =>
@@ -62,7 +56,6 @@ export function MatchmakerResults() {
                     <CardX
                       country={country}
                       score={score}
-                      pros={matchedPros}
                       cons={unmatchedCons}
                     />
                   </li>
@@ -116,7 +109,6 @@ export function CardX({
 }: {
   country: CountryT;
   score: number;
-  pros: readonly string[];
   cons: readonly string[];
 }) {
   const { toggleCountry, isCountrySelected } = useCompare();

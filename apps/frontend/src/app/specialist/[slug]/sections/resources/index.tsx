@@ -2,6 +2,7 @@ import { ScrollArea } from "@base-ui/react/scroll-area";
 import type { SpecialistT } from "#/types/specialist";
 import { ResourceCard } from "#/components/resource-card";
 import RESOURCES from "#/data/resources.json" with { type: "json" };
+import type { ResourceT } from "#/types/resource";
 
 export function Resources({ specialist }: { specialist: SpecialistT }) {
   const filteredResources = RESOURCES.filter(
@@ -36,7 +37,7 @@ export function Resources({ specialist }: { specialist: SpecialistT }) {
                   key={resource.id}
                   className="w-76 shrink-0 snap-start lg:w-84"
                 >
-                  <ResourceCard resource={resource} />
+                  <ResourceCard resource={resource as ResourceT} />
                 </div>
               ))}
           </ScrollArea.Content>

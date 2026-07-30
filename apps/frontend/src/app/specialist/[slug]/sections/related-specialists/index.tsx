@@ -9,8 +9,11 @@ export function RelatedSpecialists({
   specialist: SpecialistT;
 }) {
   const related = SPECIALISTS.filter((s) => {
-    if (s.id === specialist.id) return false;
-    return s.destination && s.destination === specialist.destination;
+    if (s.id === specialist.id) {
+      return false;
+    }
+
+    return s.country === specialist.country;
   }) as SpecialistT[];
 
   if (related.length === 0) {
@@ -29,10 +32,10 @@ export function RelatedSpecialists({
         <ScrollArea.Viewport className="snap-x snap-mandatory">
           <ScrollArea.Content className="flex gap-4">
             {related.map((s) => (
-                <div key={s.id} className="w-76 shrink-0 snap-start lg:w-88">
-                  <SpecialistCard specialist={s} />
-                </div>
-              ))}
+              <div key={s.id} className="w-76 shrink-0 snap-start lg:w-88">
+                <SpecialistCard specialist={s} />
+              </div>
+            ))}
           </ScrollArea.Content>
         </ScrollArea.Viewport>
       </ScrollArea.Root>
