@@ -21,8 +21,12 @@ export function Hero({ specialist }: { specialist: SpecialistT }) {
         <div className="h-2" />
         <div className="relative flex max-w-90 flex-row flex-wrap gap-x-4 gap-y-2 overflow-hidden rounded-md">
           <FactChip text={specialist.location} icon={Lucide.Building2} />
-          <FactChip text={specialist.telephone} icon={Lucide.PhoneOutgoing} />
-          <FactChip text={specialist.url} icon={Lucide.Globe} />
+          <a href={`tel:${specialist.telephone}`} target="_blank">
+            <FactChip text={specialist.telephone} icon={Lucide.PhoneOutgoing} />
+          </a>
+          <a href={specialist.url} target="_blank">
+            <FactChip text={specialist.url} icon={Lucide.Globe} />
+          </a>
         </div>
         <div className="h-4" />
         <div className="relative flex gap-1 overflow-hidden rounded-md">
@@ -94,9 +98,9 @@ export function ButtonToggleSpecialist({ id }: { id: string }) {
       className="flex size-9 flex-row items-center justify-center gap-0.5 rounded-s-full rounded-e-full border border-neutral-600 bg-white"
     >
       {isSaved ? (
-        <Lucide.Heart className="size-5 fill-red-500 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 fill-amber-300 stroke-neutral-800" />
       ) : (
-        <Lucide.Heart className="size-5 stroke-neutral-800" />
+        <Lucide.Bookmark className="size-5 stroke-neutral-800" />
       )}
     </button>
   );

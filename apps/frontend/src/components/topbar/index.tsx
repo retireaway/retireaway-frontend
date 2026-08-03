@@ -28,7 +28,10 @@ export function Topbar() {
 
           <div className="flex items-center justify-end gap-4 lg:hidden">
             <Wouter.Link href="/matchmaker">
-              <Lucide.Sparkles className="size-5 fill-amber-400 stroke-neutral-900" />
+              <div className="flex flex-row items-center gap-1 rounded-s-full rounded-e-full border border-neutral-600 bg-primary-light px-3 py-2 shadow-sm">
+                <Lucide.Sparkles className="size-3.5 fill-amber-400 stroke-neutral-900" />
+                <p className="text-xs font-medium">Matchmaker</p>
+              </div>
             </Wouter.Link>
 
             <Dialog.Trigger handle={sidebarDialogHandle}>

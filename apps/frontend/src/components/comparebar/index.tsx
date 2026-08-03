@@ -14,7 +14,7 @@ export function CompareButton() {
 
   return (
     <Wouter.Link href="/compare">
-      <div className="fixed right-4 bottom-4 rounded-full bg-white">
+      <div className="fixed right-4 bottom-4 z-50 rounded-full bg-white">
         <div className="relative flex size-12 items-center justify-center rounded-full border border-neutral-800 bg-primary/10 shadow-lg lg:hidden">
           <Lucide.GitCompareArrows className="size-5 stroke-neutral-800" />
           <span className="absolute top-0 right-0 flex size-5 translate-x-1/4 -translate-y-1/4 items-center justify-center rounded-full border-0 border-primary bg-amber-300 text-[8px] font-bold text-neutral-800">

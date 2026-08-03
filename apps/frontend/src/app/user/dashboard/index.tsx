@@ -86,39 +86,47 @@ export function Dashboard() {
                 </div>
               </div>
 
-              <div>
-                {status === "Initial" && (
-                  <button
-                    type="button"
-                    className="flex w-min items-center gap-2 rounded-s-full rounded-e-full border border-neutral-300 bg-white px-6 py-3 text-sm font-medium whitespace-nowrap text-neutral-900 transition-colors hover:bg-neutral-100"
-                    onClick={() => {
-                      setStatus(() => "Pending");
-                      signOut()
-                        .then(() => {
-                          console.log("signed out");
-                          setStatus(() => "Success");
-                        })
-                        .catch((error: unknown) => {
-                          console.error("sign out failure", error);
-                          setStatus(() => "Initial");
-                        });
-                    }}
-                  >
-                    Sign out
-                    <Lucide.LogOut className="size-4 stroke-neutral-900" />
-                  </button>
-                )}
+              <div className="flex items-center gap-2">
+                <div>
+                  {status === "Initial" && (
+                    <button
+                      type="button"
+                      className="flex h-11 items-center gap-2 rounded-s-full rounded-e-full border border-neutral-300 bg-white px-6 text-sm font-medium whitespace-nowrap text-neutral-900"
+                      onClick={() => {
+                        setStatus(() => "Pending");
+                        signOut()
+                          .then(() => {
+                            console.log("signed out");
+                            setStatus(() => "Success");
+                          })
+                          .catch((error: unknown) => {
+                            console.error("sign out failure", error);
+                            setStatus(() => "Initial");
+                          });
+                      }}
+                    >
+                      Sign out
+                      <Lucide.LogOut className="size-4 stroke-neutral-900" />
+                    </button>
+                  )}
 
-                {status === "Pending" && (
-                  <button
-                    disabled
-                    type="button"
-                    className="flex w-min items-center gap-2 rounded-s-full rounded-e-full border border-neutral-200 bg-neutral-50 px-6 py-3 text-sm font-medium whitespace-nowrap text-neutral-400"
-                  >
-                    <span>Signing out</span>
-                    <Lucide.LoaderCircle className="size-3.5 animate-spin stroke-neutral-400" />
-                  </button>
-                )}
+                  {status === "Pending" && (
+                    <button
+                      disabled
+                      type="button"
+                      className="flex h-11 items-center gap-2 rounded-s-full rounded-e-full border border-neutral-200 bg-neutral-50 px-6 text-sm font-medium whitespace-nowrap text-neutral-400"
+                    >
+                      <span>Signing out</span>
+                      <Lucide.LoaderCircle className="size-3.5 animate-spin stroke-neutral-400" />
+                    </button>
+                  )}
+                </div>
+
+                <Wouter.Link href="/user/settings">
+                  <div className="flex size-11 items-center justify-center gap-2 rounded-s-full rounded-e-full border border-neutral-300 bg-white text-sm font-medium whitespace-nowrap text-neutral-900">
+                    <Lucide.Settings className="size-5 text-neutral-900" />
+                  </div>
+                </Wouter.Link>
               </div>
             </header>
 

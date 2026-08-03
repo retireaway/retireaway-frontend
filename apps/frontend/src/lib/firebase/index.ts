@@ -34,7 +34,7 @@ export function initDb(): Firestore.Firestore {
 
 export async function sendLink(email: string): Promise<void> {
   const settings: Auth.ActionCodeSettings = {
-    url: globalThis.location.origin,
+    url: `${globalThis.location.origin}/auth/verify`,
     handleCodeInApp: true,
   };
 
@@ -52,13 +52,36 @@ export async function verify(
 
 type OnboardData = {
   readonly name: string;
+  readonly age: number;
+  readonly country: string;
+  readonly married: boolean;
+  readonly expenditure: number;
+  readonly savings: number;
 };
 
 export async function onboard(uid: string, data: OnboardData): Promise<void> {
   const documentRef = Firestore.doc(firestore, "profiles", uid);
   return Firestore.setDoc(documentRef, {
-    name: data.name,
+    ...data,
     saved: {},
+    updatedAt: Firestore.serverTimestamp(),
+    createdAt: Firestore.serverTimestamp(),
+  });
+}
+
+type UpdateProfileData = {
+  readonly name?: string;
+  readonly age?: number;
+  readonly country?: string;
+  readonly married?: boolean;
+  readonly expenditure?: number;
+  readonly savings?: number;
+};
+
+export async function updateProfile(uid: string, data: UpdateProfileData) {
+  const documentRef = Firestore.doc(firestore, "profiles", uid);
+  return Firestore.updateDoc(documentRef, {
+    ...data,
     updatedAt: Firestore.serverTimestamp(),
     createdAt: Firestore.serverTimestamp(),
   });
@@ -80,6 +103,11 @@ type SavedMetadata = {
 
 type Profile = {
   readonly name: string;
+  readonly age: number;
+  readonly country: string;
+  readonly married: boolean;
+  readonly expenditure: number;
+  readonly savings: number;
   readonly saved: Readonly<Record<string, SavedMetadata>>;
   readonly updatedAt: number;
   readonly createdAt: number;

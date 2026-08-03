@@ -63,7 +63,7 @@ export function Matchmaker() {
 
   return (
     <Page>
-      <div className="flex h-svh flex-col bg-white text-neutral-900">
+      <div className="flex grow flex-col bg-white text-neutral-900">
         {/* Questionnaire Content */}
         <main className="mx-auto flex w-full max-w-2xl flex-1 grow flex-col justify-start px-6 py-6">
           {/* Progress Bar */}
@@ -99,7 +99,7 @@ export function Matchmaker() {
           {/* Question Area */}
           <section className="animate-in fade-in slide-in-from-bottom-4 duration-700">
             <header className="mb-8">
-              <h1 className="mb-4 text-3xl font-bold tracking-tight text-neutral-900 md:text-4xl">
+              <h1 className="mb-4 text-2xl font-semibold tracking-tight text-neutral-900 md:text-3xl">
                 {question.title}
               </h1>
               {question.multiselect && (
@@ -109,7 +109,7 @@ export function Matchmaker() {
               )}
             </header>
 
-            <div className="grid grid-cols-1 gap-4">
+            <div className="grid grid-cols-1 gap-2 lg:gap-4">
               {question.answers.map((answerSlug) => {
                 const answer = ANSWERS.find((a) => a.slug === answerSlug);
                 if (!answer) return null;

@@ -36,7 +36,7 @@ export function Login() {
 
   return (
     <Page>
-      <div className="mx-auto flex w-132 max-w-280 flex-col px-6 py-24">
+      <div className="mx-auto flex w-full max-w-132 flex-col px-6 py-12 md:py-24">
         {status === "Initial" && (
           <Initial email={email} handleSubmit={handleSendLink} />
         )}
