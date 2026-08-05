@@ -30,11 +30,7 @@
     "slug": "safety-priority",
     "title": "How much of a priority is personal safety and a low crime rate in your retirement destination?",
     "description": "Feeling safe and secure is a cornerstone of a relaxed retirement lifestyle. Whether you're seeking a peaceful, low-crime environment where you can walk freely at any hour, or you're comfortable with standard urban safety precautions, your preference here helps us prioritize locations that match your peace of mind.",
-    "answers": [
-      "safety-essential",
-      "safety-important",
-      "safety-low-priority"
-    ]
+    "answers": ["safety-essential", "safety-important", "safety-low-priority"]
   },
   {
     "slug": "language-proficiency",

@@ -15,6 +15,29 @@ export default defineConfig([
   {
     files: ["**/*.{ts,tsx}"],
     extends: [eslintReact.configs["strict-type-checked"]],
+    rules: {
+      "@typescript-eslint/no-restricted-types": [
+        "error",
+        {
+          types: {
+            object: {
+              message:
+                "The `object` type is hard to use. Use `Record<string, unknown>` instead.",
+              fixWith: "Record<string, unknown>",
+            },
+            Buffer: {
+              message: "Use Uint8Array instead.",
+              suggest: ["Uint8Array"],
+            },
+            "[]": "Don't use the empty array type `[]`. It only allows empty arrays. Use `SomeType[]` instead.",
+            "[[]]": "Don't use `[[]]`. It only allows an array with a single element which is an empty array. Use `SomeType[][]` instead.",
+            "[[[]]]": "Don't use `[[[]]]`. Use `SomeType[][][]` instead.",
+            "[[[[]]]]": "ur drunk 🤡",
+            "[[[[[]]]]]": "🦄💥",
+          },
+        },
+      ],
+    },
     languageOptions: {
       globals: globals.browser,
       parser: tseslint.parser,
