@@ -7,6 +7,7 @@ import { Page } from "#/components/page";
 import { signOut } from "#/lib/firebase";
 import { useSession } from "#/contexts/session";
 import type { CountryT } from "#/types/country";
+import { rankCountries } from "#/utils/matchmaker";
 import COUNTRIES from "#/data/countries.json";
 import SPECIALISTS from "#/data/specialists.json";
 import RESOURCES from "#/data/resources.json";
@@ -61,6 +62,14 @@ export function Dashboard() {
           assert.isDefined(resource);
           return resource as ResourceT;
         }) ?? [];
+
+      const hasMatchProfile =
+        Object.keys(session.profile.matchmaker).length > 0;
+      const topMatches = hasMatchProfile
+        ? rankCountries(COUNTRIES, session.profile.matchmaker)
+            .slice(0, 3)
+            .map((_) => _.country)
+        : [];
 
       return (
         <Page>
@@ -129,6 +138,70 @@ export function Dashboard() {
                 </Wouter.Link>
               </div>
             </header>
+
+            <div className="h-12" />
+
+            <section>
+              <div className="flex items-center justify-between">
+                <h2 className="text-xl font-bold tracking-tight text-neutral-900">
+                  Your Match Profile
+                </h2>
+                {hasMatchProfile && (
+                  <div className="flex items-center gap-4">
+                    <Wouter.Link href="/matchmaker/results">
+                      <span className="text-sm font-semibold text-primary hover:underline">
+                        View All
+                      </span>
+                    </Wouter.Link>
+                    <Wouter.Link href="/matchmaker">
+                      <span className="text-sm font-semibold text-neutral-500 hover:underline">
+                        Retake
+                      </span>
+                    </Wouter.Link>
+                  </div>
+                )}
+              </div>
+              <div className="h-4" />
+
+              {hasMatchProfile ? (
+                <ScrollArea.Root className="">
+                  <ScrollArea.Viewport className="snap-x snap-mandatory">
+                    <ScrollArea.Content className="flex gap-4 pb-4">
+                      {topMatches.map((country, index) => (
+                        <div
+                          key={country.id}
+                          className="w-64 shrink-0 snap-start lg:w-72"
+                        >
+                          <SmallCountryCard
+                            country={country}
+                            rank={index + 1}
+                          />
+                        </div>
+                      ))}
+                    </ScrollArea.Content>
+                  </ScrollArea.Viewport>
+                </ScrollArea.Root>
+              ) : (
+                <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-neutral-300 bg-neutral-50 p-8 text-center">
+                  <div className="mb-4 flex size-12 items-center justify-center rounded-full bg-primary/10">
+                    <Lucide.Sparkles className="size-6 text-primary" />
+                  </div>
+                  <h3 className="mb-2 text-lg font-bold text-neutral-900">
+                    Discover your ideal destinations
+                  </h3>
+                  <p className="mb-6 max-w-md text-sm text-neutral-500">
+                    Take our comprehensive lifestyle quiz to find the best
+                    countries that match your financial goals, climate
+                    preferences, and healthcare needs.
+                  </p>
+                  <Wouter.Link href="/matchmaker">
+                    <div className="flex h-11 items-center justify-center rounded-full bg-primary px-6 font-bold text-white shadow-sm transition-transform hover:scale-105 active:scale-95">
+                      Take the Quiz
+                    </div>
+                  </Wouter.Link>
+                </div>
+              )}
+            </section>
 
             <div className="h-12" />
 
@@ -223,7 +296,13 @@ export function Dashboard() {
   }
 }
 
-function SmallCountryCard({ country }: { country: CountryT }) {
+function SmallCountryCard({
+  country,
+  rank,
+}: {
+  country: CountryT;
+  rank?: number;
+}) {
   return (
     <Wouter.Link href={`/country/${country.slug}`}>
       <article className="relative flex flex-col overflow-hidden rounded-md border border-neutral-300 bg-white p-2">
@@ -234,10 +313,15 @@ function SmallCountryCard({ country }: { country: CountryT }) {
             className="absolute inset-0 size-full object-cover object-center"
             alt={country.name}
           />
+          {rank !== undefined && (
+            <div className="absolute top-2 right-2 flex size-7 items-center justify-center rounded-full border border-neutral-400 bg-white text-sm font-bold text-neutral-800">
+              {rank}
+            </div>
+          )}
         </div>
         <div className="flex grow flex-col px-1 py-2">
-          <h3 className="text-xl leading-tight font-bold text-neutral-900">
-            {country.name}
+          <h3 className="flex text-xl leading-tight font-bold text-neutral-900">
+            <span>{country.name}</span>
           </h3>
 
           <div className="h-2" />
