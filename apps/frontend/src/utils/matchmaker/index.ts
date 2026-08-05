@@ -124,10 +124,10 @@ type AnswerConfig = {
 
 export function rankCountries(
   countries: readonly CountryT[],
-  selectedAnswers: Record<string, string | string[]>,
+  responses: Readonly<Record<string, readonly string[]>>,
 ): MatchResultT[] {
   // 1. Get configurations for selected answers
-  const answerConfigs = Object.values(selectedAnswers)
+  const answerConfigs = Object.values(responses)
     .flat()
     .map((slug) => (ANSWERS_TO_CRITERIA as Record<string, AnswerConfig>)[slug])
     .filter((config): config is AnswerConfig => config !== undefined);

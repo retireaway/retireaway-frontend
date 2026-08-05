@@ -1,3 +1,4 @@
+import { assert } from "chai";
 import * as React from "react";
 import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
@@ -11,39 +12,17 @@ import { Page } from "#/components/page";
 export function Matchmaker() {
   const [, setLocation] = Wouter.useLocation();
   const [currentStep, setCurrentStep] = React.useState(0);
-  const { selectedAnswers, setAnswer, toggleAnswer } = useMatchmaker();
-
-  const question = QUESTIONS[currentStep] as (typeof QUESTIONS)[0] & {
-    multiselect?: boolean;
-  };
+  const { responses, toggleAnswer } = useMatchmaker();
 
   const progress = ((currentStep + 1) / QUESTIONS.length) * 100;
-
-  const handleAnswerSelect = (answerSlug: string) => {
-    if (question.multiselect) {
-      if (answerSlug === "region-flexible") {
-        setAnswer(question.slug, [answerSlug]);
-      } else {
-        const current = selectedAnswers[question.slug];
-        const currentArray = Array.isArray(current) ? current : [];
-        if (currentArray.includes("region-flexible")) {
-          setAnswer(
-            question.slug,
-            currentArray.filter((id) => id !== "region-flexible"),
-          );
-        }
-
-        toggleAnswer(question.slug, answerSlug);
-      }
-    } else {
-      setAnswer(question.slug, answerSlug);
-    }
-  };
+  const question = QUESTIONS[currentStep];
+  assert.isDefined(question);
 
   const nextStep = () => {
     if (currentStep < QUESTIONS.length - 1) {
       setCurrentStep(currentStep + 1);
     } else {
+      console.log(responses);
       setLocation("/matchmaker/results");
     }
   };
@@ -56,7 +35,7 @@ export function Matchmaker() {
     }
   };
 
-  const currentSelection = selectedAnswers[question.slug];
+  const currentSelection = responses[question.slug];
   const isAnswered = Array.isArray(currentSelection)
     ? currentSelection.length > 0
     : currentSelection !== undefined;
@@ -99,32 +78,34 @@ export function Matchmaker() {
           {/* Question Area */}
           <section className="animate-in fade-in slide-in-from-bottom-4 duration-700">
             <header className="mb-8">
-              <h1 className="mb-4 text-2xl font-semibold tracking-tight text-neutral-900 md:text-3xl">
+              <h1 className="mb-4 text-2xl font-semibold tracking-tight text-neutral-900 md:text-2xl">
                 {question.title}
               </h1>
-              {question.multiselect && (
+              {question.isMultiselect && (
                 <p className="text-sm font-medium text-neutral-400">
                   Select all that apply
                 </p>
               )}
             </header>
 
-            <div className="grid grid-cols-1 gap-2 lg:gap-4">
+            <div className="grid grid-cols-1 gap-2 lg:gap-2">
               {question.answers.map((answerSlug) => {
                 const answer = ANSWERS.find((a) => a.slug === answerSlug);
-                if (!answer) return null;
+                assert.isDefined(answer);
 
-                const selection = selectedAnswers[question.slug];
-                const isSelected = Array.isArray(selection)
-                  ? selection.includes(answerSlug)
-                  : selection === answerSlug;
+                const currentAnswers = responses[question.slug] ?? [];
+                const isSelected = currentAnswers.includes(answerSlug);
 
                 return (
                   <button
                     type="button"
                     key={answerSlug}
                     onClick={() => {
-                      handleAnswerSelect(answerSlug);
+                      toggleAnswer(
+                        question.slug,
+                        answerSlug,
+                        question.isMultiselect,
+                      );
                     }}
                     className={`flex items-center justify-between rounded-s-full rounded-e-full border-2 py-4 pr-4 pl-6 text-left transition-all ${
                       isSelected
@@ -133,7 +114,7 @@ export function Matchmaker() {
                     }`}
                   >
                     <span
-                      className={`text-base font-medium ${isSelected ? "font-bold text-primary" : "text-neutral-600"}`}
+                      className={`text-sm font-medium ${isSelected ? "font-bold text-primary" : "text-neutral-600"}`}
                     >
                       {answer.title}
                     </span>

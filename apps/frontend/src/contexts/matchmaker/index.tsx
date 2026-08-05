@@ -1,60 +1,62 @@
 import * as React from "react";
 
 type ContextT = {
-  selectedAnswers: Record<string, string | string[]>;
-  setAnswer: (question: string, answer: string | string[]) => void;
-  toggleAnswer: (question: string, answer: string) => void;
+  responses: Readonly<Record<string, readonly string[]>>;
+  toggleAnswer: (
+    question: string,
+    answer: string,
+    isMultiselect: boolean,
+  ) => void;
   resetAnswers: () => void;
 };
 
 const Context = React.createContext<ContextT | undefined>(undefined);
 
 export function MatchmakerContext({ children }: React.PropsWithChildren) {
-  const [selectedAnswers, setSelectedAnswers] = React.useState<
-    Record<string, string | string[]>
+  const [responses, setResponses] = React.useState<
+    Record<string, readonly string[]>
   >({});
 
-  const setAnswer = React.useCallback(
-    (question: string, answer: string | string[]) => {
-      setSelectedAnswers((previous) => ({
-        ...previous,
-        [question]: answer,
-      }));
+  // const setAnswer = React.useCallback(
+  //   (question: string, answer: string | string[]) => {
+  //     setSelectedAnswers((previous) => ({
+  //       ...previous,
+  //       [question]: answer,
+  //     }));
+  //   },
+  //   [],
+  // );
+
+  const toggleAnswer = React.useCallback(
+    (question: string, answer: string, isMultiselect: boolean) => {
+      setResponses((previous) => {
+        const currentAnswers = previous[question] ?? [];
+
+        if (isMultiselect) {
+          const updatedAnswers = currentAnswers.includes(answer)
+            ? currentAnswers.filter((_) => _ !== answer)
+            : [...currentAnswers, answer];
+
+          return { ...previous, [question]: updatedAnswers };
+        }
+
+        return { ...previous, [question]: [answer] };
+      });
     },
     [],
   );
 
-  const toggleAnswer = React.useCallback((question: string, answer: string) => {
-    setSelectedAnswers((previous) => {
-      const current = previous[question];
-      const currentArray = Array.isArray(current) ? current : [];
-
-      if (currentArray.includes(answer)) {
-        return {
-          ...previous,
-          [question]: currentArray.filter((id) => id !== answer),
-        };
-      }
-
-      return {
-        ...previous,
-        [question]: [...currentArray, answer],
-      };
-    });
-  }, []);
-
   const resetAnswers = React.useCallback(() => {
-    setSelectedAnswers({});
+    setResponses({});
   }, []);
 
   const value = React.useMemo(
     () => ({
-      selectedAnswers,
-      setAnswer,
+      responses,
       toggleAnswer,
       resetAnswers,
     }),
-    [selectedAnswers, setAnswer, toggleAnswer, resetAnswers],
+    [responses, toggleAnswer, resetAnswers],
   );
 
   return <Context value={value}>{children}</Context>;

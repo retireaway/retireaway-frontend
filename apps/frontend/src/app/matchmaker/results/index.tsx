@@ -11,16 +11,16 @@ import { rankCountries } from "#/utils/matchmaker";
 import { useCompare } from "#/contexts/compare";
 
 export function MatchmakerResults() {
-  const { selectedAnswers } = useMatchmaker();
+  const { responses } = useMatchmaker();
 
   const results = React.useMemo(
-    () => rankCountries(COUNTRIES, selectedAnswers),
-    [selectedAnswers],
+    () => rankCountries(COUNTRIES, responses),
+    [responses],
   );
 
   const selectedCriteriaSlugs = React.useMemo(
     () =>
-      Object.values(selectedAnswers)
+      Object.values(responses)
         .flat()
         .flatMap(
           (answer) =>
@@ -31,7 +31,7 @@ export function MatchmakerResults() {
               >
             )[answer] ?? [],
         ),
-    [selectedAnswers],
+    [responses],
   );
 
   return (
