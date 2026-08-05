@@ -71,36 +71,86 @@ export function Dashboard() {
             .map((_) => _.country)
         : [];
 
+      const countryId = session.profile.country;
+
+      const profileCountry = COUNTRIES.find(
+        (country) => country.id === countryId,
+      )!;
+
       return (
         <Page>
-          <div className="mx-auto flex w-full max-w-280 flex-col px-6 py-12">
-            <header className="flex flex-col justify-between gap-6 rounded-xl border border-neutral-200 p-6 shadow-sm md:flex-row md:items-center">
-              <div className="flex items-center gap-4">
-                <div className="flex size-16 items-center justify-center rounded-full bg-primary/10">
-                  <Lucide.UserRound className="size-8 stroke-primary" />
-                </div>
-                <div>
-                  <h1 className="text-2xl font-bold tracking-tight text-neutral-900">
-                    {session.profile.name}
-                  </h1>
+          <div className="relative mb-56 h-80 border-b border-neutral-100 bg-neutral-50 md:mb-36">
+            <img
+              className="absolute size-full object-cover object-center"
+              src="/images/countries/panama/panama.webp"
+              alt="Dashboard cover"
+            />
+            <div className="absolute top-full left-1/2 w-full max-w-280 -translate-x-1/2 -translate-y-12 px-6 md:h-48">
+              <div className="flex h-auto w-full flex-col justify-between gap-6 rounded-sm border border-neutral-200 bg-white p-6 shadow-sm md:h-full md:flex-row md:items-start md:gap-0">
+                <div className="flex flex-col items-start gap-6 text-left md:flex-row md:items-center">
+                  <div className="hidden size-24 shrink-0 items-center justify-center rounded-full border border-neutral-200 bg-neutral-100 md:flex">
+                    <Lucide.UserRound className="size-10 stroke-neutral-400" />
+                  </div>
 
-                  <div className="h-1" />
+                  <div className="flex flex-col items-start">
+                    <h1 className="text-2xl font-bold tracking-tight text-neutral-900">
+                      {session.profile.name}
+                    </h1>
 
-                  <div className="flex items-center gap-2">
-                    <Lucide.Mail className="size-4 stroke-neutral-500" />
-                    <p className="text-sm font-medium text-neutral-600">
-                      {session.email}
-                    </p>
+                    <div className="mt-1 flex flex-wrap items-center justify-start gap-4 text-sm text-neutral-800">
+                      <div className="flex items-center gap-1.5">
+                        <Lucide.Mail className="size-4" />
+                        <span>{session.email}</span>
+                      </div>
+                      <div className="flex items-center gap-1.5">
+                        <div className="relative h-4 w-6 overflow-hidden rounded-xs">
+                          <img
+                            src={`https://flagcdn.com/w40/${profileCountry.code}.png`}
+                            srcSet={`https://flagcdn.com/w80/${profileCountry.code}.png 2x`}
+                            width="40"
+                            alt={profileCountry.name}
+                            className="absolute top-0 left-0 size-full object-cover object-center"
+                          />
+                        </div>
+                        <span>{profileCountry.name}</span>
+                      </div>
+                    </div>
+
+                    <div className="mt-4 flex flex-wrap items-center justify-start gap-x-4 gap-y-2 text-sm font-medium text-neutral-800">
+                      <span>{session.profile.age} years old</span>|
+                      <span>
+                        {session.profile.married ? "Married" : "Single"}
+                      </span>
+                      |
+                      <span>
+                        {new Intl.NumberFormat("en-US", {
+                          style: "currency",
+                          currency: "USD",
+                          notation: "compact",
+                          maximumFractionDigits: 2,
+                          compactDisplay: "short",
+                        }).format(session.profile.savings)}{" "}
+                        saved
+                      </span>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div className="flex items-center gap-2">
-                <div>
+                <div className="grid w-full grid-cols-2 gap-3 md:flex md:w-auto md:items-center">
+                  <Wouter.Link
+                    href="/user/settings"
+                    className="w-full md:w-auto"
+                  >
+                    <div className="flex h-10 w-full items-center justify-center gap-2 rounded-md border border-neutral-300 bg-white px-4 text-sm font-medium text-neutral-700 hover:bg-neutral-50 md:w-auto">
+                      <Lucide.Settings className="size-4" />
+                      Settings
+                    </div>
+                  </Wouter.Link>
+
                   {status === "Initial" && (
                     <button
                       type="button"
-                      className="flex h-11 items-center gap-2 rounded-s-full rounded-e-full border border-neutral-300 bg-white px-6 text-sm font-medium whitespace-nowrap text-neutral-900"
+                      className="flex h-10 w-full items-center justify-center gap-2 rounded-md bg-neutral-900 px-4 text-sm font-medium text-white hover:bg-neutral-800 md:w-auto"
                       onClick={() => {
                         setStatus(() => "Pending");
                         signOut()
@@ -114,8 +164,8 @@ export function Dashboard() {
                           });
                       }}
                     >
+                      <Lucide.LogOut className="size-4" />
                       Sign out
-                      <Lucide.LogOut className="size-4 stroke-neutral-900" />
                     </button>
                   )}
 
@@ -123,47 +173,42 @@ export function Dashboard() {
                     <button
                       disabled
                       type="button"
-                      className="flex h-11 items-center gap-2 rounded-s-full rounded-e-full border border-neutral-200 bg-neutral-50 px-6 text-sm font-medium whitespace-nowrap text-neutral-400"
+                      className="flex h-10 w-full items-center justify-center gap-2 rounded-md bg-neutral-100 px-4 text-sm font-medium text-neutral-400 md:w-auto"
                     >
-                      <span>Signing out</span>
-                      <Lucide.LoaderCircle className="size-3.5 animate-spin stroke-neutral-400" />
+                      <Lucide.LoaderCircle className="size-4 animate-spin" />
+                      Signing out
                     </button>
                   )}
                 </div>
-
-                <Wouter.Link href="/user/settings">
-                  <div className="flex size-11 items-center justify-center gap-2 rounded-s-full rounded-e-full border border-neutral-300 bg-white text-sm font-medium whitespace-nowrap text-neutral-900">
-                    <Lucide.Settings className="size-5 text-neutral-900" />
-                  </div>
-                </Wouter.Link>
               </div>
-            </header>
+            </div>
+          </div>
 
-            <div className="h-12" />
+          <div className="h-12" />
 
-            <section>
-              <div className="flex items-center justify-between">
-                <h2 className="text-xl font-bold tracking-tight text-neutral-900">
-                  Your Match Profile
-                </h2>
-                {hasMatchProfile && (
-                  <div className="flex items-center gap-4">
-                    <Wouter.Link href="/matchmaker/results">
-                      <span className="text-sm font-semibold text-primary hover:underline">
-                        View All
-                      </span>
-                    </Wouter.Link>
-                    <Wouter.Link href="/matchmaker">
-                      <span className="text-sm font-semibold text-neutral-500 hover:underline">
-                        Retake
-                      </span>
-                    </Wouter.Link>
-                  </div>
-                )}
-              </div>
-              <div className="h-4" />
-
-              {hasMatchProfile ? (
+          <div className="mx-auto flex w-full max-w-280 flex-col px-6 pb-12">
+            {hasMatchProfile ? (
+              <section>
+                <div className="flex items-center justify-between">
+                  <h2 className="text-xl font-bold tracking-tight text-neutral-900">
+                    Your Match Profile
+                  </h2>
+                  {hasMatchProfile && (
+                    <div className="flex items-center gap-4">
+                      <Wouter.Link href="/matchmaker/results">
+                        <span className="text-sm font-semibold text-primary hover:underline">
+                          View All
+                        </span>
+                      </Wouter.Link>
+                      <Wouter.Link href="/matchmaker">
+                        <span className="text-sm font-semibold text-neutral-500 hover:underline">
+                          Retake
+                        </span>
+                      </Wouter.Link>
+                    </div>
+                  )}
+                </div>
+                <div className="h-4" />
                 <ScrollArea.Root className="">
                   <ScrollArea.Viewport className="snap-x snap-mandatory">
                     <ScrollArea.Content className="flex gap-4 pb-4">
@@ -181,115 +226,108 @@ export function Dashboard() {
                     </ScrollArea.Content>
                   </ScrollArea.Viewport>
                 </ScrollArea.Root>
-              ) : (
-                <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-neutral-300 bg-neutral-50 p-8 text-center">
-                  <div className="mb-4 flex size-12 items-center justify-center rounded-full bg-primary/10">
-                    <Lucide.Sparkles className="size-6 text-primary" />
-                  </div>
-                  <h3 className="mb-2 text-lg font-bold text-neutral-900">
-                    Discover your ideal destinations
-                  </h3>
-                  <p className="mb-6 max-w-md text-sm text-neutral-500">
-                    Take our comprehensive lifestyle quiz to find the best
-                    countries that match your financial goals, climate
-                    preferences, and healthcare needs.
-                  </p>
-                  <Wouter.Link href="/matchmaker">
-                    <div className="flex h-11 items-center justify-center rounded-full bg-primary px-6 font-bold text-white shadow-sm transition-transform hover:scale-105 active:scale-95">
-                      Take the Quiz
-                    </div>
-                  </Wouter.Link>
+              </section>
+            ) : (
+              <div className="flex flex-col items-center justify-center rounded-sm border border-dashed border-neutral-300 bg-neutral-50 p-8 text-center">
+                <div className="mb-4 flex size-12 items-center justify-center rounded-full bg-primary/10">
+                  <Lucide.Sparkles className="size-6 text-primary" />
                 </div>
-              )}
-            </section>
-
-            <div className="h-12" />
-
-            <section>
-              <h2 className="text-xl font-bold tracking-tight text-neutral-900">
-                Saved Countries
-              </h2>
-              <div className="h-4" />
-              {savedCountries.length > 0 ? (
-                <ScrollArea.Root className="">
-                  <ScrollArea.Viewport className="snap-x snap-mandatory">
-                    <ScrollArea.Content className="flex gap-4 pb-4">
-                      {savedCountries.map((country) => (
-                        <div
-                          key={country.id}
-                          className="w-64 shrink-0 snap-start lg:w-72"
-                        >
-                          <SmallCountryCard country={country} />
-                        </div>
-                      ))}
-                    </ScrollArea.Content>
-                  </ScrollArea.Viewport>
-                </ScrollArea.Root>
-              ) : (
-                <p className="text-sm text-neutral-500">
-                  No saved countries yet.
+                <h3 className="mb-2 text-lg font-bold text-neutral-900">
+                  Discover your ideal destinations
+                </h3>
+                <p className="mb-6 max-w-md text-sm text-neutral-500">
+                  Take our comprehensive lifestyle quiz to find the best
+                  countries that match your financial goals, climate
+                  preferences, and healthcare needs.
                 </p>
-              )}
-            </section>
+                <Wouter.Link href="/matchmaker">
+                  <div className="flex h-11 items-center justify-center rounded-full bg-primary px-6 font-bold text-white shadow-sm transition-transform hover:scale-105 active:scale-95">
+                    Take the Quiz
+                  </div>
+                </Wouter.Link>
+              </div>
+            )}
 
-            <div className="h-12" />
+            {savedCountries.length > 0 && (
+              <>
+                <div className="h-12" />
+                <section>
+                  <h2 className="text-xl font-bold tracking-tight text-neutral-900">
+                    Saved Countries
+                  </h2>
+                  <div className="h-4" />
+                  <ScrollArea.Root className="">
+                    <ScrollArea.Viewport className="snap-x snap-mandatory">
+                      <ScrollArea.Content className="flex gap-4 pb-4">
+                        {savedCountries.map((country) => (
+                          <div
+                            key={country.id}
+                            className="w-64 shrink-0 snap-start lg:w-72"
+                          >
+                            <SmallCountryCard country={country} />
+                          </div>
+                        ))}
+                      </ScrollArea.Content>
+                    </ScrollArea.Viewport>
+                  </ScrollArea.Root>
+                </section>
+              </>
+            )}
 
-            <section>
-              <h2 className="text-xl font-bold tracking-tight text-neutral-900">
-                Saved Specialists
-              </h2>
-              <div className="h-4" />
-              {savedSpecialists.length > 0 ? (
-                <ScrollArea.Root className="">
-                  <ScrollArea.Viewport className="snap-x snap-mandatory">
-                    <ScrollArea.Content className="flex gap-4 pb-4">
-                      {savedSpecialists.map((specialist) => (
-                        <div
-                          key={specialist.id}
-                          className="w-76 shrink-0 snap-start lg:w-88"
-                        >
-                          <SpecialistCard specialist={specialist} />
-                        </div>
-                      ))}
-                    </ScrollArea.Content>
-                  </ScrollArea.Viewport>
-                </ScrollArea.Root>
-              ) : (
-                <p className="text-sm text-neutral-500">
-                  No saved specialists yet.
-                </p>
-              )}
-            </section>
+            {savedSpecialists.length > 0 && (
+              <>
+                <div className="h-12" />
+                <section>
+                  <h2 className="text-xl font-bold tracking-tight text-neutral-900">
+                    Saved Specialists
+                  </h2>
+                  <div className="h-4" />
+                  <ScrollArea.Root className="">
+                    <ScrollArea.Viewport className="snap-x snap-mandatory">
+                      <ScrollArea.Content className="flex gap-4 pb-4">
+                        {savedSpecialists.map((specialist) => (
+                          <div
+                            key={specialist.id}
+                            className="w-76 shrink-0 snap-start lg:w-88"
+                          >
+                            <SpecialistCard specialist={specialist} />
+                          </div>
+                        ))}
+                      </ScrollArea.Content>
+                    </ScrollArea.Viewport>
+                  </ScrollArea.Root>
+                </section>
+              </>
+            )}
 
-            <div className="h-12" />
-
-            <section>
-              <h2 className="text-xl font-bold tracking-tight text-neutral-900">
-                Saved Resources
-              </h2>
-              <div className="h-4" />
-              {savedResources.length > 0 ? (
-                <ScrollArea.Root className="">
-                  <ScrollArea.Viewport className="snap-x snap-mandatory">
-                    <ScrollArea.Content className="flex gap-4 pb-4">
-                      {savedResources.map((resource) => (
-                        <div
-                          key={resource.id}
-                          className="w-76 shrink-0 snap-start lg:w-84"
-                        >
-                          <ResourceCard resource={resource} />
-                        </div>
-                      ))}
-                    </ScrollArea.Content>
-                  </ScrollArea.Viewport>
-                </ScrollArea.Root>
-              ) : (
-                <p className="text-sm text-neutral-500">
-                  No saved resources yet.
-                </p>
-              )}
-            </section>
+            {savedResources.length > 0 && (
+              <>
+                <div className="h-12" />
+                <section>
+                  <h2 className="text-xl font-bold tracking-tight text-neutral-900">
+                    Saved Resources
+                  </h2>
+                  <div className="h-4" />
+                  <ScrollArea.Root className="">
+                    <ScrollArea.Viewport className="snap-x snap-mandatory">
+                      <ScrollArea.Content className="flex gap-4 pb-4">
+                        {savedResources.map((resource) => (
+                          <div
+                            key={resource.id}
+                            className="w-76 shrink-0 snap-start lg:w-84"
+                          >
+                            <ResourceCard resource={resource} />
+                          </div>
+                        ))}
+                      </ScrollArea.Content>
+                    </ScrollArea.Viewport>
+                  </ScrollArea.Root>
+                </section>
+              </>
+            )}
           </div>
+
+          <div className="h-12" />
         </Page>
       );
     }
