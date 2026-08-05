@@ -14,7 +14,7 @@ export function MatchmakerResults() {
   const { responses } = useMatchmaker();
 
   const results = React.useMemo(
-    () => rankCountries(COUNTRIES, responses),
+    () => rankCountries(COUNTRIES, responses).filter((_) => _.score > 0),
     [responses],
   );
 
@@ -33,6 +33,10 @@ export function MatchmakerResults() {
         ),
     [responses],
   );
+
+  if (results.length === 0) {
+    return <Wouter.Redirect to="/" replace />;
+  }
 
   return (
     <Page>
@@ -85,7 +89,7 @@ function Hero() {
         </p>
 
         <div className="flex flex-row flex-wrap items-start justify-start gap-1 sm:flex-row">
-          <Wouter.Link href="/matchmaker">
+          <Wouter.Link href="/">
             <div className="flex items-center justify-center gap-1 rounded-full border border-transparent bg-primary px-4 py-2 text-xs font-bold whitespace-nowrap text-white">
               Retake Quiz
             </div>

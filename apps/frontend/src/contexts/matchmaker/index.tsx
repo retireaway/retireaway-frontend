@@ -1,4 +1,5 @@
 import * as React from "react";
+import { useSession } from "#/contexts/session";
 
 type ContextT = {
   responses: Readonly<Record<string, readonly string[]>>;
@@ -13,19 +14,34 @@ type ContextT = {
 const Context = React.createContext<ContextT | undefined>(undefined);
 
 export function MatchmakerContext({ children }: React.PropsWithChildren) {
-  const [responses, setResponses] = React.useState<
-    Record<string, readonly string[]>
-  >({});
+  const session = useSession();
 
-  // const setAnswer = React.useCallback(
-  //   (question: string, answer: string | string[]) => {
-  //     setSelectedAnswers((previous) => ({
-  //       ...previous,
-  //       [question]: answer,
-  //     }));
-  //   },
-  //   [],
-  // );
+  if (session.tag === "Loading") {
+    return "loading...";
+  }
+
+  const defaultResponses =
+    session.tag === "NotAuthenticated" || session.profile === undefined
+      ? {}
+      : session.profile.matchmaker;
+
+  console.log(defaultResponses);
+
+  return (
+    <MatchmakerContext_ defaultResponses={defaultResponses}>
+      {children}
+    </MatchmakerContext_>
+  );
+}
+
+function MatchmakerContext_({
+  children,
+  defaultResponses,
+}: React.PropsWithChildren<{
+  defaultResponses: Readonly<Record<string, readonly string[]>>;
+}>) {
+  const [responses, setResponses] =
+    React.useState<Record<string, readonly string[]>>(defaultResponses);
 
   const toggleAnswer = React.useCallback(
     (question: string, answer: string, isMultiselect: boolean) => {

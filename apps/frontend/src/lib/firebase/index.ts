@@ -64,6 +64,7 @@ export async function onboard(uid: string, data: OnboardData): Promise<void> {
   return Firestore.setDoc(documentRef, {
     ...data,
     saved: {},
+    matchmaker: {},
     updatedAt: Firestore.serverTimestamp(),
     createdAt: Firestore.serverTimestamp(),
   });
@@ -109,6 +110,7 @@ type Profile = {
   readonly expenditure: number;
   readonly savings: number;
   readonly saved: Readonly<Record<string, SavedMetadata>>;
+  readonly matchmaker: Readonly<Record<string, readonly string[]>>;
   readonly updatedAt: number;
   readonly createdAt: number;
 };
@@ -198,5 +200,16 @@ export async function remove(uid: string, id: string): Promise<void> {
   return Firestore.updateDoc(documentRef, {
     updatedAt: Firestore.serverTimestamp(),
     [`saved.${id}`]: Firestore.deleteField(),
+  });
+}
+
+export async function saveMatchmakerResponses(
+  uid: string,
+  responses: Readonly<Record<string, readonly string[]>>,
+): Promise<void> {
+  const documentRef = Firestore.doc(firestore, "profiles", uid);
+  return Firestore.updateDoc(documentRef, {
+    updatedAt: Firestore.serverTimestamp(),
+    matchmaker: responses,
   });
 }

@@ -6,13 +6,15 @@ import { useMatchmaker } from "#/contexts/matchmaker";
 import QUESTIONS from "#/data/questions.json" with { type: "json" };
 import ANSWERS from "#/data/answers.json" with { type: "json" };
 import { Page } from "#/components/page";
-
-// export { Results } from "./results";
+import { useSession } from "#/contexts/session";
+import { saveMatchmakerResponses } from "#/lib/firebase";
 
 export function Matchmaker() {
+  const session = useSession();
   const [, setLocation] = Wouter.useLocation();
   const [currentStep, setCurrentStep] = React.useState(0);
   const { responses, toggleAnswer } = useMatchmaker();
+  const [isSavingResponses, setIsSavingResponses] = React.useState(false);
 
   const progress = ((currentStep + 1) / QUESTIONS.length) * 100;
   const question = QUESTIONS[currentStep];
@@ -23,7 +25,34 @@ export function Matchmaker() {
       setCurrentStep(currentStep + 1);
     } else {
       console.log(responses);
-      setLocation("/matchmaker/results");
+
+      switch (session.tag) {
+        case "Loading": {
+          return undefined;
+        }
+
+        case "NotAuthenticated": {
+          setLocation("/results");
+          return undefined;
+        }
+
+        case "Authenticated": {
+          setIsSavingResponses(true);
+
+          saveMatchmakerResponses(session.uid, responses)
+            .then(() => {
+              setLocation("/results");
+            })
+            .catch((error: unknown) => {
+              throw error;
+            })
+            .finally(() => {
+              setIsSavingResponses(false);
+            });
+
+          return undefined;
+        }
+      }
     }
   };
 
@@ -141,7 +170,11 @@ export function Matchmaker() {
                   : "pointer-events-none bg-neutral-50 text-neutral-300"
               }`}
             >
-              {currentStep === QUESTIONS.length - 1 ? "Get Results" : "Next"}
+              {isSavingResponses
+                ? "Loading..."
+                : currentStep === QUESTIONS.length - 1
+                  ? "Get Results"
+                  : "Next"}
             </button>
           </footer>
         </main>
