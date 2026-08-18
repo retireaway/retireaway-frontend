@@ -11,9 +11,21 @@ import { rankCountries } from "#/utils/matchmaker";
 import COUNTRIES from "#/data/countries.json";
 import SPECIALISTS from "#/data/specialists.json";
 import RESOURCES from "#/data/resources.json";
+import ANSWERS from "#/data/answers.json";
 import { SpecialistCard } from "#/components/specialist-card";
 import { ResourceCard } from "#/components/resource-card";
 import type { ResourceT } from "#/types/resource";
+
+const CATEGORY_LABELS: Record<string, string> = {
+  "monthly-budget": "Budget",
+  "ideal-climate": "Climate",
+  "healthcare-priority": "Healthcare",
+  "safety-priority": "Safety",
+  "language-proficiency": "Language",
+  "social-environment": "Social",
+  "residency-process": "Residency",
+  "preferred-region": "Region",
+};
 
 export function Dashboard() {
   const session = useSession();
@@ -188,45 +200,107 @@ export function Dashboard() {
 
           <div className="mx-auto flex w-full max-w-280 flex-col px-6 pb-12">
             {hasMatchProfile ? (
-              <section>
-                <div className="flex items-center justify-between">
-                  <h2 className="text-xl font-bold tracking-tight text-neutral-900">
-                    Your Match Profile
-                  </h2>
-                  {hasMatchProfile && (
-                    <div className="flex items-center gap-4">
-                      <Wouter.Link href="/matchmaker/results">
-                        <span className="text-sm font-semibold text-primary hover:underline">
-                          View All
-                        </span>
-                      </Wouter.Link>
-                      <Wouter.Link href="/matchmaker">
-                        <span className="text-sm font-semibold text-neutral-500 hover:underline">
-                          Retake
-                        </span>
-                      </Wouter.Link>
-                    </div>
-                  )}
-                </div>
-                <div className="h-4" />
-                <ScrollArea.Root className="">
-                  <ScrollArea.Viewport className="snap-x snap-mandatory">
-                    <ScrollArea.Content className="flex gap-4 pb-4">
-                      {topMatches.map((country, index) => (
-                        <div
-                          key={country.id}
-                          className="w-64 shrink-0 snap-start lg:w-72"
-                        >
-                          <SmallCountryCard
-                            country={country}
-                            rank={index + 1}
-                          />
+              <>
+                <section className="">
+                  <header className="">
+                    <Wouter.Link href="/matchmaker" className="contents">
+                      <div className="flex items-start justify-between gap-0">
+                        <header className="">
+                          <h3 className="text-xl font-bold tracking-tight text-neutral-900">
+                            Your retirement preferences
+                          </h3>
+
+                          <p className="text-sm text-neutral-600">
+                            Update these anytime as your lifestyle changes.
+                          </p>
+                        </header>
+
+                        <div className="mt-2 flex size-7 shrink-0 items-center justify-center rounded-full border border-neutral-600 md:mt-0">
+                          <Lucide.Settings className="size-5 shrink-0 stroke-neutral-700" />
                         </div>
-                      ))}
-                    </ScrollArea.Content>
-                  </ScrollArea.Viewport>
-                </ScrollArea.Root>
-              </section>
+                      </div>
+                    </Wouter.Link>
+                  </header>
+
+                  <div className="h-6" />
+
+                  <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+                    {Object.entries(session.profile.matchmaker).map(
+                      ([category, answerIds]) => {
+                        const categoryName =
+                          CATEGORY_LABELS[category] ?? category;
+                        const answerLabels = answerIds
+                          .map(
+                            (id) =>
+                              ANSWERS.find((a) => a.slug === id)?.title ?? id,
+                          )
+                          .join(", ");
+
+                        return (
+                          <div
+                            key={category}
+                            className="flex flex-col gap-1 rounded-lg border border-neutral-200 bg-white p-3 shadow-xs"
+                          >
+                            <span className="text-[11px] font-bold tracking-wider text-neutral-400 uppercase">
+                              {categoryName}
+                            </span>
+                            <span className="text-sm font-medium text-neutral-800">
+                              {answerLabels}
+                            </span>
+                          </div>
+                        );
+                      },
+                    )}
+                  </div>
+                </section>
+
+                <div className="h-10" />
+
+                <section>
+                  <header className="">
+                    <Wouter.Link
+                      href="/matchmaker/results"
+                      className="contents"
+                    >
+                      <div className="flex items-start justify-between gap-0">
+                        <header className="">
+                          <h3 className="mb-2 text-xl font-bold tracking-tight text-neutral-900">
+                            Your retirement matches
+                          </h3>
+
+                          <p className="text-sm text-neutral-600">
+                            Handpicked retirement destinations tailored to you
+                          </p>
+                        </header>
+
+                        <div className="mt-2 flex size-7 shrink-0 items-center justify-center rounded-full border border-neutral-600">
+                          <Lucide.ArrowRight className="size-5 shrink-0 stroke-neutral-700" />
+                        </div>
+                      </div>
+                    </Wouter.Link>
+                  </header>
+
+                  <div className="h-6" />
+
+                  <ScrollArea.Root className="">
+                    <ScrollArea.Viewport className="snap-x snap-mandatory">
+                      <ScrollArea.Content className="flex gap-4 pb-4">
+                        {topMatches.map((country, index) => (
+                          <div
+                            key={country.id}
+                            className="w-64 shrink-0 snap-start lg:w-72"
+                          >
+                            <SmallCountryCard
+                              country={country}
+                              rank={index + 1}
+                            />
+                          </div>
+                        ))}
+                      </ScrollArea.Content>
+                    </ScrollArea.Viewport>
+                  </ScrollArea.Root>
+                </section>
+              </>
             ) : (
               <div className="flex flex-col items-center justify-center rounded-sm border border-dashed border-neutral-300 bg-neutral-50 p-8 text-center">
                 <div className="mb-4 flex size-12 items-center justify-center rounded-full bg-primary/10">

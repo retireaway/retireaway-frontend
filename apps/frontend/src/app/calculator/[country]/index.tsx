@@ -12,10 +12,16 @@ import { ICONS } from "#/config";
 import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import { useParametersCountry } from "#/hooks";
 import { MatchmakerCard } from "#/components/matchmaker-card";
+import { useSession } from "#/contexts/session";
 
 export function Calculator() {
+  const session = useSession();
   const country = useParametersCountry();
   const [, navigate] = Wouter.useLocation();
+
+  if (session.tag === "Loading") {
+    return "loading";
+  }
 
   const formatter = new Intl.NumberFormat("en-US", {
     style: "currency",
@@ -24,6 +30,13 @@ export function Calculator() {
     maximumFractionDigits: 2,
     compactDisplay: "short",
   });
+
+  const defaultValues =
+    session.tag === "NotAuthenticated" || session.profile === undefined
+      ? {}
+      : {
+          age: session.profile.age,
+        };
 
   return (
     <Page>
@@ -216,6 +229,7 @@ export function Calculator() {
                 </Field.Label>
                 <div className="h-4" />
                 <Input
+                  defaultValue={defaultValues.age}
                   required
                   type="number"
                   name="retirementAge"

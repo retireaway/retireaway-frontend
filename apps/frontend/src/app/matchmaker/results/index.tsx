@@ -95,7 +95,7 @@ function Hero() {
             </div>
           </Wouter.Link>
 
-          <Wouter.Link href="/explore">
+          <Wouter.Link href="~/explore">
             <div className="flex items-center justify-center gap-1 rounded-full border border-neutral-200 bg-white px-4 py-2 text-xs font-bold text-neutral-500">
               Explore
             </div>
@@ -246,7 +246,7 @@ export function CardX({
       </header>
 
       <div className="grid grid-cols-1 gap-1 p-2">
-        <Wouter.Link href={`/country/${country.slug}`}>
+        <Wouter.Link href={`~/country/${country.slug}`}>
           <div className="flex items-center justify-center rounded-full bg-black p-3 text-sm font-semibold whitespace-nowrap text-white">
             View Details
           </div>
