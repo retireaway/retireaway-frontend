@@ -1,4 +1,4 @@
-import { Navbar, Hero } from "./sections";
+import { Navbar, Hero, Stats, Pitfalls, Compare, Journey } from "./sections";
 
 export function Home() {
   return (
@@ -7,7 +7,13 @@ export function Home() {
       <div className="h-16" />
       <Hero />
       <div className="h-16" />
-      <div className="h-16" />
+      <Stats />
+      <div className="h-16 lg:h-24" />
+      <Pitfalls />
+      <div className="h-16 lg:h-24" />
+      <Compare />
+      <div className="h-16 lg:h-24" />
+      <Journey />
     </div>
   );
 }

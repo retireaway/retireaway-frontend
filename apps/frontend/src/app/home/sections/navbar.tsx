@@ -1,5 +1,7 @@
 import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
+import { Dialog } from "@base-ui/react/dialog";
+import { sidebarDialogHandle } from "#/components/sidebar/handle";
 
 export function Navbar() {
   return (
@@ -14,6 +16,12 @@ export function Navbar() {
           </div>
         </Wouter.Link>
 
+        <nav className="flex lg:hidden">
+          <Dialog.Trigger handle={sidebarDialogHandle}>
+            <Lucide.Menu className="size-6 stroke-brand-text" />
+          </Dialog.Trigger>
+        </nav>
+
         <nav className="hidden flex-wrap items-center justify-end gap-5 lg:flex">
           <a
             href="#compare"
@@ -21,32 +29,31 @@ export function Navbar() {
           >
             Why us
           </a>
+
           <Wouter.Link
             href="/explore"
             className="text-sm text-brand-text-muted no-underline transition-colors hover:text-brand-primary-dark"
           >
             Destinations
           </Wouter.Link>
+
           <a
             href="#journey"
             className="text-sm text-brand-text-muted no-underline transition-colors hover:text-brand-primary-dark"
           >
             The 5 stages
           </a>
+
           <a
             href="#faq"
             className="text-sm text-brand-text-muted no-underline transition-colors hover:text-brand-primary-dark"
           >
             FAQ
           </a>
+
           <Wouter.Link href="/auth/login">
-            <span className="cursor-pointer text-sm text-brand-text-muted no-underline transition-colors hover:text-brand-primary-dark">
-              Login
-            </span>
-          </Wouter.Link>
-          <Wouter.Link href="/matchmaker">
             <span className="cursor-pointer rounded-full bg-brand-primary px-5 py-2.5 text-sm font-medium text-brand-surface no-underline transition-colors hover:bg-brand-primary-dark">
-              Start free
+              Login
             </span>
           </Wouter.Link>
         </nav>

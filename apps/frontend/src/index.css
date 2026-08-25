@@ -21,19 +21,19 @@
   --color-il-blue: #002c4e;
   --color-il-yellow: #fbe232;
   --color-accent: #e74c3c;
-  
+
   /* Brand colors from new draft */
-  --color-brand-surface: #F8F5EF;
-  --color-brand-surface-light: #FFFDF9;
-  --color-brand-base: #14120F; /* base dark for opacity like border-brand-base/10 */
-  --color-brand-primary: #1C3B30;
-  --color-brand-primary-dark: #132A21;
-  --color-brand-primary-light: #9CC4AA;
-  --color-brand-text: #221E18;
-  --color-brand-text-muted: #5E574E;
-  --color-brand-text-light: #7C7267;
-  --color-brand-text-lighter: #8A8177;
-  --color-brand-accent: #B4442E;
+  --color-brand-surface: #f8f5ef;
+  --color-brand-surface-light: #fffdf9;
+  --color-brand-base: #14120f; /* base dark for opacity like border-brand-base/10 */
+  --color-brand-primary: #1c3b30;
+  --color-brand-primary-dark: #132a21;
+  --color-brand-primary-light: #9cc4aa;
+  --color-brand-text: #221e18;
+  --color-brand-text-muted: #5e574e;
+  --color-brand-text-light: #7c7267;
+  --color-brand-text-lighter: #8a8177;
+  --color-brand-accent: #b4442e;
 }
 
 body {

@@ -37,14 +37,14 @@ export function Hero() {
         </div>
 
         <div className="relative">
-          <div className="relative flex min-h-95 items-start overflow-hidden rounded-2xl border border-brand-base bg-black md:h-140">
+          <div className="relative flex min-h-95 items-start overflow-hidden rounded-2xl bg-black md:h-132">
             <img
-              className="size-full object-cover object-center opacity-95"
+              className="size-full object-cover object-[center_25%] opacity-95"
               src="/images/couple.jpg"
             />
           </div>
 
-          <div className="absolute right-auto -bottom-4 -left-4 flex w-9/10 max-w-xs flex-col gap-4 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-4 shadow-xl lg:-bottom-8 lg:-left-8 lg:p-6">
+          <div className="absolute right-auto -bottom-4 -left-4 flex w-9/10 max-w-xs flex-col gap-4 rounded-lg border border-brand-base/20 bg-brand-surface-light p-4 shadow-xl lg:-bottom-4 lg:-left-8 lg:p-6">
             <div className="flex items-center justify-between gap-3">
               <span className="text-sm font-semibold tracking-tight text-brand-text">
                 Your Portugal plan
