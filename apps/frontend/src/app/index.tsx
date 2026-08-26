@@ -10,7 +10,8 @@ import { Country } from "#/app/country/[slug]";
 import { Specialist } from "#/app/specialist/[slug]";
 import { Explore } from "#/app/explore";
 import { Matchmaker } from "#/app/matchmaker";
-import { MatchmakerResults } from "#/app/matchmaker/results";
+import { MatchmakerResults } from "#/app/matchmaker/results/v1";
+import { MatchmakerResultsV2 } from "#/app/matchmaker/results/v2";
 import { Compare } from "#/app/compare";
 import { MatchmakerContext } from "#/contexts/matchmaker";
 import { CompareContext } from "#/contexts/compare";
@@ -74,8 +75,12 @@ export function App() {
                 <Matchmaker />
               </Wouter.Route>
 
-              <Wouter.Route path="/results">
+              <Wouter.Route path="/results/v1">
                 <MatchmakerResults />
+              </Wouter.Route>
+
+              <Wouter.Route path="/results/v2">
+                <MatchmakerResultsV2 />
               </Wouter.Route>
             </MatchmakerContext>
           </Wouter.Route>

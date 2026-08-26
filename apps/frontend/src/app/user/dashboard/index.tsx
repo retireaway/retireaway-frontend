@@ -259,7 +259,7 @@ export function Dashboard() {
                 <section>
                   <header className="">
                     <Wouter.Link
-                      href="/matchmaker/results"
+                      href="/matchmaker/results/v2"
                       className="contents"
                     >
                       <div className="flex items-start justify-between gap-0">

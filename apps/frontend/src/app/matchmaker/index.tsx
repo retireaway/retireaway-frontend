@@ -32,7 +32,7 @@ export function Matchmaker() {
         }
 
         case "NotAuthenticated": {
-          setLocation("/results");
+          setLocation("/results/v2");
           return undefined;
         }
 
@@ -41,7 +41,7 @@ export function Matchmaker() {
 
           saveMatchmakerResponses(session.uid, responses)
             .then(() => {
-              setLocation("/results");
+              setLocation("/results/v2");
             })
             .catch((error: unknown) => {
               throw error;
