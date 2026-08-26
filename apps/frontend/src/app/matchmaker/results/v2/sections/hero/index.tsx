@@ -90,7 +90,7 @@ export function Hero() {
                 {/* Full-width Rounded-full Explore Portugal Button in Brand Primary Light */}
                 <div className="w-full pt-4">
                   <Wouter.Link
-                    href="/country/portugal"
+                    href="~/country/portugal"
                     className="block w-full"
                   >
                     <span className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-brand-primary-light px-5 py-3 text-xs font-semibold tracking-wide text-brand-primary-dark shadow-md transition-all hover:bg-brand-primary-light/90 hover:shadow-lg sm:text-sm">
@@ -401,9 +401,9 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Bottom CTA Block (Full Rounded Button) */}
+          {/* Bottom CTA Block pointing to ~/planning/portugal */}
           <div className="mt-auto flex flex-col gap-2.5 border-t border-brand-base/10 pt-4">
-            <Wouter.Link href="/auth/login" className="w-full">
+            <Wouter.Link href="~/planning/portugal" className="w-full">
               <span className="inline-flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-full bg-brand-primary px-8 py-4 text-base font-bold text-brand-surface shadow-[0_12px_26px_-14px_rgba(28,59,48,0.8)] transition-all hover:bg-brand-primary-dark hover:shadow-lg">
                 Start Planning for Portugal
                 <Lucide.MoveRight className="size-5" />

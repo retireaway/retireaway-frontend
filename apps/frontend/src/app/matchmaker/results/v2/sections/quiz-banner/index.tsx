@@ -10,7 +10,7 @@ export function QuizBanner() {
         </p>
 
         <div className="flex flex-wrap items-center gap-3">
-          <Wouter.Link href="/matchmaker">
+          <Wouter.Link href="~/matchmaker">
             <div className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-brand-surface px-6 py-3.5 transition-colors hover:bg-white">
               <span className="text-sm font-semibold text-brand-text lg:text-base">
                 Retake quiz
@@ -19,7 +19,7 @@ export function QuizBanner() {
             </div>
           </Wouter.Link>
 
-          <Wouter.Link href="/explore">
+          <Wouter.Link href="~/explore">
             <span className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-brand-surface/30 px-6 py-3.5 transition-colors hover:border-brand-surface">
               <span className="text-sm font-semibold text-brand-surface lg:text-base">
                 Explore

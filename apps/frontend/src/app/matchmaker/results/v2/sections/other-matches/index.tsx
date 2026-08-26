@@ -104,7 +104,7 @@ export function OtherMatches() {
 
             {/* CTA Button */}
             <div className="w-full pt-1">
-              <Wouter.Link href="/auth/login" className="block w-full">
+              <Wouter.Link href="~/auth/login" className="block w-full">
                 <span className="inline-flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-full bg-brand-primary px-8 py-3.5 text-sm font-bold text-white shadow-md transition-all hover:bg-brand-primary-dark hover:shadow-lg sm:text-base">
                   Sign in to view all matches
                   <Lucide.MoveRight className="size-4.5" />

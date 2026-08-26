@@ -60,9 +60,9 @@ export function MatchUpsell() {
             regulations, tax treaties, or living costs shift.
           </p>
 
-          {/* Action Button (Retake quiz removed and moved to dedicated banner) */}
+          {/* Action Buttons */}
           <div className="flex flex-wrap gap-3 pt-1">
-            <Wouter.Link href="/auth/login">
+            <Wouter.Link href="~/auth/login">
               <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-brand-primary px-7 py-4 text-base font-semibold text-brand-surface no-underline shadow-[0_12px_26px_-14px_rgba(28,59,48,0.75)] transition-colors hover:bg-brand-primary-dark">
                 Sign in to unlock matches <Lucide.MoveRight className="size-5" />
               </span>
@@ -101,7 +101,7 @@ export function MatchUpsell() {
                   </span>
                 </div>
 
-                {/* Right: Match Score + "Plan" Button */}
+                {/* Right: Match Score + "Plan" Button with absolute ~/planning/:country path */}
                 <div className="flex items-center gap-6 sm:gap-8">
                   <div className="flex items-center gap-1">
                     <span className="text-xs font-bold text-brand-primary sm:text-sm">
@@ -112,9 +112,7 @@ export function MatchUpsell() {
                     </span>
                   </div>
 
-                  <Wouter.Link
-                    href={`/auth/login?intent=plan&country=${country.slug}`}
-                  >
+                  <Wouter.Link href={`~/planning/${country.slug}`}>
                     <span className="inline-flex cursor-pointer items-center justify-center rounded-full bg-brand-primary/10 px-4 py-1 text-xs font-semibold text-brand-primary transition-all hover:bg-brand-primary hover:text-white sm:px-4.5 sm:py-1.5">
                       Plan
                     </span>

@@ -18,6 +18,7 @@ import { CompareContext } from "#/contexts/compare";
 import { CompareButton } from "#/components/comparebar";
 import { Calculator } from "#/app/calculator/[country]";
 import { CalculatorResults } from "#/app/calculator/[country]/results";
+import { Planning } from "#/app/planning/[country]";
 import SidebarDialog from "#/components/sidebar";
 
 export function App() {
@@ -91,6 +92,14 @@ export function App() {
 
           <Wouter.Route path="/calculator/:country/results">
             <CalculatorResults />
+          </Wouter.Route>
+
+          <Wouter.Route path="/planning">
+            <Wouter.Redirect to="/planning/portugal" replace />
+          </Wouter.Route>
+
+          <Wouter.Route path="/planning/:country">
+            <Planning />
           </Wouter.Route>
         </Wouter.Router>
 

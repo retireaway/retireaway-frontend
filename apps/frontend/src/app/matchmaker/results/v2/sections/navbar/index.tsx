@@ -23,7 +23,7 @@ export function Navbar() {
         </nav>
 
         <nav className="hidden flex-wrap items-center justify-end gap-5 lg:flex">
-          <Wouter.Link href="/auth/login">
+          <Wouter.Link href="~/auth/login">
             <span className="cursor-pointer rounded-full bg-brand-primary px-5 py-2.5 text-sm font-medium text-brand-surface no-underline transition-colors hover:bg-brand-primary-dark">
               Login
             </span>
