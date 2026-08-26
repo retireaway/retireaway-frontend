@@ -5,7 +5,7 @@ import { sidebarDialogHandle } from "#/components/sidebar/handle";
 
 export function Navbar() {
   return (
-    <header className="sticky top-0 z-50 border-b border-brand-base/10 bg-brand-surface/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-brand-base/10 bg-white/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-310 flex-wrap items-center justify-between gap-4 px-8">
         <Wouter.Link href="/">
           <div className="flex cursor-pointer items-center gap-0.5 text-brand-text no-underline">
