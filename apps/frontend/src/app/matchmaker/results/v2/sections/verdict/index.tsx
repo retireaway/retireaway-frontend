@@ -3,7 +3,7 @@ import * as Lucide from "lucide-react";
 
 export function MatchVerdict() {
   return (
-    <section className="mx-auto max-w-310 px-6 py-12 lg:px-8 lg:py-16">
+    <section className="mx-auto max-w-310 px-8 py-16">
       {/* Section Header */}
       <div className="flex flex-col gap-4 border-b border-brand-base/10 pb-8">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -21,7 +21,7 @@ export function MatchVerdict() {
             <span className="text-sm font-medium tracking-wide text-brand-text-lighter">
               Based on your answers, you matched with...
             </span>
-            <h2 className="text-4xl font-semibold tracking-tighter text-brand-text md:text-5xl lg:text-6xl">
+            <h2 className="text-6xl font-semibold tracking-tighter text-brand-text">
               Portugal 🇵🇹
             </h2>
           </div>
@@ -41,7 +41,7 @@ export function MatchVerdict() {
           </div>
         </div>
 
-        <p className="max-w-180 text-base leading-relaxed text-brand-text-muted lg:text-lg">
+        <p className="max-w-180 text-lg leading-relaxed text-brand-text-muted">
           We analyzed your lifestyle preferences against 30+ destinations. Portugal ranked as your top match because it delivers on your exact requirements across budget, healthcare, visa simplicity, and climate.
         </p>
       </div>
@@ -57,9 +57,9 @@ export function MatchVerdict() {
           </span>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-3 gap-4">
           {/* Criterion 1: Budget (affordability-high) */}
-          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm transition-shadow hover:shadow-md">
+          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm">
             <div className="flex items-center justify-between">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide text-brand-text-lighter uppercase">
                 <Lucide.Wallet className="size-3.5 text-brand-primary" />
@@ -86,7 +86,7 @@ export function MatchVerdict() {
           </div>
 
           {/* Criterion 2: Healthcare (healthcare-quality-high) */}
-          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm transition-shadow hover:shadow-md">
+          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm">
             <div className="flex items-center justify-between">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide text-brand-text-lighter uppercase">
                 <Lucide.ShieldCheck className="size-3.5 text-brand-primary" />
@@ -113,7 +113,7 @@ export function MatchVerdict() {
           </div>
 
           {/* Criterion 3: Climate (climate-mediterranean & tag-warm-weather) */}
-          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm transition-shadow hover:shadow-md">
+          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm">
             <div className="flex items-center justify-between">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide text-brand-text-lighter uppercase">
                 <Lucide.Sun className="size-3.5 text-brand-primary" />
@@ -140,7 +140,7 @@ export function MatchVerdict() {
           </div>
 
           {/* Criterion 4: Visa Ease (visa-ease-high) */}
-          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm transition-shadow hover:shadow-md">
+          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm">
             <div className="flex items-center justify-between">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide text-brand-text-lighter uppercase">
                 <Lucide.FileCheck className="size-3.5 text-brand-primary" />
@@ -167,7 +167,7 @@ export function MatchVerdict() {
           </div>
 
           {/* Criterion 5: Safety (safety-quality-high) */}
-          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm transition-shadow hover:shadow-md">
+          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm">
             <div className="flex items-center justify-between">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide text-brand-text-lighter uppercase">
                 <Lucide.Shield className="size-3.5 text-brand-primary" />
@@ -194,7 +194,7 @@ export function MatchVerdict() {
           </div>
 
           {/* Criterion 6: Expat Community (community-established & english-commonly-used) */}
-          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm transition-shadow hover:shadow-md">
+          <div className="flex flex-col gap-3 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-5 shadow-sm">
             <div className="flex items-center justify-between">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide text-brand-text-lighter uppercase">
                 <Lucide.Users className="size-3.5 text-brand-primary" />

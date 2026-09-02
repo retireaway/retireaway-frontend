@@ -4,7 +4,7 @@ import type { CountryT } from "#/types/country";
 
 export function Slot1({ country }: { country: CountryT }) {
   return (
-    <div className="relative flex min-h-100 items-end overflow-hidden rounded-xl px-4 py-6 lg:min-h-60">
+    <div className="relative flex min-h-60 items-end overflow-hidden rounded-xl px-4 py-6">
       <img
         src={`/images/countries/${country.slug}/${country.slug}.webp`}
         alt="Portugal"
@@ -24,13 +24,13 @@ export function Slot1({ country }: { country: CountryT }) {
         </div>
 
         <div className="flex flex-col items-center gap-1">
-          <h2 className="w-full text-center text-2xl font-extrabold tracking-tighter text-white uppercase sm:text-3xl">
+          <h2 className="w-full text-center text-3xl font-extrabold tracking-tighter text-white uppercase">
             {country.name}
           </h2>
 
           <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-white drop-shadow-md">
             <div className="flex items-center gap-0.5">
-              <p className="border-b border-white text-xs font-semibold text-white lg:text-sm">
+              <p className="border-b border-white text-sm font-semibold text-white">
                 {country.subregion}
               </p>
             </div>
@@ -38,7 +38,7 @@ export function Slot1({ country }: { country: CountryT }) {
             <Lucide.CircleSmall className="size-2 fill-white stroke-white" />
 
             <div className="flex items-center gap-0.5">
-              <p className="border-b border-white text-xs font-semibold text-white lg:text-sm">
+              <p className="border-b border-white text-sm font-semibold text-white">
                 {country.climate}
               </p>
             </div>
@@ -55,7 +55,7 @@ export function Slot1({ country }: { country: CountryT }) {
             className="block w-full"
           >
             <div className="flex items-center justify-center gap-2 rounded-full bg-brand-primary-light px-6 py-3">
-              <p className="text-xs font-semibold tracking-wide text-brand-primary-dark sm:text-sm">
+              <p className="text-sm font-semibold tracking-wide text-brand-primary-dark">
                 Explore {country.name}
               </p>
 

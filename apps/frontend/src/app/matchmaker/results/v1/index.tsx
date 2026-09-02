@@ -47,7 +47,7 @@ export function MatchmakerResults() {
           <section className="animate-in fade-in slide-in-from-bottom-8 mb-20 duration-1000">
             <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-4">
               {results.slice(0, 16).map((result) => {
-                const { country, score, matchedCriteria } = result;
+                const { country, score, criteria: matchedCriteria } = result;
 
                 const unmatchedCons = CRITERIA.filter(
                   (c) =>

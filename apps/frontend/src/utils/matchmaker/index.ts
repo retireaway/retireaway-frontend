@@ -110,11 +110,13 @@ export function doesMeetCriterion(country: CountryT, slug: string): boolean {
   }
 }
 
-export type MatchResultT = {
+export type RankingT = {
   country: CountryT;
   score: number;
-  matchedCriteria: string[];
-  totalCriteria: number;
+  criteria: {
+    pass: readonly string[];
+    fail: readonly string[];
+  };
 };
 
 type AnswerConfig = {
@@ -125,8 +127,7 @@ type AnswerConfig = {
 export function rankCountries(
   countries: readonly CountryT[],
   responses: Readonly<Record<string, readonly string[]>>,
-): MatchResultT[] {
-  // 1. Get configurations for selected answers
+): RankingT[] {
   const answerConfigs = Object.values(responses)
     .flat()
     .map((slug) => (ANSWERS_TO_CRITERIA as Record<string, AnswerConfig>)[slug])
@@ -137,18 +138,24 @@ export function rankCountries(
     0,
   );
 
-  // 2. Map over countries and calculate scores
-  const results: MatchResultT[] = countries.map((country) => {
-    const matchedCriteria: string[] = [];
+  const results: RankingT[] = countries.map((country) => {
+    const pass: string[] = [];
+    const fail: string[] = [];
+
     let matchedWeight = 0;
 
     for (const config of answerConfigs) {
-      // For each answer choice, check if country meets ALL associated criteria
       const isMatch =
         config.criteria.length > 0 &&
         config.criteria.every((slug) => {
           const doesMeet = doesMeetCriterion(country, slug);
-          if (doesMeet) matchedCriteria.push(slug);
+
+          if (doesMeet) {
+            pass.push(slug);
+          } else {
+            fail.push(slug);
+          }
+
           return doesMeet;
         });
 
@@ -165,11 +172,20 @@ export function rankCountries(
     return {
       country,
       score,
-      matchedCriteria,
-      totalCriteria: matchedCriteria.length,
+      criteria: { pass, fail },
     };
   });
 
-  // 3. Sort by score descending
   return results.toSorted((a, b) => b.score - a.score);
+}
+
+type UserResponses = Record<string, readonly string[]>;
+
+export function responsesToCriteria(responses: UserResponses) {
+  return Object.values(responses)
+    .flat()
+    .flatMap((answer) => {
+      type Answer = keyof typeof ANSWERS_TO_CRITERIA;
+      return ANSWERS_TO_CRITERIA[answer as Answer] ?? [];
+    });
 }

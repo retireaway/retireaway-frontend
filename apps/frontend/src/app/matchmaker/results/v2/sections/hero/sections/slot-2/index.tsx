@@ -31,7 +31,7 @@ export function Slot2({ country }: { country: CountryT }) {
   };
 
   return (
-    <div className="hidden flex-col justify-between gap-4 rounded-xl border border-brand-base/10 px-4 py-6 lg:flex">
+    <div className="flex flex-col justify-between gap-4 rounded-xl border border-brand-base/10 px-4 py-6">
       <div className="flex grow">
         <Slot2RadarChart country={country} />
       </div>
@@ -184,6 +184,7 @@ function Slot2RadarChart({ country }: { country: CountryT }) {
         ],
       }}
       options={{
+        animation: false,
         layout: {
           padding: 6,
         },

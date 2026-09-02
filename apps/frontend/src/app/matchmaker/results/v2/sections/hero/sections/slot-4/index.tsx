@@ -27,14 +27,14 @@ export function Slot4({ country }: { country: CountryT }) {
 
       <div className="h-6" />
 
-      <h2 className="text-xl font-semibold tracking-tight text-brand-text sm:text-3xl">
+      <h2 className="text-3xl font-semibold tracking-tight text-brand-text">
         Everything you need to relocate to{" "}
         <span className="text-brand-primary">{country.name}</span>
       </h2>
 
       <div className="h-2" />
 
-      <p className="text-xs leading-relaxed text-brand-text-muted sm:text-sm">
+      <p className="text-sm leading-relaxed text-brand-text-muted">
         From checking your D7 visa eligibility to scouting trips and taxes—we
         map out every milestone so you never miss a deadline.
       </p>
