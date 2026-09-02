@@ -8,7 +8,7 @@ import {
 
 export function MatchmakerResultsV2() {
   return (
-    <div className="min-h-screen overflow-x-hidden bg-white">
+    <div className="min-h-screen overflow-x-hidden bg-white pb-24">
       <Navbar />
       <Hero />
       <QuizBanner />

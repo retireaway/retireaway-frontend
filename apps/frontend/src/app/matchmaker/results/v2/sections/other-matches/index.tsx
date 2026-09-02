@@ -74,7 +74,7 @@ export function OtherMatches() {
                 <CardX
                   country={country}
                   score={score}
-                  cons={unmatchedCons}
+                  cons={unmatchedCons.map((item) => item.description)}
                 />
               </li>
             );
