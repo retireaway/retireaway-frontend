@@ -10,8 +10,7 @@ import { Country } from "#/app/country/[slug]";
 import { Specialist } from "#/app/specialist/[slug]";
 import { Explore } from "#/app/explore";
 import { Matchmaker } from "#/app/matchmaker";
-import { MatchmakerResults } from "#/app/matchmaker/results/v1";
-import { MatchmakerResultsV2 } from "#/app/matchmaker/results/v2";
+import { MatchmakerRankings } from "#/app/matchmaker/rankings";
 import { Compare } from "#/app/compare";
 import { MatchmakerContext } from "#/contexts/matchmaker";
 import { CompareContext } from "#/contexts/compare";
@@ -76,12 +75,8 @@ export function App() {
                 <Matchmaker />
               </Wouter.Route>
 
-              <Wouter.Route path="/results/v1">
-                <MatchmakerResults />
-              </Wouter.Route>
-
               <Wouter.Route path="/results/v2">
-                <MatchmakerResultsV2 />
+                <MatchmakerRankings />
               </Wouter.Route>
             </MatchmakerContext>
           </Wouter.Route>
@@ -92,10 +87,6 @@ export function App() {
 
           <Wouter.Route path="/calculator/:country/results">
             <CalculatorResults />
-          </Wouter.Route>
-
-          <Wouter.Route path="/planning">
-            <Wouter.Redirect to="/planning/portugal" replace />
           </Wouter.Route>
 
           <Wouter.Route path="/planning/:country">

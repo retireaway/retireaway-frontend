@@ -167,7 +167,6 @@ export function Dashboard() {
                         setStatus(() => "Pending");
                         signOut()
                           .then(() => {
-                            console.log("signed out");
                             setStatus(() => "Success");
                           })
                           .catch((error: unknown) => {

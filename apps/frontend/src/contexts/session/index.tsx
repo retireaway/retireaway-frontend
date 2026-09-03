@@ -17,6 +17,7 @@ export function SessionContext({ children }: React.PropsWithChildren) {
       }),
     [],
   );
+
   return <Context value={session}>{children}</Context>;
 }
 

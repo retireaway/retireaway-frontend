@@ -11,7 +11,7 @@ import { useMatchmaker } from "#/contexts/matchmaker";
 import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import { rankCountries } from "#/utils/matchmaker";
 
-export function MatchmakerResultsV2() {
+export function MatchmakerRankings() {
   const { responses } = useMatchmaker();
 
   const rankings = rankCountries(COUNTRIES, responses).filter(

@@ -1,7 +1,7 @@
 import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
-import { CardX } from "#/app/matchmaker/results/v1";
 import type { RankingT } from "#/utils/matchmaker";
+import { CountryRankingCard } from "#/components/country-ranking-card";
 
 export function OtherMatches({ rankings }: { rankings: readonly RankingT[] }) {
   return (
@@ -10,7 +10,7 @@ export function OtherMatches({ rankings }: { rankings: readonly RankingT[] }) {
         <ul className="grid grid-cols-3 gap-5 select-none">
           {rankings.map((ranking) => (
             <li key={ranking.country.id}>
-              <CardX
+              <CountryRankingCard
                 country={ranking.country}
                 score={ranking.score}
                 cons={[
