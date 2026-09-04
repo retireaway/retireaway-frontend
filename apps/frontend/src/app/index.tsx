@@ -1,6 +1,7 @@
 import * as Wouter from "wouter";
 import { Home } from "#/app/home";
 import { Login } from "#/app/auth/login";
+import { LoginV2 } from "#/app/auth/v2/login";
 import { Verify } from "#/app/auth/verify";
 import { Onboard } from "#/app/user/onboard";
 import { Settings } from "#/app/user/settings";
@@ -39,6 +40,30 @@ export function App() {
 
           <Wouter.Route path="/auth/login">
             <Login />
+          </Wouter.Route>
+
+          <Wouter.Route path="/auth/v2/login">
+            <LoginV2 />
+          </Wouter.Route>
+
+          <Wouter.Route path="/auth/v2/login/pending">
+            <LoginV2 initialState="pending" />
+          </Wouter.Route>
+
+          <Wouter.Route path="/auth/v2/login/success">
+            <LoginV2 initialState="success" />
+          </Wouter.Route>
+
+          <Wouter.Route path="/auth/v2/login/failure">
+            <LoginV2 initialState="failure" />
+          </Wouter.Route>
+
+          <Wouter.Route path="/auth/v2/login/rankings">
+            <LoginV2 initialScenario="rankings" />
+          </Wouter.Route>
+
+          <Wouter.Route path="/auth/v2/login/planning">
+            <LoginV2 initialScenario="planning" />
           </Wouter.Route>
 
           <Wouter.Route path="/auth/verify">
