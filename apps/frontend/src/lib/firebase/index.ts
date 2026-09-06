@@ -32,6 +32,17 @@ export function initDb(): Firestore.Firestore {
   return firestore;
 }
 
+export function initProvider(): Auth.AuthProvider {
+  return new Auth.GoogleAuthProvider().setCustomParameters({
+    prompt: "select_account",
+  });
+}
+
+export const app = await init();
+export const auth = await initAuth();
+export const firestore = initDb();
+export const provider = initProvider();
+
 export async function sendLink(email: string): Promise<void> {
   const settings: Auth.ActionCodeSettings = {
     url: `${globalThis.location.origin}/auth/verify`,
@@ -48,6 +59,10 @@ export async function verify(
   const message = "unexpected authentication method";
   assert.isOk(Auth.isSignInWithEmailLink(auth, url), message);
   return Auth.signInWithEmailLink(auth, email, url);
+}
+
+export async function signInWithGoogle() {
+  return Auth.signInWithPopup(auth, provider);
 }
 
 type OnboardData = {
@@ -91,10 +106,6 @@ export async function updateProfile(uid: string, data: UpdateProfileData) {
 export async function signOut(): Promise<void> {
   return Auth.signOut(auth);
 }
-
-export const app = await init();
-export const auth = await initAuth();
-export const firestore = initDb();
 
 type SavedType = "Country" | "Specialist" | "Resource";
 type SavedMetadata = {

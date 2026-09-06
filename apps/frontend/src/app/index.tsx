@@ -1,7 +1,8 @@
 import * as Wouter from "wouter";
 import { Home } from "#/app/home";
+import * as Auth from "#/app/auth/v2";
 import { Login } from "#/app/auth/login";
-import { LoginV2 } from "#/app/auth/v2/login";
+import { LoginDraft } from "#/app/auth/draft/login";
 import { Verify } from "#/app/auth/verify";
 import { Onboard } from "#/app/user/onboard";
 import { Settings } from "#/app/user/settings";
@@ -38,32 +39,40 @@ export function App() {
             <Explore />
           </Wouter.Route>
 
+          <Wouter.Route path="/auth/v2/login">
+            <Auth.Login />
+          </Wouter.Route>
+
+          <Wouter.Route path="/auth/v2/verify">
+            <Auth.Verify />
+          </Wouter.Route>
+
           <Wouter.Route path="/auth/login">
             <Login />
           </Wouter.Route>
 
-          <Wouter.Route path="/auth/v2/login">
-            <LoginV2 />
+          <Wouter.Route path="/auth/draft/login">
+            <LoginDraft />
           </Wouter.Route>
 
-          <Wouter.Route path="/auth/v2/login/pending">
-            <LoginV2 initialState="pending" />
+          <Wouter.Route path="/auth/draft/login/pending">
+            <LoginDraft initialState="pending" />
           </Wouter.Route>
 
-          <Wouter.Route path="/auth/v2/login/success">
-            <LoginV2 initialState="success" />
+          <Wouter.Route path="/auth/draft/login/success">
+            <LoginDraft initialState="success" />
           </Wouter.Route>
 
-          <Wouter.Route path="/auth/v2/login/failure">
-            <LoginV2 initialState="failure" />
+          <Wouter.Route path="/auth/draft/login/failure">
+            <LoginDraft initialState="failure" />
           </Wouter.Route>
 
-          <Wouter.Route path="/auth/v2/login/rankings">
-            <LoginV2 initialScenario="rankings" />
+          <Wouter.Route path="/auth/draft/login/rankings">
+            <LoginDraft initialScenario="rankings" />
           </Wouter.Route>
 
-          <Wouter.Route path="/auth/v2/login/planning">
-            <LoginV2 initialScenario="planning" />
+          <Wouter.Route path="/auth/draft/login/planning">
+            <LoginDraft initialScenario="planning" />
           </Wouter.Route>
 
           <Wouter.Route path="/auth/verify">

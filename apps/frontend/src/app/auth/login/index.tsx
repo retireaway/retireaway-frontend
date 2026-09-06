@@ -5,13 +5,10 @@ import { Field } from "@base-ui/react/field";
 import { Page } from "#/components/page";
 import { sendLink } from "#/lib/firebase";
 import { isValidEmail } from "#/utils";
-import { useSession } from "#/contexts/session";
 
 export function Login() {
   type Status = "Initial" | "Pending" | "Success" | "Failure";
   const [status, setStatus] = React.useState<Status>("Initial");
-  const session = useSession();
-  console.log("Login", session);
 
   const [email, setEmail] = React.useState<string | undefined>(() => {
     const stored = globalThis.localStorage.getItem("email");
