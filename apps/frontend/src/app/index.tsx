@@ -1,8 +1,6 @@
 import * as Wouter from "wouter";
 import { Home } from "#/app/home";
-import * as Auth from "#/app/auth/v2";
 import { Login } from "#/app/auth/login";
-import { LoginDraft } from "#/app/auth/draft/login";
 import { Verify } from "#/app/auth/verify";
 import { Onboard } from "#/app/user/onboard";
 import { Settings } from "#/app/user/settings";
@@ -39,40 +37,8 @@ export function App() {
             <Explore />
           </Wouter.Route>
 
-          <Wouter.Route path="/auth/v2/login">
-            <Auth.Login />
-          </Wouter.Route>
-
-          <Wouter.Route path="/auth/v2/verify">
-            <Auth.Verify />
-          </Wouter.Route>
-
           <Wouter.Route path="/auth/login">
             <Login />
-          </Wouter.Route>
-
-          <Wouter.Route path="/auth/draft/login">
-            <LoginDraft />
-          </Wouter.Route>
-
-          <Wouter.Route path="/auth/draft/login/pending">
-            <LoginDraft initialState="pending" />
-          </Wouter.Route>
-
-          <Wouter.Route path="/auth/draft/login/success">
-            <LoginDraft initialState="success" />
-          </Wouter.Route>
-
-          <Wouter.Route path="/auth/draft/login/failure">
-            <LoginDraft initialState="failure" />
-          </Wouter.Route>
-
-          <Wouter.Route path="/auth/draft/login/rankings">
-            <LoginDraft initialScenario="rankings" />
-          </Wouter.Route>
-
-          <Wouter.Route path="/auth/draft/login/planning">
-            <LoginDraft initialScenario="planning" />
           </Wouter.Route>
 
           <Wouter.Route path="/auth/verify">

@@ -281,7 +281,7 @@ function Failure({
       <div className="h-4" />
 
       <Wouter.Link
-        href="/auth/v2/login"
+        href="/auth/login"
         className="text-center text-xs font-medium text-brand-text-muted no-underline hover:text-brand-text"
       >
         Back to login
