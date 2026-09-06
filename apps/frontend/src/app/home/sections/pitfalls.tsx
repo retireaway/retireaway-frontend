@@ -2,7 +2,7 @@ import * as Lucide from "lucide-react";
 
 export function Pitfalls() {
   return (
-    <section className="">
+    <section id="pitfalls" className="">
       <div className="mx-auto flex max-w-310 flex-wrap items-start justify-between gap-4 px-8 lg:gap-8">
         <h2 className="max-w-150 text-2xl leading-snug font-semibold tracking-tight text-brand-text lg:text-4xl">
           4 in 5 people retire without an end-to-end plan.

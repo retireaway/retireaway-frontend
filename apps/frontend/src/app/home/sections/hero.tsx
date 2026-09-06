@@ -3,7 +3,7 @@ import * as Lucide from "lucide-react";
 
 export function Hero() {
   return (
-    <section className="mx-auto max-w-310 px-8">
+    <section id="overview" className="mx-auto max-w-310 px-8">
       <div className="grid grid-cols-1 items-center gap-14 md:grid-cols-[repeat(auto-fit,minmax(340px,1fr))]">
         <div className="flex flex-col items-start gap-6">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-primary/10 px-3 py-1.5 text-xs font-medium text-brand-primary">
@@ -25,12 +25,12 @@ export function Hero() {
           <div className="flex flex-wrap gap-3">
             <Wouter.Link href="/explore">
               <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-brand-primary px-7 py-4 text-base font-semibold text-brand-surface no-underline shadow-[0_12px_26px_-14px_rgba(28,59,48,0.75)] transition-colors hover:bg-brand-primary-dark">
-                I know where I'm going <Lucide.MoveRight className="size-5" />
+                I know where I'm going
               </span>
             </Wouter.Link>
             <Wouter.Link href="/matchmaker">
               <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full border border-brand-base/20 bg-brand-surface-light px-7 py-4 text-base font-semibold text-brand-text no-underline transition-colors hover:border-brand-primary">
-                Help me choose <Lucide.MoveRight className="size-5" />
+                Help me choose
               </span>
             </Wouter.Link>
           </div>

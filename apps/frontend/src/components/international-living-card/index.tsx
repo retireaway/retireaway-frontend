@@ -1,5 +1,4 @@
 import type { CountryT } from "#/types/country";
-// @ts-expect-error TODO
 import InternationalLivingLogo from "#/assets/svg/international-living-logo.svg?react";
 
 export function InternationalLivingCard({ country }: { country: CountryT }) {
