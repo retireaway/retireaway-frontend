@@ -1,5 +1,6 @@
 import * as Wouter from "wouter";
 import { Home } from "#/app/home";
+import { Partners } from "#/app/home/partners";
 import { Login } from "#/app/auth/login";
 import { Verify } from "#/app/auth/verify";
 import { Onboard } from "#/app/user/onboard";
@@ -27,6 +28,10 @@ export function App() {
         <Wouter.Router>
           <Wouter.Route path="/">
             <Wouter.Redirect to="/home" replace />
+          </Wouter.Route>
+
+          <Wouter.Route path="/home/partners">
+            <Partners />
           </Wouter.Route>
 
           <Wouter.Route path="/home">

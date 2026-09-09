@@ -1,12 +1,12 @@
 import { assert } from "chai";
 import * as Wouter from "wouter";
 import {
-  Navbar,
   Hero,
   QuizBanner,
   MatchUpsell,
   OtherMatches,
 } from "./sections";
+import { GlobalNavbar } from "#/components/global-navbar";
 import { useMatchmaker } from "#/contexts/matchmaker";
 import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import { rankCountries } from "#/utils/matchmaker";
@@ -27,7 +27,7 @@ export function MatchmakerRankings() {
 
   return (
     <div className="min-h-screen overflow-x-hidden bg-white pb-24">
-      <Navbar />
+      <GlobalNavbar />
       <div className="h-8" />
       <Hero ranking={top} />
       <div className="h-4" />

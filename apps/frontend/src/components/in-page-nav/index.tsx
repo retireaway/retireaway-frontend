@@ -1,3 +1,5 @@
+import * as Wouter from "wouter";
+
 export type NavItem = {
   readonly label: string;
   readonly href: string;
@@ -29,7 +31,7 @@ export function InPageNav({ items, variant = "primary" }: InPageNavProps) {
         <ul className="flex items-center gap-8 overflow-x-auto text-xs font-medium tracking-wide">
           {left.map((item) => (
             <li key={item.href} className="shrink-0">
-              <a
+              <Wouter.Link
                 href={item.href}
                 className={`transition-colors ${
                   isPrimary
@@ -38,7 +40,7 @@ export function InPageNav({ items, variant = "primary" }: InPageNavProps) {
                 }`}
               >
                 {item.label}
-              </a>
+              </Wouter.Link>
             </li>
           ))}
         </ul>
@@ -46,7 +48,7 @@ export function InPageNav({ items, variant = "primary" }: InPageNavProps) {
         <ul className="flex items-center gap-8 overflow-x-auto text-xs font-medium tracking-wide">
           {right.map((item) => (
             <li key={item.href} className="shrink-0">
-              <a
+              <Wouter.Link
                 href={item.href}
                 className={`transition-colors ${
                   isPrimary
@@ -55,7 +57,7 @@ export function InPageNav({ items, variant = "primary" }: InPageNavProps) {
                 }`}
               >
                 {item.label}
-              </a>
+              </Wouter.Link>
             </li>
           ))}
         </ul>

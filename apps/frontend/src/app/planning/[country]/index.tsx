@@ -5,8 +5,8 @@ import type { CountryPlanTasksT, PlanTaskItemT } from "#/types/planning";
 import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import PLAN_TASKS from "#/data/plan_tasks.json" with { type: "json" };
 import { Footer } from "#/components/footer";
+import { GlobalNavbar } from "#/components/global-navbar";
 import {
-  Navbar,
   Hero,
   Metrics,
   WorkflowTeaser,
@@ -39,6 +39,7 @@ export function Planning() {
   if (!country) {
     return (
       <div className="flex min-h-screen flex-col bg-brand-surface">
+        <GlobalNavbar />
         <div className="mx-auto flex max-w-xl flex-1 flex-col items-center justify-center px-4 text-center">
           <div className="size-16 rounded-full bg-brand-primary/10 flex items-center justify-center text-brand-primary text-2xl font-bold mb-4">
             🌍
@@ -78,7 +79,7 @@ export function Planning() {
   return (
     <div className="min-h-screen overflow-x-hidden bg-brand-surface font-sans text-brand-text">
       {/* Top Navigation */}
-      <Navbar />
+      <GlobalNavbar />
 
       {/* Hero with Email Capture & Social Proof */}
       <Hero country={country} tasks={tasks} />
