@@ -1,0 +1,317 @@
+[
+  {
+    "code": "USD",
+    "country": "us",
+    "name": "US Dollar",
+    "rate": {
+      "conversion": 1.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "EUR",
+    "country": "eu",
+    "name": "Euro",
+    "rate": {
+      "conversion": 0.92,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "GBP",
+    "country": "gb",
+    "name": "British Pound",
+    "rate": {
+      "conversion": 0.79,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "CAD",
+    "country": "ca",
+    "name": "Canadian Dollar",
+    "rate": {
+      "conversion": 1.36,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "AUD",
+    "country": "au",
+    "name": "Australian Dollar",
+    "rate": {
+      "conversion": 1.52,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "JPY",
+    "country": "jp",
+    "name": "Japanese Yen",
+    "rate": {
+      "conversion": 155.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "CHF",
+    "country": "ch",
+    "name": "Swiss Franc",
+    "rate": {
+      "conversion": 0.9,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "NZD",
+    "country": "nz",
+    "name": "New Zealand Dollar",
+    "rate": {
+      "conversion": 1.64,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "AED",
+    "country": "ae",
+    "name": "UAE Dirham",
+    "rate": {
+      "conversion": 3.67,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "BZD",
+    "country": "bz",
+    "name": "Belize Dollar",
+    "rate": {
+      "conversion": 2.01,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "CLP",
+    "country": "cl",
+    "name": "Chilean Peso",
+    "rate": {
+      "conversion": 935.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "COP",
+    "country": "co",
+    "name": "Colombian Peso",
+    "rate": {
+      "conversion": 3950.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "CRC",
+    "country": "cr",
+    "name": "Costa Rican Colón",
+    "rate": {
+      "conversion": 515.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "CZK",
+    "country": "cz",
+    "name": "Czech Koruna",
+    "rate": {
+      "conversion": 23.2,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "DKK",
+    "country": "dk",
+    "name": "Danish Krone",
+    "rate": {
+      "conversion": 6.9,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "DOP",
+    "country": "do",
+    "name": "Dominican Peso",
+    "rate": {
+      "conversion": 59.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "GEL",
+    "country": "ge",
+    "name": "Georgian Lari",
+    "rate": {
+      "conversion": 2.7,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "IDR",
+    "country": "id",
+    "name": "Indonesian Rupiah",
+    "rate": {
+      "conversion": 15900.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "KRW",
+    "country": "kr",
+    "name": "South Korean Won",
+    "rate": {
+      "conversion": 1370.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "LKR",
+    "country": "lk",
+    "name": "Sri Lankan Rupee",
+    "rate": {
+      "conversion": 300.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "MAD",
+    "country": "ma",
+    "name": "Moroccan Dirham",
+    "rate": {
+      "conversion": 10.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "MXN",
+    "country": "mx",
+    "name": "Mexican Peso",
+    "rate": {
+      "conversion": 17.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "MYR",
+    "country": "my",
+    "name": "Malaysian Ringgit",
+    "rate": {
+      "conversion": 4.7,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "NOK",
+    "country": "no",
+    "name": "Norwegian Krone",
+    "rate": {
+      "conversion": 10.8,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "OMR",
+    "country": "om",
+    "name": "Omani Rial",
+    "rate": {
+      "conversion": 0.38,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "PAB",
+    "country": "pa",
+    "name": "Panamanian Balboa",
+    "rate": {
+      "conversion": 1.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "PHP",
+    "country": "ph",
+    "name": "Philippine Peso",
+    "rate": {
+      "conversion": 57.5,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "SEK",
+    "country": "se",
+    "name": "Swedish Krona",
+    "rate": {
+      "conversion": 10.6,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "SGD",
+    "country": "sg",
+    "name": "Singapore Dollar",
+    "rate": {
+      "conversion": 1.35,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "THB",
+    "country": "th",
+    "name": "Thai Baht",
+    "rate": {
+      "conversion": 36.5,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "TND",
+    "country": "tn",
+    "name": "Tunisian Dinar",
+    "rate": {
+      "conversion": 3.12,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "TRY",
+    "country": "tr",
+    "name": "Turkish Lira",
+    "rate": {
+      "conversion": 32.5,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "TWD",
+    "country": "tw",
+    "name": "New Taiwan Dollar",
+    "rate": {
+      "conversion": 32.4,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "UYU",
+    "country": "uy",
+    "name": "Uruguayan Peso",
+    "rate": {
+      "conversion": 39.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "VND",
+    "country": "vn",
+    "name": "Vietnamese Dong",
+    "rate": {
+      "conversion": 25400.0,
+      "timestamp": 1741564800000
+    }
+  }
+]

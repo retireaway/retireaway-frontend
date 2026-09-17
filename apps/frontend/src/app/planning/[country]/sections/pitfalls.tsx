@@ -48,7 +48,7 @@ export function Pitfalls({ country }: PitfallsProps) {
           const Icon = t.icon;
           return (
             <div
-              key={idx}
+              key={t.title}
               className="flex flex-col gap-4 rounded-2xl border border-brand-base/10 bg-brand-surface-light p-6 shadow-sm transition-all hover:border-brand-primary/30 hover:shadow-md"
             >
               <div className="flex size-11 items-center justify-center rounded-xl bg-brand-accent/10 text-brand-accent">

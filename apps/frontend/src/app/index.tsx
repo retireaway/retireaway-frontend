@@ -7,6 +7,7 @@ import { Onboard } from "#/app/user/onboard";
 import { Settings } from "#/app/user/settings";
 import { Dashboard } from "#/app/user/dashboard";
 import { SessionContext } from "#/contexts/session";
+import { CurrencyContext } from "#/contexts/currency";
 import { Country } from "#/app/country/[slug]";
 import { Specialist } from "#/app/specialist/[slug]";
 import { Explore } from "#/app/explore";
@@ -24,7 +25,8 @@ import SidebarDialog from "#/components/sidebar";
 export function App() {
   return (
     <SessionContext>
-      <CompareContext>
+      <CurrencyContext>
+        <CompareContext>
         <Wouter.Router>
           <Wouter.Route path="/">
             <Wouter.Redirect to="/home" replace />
@@ -103,6 +105,7 @@ export function App() {
 
         <SidebarDialog />
       </CompareContext>
-    </SessionContext>
+    </CurrencyContext>
+  </SessionContext>
   );
 }

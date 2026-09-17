@@ -5,5 +5,5 @@ export { WorkflowTeaser } from "./workflow-teaser";
 export { Pitfalls } from "./pitfalls";
 export { Stages } from "./stages";
 export { Specialists } from "./specialists";
-export { WaitlistCTA } from "./waitlist-cta";
+export { WaitlistCta } from "./waitlist-cta";
 export { CountrySwitcher } from "./country-switcher";

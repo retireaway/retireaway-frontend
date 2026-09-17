@@ -16,12 +16,14 @@ export function Hero({ country, tasks }: HeroProps) {
 
   // Seeded mock waitlist count for realistic social proof
   const waitlistCount = React.useMemo(() => {
-    const hash = country.name.split("").reduce((acc, char) => acc + char.charCodeAt(0), 0);
+    const hash = country.name
+      .split("")
+      .reduce((acc, char) => acc + (char.codePointAt(0) ?? 0), 0);
     return 320 + (hash % 280);
   }, [country.name]);
 
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
+  function handleSubmit(event_: React.SubmitEvent<HTMLFormElement>) {
+    event_.preventDefault();
     if (!isValidEmail(email)) {
       setStatus("error");
       setErrorMessage("Please enter a valid email address.");
@@ -37,12 +39,14 @@ export function Hero({ country, tasks }: HeroProps) {
       // Store in localStorage for persistence across reloads
       try {
         const key = `retireaway_waitlist_${country.slug}`;
-        const existing = JSON.parse(localStorage.getItem("retireaway_waitlist") || "{}");
+        const raw = localStorage.getItem("retireaway_waitlist");
+        const existing: Record<string, unknown> =
+          raw === null ? {} : (JSON.parse(raw) as Record<string, unknown>);
         existing[country.slug] = { email, timestamp: new Date().toISOString() };
         localStorage.setItem("retireaway_waitlist", JSON.stringify(existing));
         localStorage.setItem(key, email);
-      } catch (err) {
-        console.error("Local storage error:", err);
+      } catch (error) {
+        console.error("Local storage error:", error);
       }
     }, 800);
   }
@@ -116,8 +120,8 @@ export function Hero({ country, tasks }: HeroProps) {
                       required
                       placeholder="Enter your email address"
                       value={email}
-                      onChange={(e) => {
-                        setEmail(e.target.value);
+                      onChange={(event_) => {
+                        setEmail(event_.target.value);
                         if (status === "error") setStatus("idle");
                       }}
                       className="w-full rounded-full border border-brand-base/20 bg-white py-3.5 pr-4 pl-10 text-sm text-brand-text placeholder:text-brand-text-lighter focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/20 focus:outline-hidden"
@@ -233,9 +237,9 @@ export function Hero({ country, tasks }: HeroProps) {
 
               {/* Sample Tasks */}
               <div className="flex flex-col gap-2.5">
-                {sampleTasks.map((t, idx) => (
+                {sampleTasks.map((t) => (
                   <div
-                    key={idx}
+                    key={t.title}
                     className="flex items-start gap-2.5 rounded-lg border border-brand-base/8 bg-brand-surface/60 p-2.5 transition-colors hover:bg-brand-surface"
                   >
                     <div className="mt-0.5 flex size-4.5 shrink-0 items-center justify-center rounded-md border border-brand-primary/40 bg-brand-primary/10 text-brand-primary">

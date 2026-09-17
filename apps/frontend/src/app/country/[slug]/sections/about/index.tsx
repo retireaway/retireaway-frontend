@@ -103,6 +103,7 @@ function Location({ country }: { country: CountryT }) {
   return (
     <div className="overflow-hidden rounded-md border border-neutral-200 bg-neutral-50">
       <iframe
+        // eslint-disable-next-line @eslint-react/dom-no-unsafe-iframe-sandbox
         sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
         src={mapsUrl}
         referrerPolicy="no-referrer-when-downgrade"

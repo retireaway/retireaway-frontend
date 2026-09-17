@@ -26,11 +26,11 @@ export function Metrics({ country }: MetricsProps) {
             <Lucide.Wallet className="size-4 text-brand-primary" />
           </div>
           <div className="text-xl font-bold tracking-tight text-brand-text sm:text-2xl">
-            ${country.expenditure.single.toLocaleString()}
+            {`$${country.expenditure.single.toLocaleString()}`}
             <span className="text-xs font-normal text-brand-text-muted"> / mo</span>
           </div>
           <div className="text-xs text-brand-text-muted">
-            Couple: ~${country.expenditure.couple.toLocaleString()}/mo
+            {`Couple: ~$${country.expenditure.couple.toLocaleString()}/mo`}
           </div>
         </div>
 

@@ -9,15 +9,21 @@ type WorkflowTeaserProps = {
 };
 
 export function WorkflowTeaser({ country, tasks }: WorkflowTeaserProps) {
-  const [completedTasks, setCompletedTasks] = React.useState<Record<number, boolean>>({
-    0: true,
-  });
+  const [completedTasks, setCompletedTasks] = React.useState<ReadonlySet<number>>(
+    () => new Set([0])
+  );
 
   function toggleTask(idx: number) {
-    setCompletedTasks((prev) => ({
-      ...prev,
-      [idx]: !prev[idx],
-    }));
+    setCompletedTasks((previous) => {
+      const updated = new Set(previous);
+      if (updated.has(idx)) {
+        updated.delete(idx);
+      } else {
+        updated.add(idx);
+      }
+
+      return updated;
+    });
   }
 
   // Tag helper to add semantic badges to tasks
@@ -109,13 +115,13 @@ export function WorkflowTeaser({ country, tasks }: WorkflowTeaserProps) {
           <div className="flex flex-col gap-4">
             {tasks.map((task, idx) => {
               const isLocked = idx >= 3;
-              const isChecked = !!completedTasks[idx];
+              const isChecked = completedTasks.has(idx);
               const category = getTaskCategory(idx);
 
               if (isLocked) {
                 return (
                   <div
-                    key={idx}
+                    key={task.title}
                     className="relative overflow-hidden rounded-xl border border-dashed border-brand-base/20 bg-stone-50/70 p-4 transition-all"
                   >
                     {/* Blurred Content */}
@@ -143,7 +149,7 @@ export function WorkflowTeaser({ country, tasks }: WorkflowTeaserProps) {
 
               return (
                 <div
-                  key={idx}
+                  key={task.title}
                   className={`group relative flex flex-col gap-3 rounded-xl border p-4 sm:p-5 transition-all ${
                     isChecked
                       ? "border-emerald-200 bg-emerald-50/30"
@@ -154,7 +160,9 @@ export function WorkflowTeaser({ country, tasks }: WorkflowTeaserProps) {
                     {/* Interactive Checkbox */}
                     <button
                       type="button"
-                      onClick={() => toggleTask(idx)}
+                      onClick={() => {
+                        toggleTask(idx);
+                      }}
                       className={`mt-0.5 flex size-5.5 shrink-0 cursor-pointer items-center justify-center rounded-md border text-white transition-all ${
                         isChecked
                           ? "border-emerald-600 bg-emerald-600 shadow-xs"

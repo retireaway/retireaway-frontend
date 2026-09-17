@@ -1,0 +1,11 @@
+export type CurrencyRateT = {
+  readonly conversion: number;
+  readonly timestamp: number;
+};
+
+export type CurrencyT = {
+  readonly code: string;
+  readonly country: string;
+  readonly name: string;
+  readonly rate: CurrencyRateT;
+};

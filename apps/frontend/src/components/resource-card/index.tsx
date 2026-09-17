@@ -14,6 +14,7 @@ export function ResourceCard({ resource }: { resource: ResourceT }) {
       <div className="relative h-48 overflow-hidden rounded-sm border border-neutral-200 bg-neutral-50 lg:h-52 lg:rounded-md">
         {resource.platform === "YouTube" ? (
           <iframe
+            // eslint-disable-next-line @eslint-react/dom-no-unsafe-iframe-sandbox
             sandbox="allow-scripts allow-same-origin allow-popups allow-presentation"
             width="100%"
             height="100%"

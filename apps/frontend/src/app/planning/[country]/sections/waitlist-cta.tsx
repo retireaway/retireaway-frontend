@@ -3,11 +3,11 @@ import * as Lucide from "lucide-react";
 import type { CountryT } from "#/types/country";
 import { isValidEmail } from "#/utils";
 
-type WaitlistCTAProps = {
+type WaitlistCtaProps = {
   country: CountryT;
 };
 
-export function WaitlistCTA({ country }: WaitlistCTAProps) {
+export function WaitlistCta({ country }: WaitlistCtaProps) {
   const [email, setEmail] = React.useState("");
   const [timeline, setTimeline] = React.useState("1-2-years");
   const [status, setStatus] = React.useState<"idle" | "loading" | "success" | "error">("idle");
@@ -20,8 +20,8 @@ export function WaitlistCTA({ country }: WaitlistCTAProps) {
     { id: "exploring", label: "Just exploring" },
   ];
 
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
+  function handleSubmit(event_: React.SubmitEvent<HTMLFormElement>) {
+    event_.preventDefault();
     if (!isValidEmail(email)) {
       setStatus("error");
       setErrorMessage("Please enter a valid email address.");
@@ -35,12 +35,14 @@ export function WaitlistCTA({ country }: WaitlistCTAProps) {
       setStatus("success");
       try {
         const key = `retireaway_waitlist_${country.slug}`;
-        const existing = JSON.parse(localStorage.getItem("retireaway_waitlist") || "{}");
+        const raw = localStorage.getItem("retireaway_waitlist");
+        const existing: Record<string, unknown> =
+          raw === null ? {} : (JSON.parse(raw) as Record<string, unknown>);
         existing[country.slug] = { email, timeline, timestamp: new Date().toISOString() };
         localStorage.setItem("retireaway_waitlist", JSON.stringify(existing));
         localStorage.setItem(key, email);
-      } catch (err) {
-        console.error("Local storage error:", err);
+      } catch (error) {
+        console.error("Local storage error:", error);
       }
     }, 700);
   }
@@ -98,7 +100,9 @@ export function WaitlistCTA({ country }: WaitlistCTAProps) {
                     <button
                       key={opt.id}
                       type="button"
-                      onClick={() => setTimeline(opt.id)}
+                      onClick={() => {
+                        setTimeline(opt.id);
+                      }}
                       className={`cursor-pointer rounded-xl border px-3 py-2.5 text-center text-xs font-semibold transition-all ${
                         timeline === opt.id
                           ? "border-white bg-white text-brand-primary shadow-md"
@@ -120,8 +124,8 @@ export function WaitlistCTA({ country }: WaitlistCTAProps) {
                     required
                     placeholder="Enter your email address"
                     value={email}
-                    onChange={(e) => {
-                      setEmail(e.target.value);
+                    onChange={(event_) => {
+                      setEmail(event_.target.value);
                       if (status === "error") setStatus("idle");
                     }}
                     className="w-full rounded-full border border-white/20 bg-white/10 py-3.5 pr-4 pl-11 text-sm text-white placeholder:text-stone-300 backdrop-blur-xs focus:border-white focus:bg-white/20 focus:ring-2 focus:ring-white/30 focus:outline-hidden"

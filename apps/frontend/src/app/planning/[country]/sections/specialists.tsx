@@ -10,11 +10,13 @@ type SpecialistsProps = {
 
 export function Specialists({ country }: SpecialistsProps) {
   // Find directly matched specialists for this country
-  const matchedSpecialists = React.useMemo(() => {
-    return (SPECIALISTS as SpecialistT[]).filter(
-      (s) => s.country?.toLowerCase() === country.slug.toLowerCase()
-    );
-  }, [country.slug]);
+  const matchedSpecialists = React.useMemo(
+    () =>
+      (SPECIALISTS as SpecialistT[]).filter(
+        (s) => s.country?.toLowerCase() === country.slug.toLowerCase()
+      ),
+    [country.slug]
+  );
 
   const defaultCategories = [
     {
@@ -68,16 +70,16 @@ export function Specialists({ country }: SpecialistsProps) {
             >
               {/* Specialist Image / Logo */}
               <div className="relative h-36 w-full overflow-hidden rounded-xl bg-neutral-100">
-                {specialist.coverImage ? (
+                {specialist.coverImage === "" ? (
+                  <div className="flex size-full items-center justify-center bg-brand-surface text-brand-primary">
+                    <Lucide.Briefcase className="size-8" />
+                  </div>
+                ) : (
                   <img
                     src={specialist.coverImage}
                     alt={specialist.name}
                     className="size-full object-cover"
                   />
-                ) : (
-                  <div className="flex size-full items-center justify-center bg-brand-surface text-brand-primary">
-                    <Lucide.Briefcase className="size-8" />
-                  </div>
                 )}
                 {specialist.partnered && (
                   <span className="absolute top-2.5 right-2.5 rounded-full bg-brand-primary px-2.5 py-0.5 text-[10px] font-bold text-white uppercase shadow-sm">
@@ -89,9 +91,9 @@ export function Specialists({ country }: SpecialistsProps) {
               {/* Title & Tags */}
               <div>
                 <div className="flex flex-wrap gap-1.5">
-                  {specialist.tags?.map((tag, idx) => (
+                  {specialist.tags?.map((tag) => (
                     <span
-                      key={idx}
+                      key={tag}
                       className="rounded-sm bg-brand-base/5 px-2 py-0.5 text-[10px] font-semibold text-brand-text-muted"
                     >
                       {tag}
@@ -121,11 +123,11 @@ export function Specialists({ country }: SpecialistsProps) {
       ) : (
         /* Curated Categories for Country */
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {defaultCategories.map((cat, idx) => {
+          {defaultCategories.map((cat) => {
             const Icon = cat.icon;
             return (
               <div
-                key={idx}
+                key={cat.title}
                 className="flex flex-col gap-3 rounded-2xl border border-brand-base/12 bg-brand-surface-light p-5 shadow-xs transition-all hover:border-brand-primary/30 hover:shadow-md"
               >
                 <div className="flex size-10 items-center justify-center rounded-xl bg-brand-primary/10 text-brand-primary">

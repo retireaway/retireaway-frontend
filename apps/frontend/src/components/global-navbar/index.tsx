@@ -1,11 +1,15 @@
 import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
 import { Dialog } from "@base-ui/react/dialog";
+import { Menu } from "@base-ui/react/menu";
 import { useSession } from "#/contexts/session";
+import { useCurrency, useCurrencies } from "#/contexts/currency";
 import { sidebarDialogHandle } from "#/components/sidebar/handle";
 
 export function GlobalNavbar() {
   const session = useSession();
+  const [selectedCurrency, setSelectedCurrency] = useCurrency();
+  const currencies = useCurrencies();
 
   return (
     <header className="w-full border-b border-brand-base/10">
@@ -44,14 +48,53 @@ export function GlobalNavbar() {
         </nav>
 
         <div className="flex items-center justify-end gap-6">
-          <button type="button" title="Select currency">
-            <div className="flex cursor-pointer items-center gap-1 rounded-md bg-brand-primary-light/40 px-1.5 py-1">
-              <Lucide.Wallet className="size-3.5 shrink-0 stroke-brand-text" />
-              <span className="text-xs font-semibold tracking-tight text-brand-text">
-                USD
-              </span>
-            </div>
-          </button>
+          <Menu.Root>
+            <Menu.Trigger title="Select currency">
+              <div className="flex cursor-pointer items-center rounded-s-full rounded-e-full bg-brand-primary-light/40 p-1">
+                <div className="relative size-5 overflow-hidden rounded-full border border-brand-primary">
+                  <img
+                    src={`https://flagcdn.com/w40/${selectedCurrency.country}.png`}
+                    srcSet={`https://flagcdn.com/w80/${selectedCurrency.country}.png 2x`}
+                    width="40"
+                    alt={selectedCurrency.code}
+                    className="absolute top-0 left-0 size-full object-cover object-center"
+                  />
+                </div>
+                <span className="px-1 text-sm font-semibold tracking-tight text-brand-primary">
+                  {selectedCurrency.code}
+                </span>
+              </div>
+            </Menu.Trigger>
+
+            <Menu.Portal>
+              <Menu.Positioner align="end" sideOffset={8}>
+                <Menu.Popup className="z-50 max-h-72 min-w-28 overflow-y-auto rounded-xl border border-brand-base/20 bg-white p-1 shadow-lg outline-none">
+                  {currencies.map((currency) => (
+                    <Menu.Item
+                      key={currency.code}
+                      onClick={() => {
+                        setSelectedCurrency(currency);
+                      }}
+                      className="flex cursor-pointer flex-row items-center gap-1.5 rounded-lg p-1 transition-colors outline-none select-none data-highlighted:bg-brand-primary-light/40"
+                    >
+                      <div className="relative size-5 overflow-hidden rounded-full border border-brand-primary">
+                        <img
+                          src={`https://flagcdn.com/w40/${currency.country}.png`}
+                          srcSet={`https://flagcdn.com/w80/${currency.country}.png 2x`}
+                          width="40"
+                          alt={currency.code}
+                          className="absolute top-0 left-0 size-full object-cover object-center"
+                        />
+                      </div>
+                      <span className="px-1 text-sm font-semibold tracking-tight text-brand-primary">
+                        {currency.code.toUpperCase()}
+                      </span>
+                    </Menu.Item>
+                  ))}
+                </Menu.Popup>
+              </Menu.Positioner>
+            </Menu.Portal>
+          </Menu.Root>
 
           {session.tag === "Authenticated" ? (
             <Wouter.Link href="~/user/dashboard">

@@ -1,11 +1,5 @@
 import * as React from "react";
 import * as Wouter from "wouter";
-import type { CountryT } from "#/types/country";
-import type { CountryPlanTasksT, PlanTaskItemT } from "#/types/planning";
-import COUNTRIES from "#/data/countries.json" with { type: "json" };
-import PLAN_TASKS from "#/data/plan_tasks.json" with { type: "json" };
-import { Footer } from "#/components/footer";
-import { GlobalNavbar } from "#/components/global-navbar";
 import {
   Hero,
   Metrics,
@@ -13,24 +7,30 @@ import {
   Pitfalls,
   Stages,
   Specialists,
-  WaitlistCTA,
+  WaitlistCta,
   CountrySwitcher,
 } from "./sections";
+import type { CountryT } from "#/types/country";
+import type { CountryPlanTasksT, PlanTaskItemT } from "#/types/planning";
+import COUNTRIES from "#/data/countries.json" with { type: "json" };
+import PLAN_TASKS from "#/data/plan_tasks.json" with { type: "json" };
+import { Footer } from "#/components/footer";
+import { GlobalNavbar } from "#/components/global-navbar";
 
 export function Planning() {
   const { country: slug } = Wouter.useParams();
 
   const country: CountryT | undefined = React.useMemo(() => {
-    if (!slug) return undefined;
+    if (slug === undefined) return undefined;
     return (COUNTRIES as CountryT[]).find(
-      (c) => c.slug.toLowerCase() === slug.toLowerCase()
+      (c) => c.slug.toLowerCase() === slug.toLowerCase(),
     );
   }, [slug]);
 
   const tasks: readonly PlanTaskItemT[] = React.useMemo(() => {
     if (!country) return [];
     const entry = (PLAN_TASKS as CountryPlanTasksT[]).find(
-      (p) => p.country.slug.toLowerCase() === country.slug.toLowerCase()
+      (p) => p.country.slug.toLowerCase() === country.slug.toLowerCase(),
     );
     return entry?.tasks ?? [];
   }, [country]);
@@ -41,14 +41,15 @@ export function Planning() {
       <div className="flex min-h-screen flex-col bg-brand-surface">
         <GlobalNavbar />
         <div className="mx-auto flex max-w-xl flex-1 flex-col items-center justify-center px-4 text-center">
-          <div className="size-16 rounded-full bg-brand-primary/10 flex items-center justify-center text-brand-primary text-2xl font-bold mb-4">
+          <div className="mb-4 flex size-16 items-center justify-center rounded-full bg-brand-primary/10 text-2xl font-bold text-brand-primary">
             🌍
           </div>
           <h1 className="text-2xl font-bold text-brand-text sm:text-3xl">
             Country roadmap not found
           </h1>
           <p className="mt-2 text-sm text-brand-text-muted">
-            We couldn't find a planning roadmap for "{slug}". Try selecting one of our featured destinations.
+            We couldn't find a planning roadmap for "{slug}". Try selecting one
+            of our featured destinations.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Wouter.Link
@@ -100,7 +101,7 @@ export function Planning() {
       <Specialists country={country} />
 
       {/* Bottom Conversion CTA with Timeline Survey */}
-      <WaitlistCTA country={country} />
+      <WaitlistCta country={country} />
 
       {/* Alternative Country Roadmaps Switcher */}
       <CountrySwitcher currentCountry={country} />

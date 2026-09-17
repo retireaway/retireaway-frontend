@@ -9,7 +9,7 @@ type CountrySwitcherProps = {
 
 export function CountrySwitcher({ currentCountry }: CountrySwitcherProps) {
   // Show popular alternatives excluding current
-  const popularSlugs = [
+  const popularSlugs = new Set([
     "portugal",
     "spain",
     "thailand",
@@ -18,10 +18,10 @@ export function CountrySwitcher({ currentCountry }: CountrySwitcherProps) {
     "costa-rica",
     "italy",
     "greece",
-  ];
+  ]);
 
   const alternatives = COUNTRIES.filter(
-    (c) => popularSlugs.includes(c.slug) && c.slug !== currentCountry.slug
+    (c) => popularSlugs.has(c.slug) && c.slug !== currentCountry.slug
   ).slice(0, 6);
 
   return (
@@ -71,7 +71,7 @@ export function CountrySwitcher({ currentCountry }: CountrySwitcherProps) {
               </div>
             </div>
             <div className="flex items-center justify-between text-[11px] text-brand-text-muted">
-              <span>${c.expenditure.single.toLocaleString()}/mo</span>
+              <span>{`$${c.expenditure.single.toLocaleString()}/mo`}</span>
               <span className="font-semibold text-brand-primary group-hover:underline">
                 Roadmap →
               </span>
