@@ -4,15 +4,12 @@ import type { CountryT } from "#/types/country";
 import { useToggleSave } from "#/hooks";
 import { ICONS } from "#/config";
 import { useCompare } from "#/contexts/compare";
+import { useCurrency } from "#/contexts/currency";
+import { formatFromUsd } from "#/utils/currency";
 
 export function CountryCard({ country }: { country: CountryT }) {
   const compare = useCompare();
-  const formatter = new Intl.NumberFormat("en-US", {
-    minimumFractionDigits: 0,
-    maximumFractionDigits: 0,
-    style: "currency",
-    currency: "USD",
-  });
+  const [currency] = useCurrency();
 
   const isSelected = compare.isCountrySelected(country.id);
 
@@ -72,7 +69,7 @@ export function CountryCard({ country }: { country: CountryT }) {
                 </span>
               </div>
               <span className="text-lg font-bold text-neutral-800">
-                {formatter.format(country.expenditure.single)}
+                {formatFromUsd(country.expenditure.single, currency, "Exact")}
                 <span className="text-xs font-medium text-neutral-500">
                   /mo
                 </span>
@@ -89,7 +86,7 @@ export function CountryCard({ country }: { country: CountryT }) {
                 </span>
               </div>
               <span className="text-lg font-bold text-neutral-800">
-                {formatter.format(country.expenditure.couple)}
+                {formatFromUsd(country.expenditure.couple, currency, "Exact")}
                 <span className="text-xs font-medium text-neutral-500">
                   /mo
                 </span>
