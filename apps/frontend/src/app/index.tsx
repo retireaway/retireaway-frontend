@@ -11,6 +11,7 @@ import { CurrencyContext } from "#/contexts/currency";
 import { Country } from "#/app/country/[slug]";
 import { Specialist } from "#/app/specialist/[slug]";
 import { Explore } from "#/app/explore";
+import * as Matcher from "#/app/matcher";
 import { Matchmaker } from "#/app/matchmaker";
 import { MatchmakerRankings } from "#/app/matchmaker/rankings";
 import { Compare } from "#/app/compare";
@@ -74,6 +75,10 @@ export function App() {
 
             <Wouter.Route path="/compare">
               <Compare />
+            </Wouter.Route>
+
+            <Wouter.Route path="/matcher">
+              <Matcher.Questions />
             </Wouter.Route>
 
             <Wouter.Route path="/matchmaker" nest>

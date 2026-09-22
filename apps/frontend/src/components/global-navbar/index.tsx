@@ -34,11 +34,7 @@ export function GlobalNavbar() {
             icon={Lucide.NotepadText}
           />
 
-          <NavItem
-            label="Matchmaker"
-            href="~/matchmaker"
-            icon={Lucide.Sparkles}
-          />
+          <NavItem label="Matchmaker" href="~/matcher" icon={Lucide.Sparkles} />
 
           <NavItem
             label="Compare"
