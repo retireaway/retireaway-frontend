@@ -66,9 +66,9 @@ export function Questions() {
   }
 
   return (
-    <div className="flex h-screen flex-col overflow-hidden bg-brand-surface">
+    <div className="flex h-svh flex-col overflow-hidden bg-brand-surface">
       <GlobalNavbar />
-      <div className="mx-auto grid h-full w-full grow grid-cols-[1fr_1fr] overflow-y-hidden px-0">
+      <div className="mx-auto grid h-full w-full grow grid-cols-1 overflow-y-hidden px-0 lg:grid-cols-2">
         <Cover />
 
         {isSavingCriteria && (
@@ -396,7 +396,7 @@ export function Questions() {
 
 function Cover() {
   return (
-    <div className="flex flex-col p-8">
+    <div className="hidden flex-col p-8 lg:flex">
       <div className="relative grow overflow-hidden rounded-none border-0 border-brand-base/30 shadow-lg">
         <img
           className="absolute top-0 left-0 size-full object-cover object-center"
@@ -409,7 +409,7 @@ function Cover() {
 
 function Question({ children }: React.PropsWithChildren) {
   return (
-    <div className="mr-24 flex h-full flex-col justify-start overflow-y-scroll border-l border-brand-base/20 px-8 py-16">
+    <div className="mx-auto flex h-full w-full max-w-2xl flex-col justify-start overflow-y-auto border-brand-base/20 px-4 py-8 sm:px-8 sm:py-12 lg:mr-24 lg:max-w-none lg:border-l lg:px-8 lg:py-16">
       {children}
     </div>
   );

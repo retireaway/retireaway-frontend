@@ -4,7 +4,7 @@ import * as Lucide from "lucide-react";
 export function QuestionTitle({ children }: React.PropsWithChildren) {
   return (
     <header className="">
-      <h1 className="text-2xl font-medium tracking-tight text-brand-primary">
+      <h1 className="text-xl font-medium tracking-tight text-brand-primary sm:text-2xl">
         {children}
       </h1>
     </header>
@@ -13,7 +13,7 @@ export function QuestionTitle({ children }: React.PropsWithChildren) {
 
 export function QuestionDescription({ children }: React.PropsWithChildren) {
   return (
-    <p className="text-base leading-relaxed text-brand-primary">{children}</p>
+    <p className="text-sm leading-relaxed text-brand-primary sm:text-base">{children}</p>
   );
 }
 
