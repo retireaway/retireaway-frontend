@@ -28,7 +28,7 @@ export function Hero() {
                 I know where I'm going
               </span>
             </Wouter.Link>
-            <Wouter.Link href="/matchmaker">
+            <Wouter.Link href="/matcher">
               <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full border border-brand-base/20 bg-brand-surface-light px-7 py-4 text-base font-semibold text-brand-text no-underline transition-colors hover:border-brand-primary">
                 Help me choose
               </span>

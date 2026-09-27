@@ -14,15 +14,15 @@ export default function SidebarDialog() {
     <Dialog.Root handle={sidebarDialogHandle}>
       <Dialog.Portal>
         <Dialog.Backdrop className="fixed inset-0 z-50 h-dvh bg-black/30 backdrop-blur-xs">
-          <Dialog.Popup className="fixed flex h-full w-8/10 flex-col bg-white">
+          <Dialog.Popup className="fixed flex h-full w-8/10 flex-col bg-brand-surface">
             <div className="flex flex-row items-center justify-between p-4">
-              <div className="flex items-center justify-center gap-1 rounded-md bg-neutral-100 px-2 py-1 text-[10px] font-medium tracking-tight text-neutral-400">
+              <div className="flex items-center justify-center gap-1 rounded-md px-2 py-1 font-roboto-mono text-xs font-medium tracking-tight text-brand-text-lighter">
                 {/* {__APP_CODENAME__}/{__APP_VERSION__} */}
-                v0.0.0
+                v26.39.0-dev
               </div>
 
               <Dialog.Close className="flex justify-end">
-                <Lucide.X className="size-5 stroke-neutral-800 stroke-3" />
+                <Lucide.X className="size-5 stroke-brand-primary stroke-3" />
               </Dialog.Close>
             </div>
 
@@ -35,7 +35,7 @@ export default function SidebarDialog() {
             </Wouter.Link>
 
             <div className="h-3" />
-            <div className="mx-6 h-px bg-neutral-200" />
+            <div className="mx-6 h-px bg-brand-accent/10" />
             <div className="h-3" />
 
             <div className="">
@@ -45,28 +45,39 @@ export default function SidebarDialog() {
                 </Dialog.Close>
               </Wouter.Link>
 
-              <Wouter.Link href="/user/dashboard">
-                <Dialog.Close className="contents">
-                  <Item icon={Lucide.LayoutDashboard} title="Dashboard" />
-                </Dialog.Close>
-              </Wouter.Link>
-
               <Wouter.Link href="/explore">
                 <Dialog.Close className="contents">
                   <Item icon={Lucide.Telescope} title="Explore" />
                 </Dialog.Close>
               </Wouter.Link>
 
-              <Wouter.Link href="/matchmaker">
+              <Wouter.Link href="/matcher">
                 <Dialog.Close className="contents">
                   <Item icon={Lucide.Sparkles} title="Matchmaker" />
+                </Dialog.Close>
+              </Wouter.Link>
+
+              <Wouter.Link href="/compare">
+                <Dialog.Close className="contents">
+                  <Item icon={Lucide.GitCompareArrows} title="Compare" />
                 </Dialog.Close>
               </Wouter.Link>
             </div>
 
             <div className="h-3" />
-            <div className="mx-6 h-px bg-neutral-200" />
+            <div className="mx-6 h-px bg-brand-accent/10" />
             <div className="my-auto" />
+
+            <button
+              type="button"
+              onClick={() => {
+                console.log("Sign out");
+              }}
+            >
+              <Dialog.Close className="contents">
+                <Item icon={Lucide.LogOut} title="Sign out" />
+              </Dialog.Close>
+            </button>
 
             <div className="h-3" />
           </Dialog.Popup>
@@ -88,15 +99,15 @@ function Item({
   return (
     <div className="flex items-center justify-start gap-4 px-6 py-5">
       <div className="">
-        <Icon className="size-4.5 stroke-neutral-800" />
+        <Icon className="size-4.5 stroke-brand-accent" />
       </div>
-      <p className="text-sm leading-none font-semibold tracking-tight text-neutral-800">
+      <p className="text-sm leading-none font-semibold tracking-tight text-brand-primary">
         {title}
       </p>
       <div className="grow" />
       {IconOther && (
         <div className="">
-          <IconOther className="size-4.5 stroke-neutral-800" />
+          <IconOther className="size-4.5 stroke-brand-primary" />
         </div>
       )}
     </div>

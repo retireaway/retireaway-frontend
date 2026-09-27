@@ -20,36 +20,36 @@ type BudgetOption = {
 
 const OPTIONS_BUDGET_PURCHASE: BudgetOption[] = [
   {
-    slug: "purchase-budget-tier-1",
+    slug: "purchase-budget-75000-150000",
     min: 75_000,
     max: 150_000,
     title: "$75,000 – $150,000",
     subtitle:
-      "Affordable apartments, village townhomes, or renovation properties in emerging value markets.",
+      "Outright ownership in emerging value havens; village homes or renovation properties in Southern Europe.",
   },
   {
-    slug: "purchase-budget-tier-2",
+    slug: "purchase-budget-150001-300000",
     min: 150_001,
     max: 300_000,
     title: "$150,001 – $300,000",
     subtitle:
-      "Modern 2 to 3-bedroom condos or townhouses in established coastal and regional retiree communities.",
+      "Solid mid-market capital: detached homes in value hubs or quality coastal condos in Southern Europe.",
   },
   {
-    slug: "purchase-budget-tier-3",
+    slug: "purchase-budget-300001-500000",
     min: 300_001,
     max: 500_000,
     title: "$300,001 – $500,000",
     subtitle:
-      "Detached coastal villas, sea-view homes, or spacious central apartments in prime locations.",
+      "Substantial real estate capital: prime Mediterranean villas or luxury estates in emerging markets.",
   },
   {
-    slug: "purchase-budget-tier-4",
+    slug: "purchase-budget-500000-plus",
     min: 500_001,
     max: undefined,
     title: "$500,001+",
     subtitle:
-      "Elite villas, penthouses, and bespoke country estates in premier global destinations.",
+      "Unrestricted global reach: prime luxury estates worldwide with effortless residency qualification.",
   },
 ];
 
@@ -74,10 +74,9 @@ export function PropertyBudgetPurchase({
       <div className="h-2" />
 
       <QuestionDescription>
-        Purchasing a home abroad involves balancing upfront capital, local
-        property taxes, and potential residency benefits. Specifying your
+        Property purchasing power varies dramatically worldwide. Specifying your
         acquisition budget helps us match destinations where your capital
-        secures quality real estate.
+        delivers the property type, space, and legal protections you want.
       </QuestionDescription>
 
       <div className="h-4" />

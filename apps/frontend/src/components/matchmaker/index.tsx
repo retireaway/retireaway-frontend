@@ -72,19 +72,21 @@ export function OptionListItem({
   slug,
   title,
   subtitle,
+  isDisabled,
   isSelected,
   handleClick,
 }: {
   slug: string;
   title: string;
   subtitle: string;
+  isDisabled?: boolean;
   isSelected?: boolean;
   handleClick: (slug: string) => void;
 }) {
   if (isSelected) {
     return (
       <li className="">
-        <button
+        <Button
           type="button"
           className="w-full cursor-pointer rounded-lg border border-brand-primary-light bg-brand-primary-light/30 px-4 py-4 text-left shadow-lg"
           onClick={() => {
@@ -106,16 +108,17 @@ export function OptionListItem({
               {subtitle}
             </p>
           </div>
-        </button>
+        </Button>
       </li>
     );
   }
 
   return (
     <li className="">
-      <button
+      <Button
+        disabled={isDisabled}
         type="button"
-        className="w-full cursor-pointer rounded-lg border border-transparent px-4 py-4 text-left"
+        className="w-full cursor-pointer rounded-lg border border-transparent px-4 py-4 text-left data-disabled:opacity-20"
         onClick={() => {
           handleClick(slug);
         }}
@@ -135,7 +138,7 @@ export function OptionListItem({
             {subtitle}
           </p>
         </div>
-      </button>
+      </Button>
     </li>
   );
 }

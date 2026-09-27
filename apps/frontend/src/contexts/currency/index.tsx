@@ -12,7 +12,9 @@ export type CurrencyContextValue = {
   readonly setCurrency: (currency: CurrencyT) => void;
 };
 
-const Context = React.createContext<CurrencyContextValue | null>(null);
+const Context = React.createContext<CurrencyContextValue | undefined>(
+  undefined,
+);
 
 export function CurrencyContext({ children }: React.PropsWithChildren) {
   const [currencies] = React.useState<readonly CurrencyT[]>(() => CURRENCIES);
@@ -20,7 +22,7 @@ export function CurrencyContext({ children }: React.PropsWithChildren) {
   const [currency, setCurrency] = React.useState<CurrencyT>(() => {
     const stored = globalThis.localStorage.getItem(STORAGE_KEY);
 
-    if (stored === null) {
+    if (stored !== null) {
       const target = currencies.find((c) => c.code === stored);
       const message = `Stored currency ${stored} not found in currencies.json`;
       assert.isDefined(target, message);
@@ -57,7 +59,7 @@ export function useCurrency(): readonly [
 ] {
   const context = React.use(Context);
 
-  if (context === null) {
+  if (context === undefined) {
     throw new Error("useCurrency must be used within a CurrencyContext");
   }
 
@@ -67,7 +69,7 @@ export function useCurrency(): readonly [
 export function useCurrencies(): readonly CurrencyT[] {
   const context = React.use(Context);
 
-  if (context === null) {
+  if (context === undefined) {
     throw new Error("useCurrencies must be used within a CurrencyContext");
   }
 

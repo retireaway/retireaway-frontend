@@ -20,36 +20,36 @@ type BudgetOption = {
 
 const OPTIONS_BUDGET_RENT: BudgetOption[] = [
   {
-    slug: "rent-budget-tier-1",
+    slug: "rent-budget-500-900",
     min: 500,
     max: 900,
     title: "$500 – $900 / month",
     subtitle:
-      "Affordable 1-bedroom apartments or cozy studios in value-friendly destinations.",
+      "Modest comfort in Southern Europe; expansive, serviced living in Southeast Asia & Latin America.",
   },
   {
-    slug: "rent-budget-tier-2",
+    slug: "rent-budget-901-1500",
     min: 901,
     max: 1500,
     title: "$901 – $1,500 / month",
     subtitle:
-      "Modern 1 to 2-bedroom apartments in popular retiree coastal hubs and regional cities.",
+      "The expat sweet spot: quality living across Southern Europe, and full luxury in emerging havens.",
   },
   {
-    slug: "rent-budget-tier-3",
+    slug: "rent-budget-1500-2500",
     min: 1501,
     max: 2500,
     title: "$1,501 – $2,500 / month",
     subtitle:
-      "Generous 2 to 3-bedroom residences, sea-view flats, or prime city-center apartments.",
+      "Prime coastal living in Europe; elite luxury with private amenities in emerging markets.",
   },
   {
-    slug: "rent-budget-tier-4",
+    slug: "rent-budget-2501-plus",
     min: 2501,
     max: undefined,
     title: "$2,501+ / month",
     subtitle:
-      "Premier luxury villas, penthouses, and high-amenity residences worldwide.",
+      "Global access: premium residences in top world capitals and bespoke coastal retreats worldwide.",
   },
 ];
 
@@ -72,9 +72,9 @@ export function PropertyBudgetRent({
       <div className="h-2" />
 
       <QuestionDescription>
-        Rent is typically the largest component of living expenses abroad.
-        Indicating your preferred monthly rent helps us match destinations
-        offering the home style, location, and amenities you desire.
+        Rent varies widely across international markets. Indicating your
+        preferred monthly rent helps us match destinations offering the home
+        standard, lifestyle, and purchasing power you desire.
       </QuestionDescription>
 
       <div className="h-4" />

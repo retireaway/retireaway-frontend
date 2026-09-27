@@ -11,7 +11,6 @@ const PARTNERS_SECTIONS: readonly NavItem[] = [
   { label: "The Difference", href: "#compare" },
   { label: "Ecosystem", href: "#ecosystem" },
   { label: "For Retirees", href: "/home", side: "right" },
-  { label: "For Advisers", href: "/home/advisers", side: "right" },
 ];
 
 export function Partners() {

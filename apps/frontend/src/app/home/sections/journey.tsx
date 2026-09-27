@@ -69,7 +69,7 @@ export function Journey() {
               </div>
             </Wouter.Link>
 
-            <Wouter.Link href="/matchmaker">
+            <Wouter.Link href="/matcher">
               <span className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-brand-surface/30 px-6 py-3.5">
                 <span className="text-sm font-semibold text-brand-surface lg:text-base">
                   Help me choose

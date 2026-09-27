@@ -126,7 +126,7 @@ export function CountryRankingCard({
           <ul className="flex h-48 scrollbar-none flex-col gap-1 overflow-y-auto p-4">
             <div className="flex items-center justify-between gap-2">
               <span className="text-sm font-bold text-neutral-800 uppercase">
-                Important caveats
+                Watch out for
               </span>
               <Lucide.CircleAlert className="size-4 stroke-neutral-800" />
             </div>

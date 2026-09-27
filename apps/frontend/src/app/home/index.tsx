@@ -8,7 +8,6 @@ const HOME_SECTIONS: readonly NavItem[] = [
   { label: "Why RetireAway", href: "#compare" },
   { label: "Common Pitfalls", href: "#pitfalls" },
   { label: "For Partners", href: "/home/partners", side: "right" },
-  { label: "For Advisers", href: "/home/advisers", side: "right" },
 ];
 
 export function Home() {

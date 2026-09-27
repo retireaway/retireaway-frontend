@@ -3,32 +3,25 @@ import * as React from "react";
 import * as Lucide from "lucide-react";
 import * as Wouter from "wouter";
 import { ScrollArea } from "@base-ui/react/scroll-area";
+import { MatchCriteriaOverview } from "./match-criteria-overview";
 import { Page } from "#/components/page";
 import { signOut } from "#/lib/firebase";
 import { useSession } from "#/contexts/session";
 import type { CountryT } from "#/types/country";
-import { rankCountries } from "#/utils/matchmaker";
 import COUNTRIES from "#/data/countries.json";
 import SPECIALISTS from "#/data/specialists.json";
 import RESOURCES from "#/data/resources.json";
-import ANSWERS from "#/data/answers.json";
 import { SpecialistCard } from "#/components/specialist-card";
 import { ResourceCard } from "#/components/resource-card";
 import type { ResourceT } from "#/types/resource";
+import { scoreCountryByCriteria } from "#/utils/matcher";
+import { formatCurrency } from "#/utils/currency";
+import { useCurrency } from "#/contexts/currency";
 
-const CATEGORY_LABELS: Record<string, string> = {
-  "monthly-budget": "Budget",
-  "ideal-climate": "Climate",
-  "healthcare-priority": "Healthcare",
-  "safety-priority": "Safety",
-  "language-proficiency": "Language",
-  "social-environment": "Social",
-  "residency-process": "Residency",
-  "preferred-region": "Region",
-};
-
+// eslint-disable-next-line complexity
 export function Dashboard() {
   const session = useSession();
+  const [currency] = useCurrency();
 
   type Status = "Initial" | "Pending" | "Success" | "Failure";
   const [status, setStatus] = React.useState<Status>("Initial");
@@ -50,6 +43,8 @@ export function Dashboard() {
       if (session.profile === undefined) {
         return <Wouter.Redirect to="/user/onboard" />;
       }
+
+      console.log(session.profile);
 
       const entries = Object.entries(session.profile.saved);
       const saved = Object.groupBy(entries, ([_, metadata]) => metadata.type);
@@ -75,13 +70,16 @@ export function Dashboard() {
           return resource as ResourceT;
         }) ?? [];
 
-      const hasMatchProfile =
-        Object.keys(session.profile.matchmaker).length > 0;
-      const topMatches = hasMatchProfile
-        ? rankCountries(COUNTRIES, session.profile.matchmaker)
-            .slice(0, 3)
-            .map((_) => _.country)
-        : [];
+      const criteria = session.profile?.matchmaker;
+
+      const rankings =
+        criteria === undefined
+          ? []
+          : COUNTRIES.map((country) =>
+              scoreCountryByCriteria(country, criteria),
+            )
+              .filter((score) => score.score > 0)
+              .toSorted((a, b) => b.score - a.score);
 
       const countryId = session.profile.country;
 
@@ -135,13 +133,11 @@ export function Dashboard() {
                       </span>
                       |
                       <span>
-                        {new Intl.NumberFormat("en-US", {
-                          style: "currency",
-                          currency: "USD",
-                          notation: "compact",
-                          maximumFractionDigits: 2,
-                          compactDisplay: "short",
-                        }).format(session.profile.savings)}{" "}
+                        {formatCurrency(
+                          session.profile.savings,
+                          currency,
+                          "Compact",
+                        )}{" "}
                         saved
                       </span>
                     </div>
@@ -198,69 +194,19 @@ export function Dashboard() {
           <div className="h-12" />
 
           <div className="mx-auto flex w-full max-w-280 flex-col px-6 pb-12">
-            {hasMatchProfile ? (
+            {rankings.length > 0 ? (
               <>
-                <section className="">
-                  <header className="">
-                    <Wouter.Link href="/matchmaker" className="contents">
-                      <div className="flex items-start justify-between gap-0">
-                        <header className="">
-                          <h3 className="text-xl font-bold tracking-tight text-neutral-900">
-                            Your retirement preferences
-                          </h3>
-
-                          <p className="text-sm text-neutral-600">
-                            Update these anytime as your lifestyle changes.
-                          </p>
-                        </header>
-
-                        <div className="mt-2 flex size-7 shrink-0 items-center justify-center rounded-full border border-neutral-600 md:mt-0">
-                          <Lucide.Settings className="size-5 shrink-0 stroke-neutral-700" />
-                        </div>
-                      </div>
-                    </Wouter.Link>
-                  </header>
-
-                  <div className="h-6" />
-
-                  <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
-                    {Object.entries(session.profile.matchmaker).map(
-                      ([category, answerIds]) => {
-                        const categoryName =
-                          CATEGORY_LABELS[category] ?? category;
-                        const answerLabels = answerIds
-                          .map(
-                            (id) =>
-                              ANSWERS.find((a) => a.slug === id)?.title ?? id,
-                          )
-                          .join(", ");
-
-                        return (
-                          <div
-                            key={category}
-                            className="flex flex-col gap-1 rounded-lg border border-neutral-200 bg-white p-3 shadow-xs"
-                          >
-                            <span className="text-[11px] font-bold tracking-wider text-neutral-400 uppercase">
-                              {categoryName}
-                            </span>
-                            <span className="text-sm font-medium text-neutral-800">
-                              {answerLabels}
-                            </span>
-                          </div>
-                        );
-                      },
-                    )}
-                  </div>
-                </section>
-
-                <div className="h-10" />
+                {/* Add a section that gives an overview of the user match profile from the match criteria */}
+                {criteria !== undefined && (
+                  <>
+                    <MatchCriteriaOverview criteria={criteria} />
+                    <div className="h-10" />
+                  </>
+                )}
 
                 <section>
                   <header className="">
-                    <Wouter.Link
-                      href="/matchmaker/results/v2"
-                      className="contents"
-                    >
+                    <Wouter.Link href="/matcher/rankings" className="contents">
                       <div className="flex items-start justify-between gap-0">
                         <header className="">
                           <h3 className="mb-2 text-xl font-bold tracking-tight text-neutral-900">
@@ -284,13 +230,13 @@ export function Dashboard() {
                   <ScrollArea.Root className="">
                     <ScrollArea.Viewport className="snap-x snap-mandatory">
                       <ScrollArea.Content className="flex gap-4 pb-4">
-                        {topMatches.map((country, index) => (
+                        {rankings.slice(0, 10).map((score, index) => (
                           <div
-                            key={country.id}
+                            key={score.country.id}
                             className="w-64 shrink-0 snap-start lg:w-72"
                           >
                             <SmallCountryCard
-                              country={country}
+                              country={score.country}
                               rank={index + 1}
                             />
                           </div>
@@ -313,7 +259,7 @@ export function Dashboard() {
                   countries that match your financial goals, climate
                   preferences, and healthcare needs.
                 </p>
-                <Wouter.Link href="/matchmaker">
+                <Wouter.Link href="/matcher">
                   <div className="flex h-11 items-center justify-center rounded-full bg-primary px-6 font-bold text-white shadow-sm transition-transform hover:scale-105 active:scale-95">
                     Take the Quiz
                   </div>

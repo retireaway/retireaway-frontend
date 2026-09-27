@@ -15,6 +15,7 @@ const FORMAT_COMPACT = {
   style: "currency",
   notation: "compact",
   compactDisplay: "short",
+  minimumFractionDigits: 2,
   maximumFractionDigits: 2,
 } as const;
 

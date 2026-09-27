@@ -29,7 +29,7 @@ export function CompareContext({ children }: { children: React.ReactNode }) {
         return previous.filter((d) => d.id !== country.id);
       }
 
-      if (previous.length === 2) {
+      if (previous.length === 3) {
         const [_, ...rest] = previous;
         return [...rest, country];
       }

@@ -10,80 +10,82 @@ import {
 import { useCurrency } from "#/contexts/currency";
 import { formatCurrency } from "#/utils/currency";
 
+type BudgetT =
+  | "single-up-to-1800"
+  | "single-up-to-2500"
+  | "single-up-to-3500"
+  | "single-up-to-5000"
+  | "couple-up-to-2500"
+  | "couple-up-to-3500"
+  | "couple-up-to-4500"
+  | "couple-up-to-6500";
+
 export type BudgetOption = {
-  readonly slug: string;
-  readonly min: number;
-  readonly max: number | undefined;
+  readonly slug: BudgetT;
+  readonly max: number;
   readonly title: string;
   readonly subtitle: string;
 };
 
 export const SINGLE_BUDGET_OPTIONS: BudgetOption[] = [
   {
-    slug: "single-500-1000",
-    min: 500,
-    max: 1000,
-    title: "$500 – $1,000 / month",
-    subtitle: "Lean, affordable living in high-value destinations.",
+    slug: "single-up-to-1800",
+    max: 1800,
+    title: "Up to $1,800 / month",
+    subtitle:
+      "High comfort and active leisure in emerging value havens; modest, thrifty living in regional Europe.",
   },
   {
-    slug: "single-1000-1500",
-    min: 1001,
-    max: 1500,
-    title: "$1,001 – $1,500 / month",
+    slug: "single-up-to-2500",
+    max: 2500,
+    title: "Up to $2,500 / month",
     subtitle:
-      "Balanced living with modern amenities, dining out, and private healthcare.",
+      "The solo expat sweet spot: relaxed Mediterranean living and upper-tier luxury in emerging destinations.",
   },
   {
-    slug: "single-1500-2000",
-    min: 1501,
-    max: 2000,
-    title: "$1,501 – $2,000 / month",
+    slug: "single-up-to-3500",
+    max: 3500,
+    title: "Up to $3,500 / month",
     subtitle:
-      "Spacious lifestyle in established cultural capitals and coastal towns.",
+      "Generous flexibility: opens premier Mediterranean coastal towns and comfortable living across Western Europe.",
   },
   {
-    slug: "single-2000-plus",
-    min: 2001,
-    max: undefined,
-    title: "$2,001+ / month",
+    slug: "single-up-to-5000",
+    max: 5000,
+    title: "Up to $5,000 / month",
     subtitle:
-      "High-end retirement with no lifestyle compromises anywhere in the world.",
+      "Unrestricted global reach: opens premier world capitals and the most sought-after destinations worldwide.",
   },
 ];
 
 export const COUPLE_BUDGET_OPTIONS: BudgetOption[] = [
   {
-    slug: "couple-1000-1400",
-    min: 1000,
-    max: 1400,
-    title: "$1,000 – $1,400 / month",
+    slug: "couple-up-to-2500",
+    max: 2500,
+    title: "Up to $2,500 / month",
     subtitle:
-      "Sensible living for two in budget-friendly international communities.",
+      "Sensible dual living: excellent lifestyle leverage in value havens, or thrifty living in rural Europe.",
   },
   {
-    slug: "couple-1400-2000",
-    min: 1401,
-    max: 2000,
-    title: "$1,401 – $2,000 / month",
+    slug: "couple-up-to-3500",
+    max: 3500,
+    title: "Up to $3,500 / month",
     subtitle:
-      "Comfortable dual living in classic retirement spots across Europe and the Americas.",
+      "The classic couple's benchmark: relaxed Southern European living and premium comfort in the Americas.",
   },
   {
-    slug: "couple-2000-3000",
-    min: 2001,
-    max: 3000,
-    title: "$2,001 – $3,000 / month",
+    slug: "couple-up-to-4500",
+    max: 4500,
+    title: "Up to $4,500 / month",
     subtitle:
-      "Spacious lifestyle in prime Mediterranean coastlines or European capitals.",
+      "Generous dual lifestyle: spacious living along prime Mediterranean coastlines and major cultural cities.",
   },
   {
-    slug: "couple-3000-plus",
-    min: 3000,
-    max: undefined,
-    title: "$3,000+ / month",
+    slug: "couple-up-to-6500",
+    max: 6500,
+    title: "Up to $6,500 / month",
     subtitle:
-      "Luxury living in premier global destinations with complete peace of mind.",
+      "High-capacity dual budget: comfortable living in premier global capitals with zero lifestyle compromises.",
   },
 ];
 
@@ -94,9 +96,9 @@ export function Budget({
   handleNext,
 }: {
   household: "single" | "couple" | "family";
-  defaultSelected?: string | undefined;
-  handleBack: (value: string | undefined) => void;
-  handleNext: (value: string) => void;
+  defaultSelected?: BudgetT | undefined;
+  handleBack: (value: BudgetT | undefined) => void;
+  handleNext: (value: BudgetT) => void;
 }) {
   const [currency] = useCurrency();
   const [selected, setSelected] = React.useState(defaultSelected);
@@ -120,21 +122,13 @@ export function Budget({
           ? SINGLE_BUDGET_OPTIONS
           : COUPLE_BUDGET_OPTIONS
         ).map((item) => {
-          const min = formatCurrency(item.min, currency, "Exact");
-          const max =
-            item.max === undefined
-              ? undefined
-              : formatCurrency(item.max, currency, "Exact");
+          const max = formatCurrency(item.max, currency, "Exact");
 
           return (
             <OptionListItem
               key={item.slug}
               slug={item.slug}
-              title={
-                max === undefined
-                  ? `${min} plus / month`
-                  : `${min} - ${max}/ month`
-              }
+              title={`Up to ${max} / month`}
               isSelected={selected === item.slug}
               subtitle={item.subtitle}
               handleClick={() => {

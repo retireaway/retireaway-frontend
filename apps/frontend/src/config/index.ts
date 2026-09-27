@@ -17,4 +17,5 @@ export const ICONS = new Map<string, Lucide.LucideIcon>([
   ["Infrastructure", Lucide.HardHat],
   ["Weather", Lucide.CloudSun],
   ["Economy", Lucide.TrendingUp],
+  ["Default", Lucide.Globe],
 ]);

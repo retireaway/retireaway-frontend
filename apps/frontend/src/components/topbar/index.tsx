@@ -27,7 +27,7 @@ export function Topbar() {
           <div />
 
           <div className="flex items-center justify-end gap-4 lg:hidden">
-            <Wouter.Link href="/matchmaker">
+            <Wouter.Link href="/matcher">
               <div className="flex flex-row items-center gap-1 rounded-s-full rounded-e-full border border-neutral-600 bg-primary-light px-3 py-2 shadow-sm">
                 <Lucide.Sparkles className="size-3.5 fill-amber-400 stroke-neutral-900" />
                 <p className="text-xs font-medium">Matchmaker</p>
@@ -46,7 +46,7 @@ export function Topbar() {
               text="Explore"
             />
 
-            <Wouter.Link href="~/matchmaker" className="contents">
+            <Wouter.Link href="~/matcher" className="contents">
               <div className="flex cursor-pointer items-center gap-1">
                 <Lucide.Sparkles className="size-4 fill-amber-400 stroke-neutral-900" />
                 <span className="text-sm leading-none font-semibold tracking-tight text-neutral-900">

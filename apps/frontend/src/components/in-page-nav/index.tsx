@@ -21,7 +21,7 @@ export function InPageNav({ items, variant = "primary" }: InPageNavProps) {
   return (
     <nav
       aria-label="In-page navigation"
-      className={`w-full ${
+      className={`hidden w-full lg:block ${
         isPrimary
           ? "bg-brand-primary text-brand-surface"
           : "border-b border-brand-base/10 bg-brand-surface-light text-brand-text"
@@ -31,7 +31,7 @@ export function InPageNav({ items, variant = "primary" }: InPageNavProps) {
         <ul className="flex items-center gap-8 overflow-x-auto text-xs font-medium tracking-wide">
           {left.map((item) => (
             <li key={item.href} className="shrink-0">
-              <Wouter.Link
+              <a
                 href={item.href}
                 className={`transition-colors ${
                   isPrimary
@@ -40,7 +40,7 @@ export function InPageNav({ items, variant = "primary" }: InPageNavProps) {
                 }`}
               >
                 {item.label}
-              </Wouter.Link>
+              </a>
             </li>
           ))}
         </ul>

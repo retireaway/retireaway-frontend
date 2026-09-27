@@ -1,3 +1,26 @@
+// import { Navbar } from "./navbar";
+// import { Main } from "./main";
+// import { Footer } from "./footer";
+// import { Aside } from "./aside";
+//
+// export function Onboard() {
+//   return (
+//     <div className="h-svh bg-brand-surface">
+//       <div className="grid h-full grid-cols-[1.1fr_1fr]">
+//         <div className="flex flex-col px-6">
+//           <Navbar />
+//
+//           <Main />
+//
+//           <Footer />
+//         </div>
+//
+//         <Aside />
+//       </div>
+//     </div>
+//   );
+// }
+
 import * as Lucide from "lucide-react";
 import { assert } from "chai";
 import * as Wouter from "wouter";
@@ -11,6 +34,8 @@ import { onboard } from "#/lib/firebase";
 import { useSession } from "#/contexts/session";
 import COUNTRIES from "#/data/countries.json";
 import type { CountryT } from "#/types/country";
+import { useCurrencies, useCurrency } from "#/contexts/currency";
+import { toUsd } from "#/utils/currency";
 
 type FormValues = {
   readonly name: string;
@@ -23,32 +48,36 @@ type FormValues = {
 
 export function Onboard() {
   const session = useSession();
-
+  const [parameters] = Wouter.useSearchParams();
   const [_, navigate] = Wouter.useLocation();
   type Status = "Initial" | "Pending" | "Success" | "Failure";
   const [status, setStatus] = React.useState<Status>("Initial");
   const [values, setValues] = React.useState<FormValues>();
 
-  const handleOnboard = React.useCallback(
-    (formValues: FormValues) => {
-      setStatus(() => "Pending");
-      setValues(formValues);
+  const resume = parameters.get("resume") ?? undefined;
 
-      if (session.tag !== "Authenticated") {
-        return undefined;
-      }
+  function handleOnboard(formValues: FormValues) {
+    setStatus(() => "Pending");
+    setValues(formValues);
 
-      onboard(session.uid, formValues)
-        .then(async () => {
-          setStatus(() => "Success");
-          navigate("/user/dashboard", { replace: true });
-        })
-        .catch(() => {
-          setStatus(() => "Failure");
-        });
-    },
-    [session, navigate],
-  );
+    if (session.tag !== "Authenticated") {
+      return undefined;
+    }
+
+    onboard(session.uid, formValues)
+      .then(async () => {
+        setStatus(() => "Success");
+        if (resume !== undefined) {
+          navigate(resume, { replace: true });
+          return;
+        }
+
+        navigate("/user/dashboard", { replace: true });
+      })
+      .catch(() => {
+        setStatus(() => "Failure");
+      });
+  }
 
   switch (session.tag) {
     case "Loading": {
@@ -66,10 +95,6 @@ export function Onboard() {
     }
 
     case "Authenticated": {
-      const action = session.profile === undefined ? "onboard" : "settings";
-
-      console.log(action);
-
       return (
         <Page>
           <div className="mx-auto flex w-full max-w-132 flex-col px-6 py-12 md:py-24">
@@ -106,6 +131,8 @@ function Initial({
   values: FormValues | undefined;
   handleSubmit: (values: FormValues) => void;
 }) {
+  const currencies = useCurrencies();
+  const [currency, setCurrency] = useCurrency();
   const inputRef = React.useRef<HTMLInputElement>(null);
 
   React.useEffect(() => {
@@ -146,8 +173,8 @@ function Initial({
             married: JSON.parse(married) as boolean,
             country: (JSON.parse(country) as CountryT).id,
             age: Number(age),
-            expenditure: Number(expenditure),
-            savings: Number(savings),
+            expenditure: toUsd(Number(expenditure), currency),
+            savings: toUsd(Number(savings), currency),
           });
         }}
       >
@@ -204,6 +231,17 @@ function Initial({
           className="flex flex-col"
           render={
             <Select.Root
+              onValueChange={(country: CountryT | null) => {
+                if (country === null) {
+                  return undefined;
+                }
+
+                const nextCurrency = currencies.find((item) =>
+                  item.countries.includes(country.code),
+                );
+
+                setCurrency(nextCurrency ?? currency);
+              }}
               items={COUNTRIES.map((c) => ({
                 label: <div>{c.name}</div>,
                 value: c,
@@ -235,7 +273,7 @@ function Initial({
                 return (
                   <>
                     <div className="grow text-left">{country.name}</div>
-                    <div className="relative h-5 w-7 overflow-hidden rounded-xs border-neutral-600 bg-neutral-100">
+                    <div className="relative h-5 w-7 shrink-0 overflow-hidden rounded-xs border border-neutral-600 bg-neutral-100">
                       <img
                         src={`https://flagcdn.com/w40/${country.code}.png`}
                         srcSet={`https://flagcdn.com/w80/${country.code}.png 2x`}
@@ -381,11 +419,20 @@ function Initial({
 
           <div className="h-4" />
 
-          <div className="flex flex-row items-center gap-1">
-            <div className="flex h-12 w-16 items-center justify-center rounded-sm border-2 border-neutral-100 bg-neutral-100">
-              <p className="text-sm font-semibold text-neutral-700 uppercase">
-                usd
-              </p>
+          <div className="flex flex-row gap-1">
+            <div className="flex items-center rounded-md bg-brand-primary-light/40 px-2">
+              <div className="relative size-6 overflow-hidden rounded-full border border-brand-primary">
+                <img
+                  src={`https://flagcdn.com/w40/${currency.country}.png`}
+                  srcSet={`https://flagcdn.com/w80/${currency.country}.png 2x`}
+                  width="40"
+                  alt={currency.code}
+                  className="absolute top-0 left-0 size-full object-cover object-center"
+                />
+              </div>
+              <span className="px-1 text-sm font-semibold tracking-tight text-brand-primary">
+                {currency.code}
+              </span>
             </div>
             <Field.Control
               required
@@ -411,11 +458,20 @@ function Initial({
 
           <div className="h-4" />
 
-          <div className="flex flex-row items-center gap-1">
-            <div className="flex h-12 w-16 items-center justify-center rounded-sm border-2 border-neutral-100 bg-neutral-100">
-              <p className="text-sm font-semibold text-neutral-700 uppercase">
-                usd
-              </p>
+          <div className="flex flex-row gap-1">
+            <div className="flex items-center rounded-md bg-brand-primary-light/40 px-2">
+              <div className="relative size-6 overflow-hidden rounded-full border border-brand-primary">
+                <img
+                  src={`https://flagcdn.com/w40/${currency.country}.png`}
+                  srcSet={`https://flagcdn.com/w80/${currency.country}.png 2x`}
+                  width="40"
+                  alt={currency.code}
+                  className="absolute top-0 left-0 size-full object-cover object-center"
+                />
+              </div>
+              <span className="px-1 text-sm font-semibold tracking-tight text-brand-primary">
+                {currency.code}
+              </span>
             </div>
             <Field.Control
               required

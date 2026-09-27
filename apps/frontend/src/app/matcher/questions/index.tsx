@@ -1,120 +1,394 @@
+import * as Lucide from "lucide-react";
 import * as React from "react";
+import * as Wouter from "wouter";
 import { Household } from "./household";
+import { Age } from "./age";
+import { Timeline } from "./timeline";
+import { Continents } from "./continents";
+import { Climate } from "./climate";
+import { Setting } from "./setting";
+import { English } from "./english";
+import { Community } from "./community";
 import { Budget } from "./budget";
 import { Property } from "./property";
 import { PropertyBudgetRent } from "./property-budget-rent";
 import { PropertyBudgetPurchase } from "./property-budget-purchase";
+import { Visa } from "./visa";
+import { Tax } from "./tax";
+import { Priorities } from "./priorities";
+import { PriorityHighest } from "./priority-highest";
+import { PriorityLowest } from "./priority-lowest";
+import { Disqualifiers } from "./disqualifiers";
 import { GlobalNavbar } from "#/components/global-navbar";
+import { useSession } from "#/contexts/session";
+import { saveMatchmakerResponses as saveMatchCriteria } from "#/lib/firebase";
+import { useMatcher } from "#/contexts/matcher";
+import type { MatchCriteria } from "#/types/match-criteria";
 
-type MatchCriteria = {
-  readonly household: undefined | "single" | "couple" | "family";
-  readonly budget: undefined | string;
-  readonly property: undefined | "purchase" | "rent";
-  readonly rent: undefined | string;
-  readonly purchase: undefined | string;
-};
-
+// eslint-disable-next-line complexity
 export function Questions() {
-  const [criteria, setCriteria] = React.useState<MatchCriteria>({
-    household: undefined,
-    budget: undefined,
-    property: undefined,
-    rent: undefined,
-    purchase: undefined,
-  });
+  const session = useSession();
+  const [criteria, setCriteria] = useMatcher();
   const [questionNumber, setQuestionNumber] = React.useState(0);
+  const [isSavingCriteria, setIsSavingCriteria] = React.useState(false);
+  const [, setLocation] = Wouter.useLocation();
 
-  console.log(questionNumber, criteria);
+  function handleComplete(final: MatchCriteria): void {
+    switch (session.tag) {
+      case "Loading": {
+        return undefined;
+      }
+
+      case "NotAuthenticated": {
+        setCriteria(final);
+        setLocation("/matcher/rankings");
+        return undefined;
+      }
+
+      case "Authenticated": {
+        setIsSavingCriteria(true);
+        setTimeout(() => {
+          saveMatchCriteria(session.uid, final)
+            .then(() => {
+              setCriteria(final);
+              setLocation("/matcher/rankings");
+            })
+            .catch((error: unknown) => {
+              throw error;
+            })
+            .finally(() => {
+              setIsSavingCriteria(false);
+            });
+        }, 0);
+        return undefined;
+      }
+    }
+  }
 
   return (
-    <div className="flex min-h-screen flex-col overflow-x-hidden bg-brand-surface">
+    <div className="flex h-screen flex-col overflow-hidden bg-brand-surface">
       <GlobalNavbar />
-      <div className="mx-auto grid w-full grow grid-cols-[1fr_1fr] px-0">
+      <div className="mx-auto grid h-full w-full grow grid-cols-[1fr_1fr] overflow-y-hidden px-0">
         <Cover />
-        <Question>
-          {questionNumber === 0 && (
-            <Household
-              defaultSelected={criteria.household}
-              handleBack={(household) => {
-                setCriteria((value) => {
-                  if (value.household === household) {
-                    return { ...value };
-                  }
 
-                  return { ...value, household, budget: undefined };
-                });
-                setQuestionNumber((value) => value - 1);
-              }}
-              handleNext={(household) => {
-                setCriteria((value) => {
-                  if (value.household === household) {
-                    return { ...value };
-                  }
+        {isSavingCriteria && (
+          <Question>
+            <div className="flex grow items-center justify-center">
+              <Lucide.LoaderCircle className="animate-spin stroke-brand-text-light" />
+            </div>
+          </Question>
+        )}
 
-                  return { ...value, household, budget: undefined };
-                });
-                setQuestionNumber((value) => value + 1);
-              }}
-            />
-          )}
+        {!isSavingCriteria && (
+          <Question>
+            {questionNumber === 0 && (
+              <Household
+                defaultSelected={criteria.household}
+                handleBack={(household) => {
+                  const next =
+                    criteria.household === household
+                      ? { ...criteria }
+                      : { ...criteria, household, budget: undefined };
 
-          {questionNumber === 1 && criteria.household !== undefined && (
-            <Budget
-              household={criteria.household}
-              defaultSelected={criteria.budget}
-              handleBack={(budget) => {
-                setCriteria((value) => ({ ...value, budget }));
-                setQuestionNumber((value) => value - 1);
-              }}
-              handleNext={(budget) => {
-                setCriteria((value) => ({ ...value, budget }));
-                setQuestionNumber((value) => value + 1);
-              }}
-            />
-          )}
+                  setCriteria(next);
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(household) => {
+                  const next =
+                    criteria.household === household
+                      ? { ...criteria }
+                      : { ...criteria, household, budget: undefined };
 
-          {questionNumber === 2 && (
-            <Property
-              defaultSelected={criteria.property}
-              handleBack={(property) => {
-                setCriteria((value) => ({ ...value, property }));
-                setQuestionNumber((value) => value - 1);
-              }}
-              handleNext={(property) => {
-                setCriteria((value) => ({ ...value, property }));
-                setQuestionNumber((value) => value + 1);
-              }}
-            />
-          )}
+                  setCriteria(next);
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
 
-          {questionNumber === 3 && criteria.property === "rent" && (
-            <PropertyBudgetRent
-              defaultSelected={criteria.rent}
-              handleBack={(rent) => {
-                setCriteria((value) => ({ ...value, rent }));
-                setQuestionNumber((value) => value - 1);
-              }}
-              handleNext={(rent) => {
-                setCriteria((value) => ({ ...value, rent }));
-                setQuestionNumber((value) => value + 1);
-              }}
-            />
-          )}
+            {questionNumber === 1 && (
+              <Age
+                defaultSelected={criteria.age}
+                handleBack={(age) => {
+                  setCriteria({ ...criteria, age });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(age) => {
+                  setCriteria({ ...criteria, age });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
 
-          {questionNumber === 3 && criteria.property === "purchase" && (
-            <PropertyBudgetPurchase
-              defaultSelected={criteria.purchase}
-              handleBack={(purchase) => {
-                setCriteria((value) => ({ ...value, purchase }));
-                setQuestionNumber((value) => value - 1);
-              }}
-              handleNext={(purchase) => {
-                setCriteria((value) => ({ ...value, purchase }));
-                setQuestionNumber((value) => value + 1);
-              }}
-            />
-          )}
-        </Question>
+            {questionNumber === 2 && (
+              <Timeline
+                defaultSelected={criteria.timeline}
+                handleBack={(timeline) => {
+                  setCriteria({ ...criteria, timeline });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(timeline) => {
+                  setCriteria({ ...criteria, timeline });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 3 && (
+              <Continents
+                defaultSelected={criteria.continents ?? []}
+                handleBack={(continents) => {
+                  setCriteria({ ...criteria, continents });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(continents) => {
+                  setCriteria({ ...criteria, continents });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 4 && (
+              <Climate
+                defaultSelected={criteria.climate}
+                handleBack={(climate) => {
+                  setCriteria({ ...criteria, climate });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(climate) => {
+                  setCriteria({ ...criteria, climate });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 5 && (
+              <Setting
+                defaultSelected={criteria.setting}
+                handleBack={(setting) => {
+                  setCriteria({ ...criteria, setting });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(setting) => {
+                  setCriteria({ ...criteria, setting });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 6 && (
+              <English
+                defaultSelected={criteria.english}
+                handleBack={(english) => {
+                  setCriteria({ ...criteria, english });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(english) => {
+                  setCriteria({ ...criteria, english });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 7 && (
+              <Community
+                defaultSelected={criteria.community}
+                handleBack={(community) => {
+                  setCriteria({ ...criteria, community });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(community) => {
+                  setCriteria({ ...criteria, community });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 8 && criteria.household !== undefined && (
+              <Budget
+                household={criteria.household}
+                defaultSelected={criteria.budget}
+                handleBack={(budget) => {
+                  setCriteria({ ...criteria, budget });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(budget) => {
+                  setCriteria({ ...criteria, budget });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 9 && (
+              <Property
+                defaultSelected={criteria.property}
+                handleBack={(property) => {
+                  const next =
+                    criteria.property === property
+                      ? { ...criteria }
+                      : {
+                          ...criteria,
+                          property,
+                          rent: undefined,
+                          purchase: undefined,
+                        };
+
+                  setCriteria(next);
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(property) => {
+                  const next =
+                    criteria.property === property
+                      ? { ...criteria }
+                      : {
+                          ...criteria,
+                          property,
+                          rent: undefined,
+                          purchase: undefined,
+                        };
+
+                  setCriteria(next);
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 10 && criteria.property === "rent" && (
+              <PropertyBudgetRent
+                defaultSelected={criteria.rent}
+                handleBack={(rent) => {
+                  setCriteria({ ...criteria, rent });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(rent) => {
+                  setCriteria({ ...criteria, rent });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 10 && criteria.property === "purchase" && (
+              <PropertyBudgetPurchase
+                defaultSelected={criteria.purchase}
+                handleBack={(purchase) => {
+                  setCriteria({ ...criteria, purchase });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(purchase) => {
+                  setCriteria({ ...criteria, purchase });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 11 && (
+              <Visa
+                defaultSelected={criteria.visa}
+                handleBack={(visa) => {
+                  setCriteria({ ...criteria, visa });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(visa) => {
+                  setCriteria({ ...criteria, visa });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 12 && (
+              <Tax
+                defaultSelected={criteria.tax}
+                handleBack={(tax) => {
+                  setCriteria({ ...criteria, tax });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(tax) => {
+                  setCriteria({ ...criteria, tax });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 13 && (
+              <Priorities
+                defaultSelected={criteria.priorities ?? []}
+                handleBack={(priorities) => {
+                  setCriteria({ ...criteria, priorities });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(priorities) => {
+                  setCriteria({ ...criteria, priorities });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 14 && (
+              <PriorityHighest
+                priorities={criteria?.priorities}
+                defaultSelected={criteria.priorityHighest}
+                handleBack={(priorityHighest) => {
+                  const next =
+                    criteria.priorityHighest === priorityHighest
+                      ? { ...criteria }
+                      : {
+                          ...criteria,
+                          priorityHighest,
+                          priorityLowest: undefined,
+                        };
+
+                  setCriteria(next);
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(priorityHighest) => {
+                  const next =
+                    criteria.priorityHighest === priorityHighest
+                      ? { ...criteria }
+                      : {
+                          ...criteria,
+                          priorityHighest,
+                          priorityLowest: undefined,
+                        };
+
+                  setCriteria(next);
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
+
+            {questionNumber === 15 &&
+              criteria.priorityHighest !== undefined && (
+                <PriorityLowest
+                  priorities={criteria?.priorities?.filter(
+                    (item) => item !== criteria.priorityHighest,
+                  )}
+                  defaultSelected={criteria.priorityLowest}
+                  handleBack={(priorityLowest) => {
+                    setCriteria({ ...criteria, priorityLowest });
+                    setQuestionNumber((value) => value - 1);
+                  }}
+                  handleNext={(priorityLowest) => {
+                    setCriteria({ ...criteria, priorityLowest });
+                    setQuestionNumber((value) => value + 1);
+                  }}
+                />
+              )}
+
+            {questionNumber === 16 && (
+              <Disqualifiers
+                defaultSelected={criteria.disqualifiers ?? []}
+                handleBack={(disqualifiers) => {
+                  setCriteria({ ...criteria, disqualifiers });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(disqualifiers) => {
+                  const next = { ...criteria, disqualifiers };
+                  setCriteria(next);
+                  handleComplete(next);
+                }}
+              />
+            )}
+          </Question>
+        )}
       </div>
     </div>
   );
@@ -135,7 +409,7 @@ function Cover() {
 
 function Question({ children }: React.PropsWithChildren) {
   return (
-    <div className="mr-24 flex flex-col justify-start border-l border-brand-base/20 px-8 py-16">
+    <div className="mr-24 flex h-full flex-col justify-start overflow-y-scroll border-l border-brand-base/20 px-8 py-16">
       {children}
     </div>
   );

@@ -50,10 +50,25 @@
 
 ---
 
+### Option 3: Open to either
+
+- **Internal Slug**: `either`
+- **Full Label**: **"Open to either"**
+- **Short Label**: **"Either"**
+- **Icon Concept**: `Lucide.Scale`
+- **Description**: _"Flexible between renting first or purchasing once settled, keeping all residency and housing options open."_
+- **User-Facing Detail Points**:
+  - Ideal for testing a destination by renting initially with the intention to buy once familiar with local neighborhoods.
+  - Keeps all residency pathways open, from lease-based pensionado visas to direct real estate investment routes.
+  - Allows the matching engine to consider both rental market affordability and foreign freehold purchase opportunities.
+
+---
+
 ## 3. Data Bridge & Scoring Integration
 
 - **Scoring Engine Integration**:
   - If `rent`: matches destinations with strong rental protections and straightforward lease-based retirement visas (e.g., Portugal, Spain, Costa Rica).
   - If `purchase`: penalizes countries that restrict foreign freehold land ownership (e.g., Thailand, New Zealand) and boosts countries offering open foreign freehold rights and real estate investor visas (e.g., Greece, Spain, UAE).
+  - If `either`: evaluates both rental affordability and purchase viability without penalizing either pathway; triggers both rent and purchase budget questions (or defaults to general housing budget) depending on questionnaire branching logic.
 
 ---

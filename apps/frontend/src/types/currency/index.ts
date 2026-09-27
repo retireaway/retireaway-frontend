@@ -6,6 +6,7 @@ export type CurrencyRateT = {
 export type CurrencyT = {
   readonly code: string;
   readonly country: string;
+  readonly countries: readonly string[];
   readonly name: string;
   readonly rate: CurrencyRateT;
 };

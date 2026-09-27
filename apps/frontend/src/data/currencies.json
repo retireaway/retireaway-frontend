@@ -2,6 +2,11 @@
   {
     "code": "USD",
     "country": "us",
+    "countries": [
+      "ec",
+      "pa",
+      "us"
+    ],
     "name": "US Dollar",
     "rate": {
       "conversion": 1.0,
@@ -11,6 +16,23 @@
   {
     "code": "EUR",
     "country": "eu",
+    "countries": [
+      "at",
+      "hr",
+      "cy",
+      "fi",
+      "fr",
+      "de",
+      "gr",
+      "ie",
+      "it",
+      "mt",
+      "me",
+      "nl",
+      "pt",
+      "si",
+      "es"
+    ],
     "name": "Euro",
     "rate": {
       "conversion": 0.92,
@@ -20,6 +42,9 @@
   {
     "code": "GBP",
     "country": "gb",
+    "countries": [
+      "gb"
+    ],
     "name": "British Pound",
     "rate": {
       "conversion": 0.79,
@@ -29,6 +54,9 @@
   {
     "code": "CAD",
     "country": "ca",
+    "countries": [
+      "ca"
+    ],
     "name": "Canadian Dollar",
     "rate": {
       "conversion": 1.36,
@@ -38,6 +66,9 @@
   {
     "code": "AUD",
     "country": "au",
+    "countries": [
+      "au"
+    ],
     "name": "Australian Dollar",
     "rate": {
       "conversion": 1.52,
@@ -47,6 +78,9 @@
   {
     "code": "JPY",
     "country": "jp",
+    "countries": [
+      "jp"
+    ],
     "name": "Japanese Yen",
     "rate": {
       "conversion": 155.0,
@@ -56,6 +90,9 @@
   {
     "code": "CHF",
     "country": "ch",
+    "countries": [
+      "ch"
+    ],
     "name": "Swiss Franc",
     "rate": {
       "conversion": 0.9,
@@ -65,6 +102,9 @@
   {
     "code": "NZD",
     "country": "nz",
+    "countries": [
+      "nz"
+    ],
     "name": "New Zealand Dollar",
     "rate": {
       "conversion": 1.64,
@@ -74,6 +114,9 @@
   {
     "code": "AED",
     "country": "ae",
+    "countries": [
+      "ae"
+    ],
     "name": "UAE Dirham",
     "rate": {
       "conversion": 3.67,
@@ -83,6 +126,9 @@
   {
     "code": "BZD",
     "country": "bz",
+    "countries": [
+      "bz"
+    ],
     "name": "Belize Dollar",
     "rate": {
       "conversion": 2.01,
@@ -92,6 +138,9 @@
   {
     "code": "CLP",
     "country": "cl",
+    "countries": [
+      "cl"
+    ],
     "name": "Chilean Peso",
     "rate": {
       "conversion": 935.0,
@@ -101,6 +150,9 @@
   {
     "code": "COP",
     "country": "co",
+    "countries": [
+      "co"
+    ],
     "name": "Colombian Peso",
     "rate": {
       "conversion": 3950.0,
@@ -110,6 +162,9 @@
   {
     "code": "CRC",
     "country": "cr",
+    "countries": [
+      "cr"
+    ],
     "name": "Costa Rican Colón",
     "rate": {
       "conversion": 515.0,
@@ -119,6 +174,9 @@
   {
     "code": "CZK",
     "country": "cz",
+    "countries": [
+      "cz"
+    ],
     "name": "Czech Koruna",
     "rate": {
       "conversion": 23.2,
@@ -128,6 +186,9 @@
   {
     "code": "DKK",
     "country": "dk",
+    "countries": [
+      "dk"
+    ],
     "name": "Danish Krone",
     "rate": {
       "conversion": 6.9,
@@ -137,6 +198,9 @@
   {
     "code": "DOP",
     "country": "do",
+    "countries": [
+      "do"
+    ],
     "name": "Dominican Peso",
     "rate": {
       "conversion": 59.0,
@@ -146,6 +210,9 @@
   {
     "code": "GEL",
     "country": "ge",
+    "countries": [
+      "ge"
+    ],
     "name": "Georgian Lari",
     "rate": {
       "conversion": 2.7,
@@ -155,6 +222,9 @@
   {
     "code": "IDR",
     "country": "id",
+    "countries": [
+      "id"
+    ],
     "name": "Indonesian Rupiah",
     "rate": {
       "conversion": 15900.0,
@@ -164,6 +234,9 @@
   {
     "code": "KRW",
     "country": "kr",
+    "countries": [
+      "kr"
+    ],
     "name": "South Korean Won",
     "rate": {
       "conversion": 1370.0,
@@ -173,6 +246,9 @@
   {
     "code": "LKR",
     "country": "lk",
+    "countries": [
+      "lk"
+    ],
     "name": "Sri Lankan Rupee",
     "rate": {
       "conversion": 300.0,
@@ -182,6 +258,9 @@
   {
     "code": "MAD",
     "country": "ma",
+    "countries": [
+      "ma"
+    ],
     "name": "Moroccan Dirham",
     "rate": {
       "conversion": 10.0,
@@ -191,6 +270,9 @@
   {
     "code": "MXN",
     "country": "mx",
+    "countries": [
+      "mx"
+    ],
     "name": "Mexican Peso",
     "rate": {
       "conversion": 17.0,
@@ -200,6 +282,9 @@
   {
     "code": "MYR",
     "country": "my",
+    "countries": [
+      "my"
+    ],
     "name": "Malaysian Ringgit",
     "rate": {
       "conversion": 4.7,
@@ -209,6 +294,9 @@
   {
     "code": "NOK",
     "country": "no",
+    "countries": [
+      "no"
+    ],
     "name": "Norwegian Krone",
     "rate": {
       "conversion": 10.8,
@@ -218,6 +306,9 @@
   {
     "code": "OMR",
     "country": "om",
+    "countries": [
+      "om"
+    ],
     "name": "Omani Rial",
     "rate": {
       "conversion": 0.38,
@@ -227,6 +318,9 @@
   {
     "code": "PAB",
     "country": "pa",
+    "countries": [
+      "pa"
+    ],
     "name": "Panamanian Balboa",
     "rate": {
       "conversion": 1.0,
@@ -236,6 +330,9 @@
   {
     "code": "PHP",
     "country": "ph",
+    "countries": [
+      "ph"
+    ],
     "name": "Philippine Peso",
     "rate": {
       "conversion": 57.5,
@@ -245,6 +342,9 @@
   {
     "code": "SEK",
     "country": "se",
+    "countries": [
+      "se"
+    ],
     "name": "Swedish Krona",
     "rate": {
       "conversion": 10.6,
@@ -254,6 +354,9 @@
   {
     "code": "SGD",
     "country": "sg",
+    "countries": [
+      "sg"
+    ],
     "name": "Singapore Dollar",
     "rate": {
       "conversion": 1.35,
@@ -263,6 +366,9 @@
   {
     "code": "THB",
     "country": "th",
+    "countries": [
+      "th"
+    ],
     "name": "Thai Baht",
     "rate": {
       "conversion": 36.5,
@@ -272,6 +378,9 @@
   {
     "code": "TND",
     "country": "tn",
+    "countries": [
+      "tn"
+    ],
     "name": "Tunisian Dinar",
     "rate": {
       "conversion": 3.12,
@@ -281,6 +390,9 @@
   {
     "code": "TRY",
     "country": "tr",
+    "countries": [
+      "tr"
+    ],
     "name": "Turkish Lira",
     "rate": {
       "conversion": 32.5,
@@ -290,6 +402,9 @@
   {
     "code": "TWD",
     "country": "tw",
+    "countries": [
+      "tw"
+    ],
     "name": "New Taiwan Dollar",
     "rate": {
       "conversion": 32.4,
@@ -299,6 +414,9 @@
   {
     "code": "UYU",
     "country": "uy",
+    "countries": [
+      "uy"
+    ],
     "name": "Uruguayan Peso",
     "rate": {
       "conversion": 39.0,
@@ -308,6 +426,9 @@
   {
     "code": "VND",
     "country": "vn",
+    "countries": [
+      "vn"
+    ],
     "name": "Vietnamese Dong",
     "rate": {
       "conversion": 25400.0,

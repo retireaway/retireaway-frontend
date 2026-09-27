@@ -17,6 +17,7 @@ type Status =
 
 export function Main() {
   const [_, navigate] = Wouter.useLocation();
+  const [parameters] = Wouter.useSearchParams();
 
   const [status, setStatus] = React.useState<Status>({
     tag: "Initial",
@@ -27,15 +28,25 @@ export function Main() {
     return isValidEmail(stored) ? stored : undefined;
   });
 
+  const resume = parameters.get("resume") ?? undefined;
+
   function handleSignInWithGoogle() {
     setStatus({ tag: "Pending", providerId: "Google" });
 
     signInWithGoogle()
-      .then((credential) => {
-        const { user } = credential;
-
-        console.log(user.email, user.displayName);
+      .then(({ isNewUser }) => {
         setStatus({ tag: "Success", providerId: "Google" });
+
+        if (isNewUser) {
+          navigate(`/user/onboard?resume=${resume}`, { replace: true });
+          return undefined;
+        }
+
+        if (resume !== undefined) {
+          navigate(resume, { replace: true });
+          return;
+        }
+
         navigate("/user/dashboard", { replace: true });
       })
       .catch((error: unknown) => {

@@ -2,6 +2,7 @@ import { assert } from "chai";
 import * as Auth from "firebase/auth";
 import * as Firebase from "firebase/app";
 import * as Firestore from "firebase/firestore";
+import type { MatchCriteria } from "#/types/match-criteria";
 
 export async function init(): Promise<Firebase.FirebaseApp> {
   const response = await fetch("/__/firebase/init.json");
@@ -22,8 +23,12 @@ export async function initAuth(): Promise<Auth.Auth> {
   return auth;
 }
 
-export function initDb(): Firestore.Firestore {
-  const firestore = Firestore.getFirestore();
+export function initDb(app: Firebase.FirebaseApp): Firestore.Firestore {
+  // const firestore = Firestore.getFirestore();
+
+  const firestore = Firestore.initializeFirestore(app, {
+    ignoreUndefinedProperties: true,
+  });
 
   if (import.meta.env.DEV) {
     Firestore.connectFirestoreEmulator(firestore, "127.0.0.1", 8080);
@@ -40,7 +45,7 @@ export function initProvider(): Auth.AuthProvider {
 
 export const app = await init();
 export const auth = await initAuth();
-export const firestore = initDb();
+export const firestore = initDb(app);
 export const provider = initProvider();
 
 export async function sendLink(email: string): Promise<void> {
@@ -62,7 +67,9 @@ export async function verify(
 }
 
 export async function signInWithGoogle() {
-  return Auth.signInWithPopup(auth, provider);
+  const credential = await Auth.signInWithPopup(auth, provider);
+  const info = Auth.getAdditionalUserInfo(credential);
+  return { ...credential, ...info };
 }
 
 type OnboardData = {
@@ -121,7 +128,7 @@ type Profile = {
   readonly expenditure: number;
   readonly savings: number;
   readonly saved: Readonly<Record<string, SavedMetadata>>;
-  readonly matchmaker: Readonly<Record<string, readonly string[]>>;
+  readonly matchmaker: MatchCriteria;
   readonly updatedAt: number;
   readonly createdAt: number;
 };
@@ -216,11 +223,11 @@ export async function remove(uid: string, id: string): Promise<void> {
 
 export async function saveMatchmakerResponses(
   uid: string,
-  responses: Readonly<Record<string, readonly string[]>>,
+  criteria: MatchCriteria,
 ): Promise<void> {
   const documentRef = Firestore.doc(firestore, "profiles", uid);
   return Firestore.updateDoc(documentRef, {
     updatedAt: Firestore.serverTimestamp(),
-    matchmaker: responses,
+    matchmaker: criteria,
   });
 }
