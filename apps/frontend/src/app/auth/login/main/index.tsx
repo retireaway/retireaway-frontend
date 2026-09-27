@@ -81,7 +81,7 @@ export function Main() {
 
   return (
     <main className="flex grow items-center justify-center py-4">
-      <div className="mx-auto flex w-100 flex-col">
+      <div className="mx-auto flex w-full max-w-100 flex-col">
         {status.tag === "Initial" && (
           <Initial
             email={email}

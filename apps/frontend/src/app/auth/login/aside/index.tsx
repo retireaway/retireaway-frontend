@@ -1,6 +1,6 @@
 export function Aside() {
   return (
-    <aside className="relative overflow-hidden">
+    <aside className="relative hidden overflow-hidden lg:block">
       <div className="absolute size-full bg-black" />
 
       <img
