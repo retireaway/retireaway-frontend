@@ -12,20 +12,20 @@ export function MatchUpsell({ rankings, isLocked = true }: MatchUpsellProps) {
   }
 
   return (
-    <section className="mx-auto max-w-310 px-8">
-      <div className="grid grid-cols-[1.1fr_1fr] items-center gap-14">
+    <section className="mx-auto max-w-310 px-4 sm:px-6 lg:px-8">
+      <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] items-center gap-8 lg:gap-14">
         <div className="flex flex-col items-start gap-6">
           <p className="inline-flex items-center gap-1.5 rounded-full bg-brand-primary/10 px-3 py-1.5 text-xs font-medium text-brand-primary">
             <span className="size-1.5 rounded-full bg-brand-primary"></span>
             15+ Matches Found
           </p>
 
-          <h2 className="max-w-7xl text-6xl leading-16 font-semibold tracking-tighter text-balance">
+          <h2 className="max-w-7xl text-3xl leading-tight font-semibold tracking-tighter text-balance sm:text-4xl sm:leading-tight lg:text-6xl lg:leading-16">
             Unlock your{" "}
             <span className="text-brand-primary">complete shortlist.</span>
           </h2>
 
-          <p className="max-w-120 text-lg leading-relaxed text-brand-text-muted">
+          <p className="max-w-120 text-base leading-relaxed text-brand-text-muted sm:text-lg">
             Sign in to unlock your full destination shortlist, compare
             side-by-side cost projections, and receive instant alerts when visa
             regulations, tax treaties, or living costs shift.
@@ -49,12 +49,12 @@ export function MatchUpsell({ rankings, isLocked = true }: MatchUpsellProps) {
                 key={country.id}
                 className="flex items-center justify-between gap-4 py-3 first:pt-0 last:pb-0"
               >
-                <div className="flex items-center gap-3.5">
-                  <span className="w-5 text-left text-sm font-semibold text-brand-text-muted">
+                <div className="flex min-w-0 items-center gap-2.5 sm:gap-3.5">
+                  <span className="w-5 shrink-0 text-left text-sm font-semibold text-brand-text-muted">
                     #{rank}
                   </span>
 
-                  <div className="relative size-7 overflow-hidden rounded-full border border-neutral-300 shadow-2xs">
+                  <div className="relative size-7 shrink-0 overflow-hidden rounded-full border border-neutral-300 shadow-2xs">
                     <img
                       src={`https://flagcdn.com/w40/${country.code}.png`}
                       srcSet={`https://flagcdn.com/w80/${country.code}.png 2x`}
@@ -63,12 +63,12 @@ export function MatchUpsell({ rankings, isLocked = true }: MatchUpsellProps) {
                     />
                   </div>
 
-                  <span className="text-base font-semibold text-brand-text">
+                  <span className="truncate text-sm font-semibold text-brand-text sm:text-base">
                     {country.name}
                   </span>
                 </div>
 
-                <div className="flex items-center gap-8">
+                <div className="flex shrink-0 items-center gap-4 sm:gap-8">
                   <div className="flex items-center gap-1">
                     <span className="text-sm font-bold text-brand-primary">
                       {score}%

@@ -33,16 +33,16 @@ export function Rankings() {
   const isLocked = session.tag === "NotAuthenticated";
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-white pb-24">
+    <div className="min-h-screen overflow-x-hidden bg-white pb-16 sm:pb-24">
       <GlobalNavbar />
-      <div className="h-8" />
+      <div className="h-4 sm:h-8" />
       <Hero score={top} isLocked={isLocked} />
       <div className="h-4" />
       <QuizBanner />
-      <div className="h-16" />
+      <div className="h-10 sm:h-16" />
       <MatchCompare rankings={rankings.slice(0, 9)} isLocked={isLocked} />
       <MatchUpsell rankings={rankings.slice(1, 9)} isLocked={isLocked} />
-      <div className="h-16" />
+      <div className="h-10 sm:h-16" />
       <OtherMatches rankings={rankings} isLocked={isLocked} />
     </div>
   );

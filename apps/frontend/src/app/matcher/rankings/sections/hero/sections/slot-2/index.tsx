@@ -32,7 +32,7 @@ export function Slot2({ country }: { country: CountryT }) {
 
   return (
     <div className="flex flex-col justify-between gap-4 rounded-xl border border-brand-base/10 px-4 py-6">
-      <div className="flex grow">
+      <div className="flex grow min-h-52 sm:min-h-0">
         <Slot2RadarChart country={country} />
       </div>
 

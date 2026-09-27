@@ -15,7 +15,7 @@ export function Slot4({ country, isLocked = true }: Slot4Props) {
   console.log(plan);
 
   return (
-    <div className="flex h-full w-120 flex-col justify-between rounded-xl border border-brand-primary-light p-6 shadow-xl">
+    <div className="flex h-full w-full max-w-120 mx-auto flex-col justify-between rounded-xl border border-brand-primary-light p-4 sm:p-6 shadow-xl xl:w-120 xl:mx-0">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-1">
           <Lucide.Sparkles className="size-3.5" />
@@ -32,7 +32,7 @@ export function Slot4({ country, isLocked = true }: Slot4Props) {
 
       <div className="h-6" />
 
-      <h2 className="text-3xl font-semibold tracking-tight text-brand-text">
+      <h2 className="text-2xl font-semibold tracking-tight text-brand-text sm:text-3xl">
         Everything you need to relocate to{" "}
         <span className="text-brand-primary">{country.name}</span>
       </h2>

@@ -19,7 +19,7 @@ export function MatchCompare({ rankings, isLocked = true }: MatchCompareProps) {
   }
 
   return (
-    <section className="mx-auto max-w-310 px-8 py-8">
+    <section className="mx-auto max-w-310 px-4 sm:px-6 lg:px-8 py-8">
       <header className="mb-6 flex flex-col gap-1">
         <h3 className="text-2xl font-bold tracking-tight text-brand-text">
           How Your Top 10 Stack Up
@@ -30,7 +30,8 @@ export function MatchCompare({ rankings, isLocked = true }: MatchCompareProps) {
         </p>
       </header>
 
-      <div className="grid w-full grid-cols-[max-content_1fr_1fr_1fr_1fr_1fr_1fr] *:border-b *:border-neutral-200 *:px-4 *:py-3">
+      <div className="overflow-x-auto">
+        <div className="grid min-w-160 w-full grid-cols-[max-content_1fr_1fr_1fr_1fr_1fr_1fr] *:border-b *:border-neutral-200 *:px-4 *:py-3">
         {rankings.map(({ country, score }, index) => {
           const Icon = ICONS.get(country.climate) ?? ICONS.get("Default");
 
@@ -112,6 +113,7 @@ export function MatchCompare({ rankings, isLocked = true }: MatchCompareProps) {
             </React.Fragment>
           );
         })}
+      </div>
       </div>
     </section>
   );

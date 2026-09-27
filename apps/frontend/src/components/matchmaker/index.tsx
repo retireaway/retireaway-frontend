@@ -13,7 +13,9 @@ export function QuestionTitle({ children }: React.PropsWithChildren) {
 
 export function QuestionDescription({ children }: React.PropsWithChildren) {
   return (
-    <p className="text-sm leading-relaxed text-brand-primary sm:text-base">{children}</p>
+    <p className="text-sm leading-relaxed text-brand-primary sm:text-base">
+      {children}
+    </p>
   );
 }
 
@@ -88,13 +90,13 @@ export function OptionListItem({
       <li className="">
         <Button
           type="button"
-          className="w-full cursor-pointer rounded-lg border border-brand-primary-light bg-brand-primary-light/30 px-4 py-4 text-left shadow-lg"
+          className="w-full cursor-pointer rounded-lg border border-brand-accent/25 bg-brand-primary-light/30 px-4 py-4 text-left shadow-lg"
           onClick={() => {
             handleClick(slug);
           }}
         >
           <div className="flex items-center gap-4">
-            <Lucide.Check className="size-4 shrink-0 stroke-brand-primary stroke-3" />
+            <Lucide.Check className="size-4 shrink-0 stroke-brand-accent stroke-3" />
             <p className="text-base font-medium tracking-tight text-brand-primary">
               {title}
             </p>

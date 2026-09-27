@@ -24,7 +24,7 @@ export function Slot1({ country }: { country: CountryT }) {
         </div>
 
         <div className="flex flex-col items-center gap-1">
-          <h2 className="w-full text-center text-3xl font-extrabold tracking-tighter text-white uppercase">
+          <h2 className="w-full text-center text-2xl font-extrabold tracking-tighter text-white uppercase sm:text-3xl">
             {country.name}
           </h2>
 

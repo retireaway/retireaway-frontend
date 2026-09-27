@@ -10,7 +10,7 @@ export type OtherMatchesProps = {
 
 export function OtherMatches({ rankings, isLocked }: OtherMatchesProps) {
   return (
-    <section className="relative mx-auto max-w-310 px-8 pt-2 pb-16">
+    <section className="relative mx-auto max-w-310 px-4 sm:px-6 lg:px-8 pt-2 pb-16">
       {!isLocked && (
         <header className="mb-6 flex flex-col gap-1">
           <div className="h-8" />
@@ -37,7 +37,7 @@ export function OtherMatches({ rankings, isLocked }: OtherMatchesProps) {
       )}
 
       <div className="relative overflow-hidden rounded-xl">
-        <ul className="grid grid-cols-3 gap-4">
+        <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {rankings.slice(0, isLocked ? 3 : undefined).map((score) => (
             <li key={score.country.id}>
               <CountryRankingCard

@@ -4,7 +4,7 @@ import type { MatchScore } from "#/types/match-score";
 
 export function Slot3({ score }: { score: MatchScore }) {
   return (
-    <article className="rounded-xl border border-brand-base/10 p-6">
+    <article className="rounded-xl border border-brand-base/10 p-4 sm:p-6">
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-brand-base/10 pb-4">
         <div className="flex flex-col gap-1">
           <h3 className="text-lg font-bold tracking-tight text-brand-text">
@@ -32,7 +32,7 @@ export function Slot3({ score }: { score: MatchScore }) {
         </div>
       </div>
 
-      <div className="grid grid-cols-3 gap-2">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
         {score.pass.slice(0, 6).map((item) => (
           <div
             key={item.title}

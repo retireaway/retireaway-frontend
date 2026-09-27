@@ -3,9 +3,9 @@ import * as Lucide from "lucide-react";
 
 export function QuizBanner() {
   return (
-    <section className="mx-auto max-w-310 px-8">
-      <div className="flex flex-wrap items-center gap-4 rounded-xl bg-brand-text p-8">
-        <p className="min-w-70 grow text-xl font-medium tracking-tight text-brand-surface">
+    <section className="mx-auto max-w-310 px-4 sm:px-6 lg:px-8">
+      <div className="flex flex-wrap items-center gap-4 rounded-xl bg-brand-text p-6 sm:p-8">
+        <p className="min-w-0 grow text-lg font-medium tracking-tight text-brand-surface sm:text-xl">
           Want to change your preferences or explore other countries
         </p>
 
