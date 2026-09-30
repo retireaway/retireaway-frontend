@@ -1,26 +1,3 @@
-// import { Navbar } from "./navbar";
-// import { Main } from "./main";
-// import { Footer } from "./footer";
-// import { Aside } from "./aside";
-//
-// export function Onboard() {
-//   return (
-//     <div className="h-svh bg-brand-surface">
-//       <div className="grid h-full grid-cols-[1.1fr_1fr]">
-//         <div className="flex flex-col px-6">
-//           <Navbar />
-//
-//           <Main />
-//
-//           <Footer />
-//         </div>
-//
-//         <Aside />
-//       </div>
-//     </div>
-//   );
-// }
-
 import * as Lucide from "lucide-react";
 import { assert } from "chai";
 import * as Wouter from "wouter";
@@ -68,12 +45,13 @@ export function Onboard() {
     onboard(session.uid, formValues)
       .then(async () => {
         setStatus(() => "Success");
-        if (resume !== undefined) {
-          navigate(resume, { replace: true });
+
+        if (resume === undefined || resume === "") {
+          navigate("/user/dashboard", { replace: true });
           return;
         }
 
-        navigate("/user/dashboard", { replace: true });
+        navigate(resume, { replace: true });
       })
       .catch(() => {
         setStatus(() => "Failure");
@@ -559,7 +537,7 @@ function Pending({ values }: { values: FormValues }) {
 
       <div className="h-6" />
 
-      <Form onFormSubmit={() => undefined}>
+      <Form>
         <Field.Root name="name" className="flex-col">
           <div className="flex h-12 w-full items-center gap-3 rounded-md border border-neutral-200 bg-neutral-100 p-3">
             <Field.Control
