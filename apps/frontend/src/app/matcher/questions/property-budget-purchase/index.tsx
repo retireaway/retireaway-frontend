@@ -14,8 +14,7 @@ type BudgetOption = {
   readonly slug: string;
   readonly min: number;
   readonly max: number | undefined;
-  readonly title: string;
-  readonly subtitle: string;
+  readonly description: string;
 };
 
 const OPTIONS_BUDGET_PURCHASE: BudgetOption[] = [
@@ -23,32 +22,28 @@ const OPTIONS_BUDGET_PURCHASE: BudgetOption[] = [
     slug: "purchase-budget-75000-150000",
     min: 75_000,
     max: 150_000,
-    title: "$75,000 – $150,000",
-    subtitle:
+    description:
       "Outright ownership in emerging value havens; village homes or renovation properties in Southern Europe.",
   },
   {
-    slug: "purchase-budget-150001-300000",
-    min: 150_001,
+    slug: "purchase-budget-150000-300000",
+    min: 150_000,
     max: 300_000,
-    title: "$150,001 – $300,000",
-    subtitle:
+    description:
       "Solid mid-market capital: detached homes in value hubs or quality coastal condos in Southern Europe.",
   },
   {
-    slug: "purchase-budget-300001-500000",
-    min: 300_001,
+    slug: "purchase-budget-300000-500000",
+    min: 300_000,
     max: 500_000,
-    title: "$300,001 – $500,000",
-    subtitle:
+    description:
       "Substantial real estate capital: prime Mediterranean villas or luxury estates in emerging markets.",
   },
   {
     slug: "purchase-budget-500000-plus",
-    min: 500_001,
+    min: 500_000,
     max: undefined,
-    title: "$500,001+",
-    subtitle:
+    description:
       "Unrestricted global reach: prime luxury estates worldwide with effortless residency qualification.",
   },
 ];
@@ -93,13 +88,9 @@ export function PropertyBudgetPurchase({
             <OptionListItem
               key={item.slug}
               slug={item.slug}
-              title={
-                max === undefined
-                  ? `${min} plus / month`
-                  : `${min} - ${max}/ month`
-              }
+              title={max === undefined ? `${min} plus` : `${min} - ${max}`}
               isSelected={selected === item.slug}
-              subtitle={item.subtitle}
+              subtitle={item.description}
               handleClick={() => {
                 setSelected((value) => {
                   if (value === item.slug) {

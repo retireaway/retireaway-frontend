@@ -28,26 +28,26 @@ const OPTIONS_BUDGET_RENT: BudgetOption[] = [
       "Modest comfort in Southern Europe; expansive, serviced living in Southeast Asia & Latin America.",
   },
   {
-    slug: "rent-budget-901-1500",
-    min: 901,
+    slug: "rent-budget-900-1500",
+    min: 900,
     max: 1500,
-    title: "$901 – $1,500 / month",
+    title: "$900 – $1,500 / month",
     subtitle:
       "The expat sweet spot: quality living across Southern Europe, and full luxury in emerging havens.",
   },
   {
     slug: "rent-budget-1500-2500",
-    min: 1501,
+    min: 1500,
     max: 2500,
-    title: "$1,501 – $2,500 / month",
+    title: "$1,500 – $2,500 / month",
     subtitle:
       "Prime coastal living in Europe; elite luxury with private amenities in emerging markets.",
   },
   {
-    slug: "rent-budget-2501-plus",
-    min: 2501,
+    slug: "rent-budget-2500-plus",
+    min: 2500,
     max: undefined,
-    title: "$2,501+ / month",
+    title: "$2,500+ / month",
     subtitle:
       "Global access: premium residences in top world capitals and bespoke coastal retreats worldwide.",
   },
@@ -85,7 +85,7 @@ export function PropertyBudgetRent({
           const max =
             item.max === undefined
               ? undefined
-              : formatCurrency(item.min, currency, "Exact");
+              : formatCurrency(item.max, currency, "Exact");
 
           return (
             <OptionListItem
