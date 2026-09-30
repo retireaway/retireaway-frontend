@@ -2,16 +2,15 @@ import * as Lucide from "lucide-react";
 
 export function Pitfalls() {
   return (
-    <section id="pitfalls" className="">
+    <section id="features" className="">
       <div className="mx-auto flex max-w-310 flex-wrap items-start justify-between gap-4 px-8 lg:gap-8">
         <h2 className="max-w-150 text-2xl leading-snug font-semibold tracking-tight text-brand-text lg:text-4xl">
-          4 in 5 people retire without an end-to-end plan.
+          Everything you need for your retirement plan
         </h2>
 
         <p className="max-w-120 text-base leading-relaxed text-brand-text-light lg:mt-2">
-          Retirement isn't just about the money. It's visas, tax, the house, the
-          move and settling in — and here's where it usually goes wrong. Every
-          one is avoidable if you hear about it early enough.
+          Explore places, make a plan and keep track of your progress—all in one
+          place.
         </p>
       </div>
 
@@ -20,45 +19,39 @@ export function Pitfalls() {
       <div className="mx-auto max-w-310 lg:px-8">
         <div className="grid grid-cols-1 gap-px overflow-hidden border border-x-0 border-brand-base/10 bg-brand-base/10 md:grid-cols-2 lg:grid-cols-3 lg:rounded-lg lg:border-x">
           <Card
-            icon={Lucide.Globe}
-            category="Picking destination"
-            title="Falling for a country that won't have you"
-            description="Income thresholds and health cover rules disqualify people every week — usually after they've already taken a viewing trip."
+            icon={Lucide.GitCompareArrows}
+            title="Compare destinations"
+            description="Compare places you’re considering, from staying nearby to moving farther away."
           />
 
           <Card
-            icon={Lucide.FileText}
-            category="Gathering documents"
-            title="Collecting documents in the wrong order"
-            description="Police certificates, medicals and apostilles have a shelf life. Start them too early and they expire before your appointment."
+            icon={Lucide.Sparkles}
+            title="Check destination fit"
+            description="See how a destination fits your priorities in a personalised compatibility report."
           />
 
           <Card
-            icon={Lucide.ArrowRightLeft}
-            category="Managing pension"
-            title="Assuming the pension travels cleanly"
-            description="Where it's taxed depends on the treaty, and sometimes on the type of pension. It's rarely where people assume."
+            icon={Lucide.Compass}
+            title="Research places"
+            description="Explore destination profiles, ratings, reports and videos. Plan a visit and hear from people who know the place."
           />
 
           <Card
-            icon={Lucide.Calendar}
-            category="Missing deadlines"
-            title="Flying on the wrong date"
-            description="Entry windows, permit collection and tax residency days pull against each other. A fortnight early can cost you a tax year."
+            icon={Lucide.FolderKanban}
+            title="Organise plans"
+            description="Bring your retirement goals, decisions, tasks and milestones together in one workspace."
           />
 
           <Card
-            icon={Lucide.CreditCard}
-            category="Budgeting surprises"
-            title="Budgeting for the life, forgetting the landing"
-            description="Deposits, private cover, two sets of bills and a rate nobody fixed. Settling in costs far more than the steady years that follow."
+            icon={Lucide.TrendingUp}
+            title="Track progress"
+            description="Keep track of savings, investments, pensions, income, applications, communications and more."
           />
 
           <Card
-            icon={Lucide.Phone}
-            category="Settling in"
-            title="Landing with nobody to call"
-            description="The most common reason people go home isn't paperwork. It's that the help stopped the day they arrived."
+            icon={Lucide.HelpCircle}
+            title="Get guidance"
+            description="Find useful resources and connect with experts for decisions where you need more help."
           />
         </div>
       </div>
@@ -68,22 +61,17 @@ export function Pitfalls() {
 
 function Card({
   icon: Icon,
-  category,
   title,
   description,
 }: {
   icon: Lucide.LucideIcon;
-  category: string;
   title: string;
   description: string;
 }) {
   return (
-    <div className="flex flex-col gap-3 bg-brand-surface-light p-8">
-      <div className="flex items-center justify-between">
-        <span className="inline-flex items-center gap-1 text-xs font-semibold tracking-wider text-brand-accent uppercase">
-          <Icon className="size-4" />
-          {category}
-        </span>
+    <div className="flex flex-col gap-3.5 bg-brand-surface-light p-8">
+      <div className="flex size-10 items-center justify-center rounded-lg bg-brand-primary/10 text-brand-primary">
+        <Icon className="size-5" />
       </div>
       <h3 className="text-xl leading-tight font-medium tracking-tight text-brand-text">
         {title}

@@ -12,43 +12,38 @@ export function Journey() {
         <div className="h-2" />
 
         <div className="flex flex-wrap items-start justify-between gap-6 lg:gap-8">
-          <h2 className="max-w-120 text-2xl leading-snug font-semibold tracking-tight text-brand-surface lg:text-4xl">
-            Five stages. We're beside you for all of them.
+          <h2 className="max-w-140 text-2xl leading-snug font-semibold tracking-tight text-brand-surface lg:text-4xl">
+            Your retirement journey, all in one place
           </h2>
 
           <p className="max-w-120 text-sm leading-relaxed text-brand-surface/70 lg:mt-2 lg:text-base">
-            Most services stop at the decision. That's the easy part — and the
-            first of five.
+            From choosing a place to preparing for retirement and settling in,
+            keep your decisions and next steps connected.
           </p>
         </div>
 
         <div className="h-12 lg:h-16" />
 
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-5">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
           <JourneyCardChooseYourPlace
             number="01"
             title="Choose your place"
-            description="Countries that fit your money, health and family — and that you'll actually qualify for."
+            description="Compare destinations, check how they fit your priorities, plan a visit and talk to people who know them. From London to Dorset, New York to Florida, or the UK to Thailand."
           />
           <JourneyCard
             number="02"
             title="Plan your finances"
-            description="What the move really costs, where your pension gets taxed, and the currency decisions to make early."
+            description="Organise your savings, investments, pensions and income. Keep track of the financial goals and questions connected to your retirement plans."
           />
           <JourneyCard
             number="03"
             title="Get ready"
-            description="Your visa requirements in order with dates, the house, and thirty years of belongings. We hold the checklist."
+            description="Bring together the tasks involved in preparing: housing, healthcare, banking and insurance. Add visa or residency steps where they apply."
           />
           <JourneyCard
             number="04"
-            title="Make the move"
-            description="We track your submission and tell you when to fly, and who'll meet you at the other end."
-          />
-          <JourneyCard
-            number="05"
-            title="Settle in"
-            description="Renewals, day counts, policy alerts — and people who moved to the same place a year ahead of you."
+            title="Retire and settle in"
+            description="Put your plan into action. Manage the move if you’re relocating, set up your home and essential services, and keep track of your finances and ongoing tasks as you settle into retirement."
           />
         </div>
 
@@ -56,23 +51,24 @@ export function Journey() {
 
         <div className="flex flex-wrap items-center gap-6 rounded-xl bg-brand-surface/5 p-6 lg:gap-8 lg:p-8">
           <p className="min-w-70 grow text-lg font-medium tracking-tight text-brand-surface lg:text-xl">
-            Stage one takes four minutes. It's the one nobody starts.
+            Already know where you want to live? Start building your plan. Still
+            exploring? Compare your options.
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
             <Wouter.Link href="/explore">
               <div className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-brand-surface px-6 py-3.5">
                 <span className="text-sm font-semibold text-brand-text lg:text-base">
-                  I know where I'm going
+                  I know where I want to live
                 </span>
                 <Lucide.MoveRight className="size-4 shrink-0" />
               </div>
             </Wouter.Link>
 
-            <Wouter.Link href="/matcher">
+            <Wouter.Link href="/compare">
               <span className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-brand-surface/30 px-6 py-3.5">
                 <span className="text-sm font-semibold text-brand-surface lg:text-base">
-                  Help me choose
+                  Help me compare places
                 </span>
 
                 <Lucide.MoveRight className="size-4 shrink-0 stroke-brand-surface" />
@@ -116,7 +112,7 @@ function JourneyCardChooseYourPlace({
       <div className="grow" />
 
       <Wouter.Link
-        href="/matchmaker"
+        href="/explore"
         className="inline-flex cursor-pointer items-center justify-between gap-4"
       >
         <p className="text-base font-semibold text-brand-primary-light">
@@ -156,7 +152,7 @@ function JourneyCard({
       <div className="grow" />
 
       <Wouter.Link
-        href="#"
+        href="/user/onboard"
         className="inline-flex cursor-pointer items-center justify-between gap-4"
       >
         <p className="text-base font-semibold text-brand-surface/70">

@@ -1,23 +1,23 @@
-import COUNTRIES from "#/data/countries.json";
-import SPECIALISTS from "#/data/specialists.json";
-import RESOURCES from "#/data/resources.json";
-
 export function Stats() {
-  const continentsCount = new Set(COUNTRIES.map((c) => c.region)).size;
-
   return (
     <section className="mx-auto max-w-310 px-8">
       <div className="grid grid-cols-1 gap-px overflow-hidden rounded-lg border border-brand-base/10 bg-brand-base/10 sm:grid-cols-2 lg:grid-cols-4">
         <Card
-          title={COUNTRIES.length.toString()}
-          subtitle="countries covered"
+          title="ONE WORKSPACE"
+          subtitle="Destinations, tracking and guidance"
         />
         <Card
-          title={continentsCount.toString()}
-          subtitle="continents explored"
+          title="LOCAL OR GLOBAL"
+          subtitle="Plan retirement locally or abroad"
         />
-        <Card title={`${SPECIALISTS.length}+`} subtitle="vetted specialists" />
-        <Card title={`${RESOURCES.length}+`} subtitle="curated resources" />
+        <Card
+          title="END TO END"
+          subtitle="Research, planning and settlement"
+        />
+        <Card
+          title="GUIDANCE AND SUPPORT"
+          subtitle="Help from experts when you need it"
+        />
       </div>
     </section>
   );
@@ -25,11 +25,13 @@ export function Stats() {
 
 function Card({ title, subtitle }: { title: string; subtitle: string }) {
   return (
-    <div className="flex flex-col gap-1 bg-brand-surface-light px-6 py-8">
-      <span className="text-4xl font-semibold tracking-tight text-brand-primary">
+    <div className="flex flex-col gap-1.5 bg-brand-surface-light px-6 py-7">
+      <span className="text-xs font-semibold tracking-wider text-brand-primary uppercase">
         {title}
       </span>
-      <span className="text-sm text-brand-text-muted">{subtitle}</span>
+      <span className="text-sm font-medium leading-snug text-brand-text">
+        {subtitle}
+      </span>
     </div>
   );
 }

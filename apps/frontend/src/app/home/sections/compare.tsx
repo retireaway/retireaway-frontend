@@ -6,14 +6,15 @@ export function Compare() {
     <section id="compare" className="mx-auto max-w-310 px-6 lg:px-8">
       <div className="flex flex-col items-center text-center">
         <h2 className="max-w-150 text-2xl leading-snug font-semibold tracking-tight text-balance text-brand-text lg:text-4xl">
-          The same move, <br /> two very different years
+          From scattered planning to one organised plan
         </h2>
 
         <div className="h-4" />
 
-        <p className="max-w-120 text-base leading-relaxed text-brand-text-light">
-          You've done more research than most people ever will. Research isn't a
-          plan.
+        <p className="max-w-140 text-base leading-relaxed text-brand-text-light">
+          Retirement decisions can end up spread across spreadsheets, notes,
+          browser tabs and conversations. RetireAway helps you bring the
+          pieces together.
         </p>
       </div>
 
@@ -23,44 +24,42 @@ export function Compare() {
         <div className="flex flex-col gap-6 rounded-xl border border-brand-base/10 bg-brand-surface-light p-6 py-8 lg:p-8">
           <div className="flex flex-col gap-2">
             <span className="text-xs font-semibold tracking-wider text-brand-text-lighter uppercase">
-              Option 1
+              Without RetireAway
             </span>
             <h3 className="text-2xl font-semibold tracking-tight text-brand-text-light">
-              On your own
+              Scattered planning
             </h3>
           </div>
           <div className="flex flex-col gap-4">
-            <Option1ListItem text="A shortlist from forums and videos, with no idea if you'd qualify" />
-            <Option1ListItem text="Twelve tabs of conflicting visa requirements, none of them dated" />
-            <Option1ListItem text="Searching for an adviser and hoping the first one who answers is good" />
-            <Option1ListItem text="A pension and tax position you're guessing at" />
-            <Option1ListItem text="Renewals, day counts and rule changes, all on you once you land" />
+            <Option1ListItem text="Destination research saved across tabs and documents" />
+            <Option1ListItem text="Tasks and important dates scattered across different tools" />
+            <Option1ListItem text="Savings and retirement goals tracked separately" />
+            <Option1ListItem text="Unclear what you’ve done or what to do next" />
           </div>
         </div>
 
         <div className="flex flex-col gap-6 rounded-xl bg-brand-primary p-6 py-8 text-brand-surface shadow-2xl lg:p-8">
           <div className="flex flex-col gap-2">
             <span className="text-xs font-semibold tracking-wider text-brand-surface/60 uppercase">
-              Option 2
+              With RetireAway
             </span>
             <h3 className="text-2xl font-semibold tracking-tight">
-              With RetireAway
+              One connected plan
             </h3>
           </div>
 
           <div className="flex flex-col gap-4">
-            <Option2ListItem text="Countries matched to your money, health and family — only ones that will say yes" />
-            <Option2ListItem text="One requirement list for your exact route, in order, with start dates" />
-            <Option2ListItem text="Vetted specialists introduced at the stage each one matters" />
-            <Option2ListItem text="Cross-border tax and currency advice before the expensive decisions" />
-            <Option2ListItem text="We stay after you land: reminders, alerts and people who moved there too" />
+            <Option2ListItem text="Read destination profiles and compare places in one workspace" />
+            <Option2ListItem text="Keep research, tasks and milestones connected" />
+            <Option2ListItem text="Track financial progress alongside your retirement goals" />
+            <Option2ListItem text="See your plan and the next steps you want to take" />
           </div>
 
           <div className="h-0" />
 
-          <Wouter.Link href="/explore">
+          <Wouter.Link href="/user/onboard">
             <span className="inline-flex cursor-pointer items-center gap-2 self-start rounded-full bg-brand-surface px-6 py-3 text-base font-semibold text-brand-primary no-underline transition-colors hover:bg-white">
-              Start free <Lucide.MoveRight className="size-4" />
+              Start your plan <Lucide.MoveRight className="size-4" />
             </span>
           </Wouter.Link>
         </div>

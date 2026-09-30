@@ -1,12 +1,13 @@
-import { Hero, Stats, Pitfalls, Compare, Journey } from "./sections";
+import { Hero, Stats, Pitfalls, Compare, Journey, FinalCta } from "./sections";
 import { GlobalNavbar } from "#/components/global-navbar";
 import { InPageNav, type NavItem } from "#/components/in-page-nav";
+import { Footer } from "#/components/footer";
 
 const HOME_SECTIONS: readonly NavItem[] = [
   { label: "Overview", href: "#overview" },
-  { label: "The 5 Stages", href: "#journey" },
+  { label: "Features", href: "#features" },
   { label: "Why RetireAway", href: "#compare" },
-  { label: "Common Pitfalls", href: "#pitfalls" },
+  { label: "The Journey", href: "#journey" },
   { label: "For Partners", href: "/home/partners", side: "right" },
 ];
 
@@ -25,6 +26,8 @@ export function Home() {
       <Compare />
       <div className="h-16 lg:h-24" />
       <Journey />
+      <FinalCta />
+      <Footer />
     </div>
   );
 }

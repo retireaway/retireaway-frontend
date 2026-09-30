@@ -8,29 +8,30 @@ export function Hero() {
         <div className="flex flex-col items-start gap-6">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-primary/10 px-3 py-1.5 text-xs font-medium text-brand-primary">
             <span className="size-1.5 rounded-full bg-brand-primary"></span>
-            Retirement made easy
+            Your retirement, in one place
           </span>
 
           <h1 className="max-w-7xl text-4xl leading-10 font-semibold tracking-tighter text-balance md:text-5xl md:leading-14 lg:text-6xl lg:leading-16">
-            The hardest part of retiring isn't choosing where.{" "}
-            <span className="text-brand-primary">It's the planning.</span>
+            Organise, track and manage{" "}
+            <span className="text-brand-primary">your retirement plan.</span>
           </h1>
 
-          <p className="max-w-120 text-lg leading-relaxed text-brand-text-muted">
-            Visas, tax, the house, the move, the first lonely year. We turn all
-            of it into one plan with dates, and stay with you until it feels
-            like home.
+          <p className="max-w-140 text-lg leading-relaxed text-brand-text-muted">
+            Retirement involves big decisions about money, health, lifestyle and
+            where you want to live. RetireAway brings your destination research,
+            planning, tracking and communications together in one workspace, so
+            you can see where you are, stay on track and retire with confidence.
           </p>
 
           <div className="flex flex-wrap gap-3">
-            <Wouter.Link href="/explore">
+            <Wouter.Link href="/user/onboard">
               <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-brand-primary px-7 py-4 text-base font-semibold text-brand-surface no-underline shadow-[0_12px_26px_-14px_rgba(28,59,48,0.75)] transition-colors hover:bg-brand-primary-dark">
-                I know where I'm going
+                Start your plan
               </span>
             </Wouter.Link>
-            <Wouter.Link href="/matcher">
+            <Wouter.Link href="/explore">
               <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full border border-brand-base/20 bg-brand-surface-light px-7 py-4 text-base font-semibold text-brand-text no-underline transition-colors hover:border-brand-primary">
-                Help me choose
+                Explore places
               </span>
             </Wouter.Link>
           </div>
