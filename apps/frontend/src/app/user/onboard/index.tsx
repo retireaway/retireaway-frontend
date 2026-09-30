@@ -26,6 +26,7 @@ import { assert } from "chai";
 import * as Wouter from "wouter";
 import * as React from "react";
 import { Select } from "@base-ui/react/select";
+import { Menu } from "@base-ui/react/menu";
 import { Form } from "@base-ui/react/form";
 import { Field } from "@base-ui/react/field";
 import { ScrollArea } from "@base-ui/react/scroll-area";
@@ -122,6 +123,68 @@ export function Onboard() {
       );
     }
   }
+}
+
+function CurrencyDropdown() {
+  const [currency, setCurrency] = useCurrency();
+  const currencies = useCurrencies();
+
+  return (
+    <Menu.Root>
+      <Menu.Trigger
+        type="button"
+        title="Select currency"
+        aria-label="Select currency"
+        className="flex cursor-pointer items-center gap-1 rounded-md bg-brand-primary-light/40 px-2.5 transition-colors outline-none hover:bg-brand-primary-light/60 focus-visible:ring-2 focus-visible:ring-brand-primary/40 data-popup-open:bg-brand-primary-light/60"
+      >
+        <div className="relative size-5 shrink-0 overflow-hidden rounded-full border border-brand-primary">
+          <img
+            src={`https://flagcdn.com/w40/${currency.country}.png`}
+            srcSet={`https://flagcdn.com/w80/${currency.country}.png 2x`}
+            width="40"
+            alt={currency.code}
+            className="absolute top-0 left-0 size-full object-cover object-center"
+          />
+        </div>
+        <span className="px-1 text-sm font-semibold tracking-tight text-brand-primary">
+          {currency.code}
+        </span>
+        <Lucide.ChevronDown className="size-4 shrink-0 stroke-brand-primary" />
+      </Menu.Trigger>
+
+      <Menu.Portal>
+        <Menu.Positioner align="start" sideOffset={8}>
+          <Menu.Popup>
+            <div className="z-50 max-h-72 min-w-28 overflow-y-auto rounded-lg border border-brand-base/20 bg-brand-surface-light p-1 shadow-lg outline-none">
+              {currencies.map((item) => (
+                <Menu.Item
+                  key={item.code}
+                  onClick={() => {
+                    setCurrency(item);
+                  }}
+                >
+                  <div className="flex cursor-pointer flex-row items-center gap-1.5 rounded-lg p-1 transition-colors outline-none select-none data-highlighted:bg-brand-primary-light/40">
+                    <div className="relative size-5 overflow-hidden rounded-full border border-brand-primary">
+                      <img
+                        src={`https://flagcdn.com/w40/${item.country}.png`}
+                        srcSet={`https://flagcdn.com/w80/${item.country}.png 2x`}
+                        width="40"
+                        alt={item.code}
+                        className="absolute top-0 left-0 size-full object-cover object-center"
+                      />
+                    </div>
+                    <span className="px-1 text-sm font-semibold tracking-tight text-brand-primary">
+                      {item.code.toUpperCase()}
+                    </span>
+                  </div>
+                </Menu.Item>
+              ))}
+            </div>
+          </Menu.Popup>
+        </Menu.Positioner>
+      </Menu.Portal>
+    </Menu.Root>
+  );
 }
 
 function Initial({
@@ -420,20 +483,7 @@ function Initial({
           <div className="h-4" />
 
           <div className="flex flex-row gap-1">
-            <div className="flex items-center rounded-md bg-brand-primary-light/40 px-2">
-              <div className="relative size-6 overflow-hidden rounded-full border border-brand-primary">
-                <img
-                  src={`https://flagcdn.com/w40/${currency.country}.png`}
-                  srcSet={`https://flagcdn.com/w80/${currency.country}.png 2x`}
-                  width="40"
-                  alt={currency.code}
-                  className="absolute top-0 left-0 size-full object-cover object-center"
-                />
-              </div>
-              <span className="px-1 text-sm font-semibold tracking-tight text-brand-primary">
-                {currency.code}
-              </span>
-            </div>
+            <CurrencyDropdown />
             <Field.Control
               required
               type="number"
@@ -459,20 +509,7 @@ function Initial({
           <div className="h-4" />
 
           <div className="flex flex-row gap-1">
-            <div className="flex items-center rounded-md bg-brand-primary-light/40 px-2">
-              <div className="relative size-6 overflow-hidden rounded-full border border-brand-primary">
-                <img
-                  src={`https://flagcdn.com/w40/${currency.country}.png`}
-                  srcSet={`https://flagcdn.com/w80/${currency.country}.png 2x`}
-                  width="40"
-                  alt={currency.code}
-                  className="absolute top-0 left-0 size-full object-cover object-center"
-                />
-              </div>
-              <span className="px-1 text-sm font-semibold tracking-tight text-brand-primary">
-                {currency.code}
-              </span>
-            </div>
+            <CurrencyDropdown />
             <Field.Control
               required
               type="number"
