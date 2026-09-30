@@ -22,6 +22,7 @@ export function Metrics({ country }: MetricsProps) {
           title="VISA & RESIDENCY"
           value={`Grade ${country.ratings.visaEase.grade} · ${country.ratings.visaEase.label}`}
           subtitle="Retirement & passive income pathways"
+          highlight="Key requirement"
         />
         <Card
           title="SAFETY & STABILITY"
@@ -37,16 +38,25 @@ function Card({
   title,
   value,
   subtitle,
+  highlight,
 }: {
   readonly title: string;
   readonly value: string;
   readonly subtitle: string;
+  readonly highlight?: string;
 }) {
   return (
     <div className="flex flex-col gap-1.5 bg-brand-surface-light px-6 py-7">
-      <span className="text-xs font-semibold tracking-wider text-brand-primary uppercase">
-        {title}
-      </span>
+      <div className="flex items-center justify-between">
+        <span className="text-xs font-semibold tracking-wider text-brand-primary uppercase">
+          {title}
+        </span>
+        {highlight && (
+          <span className="rounded-full bg-brand-accent/10 px-2 py-0.5 text-[10px] font-semibold text-brand-accent uppercase">
+            {highlight}
+          </span>
+        )}
+      </div>
       <span className="text-base font-semibold tracking-tight text-brand-text lg:text-lg">
         {value}
       </span>

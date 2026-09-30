@@ -1,5 +1,4 @@
 import * as React from "react";
-import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
 import type { CountryT } from "#/types/country";
 import type { PlanTaskItemT } from "#/types/planning";
@@ -50,7 +49,7 @@ export function Hero({ country, tasks }: HeroProps) {
         {/* Left Column: Text & Actions */}
         <div className="flex flex-col items-start gap-6">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-primary/10 px-3 py-1.5 text-xs font-medium text-brand-primary">
-            <span className="size-1.5 rounded-full bg-brand-primary" />
+            <span className="size-1.5 rounded-full bg-brand-accent" />
             {country.name} roadmap
           </span>
 
@@ -67,55 +66,55 @@ export function Hero({ country, tasks }: HeroProps) {
             do next, and move with confidence.
           </p>
 
-          <div className="flex flex-wrap items-center gap-3">
-            <Wouter.Link href="/user/onboard">
-              <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-brand-primary px-7 py-4 text-base font-semibold text-brand-surface no-underline shadow-[0_12px_26px_-14px_rgba(28,59,48,0.75)] transition-colors hover:bg-brand-primary-dark">
-                Start your plan
-              </span>
-            </Wouter.Link>
-
-            <a
-              href="#roadmap"
-              className="inline-flex cursor-pointer items-center gap-2.5 rounded-full border border-brand-base/20 bg-brand-surface-light px-7 py-4 text-base font-semibold text-brand-text no-underline transition-colors hover:border-brand-primary"
-            >
-              View milestones
-            </a>
-          </div>
-
-          {/* Direct, clean updates capture */}
-          <div className="w-full max-w-md pt-2">
+          {/* Main Action: Notify Feature as Primary CTA */}
+          <div className="w-full max-w-[480px]">
             {notifyStatus === "success" ? (
-              <div className="flex items-center gap-2.5 rounded-lg border border-brand-primary/20 bg-brand-primary/10 px-4 py-3 text-xs font-medium text-brand-primary">
-                <Lucide.Check className="size-4 shrink-0 text-brand-primary" />
-                <span>
-                  You are registered for {country.name} updates at{" "}
-                  <strong>{email}</strong>.
-                </span>
+              <div className="flex items-center gap-3 rounded-2xl border border-brand-primary/20 bg-brand-primary/10 p-4 text-sm font-medium text-brand-primary">
+                <div className="flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-primary text-brand-surface">
+                  <Lucide.Check className="size-3.5" />
+                </div>
+                <div>
+                  <div className="font-semibold text-brand-text">
+                    You're on the priority list!
+                  </div>
+                  <div className="text-xs text-brand-text-muted">
+                    We'll notify you at <strong>{email}</strong> the moment the complete {country.name} roadmap and visa guides go live.
+                  </div>
+                </div>
               </div>
             ) : (
-              <form onSubmit={handleNotify} className="flex flex-col gap-1.5">
-                <div className="flex items-center rounded-full border border-brand-base/20 bg-brand-surface-light p-1 shadow-xs transition-colors focus-within:border-brand-primary">
-                  <Lucide.Mail className="ml-3.5 size-4 shrink-0 text-brand-text-lighter" />
-                  <label htmlFor="country-email-input" className="sr-only">
-                    Email address for {country.name} updates
-                  </label>
-                  <input
-                    id="country-email-input"
-                    type="email"
-                    value={email}
-                    onChange={(e) => {
-                      setEmail(e.target.value);
-                      if (notifyStatus === "error") setNotifyStatus("idle");
-                    }}
-                    placeholder={`Get ${country.name} guide & visa alerts`}
-                    className="w-full bg-transparent px-3 py-2 text-xs text-brand-text placeholder:text-brand-text-lighter focus:outline-hidden"
-                  />
+              <form onSubmit={handleNotify} className="flex flex-col gap-2">
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-1.5 rounded-2xl sm:rounded-full border border-brand-base/20 bg-brand-surface-light p-1 shadow-xs transition-colors focus-within:border-brand-primary focus-within:ring-2 focus-within:ring-brand-primary/10">
+                  <div className="flex flex-1 items-center pl-3">
+                    <Lucide.Mail className="size-4 shrink-0 text-brand-text-lighter" />
+                    <label htmlFor="country-email-input" className="sr-only">
+                      Email address for {country.name} roadmap launch
+                    </label>
+                    <input
+                      id="country-email-input"
+                      type="email"
+                      value={email}
+                      onChange={(e) => {
+                        setEmail(e.target.value);
+                        if (notifyStatus === "error") setNotifyStatus("idle");
+                      }}
+                      placeholder={`Enter your email for ${country.name} launch`}
+                      className="w-full bg-transparent px-2.5 py-2 text-sm text-brand-text placeholder:text-brand-text-lighter focus:outline-hidden"
+                    />
+                  </div>
                   <button
                     type="submit"
                     disabled={notifyStatus === "loading"}
-                    className="inline-flex shrink-0 cursor-pointer items-center gap-1 rounded-full bg-brand-primary px-4 py-2 text-xs font-semibold text-brand-surface transition-colors hover:bg-brand-primary-dark disabled:opacity-75"
+                    className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-brand-primary px-5 py-2.5 text-sm font-semibold text-brand-surface shadow-[0_8px_18px_-8px_rgba(28,59,48,0.75)] transition-colors hover:bg-brand-primary-dark disabled:opacity-75"
                   >
-                    {notifyStatus === "loading" ? "Saving..." : "Notify me"}
+                    {notifyStatus === "loading" ? (
+                      "Saving..."
+                    ) : (
+                      <>
+                        <span>Notify me</span>
+                        <Lucide.ArrowRight className="size-3.5" />
+                      </>
+                    )}
                   </button>
                 </div>
                 {notifyStatus === "error" && (
@@ -123,8 +122,32 @@ export function Hero({ country, tasks }: HeroProps) {
                     {errorMsg}
                   </span>
                 )}
+                <div className="flex flex-wrap items-center gap-x-4 gap-y-1 px-3 pt-0.5 text-xs text-brand-text-muted">
+                  <span className="flex items-center gap-1">
+                    <Lucide.Check className="size-3 text-brand-primary" />
+                    Priority roadmap access
+                  </span>
+                  <span className="flex items-center gap-1">
+                    <Lucide.Check className="size-3 text-brand-primary" />
+                    Visa pre-check summary
+                  </span>
+                  <span className="flex items-center gap-1">
+                    <Lucide.Check className="size-3 text-brand-primary" />
+                    No spam ever
+                  </span>
+                </div>
               </form>
             )}
+          </div>
+
+          <div className="pt-1">
+            <a
+              href="#roadmap"
+              className="inline-flex cursor-pointer items-center gap-1.5 text-xs font-semibold text-brand-text-muted underline-offset-4 hover:text-brand-primary hover:underline"
+            >
+              <span>Explore milestone preview below</span>
+              <Lucide.ArrowDown className="size-3.5" />
+            </a>
           </div>
         </div>
 
@@ -204,8 +227,8 @@ export function Hero({ country, tasks }: HeroProps) {
                           {task.title}
                         </span>
                       </span>
-                      <span className="rounded-full bg-brand-primary/10 px-2 py-0.5 text-xs font-semibold whitespace-nowrap text-brand-primary">
-                        Next up
+                      <span className="rounded-full bg-brand-accent/10 px-2 py-0.5 text-xs font-semibold whitespace-nowrap text-brand-accent">
+                        start by Oct 15
                       </span>
                     </div>
                   );

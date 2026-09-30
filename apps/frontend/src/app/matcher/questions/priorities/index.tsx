@@ -123,6 +123,7 @@ export function Priorities({
             slug={option.slug}
             title={option.title}
             isSelected={selected.includes(option.slug)}
+            isMultichoice={true}
             isDisabled={
               selected.length === 3 && !selected.includes(option.slug)
             }

@@ -32,53 +32,66 @@ export function FinalCta() {
             </div>
           </div>
 
-          {/* Right Column: Bento Grid of Retirement Moments */}
-          <div className="relative lg:col-span-6">
-            <div className="grid grid-cols-12 gap-3 sm:gap-4">
-              {/* Featured Dominant Tile */}
-              <div className="group relative col-span-12 aspect-[4/3] overflow-hidden rounded-2xl border border-brand-surface/15 shadow-xl transition-all duration-300 hover:border-brand-surface/30 sm:col-span-7 sm:aspect-auto sm:h-96">
-                <img
-                  src="/images/retirement-plan-cta.jpg"
-                  alt="Couple enjoying morning coffee on a Mediterranean coastal terrace"
-                  loading="lazy"
-                  decoding="async"
-                  className="size-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
-                <span className="absolute bottom-3 left-3 rounded-full border border-white/10 bg-black/40 px-3 py-1 text-xs font-medium text-brand-surface backdrop-blur-md">
-                  Coastal living
-                </span>
-              </div>
+          {/* Right Column: Disorganized / Scattered Photo Collage */}
+          <div className="relative mx-auto flex h-[400px] w-full max-w-lg items-center justify-center sm:h-[450px] lg:col-span-6 lg:max-w-none">
+            {/* Ambient subtle glow behind collage */}
+            <div className="pointer-events-none absolute size-64 rounded-full bg-brand-primary-light/20 blur-3xl sm:size-80" />
 
-              {/* Stacked Right Tiles */}
-              <div className="col-span-12 grid grid-cols-2 gap-3 sm:col-span-5 sm:grid-cols-1 sm:gap-4">
-                {/* Top Tile */}
-                <div className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-brand-surface/15 shadow-xl transition-all duration-300 hover:border-brand-surface/30 sm:aspect-auto sm:h-[184px]">
+            {/* Photo 1: Back-Left tilted */}
+            <div className="group absolute top-2 left-0 z-10 w-48 -rotate-6 transition-all duration-300 hover:z-30 hover:scale-105 hover:rotate-0 sm:top-4 sm:left-4 sm:w-60 sm:-rotate-7">
+              <div className="rounded-lg border border-brand-surface/40 bg-brand-surface p-1.5 pb-2.5 shadow-2xl shadow-black/50 transition-shadow duration-300 group-hover:shadow-[0_25px_50px_rgba(0,0,0,0.6)] sm:p-2 sm:pb-3">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-neutral-100">
                   <img
-                    src="/images/retirement-village-stroll.jpg"
-                    alt="Couple strolling through a sunlit Mediterranean village"
+                    src="/images/retirement-plan-cta.jpg"
+                    alt="Algarve, Portugal"
                     loading="lazy"
                     decoding="async"
-                    className="size-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
-                  <span className="absolute bottom-3 left-3 rounded-full border border-white/10 bg-black/40 px-2.5 py-0.5 text-[11px] font-medium text-brand-surface backdrop-blur-md">
-                    Local life
+                </div>
+                <div className="mt-1.5 px-1">
+                  <span className="font-roboto-mono text-xs font-semibold tracking-tight text-brand-text">
+                    Algarve, Portugal
                   </span>
                 </div>
+              </div>
+            </div>
 
-                {/* Bottom Tile */}
-                <div className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-brand-surface/15 shadow-xl transition-all duration-300 hover:border-brand-surface/30 sm:aspect-auto sm:h-[184px]">
+            {/* Photo 2: Back-Right tilted */}
+            <div className="group absolute top-6 right-0 z-10 w-44 rotate-6 transition-all duration-300 hover:z-30 hover:scale-105 hover:rotate-0 sm:top-10 sm:right-4 sm:w-56 sm:rotate-7">
+              <div className="rounded-lg border border-brand-surface/40 bg-brand-surface p-1.5 pb-2.5 shadow-2xl shadow-black/50 transition-shadow duration-300 group-hover:shadow-[0_25px_50px_rgba(0,0,0,0.6)] sm:p-2 sm:pb-3">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-neutral-100">
                   <img
                     src="/images/matcher/household/option_couple_wine_terrace.jpg"
-                    alt="Couple enjoying sunset wine on a scenic terrace"
+                    alt="Tuscany, Italy"
                     loading="lazy"
                     decoding="async"
-                    className="size-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
-                  <span className="absolute bottom-3 left-3 rounded-full border border-white/10 bg-black/40 px-2.5 py-0.5 text-[11px] font-medium text-brand-surface backdrop-blur-md">
-                    Wine & dining
+                </div>
+                <div className="mt-1.5 px-1">
+                  <span className="font-roboto-mono text-xs font-semibold tracking-tight text-brand-text">
+                    Tuscany, Italy
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {/* Photo 3: Foreground Center, Dominant & overlapping */}
+            <div className="group absolute bottom-0 left-1/2 z-20 w-56 -translate-x-1/2 -rotate-1 transition-all duration-300 hover:z-30 hover:scale-105 hover:rotate-0 sm:bottom-2 sm:w-72">
+              <div className="rounded-lg border border-brand-surface/60 bg-brand-surface p-1.5 pb-2.5 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.7)] transition-shadow duration-300 group-hover:shadow-[0_30px_70px_rgba(0,0,0,0.8)] sm:p-2 sm:pb-3">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-md bg-neutral-100">
+                  <img
+                    src="/images/retirement-village-stroll.jpg"
+                    alt="Costa del Sol, Spain"
+                    loading="lazy"
+                    decoding="async"
+                    className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <div className="mt-1.5 px-1">
+                  <span className="font-roboto-mono text-xs font-semibold tracking-tight text-brand-text">
+                    Costa del Sol, Spain
                   </span>
                 </div>
               </div>

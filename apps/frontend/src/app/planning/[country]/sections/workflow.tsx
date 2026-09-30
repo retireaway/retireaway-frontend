@@ -125,7 +125,13 @@ export function Workflow({ country, tasks }: WorkflowProps) {
                   <span className="text-xs font-semibold text-brand-text-lighter">
                     {formattedNumber}
                   </span>
-                  <span className="rounded-full bg-brand-primary/8 px-2.5 py-0.5 text-[11px] font-medium text-brand-primary">
+                  <span
+                    className={`rounded-full px-2.5 py-0.5 text-[11px] font-medium ${
+                      index === 0
+                        ? "border border-brand-accent/25 bg-brand-accent/10 text-brand-accent"
+                        : "bg-brand-primary/8 text-brand-primary"
+                    }`}
+                  >
                     {category}
                   </span>
                 </div>
@@ -188,22 +194,26 @@ export function Workflow({ country, tasks }: WorkflowProps) {
 
       {/* Bottom Conversion Banner matching Home page */}
       <div className="flex flex-wrap items-center justify-between gap-6 rounded-xl bg-brand-primary p-6 text-brand-surface shadow-xl lg:p-8">
-        <div className="flex max-w-xl flex-col gap-1.5">
+        <div className="flex max-w-xl flex-col gap-2">
+          <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-brand-accent/35 bg-brand-accent/20 px-3 py-1 text-xs font-semibold text-brand-surface">
+            <span className="size-1.5 rounded-full bg-brand-accent" />
+            Your personalized plan
+          </span>
           <h3 className="text-xl font-semibold tracking-tight text-brand-surface lg:text-2xl">
-            Turn this into your personal {country.name} roadmap
+            Get notified when the {country.name} roadmap launches
           </h3>
           <p className="text-sm leading-relaxed text-brand-surface/75 lg:text-base">
-            Create an account to save tasks, set target dates, track your
-            expenditure budget, and get personalized guidance.
+            Join the waitlist to receive priority access, dated milestone schedules,
+            and vetted specialist introductions the day we launch.
           </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
-          <Wouter.Link href="/user/onboard">
+          <a href="#overview">
             <span className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-brand-surface px-6 py-3.5 text-base font-semibold text-brand-primary no-underline transition-colors hover:bg-white">
-              Start your plan <Lucide.MoveRight className="size-4" />
+              Notify me <Lucide.Bell className="size-4" />
             </span>
-          </Wouter.Link>
+          </a>
           <Wouter.Link href="/explore">
             <span className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-brand-surface/30 px-6 py-3.5 text-base font-semibold text-brand-surface no-underline transition-colors hover:border-white">
               Compare destinations

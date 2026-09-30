@@ -28,7 +28,11 @@ export function GlobalNavbar() {
         <nav className="hidden items-center justify-center gap-6 lg:flex">
           <NavItem label="Explore" href="~/explore" icon={Lucide.Telescope} />
 
-          <NavItem label="Matchmaker" href="~/matcher" icon={Lucide.Sparkles} />
+          <NavItem
+            label="Matchmaker"
+            href="~/matcher/rankings"
+            icon={Lucide.Sparkles}
+          />
 
           <NavItem
             label="Compare"

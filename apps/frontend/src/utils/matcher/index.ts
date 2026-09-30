@@ -1,5 +1,5 @@
 import type { CountryT } from "#/types/country";
-import type { BudgetT, MatchCriteria } from "#/types/match-criteria";
+import type { MatchCriteria } from "#/types/match-criteria";
 import type { MatchScore } from "#/types/match-score";
 
 type Detail = MatchScore["pass"][number];
@@ -225,35 +225,35 @@ function getTaxEnvironmentFromCriteria(
 
 function getBudgetFromSlug(slug: string): number {
   switch (slug) {
-    case "single-below-1800": {
+    case "single-up-to-1800": {
       return 1800;
     }
 
-    case "single-below-2500": {
+    case "single-up-to-2500": {
       return 2500;
     }
 
-    case "single-below-3500": {
+    case "single-up-to-3500": {
       return 3500;
     }
 
-    case "single-below-5000": {
+    case "single-up-to-5000": {
       return 5000;
     }
 
-    case "couple-below-2500": {
+    case "couple-up-to-2500": {
       return 2500;
     }
 
-    case "couple-below-3500": {
+    case "couple-up-to-3500": {
       return 3500;
     }
 
-    case "couple-below-4500": {
+    case "couple-up-to-4500": {
       return 4500;
     }
 
-    case "couple-below-6500": {
+    case "couple-up-to-6500": {
       return 6500;
     }
 
