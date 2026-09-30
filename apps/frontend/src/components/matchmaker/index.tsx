@@ -76,6 +76,7 @@ export function OptionListItem({
   subtitle,
   isDisabled,
   isSelected,
+  isMultichoice,
   handleClick,
 }: {
   slug: string;
@@ -83,6 +84,7 @@ export function OptionListItem({
   subtitle: string;
   isDisabled?: boolean;
   isSelected?: boolean;
+  isMultichoice?: boolean;
   handleClick: (slug: string) => void;
 }) {
   if (isSelected) {
@@ -90,22 +92,31 @@ export function OptionListItem({
       <li className="">
         <Button
           type="button"
-          className="w-full cursor-pointer rounded-lg border border-brand-accent/25 bg-brand-primary-light/30 px-4 py-4 text-left shadow-lg"
+          className="w-full cursor-pointer rounded-lg border border-brand-primary bg-brand-primary-light/30 px-4 py-4 text-left shadow-lg"
           onClick={() => {
             handleClick(slug);
           }}
         >
-          <div className="flex items-center gap-4">
-            <Lucide.Check className="size-4 shrink-0 stroke-brand-accent stroke-3" />
-            <p className="text-base font-medium tracking-tight text-brand-primary">
-              {title}
-            </p>
-          </div>
+          {isMultichoice ? (
+            <div className="flex items-center gap-4">
+              <Lucide.SquareCheckBig className="size-5 shrink-0 stroke-brand-primary stroke-2" />
+              <p className="text-base font-medium tracking-tight text-brand-primary">
+                {title}
+              </p>
+            </div>
+          ) : (
+            <div className="flex items-center gap-4">
+              <Lucide.CircleCheckBig className="size-5 shrink-0 stroke-brand-primary stroke-2" />
+              <p className="text-base font-medium tracking-tight text-brand-primary">
+                {title}
+              </p>
+            </div>
+          )}
 
           <div className="h-2" />
 
           <div className="flex items-center gap-4">
-            <Lucide.Check className="size-4 shrink-0 stroke-transparent stroke-3" />
+            <Lucide.Check className="size-5 shrink-0 stroke-transparent stroke-2" />
             <p className="text-sm leading-relaxed font-normal text-brand-primary">
               {subtitle}
             </p>
@@ -125,17 +136,26 @@ export function OptionListItem({
           handleClick(slug);
         }}
       >
-        <div className="flex items-center gap-4">
-          <Lucide.Circle className="size-4 shrink-0 stroke-brand-primary stroke-2" />
-          <p className="text-base font-medium tracking-tight text-brand-primary">
-            {title}
-          </p>
-        </div>
+        {isMultichoice ? (
+          <div className="flex items-center gap-4">
+            <Lucide.Square className="size-5 shrink-0 stroke-brand-primary stroke-2" />
+            <p className="text-base font-medium tracking-tight text-brand-primary">
+              {title}
+            </p>
+          </div>
+        ) : (
+          <div className="flex items-center gap-4">
+            <Lucide.Circle className="size-5 shrink-0 stroke-brand-primary stroke-2" />
+            <p className="text-base font-medium tracking-tight text-brand-primary">
+              {title}
+            </p>
+          </div>
+        )}
 
         <div className="h-2" />
 
         <div className="flex items-center gap-4">
-          <Lucide.Check className="size-4 shrink-0 stroke-transparent stroke-3" />
+          <Lucide.Check className="size-5 shrink-0 stroke-transparent stroke-3" />
           <p className="text-sm leading-relaxed font-normal text-brand-primary">
             {subtitle}
           </p>

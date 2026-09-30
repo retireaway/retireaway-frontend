@@ -409,7 +409,7 @@ function Cover() {
 
 function Question({ children }: React.PropsWithChildren) {
   return (
-    <div className="mx-auto flex h-full w-full max-w-2xl flex-col justify-start overflow-y-auto border-brand-base/20 px-4 py-8 sm:px-8 sm:py-12 lg:mr-24 lg:max-w-none lg:border-l lg:px-8 lg:py-16">
+    <div className="mx-auto flex h-full flex-col justify-start overflow-y-auto border-brand-base/20 px-4 py-8 sm:px-8 sm:py-12 lg:mr-24 lg:max-w-none lg:border-l lg:px-8 lg:py-16">
       {children}
     </div>
   );

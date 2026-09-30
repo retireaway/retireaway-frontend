@@ -14,6 +14,7 @@
 
 /* eslint-disable-next-line css/no-invalid-at-rules */
 @theme {
+  --font-sans: "Poppins", sans-serif;
   --font-sora: "Sora Variable", sans-serif;
   --font-roboto-mono: "Roboto Mono Variable", monospace;
   --color-primary: #005f55;

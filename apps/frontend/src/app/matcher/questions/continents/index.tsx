@@ -84,6 +84,7 @@ export function Continents({
             slug={option.slug}
             title={option.title}
             isSelected={selected.includes(option.slug)}
+            isMultichoice={true}
             subtitle={option.subtitle}
             handleClick={() => {
               setSelected((value) => {
