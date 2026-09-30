@@ -18,7 +18,7 @@ export function Home() {
       <InPageNav items={HOME_SECTIONS} variant="primary" />
       <div className="h-12" />
       <Hero />
-      <div className="h-16" />
+      <div className="h-52 lg:h-28" />
       <Stats />
       <div className="h-16 lg:h-24" />
       <Pitfalls />

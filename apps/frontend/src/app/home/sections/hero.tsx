@@ -4,7 +4,7 @@ import * as Lucide from "lucide-react";
 export function Hero() {
   return (
     <section id="overview" className="mx-auto max-w-310 px-8">
-      <div className="grid grid-cols-1 items-center gap-14 md:grid-cols-[repeat(auto-fit,minmax(340px,1fr))]">
+      <div className="grid grid-cols-1 items-center gap-20 md:grid-cols-[repeat(auto-fit,minmax(340px,1fr))]">
         <div className="flex flex-col items-start gap-6">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-primary/10 px-3 py-1.5 text-xs font-medium text-brand-primary">
             <span className="size-1.5 rounded-full bg-brand-primary"></span>
@@ -16,7 +16,7 @@ export function Hero() {
             <span className="text-brand-primary">your retirement plan.</span>
           </h1>
 
-          <p className="max-w-140 text-lg leading-relaxed text-brand-text-muted">
+          <p className="max-w-140 text-base leading-relaxed text-brand-text-muted">
             Retirement involves big decisions about money, health, lifestyle and
             where you want to live. RetireAway brings your destination research,
             planning, tracking and communications together in one workspace, so
@@ -38,14 +38,14 @@ export function Hero() {
         </div>
 
         <div className="relative">
-          <div className="relative flex min-h-95 items-start overflow-hidden rounded-2xl bg-black md:h-132">
+          <div className="relative min-h-95 overflow-hidden rounded-2xl bg-black md:h-132">
             <img
-              className="size-full object-cover object-[center_25%] opacity-95"
-              src="/images/couple.jpg"
+              className="absolute top-0 left-0 size-full object-cover object-[70%_center] opacity-95 lg:object-[start_center]"
+              src="/images/retireaway-home-primary.png"
             />
           </div>
 
-          <div className="absolute right-auto -bottom-4 -left-4 flex w-9/10 max-w-xs flex-col gap-4 rounded-lg border border-brand-base/20 bg-brand-surface-light p-4 shadow-xl lg:-bottom-4 lg:-left-8 lg:p-6">
+          <div className="absolute right-auto -bottom-1/3 -left-4 flex w-9/10 max-w-xs flex-col gap-4 rounded-lg border border-brand-base/20 bg-brand-surface-light p-4 shadow-xl lg:-bottom-12 lg:-left-12 lg:p-6">
             <div className="flex items-center justify-between gap-3">
               <span className="text-sm font-semibold tracking-tight text-brand-text">
                 Your Portugal plan
