@@ -18,7 +18,7 @@
       "single": 607,
       "couple": 910
     },
-    "inflationRate": 2.4,
+    "inflationRate": 0.025,
     "lifeExpectancy": 79,
     "lifeExpectancyAfter65": 84,
     "populationDensity": "Moderate",
@@ -205,7 +205,7 @@
       "single": 764,
       "couple": 1146
     },
-    "inflationRate": 130.0,
+    "inflationRate": 0.025,
     "lifeExpectancy": 77,
     "lifeExpectancyAfter65": 83,
     "populationDensity": "Spacious",
@@ -401,7 +401,7 @@
       "single": 1288,
       "couple": 1932
     },
-    "inflationRate": 2.5,
+    "inflationRate": 0.025,
     "lifeExpectancy": 76,
     "lifeExpectancyAfter65": 81,
     "populationDensity": "Dense",
@@ -1147,7 +1147,7 @@
       "single": 475,
       "couple": 712
     },
-    "inflationRate": 4.8,
+    "inflationRate": 0.025,
     "lifeExpectancy": 72,
     "lifeExpectancyAfter65": 80,
     "populationDensity": "Spacious",
@@ -1360,7 +1360,7 @@
       "single": 528,
       "couple": 792
     },
-    "inflationRate": 4.2,
+    "inflationRate": 0.025,
     "lifeExpectancy": 76,
     "lifeExpectancyAfter65": 83,
     "populationDensity": "Spacious",
@@ -1568,7 +1568,7 @@
       "single": 576,
       "couple": 864
     },
-    "inflationRate": 2.9,
+    "inflationRate": 0.025,
     "lifeExpectancy": 70,
     "lifeExpectancyAfter65": 80,
     "populationDensity": "Moderate",
@@ -2728,7 +2728,7 @@
       "single": 658,
       "couple": 987
     },
-    "inflationRate": 30.0,
+    "inflationRate": 0.025,
     "lifeExpectancy": 78,
     "lifeExpectancyAfter65": 83,
     "populationDensity": "Moderate",
@@ -3816,7 +3816,7 @@
       "single": 662,
       "couple": 993
     },
-    "inflationRate": 1.8,
+    "inflationRate": 0.025,
     "lifeExpectancy": 73,
     "lifeExpectancyAfter65": 81,
     "populationDensity": "Dense",
@@ -4883,7 +4883,7 @@
       "single": 667,
       "couple": 1000
     },
-    "inflationRate": 5.1,
+    "inflationRate": 0.025,
     "lifeExpectancy": 74,
     "lifeExpectancyAfter65": 80,
     "populationDensity": "Comfortable",
@@ -6989,7 +6989,7 @@
       "single": 585,
       "couple": 878
     },
-    "inflationRate": 5.6,
+    "inflationRate": 0.025,
     "lifeExpectancy": 75,
     "lifeExpectancyAfter65": 82,
     "populationDensity": "Comfortable",
@@ -7622,7 +7622,7 @@
       "single": 534,
       "couple": 801
     },
-    "inflationRate": 3.2,
+    "inflationRate": 0.025,
     "lifeExpectancy": 77,
     "lifeExpectancyAfter65": 85,
     "populationDensity": "Comfortable",
@@ -8567,7 +8567,7 @@
       "single": 632,
       "couple": 948
     },
-    "inflationRate": 5.3,
+    "inflationRate": 0.025,
     "lifeExpectancy": 65,
     "lifeExpectancyAfter65": 80,
     "populationDensity": "Comfortable",
