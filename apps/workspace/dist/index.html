@@ -1,0 +1,3389 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RetireAway — Bangkok Retirement Planner (MVP)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --font-sans: "Poppins", sans-serif;
+        --color-surface: #f8f5ef;
+        --color-surface-light: #fffdf9;
+        --color-base: #14120f;
+        --color-primary: #1c3b30;
+        --color-primary-dark: #132a21;
+        --color-primary-light: #9cc4aa;
+        --color-text: #221e18;
+        --color-text-muted: #5e574e;
+        --color-text-light: #7c7267;
+        --color-text-lighter: #8a8177;
+        --color-accent: #b4442e;
+        --color-border: #e2dcd0;
+        --color-border-strong: #cbbfae;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: var(--font-sans);
+        background-color: var(--color-surface);
+        color: var(--color-text);
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        min-width: 1200px;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      button,
+      input {
+        font-family: var(--font-sans);
+      }
+
+      button:focus-visible,
+      input:focus-visible,
+      a:focus-visible,
+      .focusable-row:focus-visible {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 2px;
+      }
+
+      /* TOP HEADER */
+      .app-header {
+        height: 68px;
+        background-color: var(--color-primary);
+        color: var(--color-surface-light);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 24px;
+        border-bottom: 2px solid var(--color-base);
+        flex-shrink: 0;
+      }
+
+      .brand-group {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .brand-logo {
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--color-surface-light);
+      }
+
+      .brand-divider {
+        width: 1px;
+        height: 22px;
+        background-color: rgba(255, 253, 249, 0.25);
+      }
+
+      .destination-badge {
+        background-color: var(--color-primary-dark);
+        color: var(--color-primary-light);
+        padding: 4px 12px;
+        border-radius: 4px;
+        font-size: 13px;
+        font-weight: 600;
+        border: 1px solid rgba(156, 196, 170, 0.3);
+      }
+
+      .brand-tagline {
+        font-size: 12px;
+        color: var(--color-primary-light);
+        font-style: italic;
+      }
+
+      .header-readiness {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        background-color: var(--color-primary-dark);
+        padding: 8px 18px;
+        border-radius: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .readiness-labels {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 185px;
+      }
+
+      .readiness-top {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .readiness-sub {
+        font-size: 11px;
+        color: var(--color-primary-light);
+      }
+
+      .progress-track-main {
+        width: 180px;
+        height: 10px;
+        background-color: rgba(255, 255, 255, 0.15);
+        border-radius: 5px;
+        overflow: hidden;
+      }
+
+      .progress-fill-main {
+        height: 100%;
+        background-color: var(--color-primary-light);
+        width: 0%;
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .target-date-pill {
+        font-size: 12px;
+        background-color: rgba(255, 253, 249, 0.1);
+        padding: 6px 12px;
+        border-radius: 4px;
+        font-weight: 500;
+      }
+
+      .target-date-pill strong {
+        color: var(--color-primary-light);
+      }
+
+      .btn-reset {
+        background-color: transparent;
+        color: var(--color-surface-light);
+        border: 1px solid rgba(255, 253, 249, 0.35);
+        padding: 6px 12px;
+        font-size: 12px;
+        font-weight: 500;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .btn-reset:hover {
+        background-color: var(--color-accent);
+        border-color: var(--color-accent);
+      }
+
+      /* MAIN 3-COLUMN WORKSPACE */
+      .app-body {
+        display: grid;
+        grid-template-columns: 290px 1fr 430px;
+        flex: 1;
+        overflow: hidden;
+      }
+
+      /* COLUMN 1: LEFT SIDEBAR */
+      .sidebar {
+        background-color: var(--color-surface-light);
+        border-right: 1px solid var(--color-border);
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+        padding: 20px 16px;
+      }
+
+      .sidebar-heading {
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--color-text-light);
+        margin-bottom: 12px;
+        padding: 0 6px;
+      }
+
+      .stage-nav-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .stage-btn {
+        width: 100%;
+        text-align: left;
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: 6px;
+        padding: 12px 14px;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        color: var(--color-text);
+      }
+
+      .stage-btn:hover {
+        border-color: var(--color-primary);
+      }
+
+      .stage-btn.active {
+        background-color: var(--color-primary);
+        border-color: var(--color-primary-dark);
+        color: var(--color-surface-light);
+      }
+
+      .stage-btn-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .stage-num-badge {
+        font-size: 11px;
+        font-weight: 700;
+        padding: 2px 6px;
+        border-radius: 3px;
+        background-color: rgba(28, 59, 48, 0.1);
+        color: var(--color-primary);
+      }
+
+      .stage-btn.active .stage-num-badge {
+        background-color: var(--color-primary-dark);
+        color: var(--color-primary-light);
+      }
+
+      .stage-count {
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--color-text-muted);
+      }
+
+      .stage-btn.active .stage-count {
+        color: var(--color-primary-light);
+      }
+
+      .stage-title {
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .stage-desc {
+        font-size: 11.5px;
+        color: var(--color-text-muted);
+        line-height: 1.4;
+      }
+
+      .stage-btn.active .stage-desc {
+        color: rgba(255, 253, 249, 0.8);
+      }
+
+      .stage-mini-track {
+        width: 100%;
+        height: 5px;
+        background-color: rgba(0, 0, 0, 0.08);
+        border-radius: 3px;
+        overflow: hidden;
+        margin-top: 2px;
+      }
+
+      .stage-btn.active .stage-mini-track {
+        background-color: rgba(255, 255, 255, 0.2);
+      }
+
+      .stage-mini-fill {
+        height: 100%;
+        background-color: var(--color-primary);
+      }
+
+      .stage-btn.active .stage-mini-fill {
+        background-color: var(--color-primary-light);
+      }
+
+      .sidebar-footer {
+        margin-top: auto;
+        padding-top: 20px;
+      }
+
+      .sidebar-info-card {
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: 6px;
+        padding: 12px;
+        font-size: 11.5px;
+        color: var(--color-text-muted);
+        line-height: 1.45;
+      }
+
+      .sidebar-info-card strong {
+        color: var(--color-text);
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      /* COLUMN 2: CENTER WORKSPACE */
+      .workspace {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        background-color: var(--color-surface);
+      }
+
+      .workspace-toolbar {
+        background-color: var(--color-surface-light);
+        border-bottom: 1px solid var(--color-border);
+        padding: 14px 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        flex-shrink: 0;
+      }
+
+      .toolbar-row-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .active-stage-banner h1 {
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--color-text);
+      }
+
+      .active-stage-banner p {
+        font-size: 12.5px;
+        color: var(--color-text-muted);
+      }
+
+      .view-switcher {
+        display: inline-flex;
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border-strong);
+        border-radius: 6px;
+        padding: 3px;
+        flex-shrink: 0;
+      }
+
+      .view-btn {
+        border: none;
+        background: transparent;
+        padding: 6px 14px;
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--color-text-muted);
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .view-btn.active {
+        background-color: var(--color-primary);
+        color: var(--color-surface-light);
+      }
+
+      .toolbar-row-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .search-box {
+        position: relative;
+        flex: 1;
+        max-width: 380px;
+      }
+
+      .search-input {
+        width: 100%;
+        padding: 7px 12px;
+        font-size: 13px;
+        border: 1px solid var(--color-border-strong);
+        border-radius: 5px;
+        background-color: var(--color-surface);
+        color: var(--color-text);
+      }
+
+      .filter-pills {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .filter-pill {
+        border: 1px solid var(--color-border-strong);
+        background-color: var(--color-surface);
+        color: var(--color-text-muted);
+        padding: 5px 12px;
+        font-size: 12px;
+        font-weight: 600;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .filter-pill.active {
+        background-color: var(--color-primary);
+        border-color: var(--color-primary);
+        color: var(--color-surface-light);
+      }
+
+      /* WORKSPACE CONTENT SCROLL AREA */
+      .workspace-content {
+        flex: 1;
+        overflow-y: auto;
+        padding: 20px 24px;
+      }
+
+      .stage-group-header {
+        background-color: var(--color-surface);
+        padding: 8px 0;
+        margin-top: 16px;
+        margin-bottom: 10px;
+        border-bottom: 2px solid var(--color-primary);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky;
+        top: -20px;
+        z-index: 5;
+      }
+
+      .stage-group-header:first-child {
+        margin-top: 0;
+      }
+
+      .stage-group-title {
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--color-primary);
+      }
+
+      .stage-group-meta {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--color-text-muted);
+      }
+
+      /* CHECKLIST VIEW */
+      .task-list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .task-card {
+        background-color: var(--color-surface-light);
+        border: 1px solid var(--color-border);
+        border-left: 4px solid transparent;
+        border-radius: 6px;
+        padding: 14px 16px;
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        cursor: pointer;
+      }
+
+      .task-card:hover {
+        border-color: var(--color-border-strong);
+      }
+
+      .task-card.selected {
+        border-color: var(--color-primary);
+        border-left: 4px solid var(--color-accent);
+        background-color: #ffffff;
+      }
+
+      .task-checkbox-wrap {
+        padding-top: 2px;
+        flex-shrink: 0;
+      }
+
+      .task-checkbox {
+        width: 18px;
+        height: 18px;
+        accent-color: var(--color-primary);
+        cursor: pointer;
+      }
+
+      .task-card-body {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .task-card-header {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 4px;
+      }
+
+      .task-card-title {
+        font-size: 14.5px;
+        font-weight: 600;
+        color: var(--color-text);
+      }
+
+      .task-card.completed .task-card-title {
+        text-decoration: line-through;
+        color: var(--color-text-lighter);
+      }
+
+      .task-card-summary {
+        font-size: 12.5px;
+        color: var(--color-text-muted);
+        line-height: 1.45;
+        margin-bottom: 10px;
+      }
+
+      .task-card-meta {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .meta-badge {
+        font-size: 11px;
+        font-weight: 500;
+        padding: 2px 8px;
+        border-radius: 3px;
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        color: var(--color-text-light);
+      }
+
+      .meta-badge.vendor-count {
+        background-color: rgba(28, 59, 48, 0.08);
+        border-color: rgba(28, 59, 48, 0.2);
+        color: var(--color-primary);
+        font-weight: 600;
+      }
+
+      .meta-badge.done-badge {
+        background-color: var(--color-primary-light);
+        color: var(--color-primary-dark);
+        border-color: var(--color-primary-light);
+        font-weight: 600;
+      }
+
+      /* TIMELINE VIEW */
+      .timeline-container {
+        background-color: var(--color-surface-light);
+        border: 1px solid var(--color-border);
+        border-radius: 6px;
+        overflow: hidden;
+      }
+
+      .timeline-header {
+        display: grid;
+        grid-template-columns: 250px 1fr;
+        background-color: var(--color-primary);
+        color: var(--color-surface-light);
+        border-bottom: 1px solid var(--color-base);
+        position: sticky;
+        top: -20px;
+        z-index: 10;
+      }
+
+      .timeline-header-label {
+        padding: 10px 14px;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        border-right: 1px solid rgba(255, 255, 255, 0.15);
+      }
+
+      .timeline-months {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        position: relative;
+      }
+
+      .timeline-month-cell {
+        padding: 10px 4px;
+        text-align: center;
+        font-size: 11px;
+        font-weight: 600;
+        border-right: 1px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .timeline-month-cell:last-child {
+        border-right: none;
+      }
+
+      .timeline-stage-banner {
+        background-color: var(--color-surface);
+        padding: 7px 14px;
+        font-size: 11.5px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--color-primary);
+        border-bottom: 1px solid var(--color-border);
+        border-top: 1px solid var(--color-border);
+      }
+
+      .timeline-row {
+        display: grid;
+        grid-template-columns: 250px 1fr;
+        border-bottom: 1px solid var(--color-border);
+        cursor: pointer;
+        background-color: var(--color-surface-light);
+      }
+
+      .timeline-row:hover {
+        background-color: var(--color-surface);
+      }
+
+      .timeline-row.selected {
+        background-color: #fff8f5;
+      }
+
+      .timeline-row-label {
+        padding: 9px 12px;
+        border-right: 1px solid var(--color-border);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-width: 0;
+      }
+
+      .timeline-row-title {
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--color-text);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .timeline-row.completed .timeline-row-title {
+        text-decoration: line-through;
+        color: var(--color-text-lighter);
+      }
+
+      .timeline-row-track {
+        position: relative;
+        height: 38px;
+        background-image: linear-gradient(
+          to right,
+          var(--color-border) 1px,
+          transparent 1px
+        );
+        background-size: calc(100% / 12) 100%;
+      }
+
+      .arrival-marker-line {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 0;
+        border-left: 2px dashed var(--color-accent);
+        z-index: 2;
+        pointer-events: none;
+      }
+
+      .timeline-legend {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 14px;
+        background-color: var(--color-surface);
+        border-bottom: 1px solid var(--color-border);
+        font-size: 11.5px;
+        color: var(--color-text-muted);
+      }
+
+      .legend-items {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .legend-swatch {
+        width: 12px;
+        height: 12px;
+        border-radius: 2px;
+      }
+
+      .gantt-bar {
+        position: absolute;
+        top: 8px;
+        height: 22px;
+        background-color: var(--color-primary);
+        color: var(--color-surface-light);
+        border-radius: 4px;
+        font-size: 10.5px;
+        font-weight: 600;
+        padding: 0 7px;
+        display: flex;
+        align-items: center;
+        white-space: nowrap;
+        overflow: hidden;
+        z-index: 3;
+      }
+
+      .timeline-row.completed .gantt-bar {
+        background-color: var(--color-primary-light);
+        color: var(--color-primary-dark);
+      }
+
+      .timeline-row.selected .gantt-bar {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 1px;
+      }
+
+      /* EMPTY STATE */
+      .empty-state {
+        background-color: var(--color-surface-light);
+        border: 1px dashed var(--color-border-strong);
+        border-radius: 6px;
+        padding: 48px 24px;
+        text-align: center;
+      }
+
+      .empty-state h3 {
+        font-size: 16px;
+        color: var(--color-text);
+        margin-bottom: 6px;
+      }
+
+      .empty-state p {
+        font-size: 13px;
+        color: var(--color-text-muted);
+        margin-bottom: 16px;
+      }
+
+      .btn-primary {
+        background-color: var(--color-primary);
+        color: var(--color-surface-light);
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        font-size: 12.5px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--color-primary-dark);
+      }
+
+      /* COLUMN 3: RIGHT DETAIL & PARTNER DRAWER */
+      .detail-drawer {
+        background-color: var(--color-surface-light);
+        border-left: 1px solid var(--color-border);
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+        padding: 22px 24px;
+      }
+
+      .drawer-top-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 14px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid var(--color-border);
+      }
+
+      .drawer-badges {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+      }
+
+      .drawer-stage-tag {
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: var(--color-primary);
+        letter-spacing: 0.05em;
+      }
+
+      .drawer-slug-tag {
+        font-family: monospace;
+        font-size: 11px;
+        color: var(--color-text-light);
+      }
+
+      .btn-toggle-complete {
+        padding: 8px 14px;
+        font-size: 12.5px;
+        font-weight: 600;
+        border-radius: 5px;
+        cursor: pointer;
+        border: 1px solid var(--color-primary);
+        background-color: var(--color-surface);
+        color: var(--color-primary);
+        flex-shrink: 0;
+      }
+
+      .btn-toggle-complete:hover {
+        background-color: var(--color-primary);
+        color: var(--color-surface-light);
+      }
+
+      .btn-toggle-complete.is-completed {
+        background-color: var(--color-primary-light);
+        border-color: var(--color-primary-dark);
+        color: var(--color-primary-dark);
+      }
+
+      .drawer-title {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--color-text);
+        line-height: 1.3;
+        margin-bottom: 8px;
+      }
+
+      .drawer-summary {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--color-text-muted);
+        line-height: 1.5;
+        margin-bottom: 16px;
+      }
+
+      .drawer-timeline-box {
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: 6px;
+        padding: 12px 14px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+
+      .tl-stat {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .tl-stat-label {
+        font-size: 10.5px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: var(--color-text-light);
+        letter-spacing: 0.05em;
+      }
+
+      .tl-stat-value {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--color-text);
+      }
+
+      .drawer-section-heading {
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.07em;
+        color: var(--color-text-light);
+        margin-bottom: 8px;
+        margin-top: 6px;
+      }
+
+      .drawer-description {
+        font-size: 13px;
+        color: var(--color-text);
+        line-height: 1.65;
+        margin-bottom: 22px;
+        background-color: var(--color-surface);
+        padding: 14px;
+        border-radius: 6px;
+        border: 1px solid var(--color-border);
+      }
+
+      .vendors-list {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .vendor-card {
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border-strong);
+        border-radius: 6px;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .vendor-card-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .vendor-name {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--color-primary-dark);
+      }
+
+      .vendor-category {
+        font-size: 10.5px;
+        font-weight: 600;
+        background-color: rgba(28, 59, 48, 0.1);
+        color: var(--color-primary);
+        padding: 3px 8px;
+        border-radius: 3px;
+        white-space: nowrap;
+      }
+
+      .vendor-block {
+        font-size: 12.5px;
+        line-height: 1.5;
+        color: var(--color-text-muted);
+      }
+
+      .vendor-block strong {
+        color: var(--color-text);
+        font-weight: 600;
+      }
+
+      .vendor-fit-box {
+        background-color: var(--color-surface-light);
+        border-left: 3px solid var(--color-primary);
+        padding: 8px 10px;
+        font-size: 12.5px;
+        line-height: 1.45;
+        color: var(--color-text);
+      }
+
+      .vendor-fit-box strong {
+        color: var(--color-primary);
+        display: block;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        margin-bottom: 2px;
+      }
+
+      .vendor-link-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--color-accent);
+        color: var(--color-surface-light);
+        text-decoration: none;
+        font-size: 12.5px;
+        font-weight: 600;
+        padding: 9px 14px;
+        border-radius: 4px;
+        margin-top: 2px;
+      }
+
+      .vendor-link-btn:hover {
+        background-color: #963623;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- TOP HEADER -->
+    <header class="app-header">
+      <div class="brand-group">
+        <div class="brand-logo">RetireAway</div>
+        <div class="brand-divider"></div>
+        <div class="destination-badge">Bangkok, Thailand</div>
+        <span class="brand-tagline"
+          >"From scattered planning to one organised plan."</span
+        >
+      </div>
+
+      <div class="header-readiness">
+        <div class="readiness-labels">
+          <div class="readiness-top">
+            <span>Overall Plan Readiness</span>
+            <span id="headerPercentText">0%</span>
+          </div>
+          <div class="readiness-sub" id="headerCountText">
+            0 of 52 Tasks Completed
+          </div>
+        </div>
+        <div class="progress-track-main">
+          <div class="progress-fill-main" id="headerProgressBar"></div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="target-date-pill">
+          Target Arrival: <strong>Nov 1, 2027</strong>
+        </div>
+        <button type="button" class="btn-reset" id="resetDemoBtn">
+          Reset Demo Progress
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN 3-COLUMN WORKSPACE -->
+    <div class="app-body">
+      <!-- LEFT SIDEBAR: 4 STAGES -->
+      <aside class="sidebar">
+        <div class="sidebar-heading">The 4-Stage Journey</div>
+        <div class="stage-nav-list" id="stageNavList"></div>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-info-card">
+            <strong>Bangkok Retirement Guide</strong>
+            Tasks follow the official Non-Immigrant O / O-A Retirement Visa
+            framework (50+ years old, 800,000 THB seasoned funds or 65,000 THB
+            monthly income).
+          </div>
+        </div>
+      </aside>
+
+      <!-- CENTER WORKSPACE: CHECKLIST & TIMELINE -->
+      <main class="workspace">
+        <div class="workspace-toolbar">
+          <div class="toolbar-row-top">
+            <div class="active-stage-banner">
+              <h1 id="workspaceStageTitle">01 Choose Your Place</h1>
+              <p id="workspaceStageDesc">
+                Research locations, run compatibility checks, compare options,
+                and plan preview visits.
+              </p>
+            </div>
+            <div
+              class="view-switcher"
+              role="group"
+              aria-label="Workspace View Mode"
+            >
+              <button
+                type="button"
+                class="view-btn active"
+                id="btnViewChecklist"
+              >
+                ☰ Checklist View
+              </button>
+              <button type="button" class="view-btn" id="btnViewTimeline">
+                📅 Timeline View (2027)
+              </button>
+            </div>
+          </div>
+
+          <div class="toolbar-row-bottom">
+            <div class="search-box">
+              <input
+                type="text"
+                id="searchInput"
+                class="search-input"
+                placeholder="Search 52 tasks, visas, banking, or vendors (e.g., Wise, TM.30)..."
+                aria-label="Search tasks and vendors"
+              />
+            </div>
+            <div
+              class="filter-pills"
+              role="group"
+              aria-label="Filter tasks by completion"
+            >
+              <button
+                type="button"
+                class="filter-pill active"
+                data-status="all"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-pill"
+                data-status="incomplete"
+              >
+                Incomplete
+              </button>
+              <button type="button" class="filter-pill" data-status="completed">
+                Completed
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="workspace-content" id="workspaceContent"></div>
+      </main>
+
+      <!-- RIGHT DRAWER: TASK DETAILS & VENDORS -->
+      <aside
+        class="detail-drawer"
+        id="detailDrawer"
+        aria-label="Selected Task Details"
+      ></aside>
+    </div>
+
+    <script>
+      /*************************************************************************
+       * 1. NORMATIVE STAGE DEFINITIONS (Aligned with PLANNER.md)
+       *************************************************************************/
+      const STAGES = [
+        {
+          id: "stage-01",
+          number: "01",
+          name: "Choose Your Place",
+          description:
+            "Research locations, run compatibility checks, compare options, and plan preview visits.",
+        },
+        {
+          id: "stage-02",
+          number: "02",
+          name: "Plan Your Finances",
+          description:
+            "Organise pensions, investments, savings, income sources, and financial targets.",
+        },
+        {
+          id: "stage-03",
+          number: "03",
+          name: "Get Ready",
+          description:
+            "Coordinate logistics: housing, healthcare, banking, insurance, and visa/residency requirements.",
+        },
+        {
+          id: "stage-04",
+          number: "04",
+          name: "Retire & Settle In",
+          description:
+            "Execute the transition: manage relocation, set up essential local services, and sustain long-term plans.",
+        },
+      ];
+
+      /*************************************************************************
+       * 2. SEED DATASET: 52 BANGKOK RETIREMENT TASKS (2027 SCHEDULE)
+       *************************************************************************/
+      const INITIAL_TASKS = [
+        // ================= STAGE 01: CHOOSE YOUR PLACE (13 TASKS) =================
+        {
+          id: "task-101",
+          stage: "stage-01",
+          slug: "compare-bangkok-cost-of-living",
+          title: "Compare Bangkok Cost of Living Against Home City",
+          summary:
+            "Benchmark monthly condo rent, private healthcare, groceries, and dining against your current expenses.",
+          description:
+            "Before committing to Bangkok, establish a realistic baseline for your monthly burn rate. A comfortable single retiree in central Bangkok typically spends between 65,000 THB and 110,000 THB ($1,900–$3,200 USD) per month depending on imported food habits and condo luxury tier.",
+          completed: true,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-01-01",
+            conclude: "2027-01-10",
+          },
+          vendors: [
+            {
+              id: "v-numbeo",
+              name: "Numbeo Cost of Living",
+              category: "Cost Comparison Data",
+              overview:
+                "Global crowd-sourced database tracking consumer prices, rent averages, and healthcare indices across major cities.",
+              fit: "Lets you run side-by-side basket comparisons between your current hometown and central Bangkok in THB or your home currency.",
+              url: "https://www.numbeo.com/cost-of-living/in/Bangkok",
+            },
+            {
+              id: "v-expatistan",
+              name: "Expatistan",
+              category: "Expat Price Index",
+              overview:
+                "International cost-of-living calculator tailored specifically toward expatriate consumption patterns.",
+              fit: "Provides accurate expat-oriented pricing for western groceries, international medical clinics, and furnished apartments in Bangkok.",
+              url: "https://www.expatistan.com/cost-of-living/bangkok",
+            },
+          ],
+        },
+        {
+          id: "task-102",
+          stage: "stage-01",
+          slug: "assess-climate-air-quality-seasonality",
+          title: "Assess Climate, Monsoon, and PM2.5 Air Quality Seasonality",
+          summary:
+            "Evaluate how Bangkok's tropical heat, rainy season, and winter PM2.5 haze impact your health.",
+          description:
+            "Bangkok has three distinct seasons: hot (March–May), monsoon (June–October), and cool/dry (November–February). However, agricultural burning between January and March often elevates PM2.5 particulate levels. Retirees with respiratory sensitivity must factor air filtration and seasonal travel into their plan.",
+          completed: true,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-01-08",
+            conclude: "2027-01-15",
+          },
+          vendors: [
+            {
+              id: "v-iqair",
+              name: "IQAir AirVisual",
+              category: "Environmental Monitoring",
+              overview:
+                "Real-time and historical air quality tracking platform covering every district in Greater Bangkok.",
+              fit: "Allows you to inspect historical month-by-month PM2.5 readings down to specific Bangkok neighborhoods like Thong Lo, Ari, or Riverside.",
+              url: "https://www.iqair.com/thailand/bangkok",
+            },
+          ],
+        },
+        {
+          id: "task-103",
+          stage: "stage-01",
+          slug: "evaluate-bangkok-private-hospital-network",
+          title:
+            "Evaluate Bangkok Private Hospital Network & Specialist Access",
+          summary:
+            "Verify that Bangkok's JCI-accredited hospitals cover your ongoing medical and prescription needs.",
+          description:
+            "Bangkok is a global medical tourism hub with over a dozen Joint Commission International (JCI) accredited private hospitals. Review specialist departments (cardiology, orthopedics, oncology) and confirm that equivalent brands of your maintenance medications are stocked locally.",
+          completed: true,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-01-12",
+            conclude: "2027-01-22",
+          },
+          vendors: [
+            {
+              id: "v-bumrungrad",
+              name: "Bumrungrad International Hospital",
+              category: "JCI Private Hospital",
+              overview:
+                "Flagship tertiary care private hospital in Sukhumvit Soi 3 serving over 500,000 international patients annually.",
+              fit: "Provides an online doctor directory and English inquiry desk so you can verify specialist availability before relocating.",
+              url: "https://www.bumrungrad.com",
+            },
+            {
+              id: "v-samitivej",
+              name: "Samitivej Sukhumvit Hospital",
+              category: "JCI Private Hospital",
+              overview:
+                "Leading private hospital in Thong Lo (Sukhumvit Soi 49) renowned for geriatric care and expat specialist clinics.",
+              fit: "Features transparent preventive health check-up packages and English-speaking patient coordinators for prospective retirees.",
+              url: "https://www.samitivejhospitals.com",
+            },
+          ],
+        },
+        {
+          id: "task-104",
+          stage: "stage-01",
+          slug: "compare-bangkok-expat-neighborhoods",
+          title:
+            "Compare Core Expat Neighborhoods (Sukhumvit, Sathorn, Ari, Riverside)",
+          summary:
+            "Match your lifestyle preferences against Bangkok's top residential zones.",
+          description:
+            "Each Bangkok enclave offers a distinct retirement experience: Mid-Sukhumvit (Asok to Ekamai) delivers unmatched walkability and international dining; Sathorn/Silom offers leafy Lumpini Park access; Ari provides a quieter, trendy Thai-neighborhood feel; and Chao Phraya Riverside offers resort-style high-rises with river breezes.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-01-18",
+            conclude: "2027-01-31",
+          },
+          vendors: [
+            {
+              id: "v-propertyscout",
+              name: "PropertyScout Bangkok",
+              category: "Real Estate Portal",
+              overview:
+                "Tech-enabled Bangkok real estate brokerage with verified listings and neighborhood price heatmaps.",
+              fit: "Publishes detailed district guides comparing average price-per-square-meter and BTS proximity across Bangkok neighborhoods.",
+              url: "https://propertyscout.co.th",
+            },
+            {
+              id: "v-fazwaz",
+              name: "FazWaz Thailand",
+              category: "Property Data Platform",
+              overview:
+                "Data-driven Thai property portal showing building completion years, developer reputations, and rental yields.",
+              fit: "Lets you filter condo buildings by distance to BTS/MRT stations and view historical rental pricing by neighborhood.",
+              url: "https://www.fazwaz.com",
+            },
+          ],
+        },
+        {
+          id: "task-105",
+          stage: "stage-01",
+          slug: "audit-bts-mrt-transit-walkability",
+          title: "Audit BTS Skytrain and MRT Subway Accessibility",
+          summary:
+            "Identify condo zones within 400 meters of elevated skytrain or underground metro stations with elevator access.",
+          description:
+            "Driving in Bangkok traffic is stressful and sidewalks can be uneven. Living within a 5-minute flat walk (or skywalk connection) of a BTS Green Line or MRT Blue Line station is critical for maintaining independent mobility without relying on taxis.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-01-25",
+            conclude: "2027-02-02",
+          },
+          vendors: [
+            {
+              id: "v-bts",
+              name: "BTS Skytrain Official Map",
+              category: "Public Transit Network",
+              overview:
+                "Operator of Bangkok's elevated rapid transit system spanning Sukhumvit, Silom, and Thonburi corridors.",
+              fit: "Provides station maps showing Senior Rabbit Card fare discounts (up to 50% for age 60+) and escalator/elevator access points.",
+              url: "https://www.bts.co.th/eng/",
+            },
+          ],
+        },
+        {
+          id: "task-106",
+          stage: "stage-01",
+          slug: "book-preview-visit-flights",
+          title: "Book Scouting Trip Flights to Suvarnabhumi Airport (BKK)",
+          summary:
+            "Schedule a 30-day preview trip to test daily life in Bangkok rather than visiting as a tourist.",
+          description:
+            "Never sign a long-term lease or liquidate home assets without completing a dedicated reconnaissance stay. Book round-trip flights into Suvarnabhumi Airport (BKK) to experience the city's rhythm, humidity, and neighborhoods firsthand.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-02-01",
+            conclude: "2027-02-07",
+          },
+          vendors: [
+            {
+              id: "v-skyscanner",
+              name: "Skyscanner",
+              category: "Flight Aggregator",
+              overview:
+                "Global flight comparison engine tracking direct and one-stop routes into Bangkok Suvarnabhumi (BKK).",
+              fit: "Identifies the lowest fares and shortest layover schedules for your 30-day Bangkok scouting trip.",
+              url: "https://www.skyscanner.com",
+            },
+            {
+              id: "v-thaiair",
+              name: "Thai Airways International",
+              category: "Flag Carrier Airline",
+              overview:
+                "National carrier of Thailand operating non-stop widebody flights from Europe, Australia, and Asia into BKK.",
+              fit: "Offers generous baggage allowances and direct arrival into Suvarnabhumi with seamless domestic connections.",
+              url: "https://www.thaiairways.com",
+            },
+          ],
+        },
+        {
+          id: "task-107",
+          stage: "stage-01",
+          slug: "reserve-30-day-serviced-apartment",
+          title: "Reserve a 30-Day Serviced Apartment for Preview Stay",
+          summary:
+            "Book a monthly serviced residence with a kitchen and laundry rather than a standard hotel room.",
+          description:
+            "Staying in a resort hotel distorts what everyday retirement feels like. Book a 30-day serviced apartment in Sukhumvit or Sathorn equipped with a kitchenette and washing machine so you can test grocery shopping, cooking, and commuting.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-02-05",
+            conclude: "2027-02-14",
+          },
+          vendors: [
+            {
+              id: "v-agoda",
+              name: "Agoda Long-Stay Deals",
+              category: "Hospitality Platform",
+              overview:
+                "Southeast Asia's dominant accommodation platform headquartered in Bangkok with deep monthly stay discounts.",
+              fit: "Features a dedicated 30+ night filter for Bangkok serviced apartments with up to 40% off nightly rates.",
+              url: "https://www.agoda.com",
+            },
+            {
+              id: "v-centrepoint",
+              name: "Centre Point Serviced Apartments",
+              category: "Serviced Residences",
+              overview:
+                "Established Thai hospitality group operating spacious serviced apartments in Chidlom, Sukhumvit 10, and Thong Lo.",
+              fit: "Offers flexible 1-to-3 month leases with full kitchens, utilities included, and zero long-term lock-in.",
+              url: "https://www.centrepoint.com",
+            },
+          ],
+        },
+        {
+          id: "task-108",
+          stage: "stage-01",
+          slug: "setup-thailand-esim-and-ride-apps",
+          title: "Activate Thailand Tourist eSIM and Local Ride-Hailing Apps",
+          summary:
+            "Install AIS 5G data and configure Grab, Bolt, and LINE before landing for your scouting trip.",
+          description:
+            "Daily logistics in Bangkok run entirely on mobile apps. Businesses, condo agents, and clinics communicate via the LINE messenger app, while Grab and Bolt provide fixed-price air-conditioned rides without meter haggling.",
+          completed: false,
+          timeline: {
+            duration: "4 days",
+            commence: "2027-02-25",
+            conclude: "2027-03-01",
+          },
+          vendors: [
+            {
+              id: "v-ais-esim",
+              name: "AIS 5G Tourist eSIM",
+              category: "Telecommunications",
+              overview:
+                "Thailand's largest mobile network operator with comprehensive 5G indoor and underground MRT coverage.",
+              fit: "Allows instant digital eSIM installation before departure so you have a working Thai phone number upon touchdown.",
+              url: "https://www.ais.th/esim-traveller",
+            },
+            {
+              id: "v-grab",
+              name: "Grab Superapp",
+              category: "Transport & Delivery",
+              overview:
+                "Southeast Asia's primary ride-hailing, food delivery, and grocery courier platform.",
+              fit: "Links to your foreign credit card for transparent, English-language taxi booking and meal delivery across Bangkok.",
+              url: "https://www.grab.com/th/en/",
+            },
+          ],
+        },
+        {
+          id: "task-109",
+          stage: "stage-01",
+          slug: "execute-neighborhood-walking-audits",
+          title: "Execute Daytime and Evening Neighborhood Walking Audits",
+          summary:
+            "Walk your shortlisted sois (side streets) at 10 AM and 8 PM to check sidewalk quality, noise, and flood drainage.",
+          description:
+            "In Bangkok, two streets 200 meters apart can feel like different worlds. Walk each candidate soi during midday heat to check shade and sidewalk obstructions, and return after dark to check street lighting, motorbike traffic, and late-night bar noise.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-03-01",
+            conclude: "2027-03-14",
+          },
+          vendors: [
+            {
+              id: "v-googlemaps",
+              name: "Google Maps Street View & Transit",
+              category: "Navigation Tool",
+              overview:
+                "Detailed mapping service with updated Bangkok skywalk links, canal boats, and pedestrian overpass routes.",
+              fit: "Helps you map step-free shaded skywalk connections between condo buildings, malls, and BTS stations.",
+              url: "https://maps.google.com",
+            },
+          ],
+        },
+        {
+          id: "task-110",
+          stage: "stage-01",
+          slug: "tour-sample-condo-buildings",
+          title: "Tour 5 Sample Condominium Buildings with a Local Agent",
+          summary:
+            "Inspect building management quality, gym/pool maintenance, and noise insulation across different price points.",
+          description:
+            "Use your preview trip to tour at least five residential buildings. Pay close attention to juristic office (building management) responsiveness, elevator wait times, mold/humidity control, and whether short-term Airbnb tourists are strictly prohibited.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-03-10",
+            conclude: "2027-03-20",
+          },
+          vendors: [
+            {
+              id: "v-ps-tours",
+              name: "PropertyScout Advisory Desk",
+              category: "Expat Leasing Agent",
+              overview:
+                "Bilingual property agency in Bangkok that assigns a single dedicated agent to drive you between shortlisted condos.",
+              fit: "Arranges back-to-back building tours at zero cost to the tenant (commissions are paid 100% by Thai landlords).",
+              url: "https://propertyscout.co.th",
+            },
+            {
+              id: "v-hipflat",
+              name: "Hipflat Condo Directory",
+              category: "Real Estate Search",
+              overview:
+                "Marketplace featuring building-level reviews, age of construction, and distance to transit in Bangkok.",
+              fit: "Lets you pre-screen condo buildings by pet policy, pool size, and proximity to hospitals before touring.",
+              url: "https://www.hipflat.co.th",
+            },
+          ],
+        },
+        {
+          id: "task-111",
+          stage: "stage-01",
+          slug: "visit-expat-clubs-social-groups",
+          title: "Visit Expat Social Clubs and Retiree Networking Groups",
+          summary:
+            "Attend a coffee morning or club mixer to speak candidly with retirees already living in Bangkok.",
+          description:
+            "Social isolation is one of the biggest risks of international retirement. Visit established hubs like The British Club on Silom Road, the Friese-Greene Club, or local InterNations gatherings to hear unfiltered advice from long-term foreign residents.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-03-15",
+            conclude: "2027-03-24",
+          },
+          vendors: [
+            {
+              id: "v-britishclub",
+              name: "The British Club Bangkok",
+              category: "Expat Social Club",
+              overview:
+                "Historic international social and sports club in Silom open to all nationalities with tennis, dining, and social societies.",
+              fit: "Offers prospective retirees guest tours and non-voting senior membership tiers to build an instant social circle.",
+              url: "https://www.britishclubbangkok.org",
+            },
+            {
+              id: "v-internations",
+              name: "InterNations Bangkok",
+              category: "Expat Community",
+              overview:
+                "Global expat networking organization hosting monthly mixers and hobby groups across central Bangkok.",
+              fit: "Connects you with fellow international retirees and relocators for in-person meetups during your preview stay.",
+              url: "https://www.internations.org/bangkok-expats",
+            },
+          ],
+        },
+        {
+          id: "task-112",
+          stage: "stage-01",
+          slug: "test-local-grocery-and-imported-food-markets",
+          title: "Price-Check Local Supermarkets and Imported Food Stores",
+          summary:
+            "Compare weekly grocery bills at Villa Market, Gourmet Market, Tops, and local fresh markets.",
+          description:
+            "While local Thai produce and chicken/pork are inexpensive, imported European cheeses, wines, beef, and cereals carry high import tariffs. Walk the aisles of Villa Market and Gourmet Market to build an accurate weekly food budget.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-03-20",
+            conclude: "2027-03-27",
+          },
+          vendors: [
+            {
+              id: "v-villamarket",
+              name: "Villa Market Online",
+              category: "Expat Supermarket",
+              overview:
+                "Thailand's premier imported grocery chain stocking US, UK, Australian, and European pantry staples since 1974.",
+              fit: "Allows you to browse actual shelf prices in THB for your favorite home-country brands and arrange condo delivery.",
+              url: "https://shop.villamarket.com",
+            },
+          ],
+        },
+        {
+          id: "task-113",
+          stage: "stage-01",
+          slug: "confirm-bangkok-destination-decision",
+          title:
+            "Finalize Destination Decision and Select Target Bangkok District",
+          summary:
+            "Lock in Bangkok as your chosen retirement city and commit to your target arrival date of November 1, 2027.",
+          description:
+            "Synthesize your scouting trip notes, healthcare checks, and neighborhood walks into a final Go/No-Go decision. Confirming your target district (e.g., Phrom Phong, Ari, or Sathorn) unlocks Stage 02 financial structuring.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-03-25",
+            conclude: "2027-03-31",
+          },
+          vendors: [],
+        },
+
+        // ================= STAGE 02: PLAN YOUR FINANCES (13 TASKS) =================
+        {
+          id: "task-201",
+          stage: "stage-02",
+          slug: "select-visa-financial-qualification-route",
+          title:
+            "Select Visa Financial Route (800k THB Deposit vs. 65k THB Monthly Income)",
+          summary:
+            "Decide whether you will qualify for the retirement visa via a lump-sum bank deposit or verified monthly pension.",
+          description:
+            "Thai Immigration permits three financial ways to qualify for a 1-year retirement visa/extension: (1) 800,000 THB (~$24,000 USD) held in a bank account, (2) a monthly pension/income of at least 65,000 THB (~$1,950 USD), or (3) a combination of deposit + annual income totaling 800,000 THB. Most retirees choose the 800,000 THB deposit route because many Western embassies in Bangkok no longer issue income verification affidavits.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-04-01",
+            conclude: "2027-04-08",
+          },
+          vendors: [
+            {
+              id: "v-siamlegal-fin",
+              name: "Siam Legal International",
+              category: "Immigration Law Firm",
+              overview:
+                "Bangkok-headquartered law firm with 20+ years advising foreign retirees on Thai immigration compliance.",
+              fit: "Advises which financial evidence route is easiest for your specific nationality and target visa type (Non-O vs. Non-O-A).",
+              url: "https://www.siam-legal.com",
+            },
+          ],
+        },
+        {
+          id: "task-202",
+          stage: "stage-02",
+          slug: "earmark-800k-thb-retirement-visa-fund",
+          title: "Earmark and Ring-Fence the 800,000 THB Visa Capital",
+          summary:
+            "Set aside at least 850,000 THB equivalent in liquid cash so exchange rate swings never drop you below the 800k threshold.",
+          description:
+            "Treat the 800,000 THB visa deposit as permanently ring-fenced regulatory capital rather than spending money. For annual extensions in Bangkok, the funds must sit untouched above 800,000 THB for 2 months prior to application and 3 months after approval (and never drop below 400,000 THB the rest of the year).",
+          completed: false,
+          timeline: {
+            duration: "3 weeks",
+            commence: "2027-04-08",
+            conclude: "2027-04-28",
+          },
+          vendors: [
+            {
+              id: "v-wise-hold",
+              name: "Wise Multi-Currency Account",
+              category: "Cross-Border Finance",
+              overview:
+                "FCA-regulated financial technology platform enabling users to hold, convert, and send 40+ currencies including Thai Baht.",
+              fit: "Lets you convert and ring-fence 800,000+ THB in a dedicated Thai Baht jar at the real mid-market exchange rate.",
+              url: "https://wise.com",
+            },
+          ],
+        },
+        {
+          id: "task-203",
+          stage: "stage-02",
+          slug: "open-multi-currency-thb-transfer-account",
+          title: "Open a Multi-Currency Account for Low-Fee THB Transfers",
+          summary:
+            "Establish primary and backup international money transfer rails capable of issuing Thai Foreign Exchange Transaction (FET) proofs.",
+          description:
+            "Traditional retail banks charge 3% to 5% in hidden FX markups when wiring money to Thailand. Open accounts with specialized cross-border transfer providers that support direct transfers to Bangkok Bank or Kasikornbank under the 'Long-Term Stay' transfer reason code.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-04-15",
+            conclude: "2027-04-22",
+          },
+          vendors: [
+            {
+              id: "v-wise-fx",
+              name: "Wise",
+              category: "International Money Transfer",
+              overview:
+                "Low-cost international transfer platform used by the majority of expats in Thailand.",
+              fit: "Supports choosing 'Long-term stay in Thailand' as the transfer reason so your receiving Thai bank records it as an international wire.",
+              url: "https://wise.com",
+            },
+            {
+              id: "v-ofx",
+              name: "OFX Personal Transfers",
+              category: "Large-Sum FX Broker",
+              overview:
+                "Global foreign exchange broker specializing in larger lump-sum transfers ($10,000+ USD) with 24/7 human phone support.",
+              fit: "Ideal for transferring your 800,000 THB visa lump sum or condo deposit via SWIFT with zero transfer fees.",
+              url: "https://www.ofx.com",
+            },
+          ],
+        },
+        {
+          id: "task-204",
+          stage: "stage-02",
+          slug: "consult-thai-foreign-sourced-income-tax",
+          title: "Complete a Thai Tax Residency & Foreign Income Assessment",
+          summary:
+            "Understand Thailand's Revenue Department rules on foreign-sourced income remitted by residents staying 180+ days per year.",
+          description:
+            "Anyone residing in Thailand for 180 days or more in a calendar year becomes a Thai tax resident. Under updated Thai Revenue Department orders (Por 161/2566), assessable foreign income remitted into Thailand may be subject to progressive personal income tax unless protected by pre-residency savings exclusions or a Double Taxation Agreement.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-04-20",
+            conclude: "2027-05-05",
+          },
+          vendors: [
+            {
+              id: "v-expattaxth",
+              name: "Expat Tax Thailand",
+              category: "Expat Tax Advisory",
+              overview:
+                "Specialized tax consultancy helping foreign retirees navigate Thai Revenue Department regulations and tax ID filings.",
+              fit: "Provides a 1-on-1 retirement income structuring consultation to legally separate pre-move capital from taxable remittances.",
+              url: "https://www.expattaxthailand.com",
+            },
+            {
+              id: "v-sherrings",
+              name: "Sherrings Bangkok Tax Accountants",
+              category: "Chartered Accountants",
+              overview:
+                "Bangkok-based English-speaking accounting and tax advisory firm serving international residents.",
+              fit: "Advises on Thai Personal Income Tax (PND 90/91) compliance and dual-country pension taxation.",
+              url: "https://www.sherrings.com",
+            },
+          ],
+        },
+        {
+          id: "task-205",
+          stage: "stage-02",
+          slug: "review-double-taxation-agreement",
+          title: "Review Home-Country Double Taxation Agreement (DTA) Rules",
+          summary:
+            "Verify whether your government service pension, Social Security, or private annuity is taxed exclusively at source.",
+          description:
+            "Thailand maintains Double Taxation Agreements (DTAs) with over 60 countries (including the US, UK, Canada, Australia, and EU states). Many treaties specify that state pensions and US Social Security are taxable only in the home country, preventing double taxation when remitted to Bangkok.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-05-01",
+            conclude: "2027-05-14",
+          },
+          vendors: [
+            {
+              id: "v-expattax-dta",
+              name: "Expat Tax Thailand DTA Desk",
+              category: "Cross-Border Tax",
+              overview:
+                "Country-specific tax treaty specialists covering US, UK, Australian, and European retirees in Thailand.",
+              fit: "Maps each of your retirement income streams against the exact articles of your country's DTA treaty with Thailand.",
+              url: "https://www.expattaxthailand.com",
+            },
+          ],
+        },
+        {
+          id: "task-206",
+          stage: "stage-02",
+          slug: "audit-pension-and-social-security-direct-deposit",
+          title:
+            "Verify Overseas Direct Deposit Rules for State and Private Pensions",
+          summary:
+            "Confirm your brokerage and pension administrators will not freeze your account when you change to a foreign address.",
+          description:
+            "Several domestic banks and investment brokerages restrict accounts once the holder registers a residential address in Southeast Asia. Audit every pension and brokerage account now and migrate holdings to expat-friendly institutions before moving.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-05-08",
+            conclude: "2027-05-22",
+          },
+          vendors: [
+            {
+              id: "v-schwab-intl",
+              name: "Charles Schwab International",
+              category: "Expat Brokerage",
+              overview:
+                "Global brokerage platform that explicitly supports international residential addresses in Thailand.",
+              fit: "Allows retirees living in Bangkok to maintain full investment, pension drawdown, and wire transfer access legally.",
+              url: "https://international.schwab.com",
+            },
+            {
+              id: "v-ibkr",
+              name: "Interactive Brokers (IBKR)",
+              category: "Global Brokerage",
+              overview:
+                "Multi-currency institutional-grade brokerage supporting residents in over 200 countries including Thailand.",
+              fit: "Supports holding multiple currencies and executing low-cost international wires directly to your retirement accounts.",
+              url: "https://www.interactivebrokers.com",
+            },
+          ],
+        },
+        {
+          id: "task-207",
+          stage: "stage-02",
+          slug: "build-10-year-bangkok-inflation-budget",
+          title:
+            "Build a 10-Year THB Retirement Cashflow & Healthcare Inflation Budget",
+          summary:
+            "Model your monthly Bangkok expenses from age 60 to 75, factoring in age-banded medical insurance increases.",
+          description:
+            "While general consumer inflation in Thailand is historically moderate, private health insurance premiums rise significantly at age bands 65, 70, and 75. Build a 10-year cashflow projection that accounts for rising medical premiums and currency fluctuations.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-05-15",
+            conclude: "2027-05-25",
+          },
+          vendors: [],
+        },
+        {
+          id: "task-208",
+          stage: "stage-02",
+          slug: "secure-zero-fx-fee-backup-credit-cards",
+          title:
+            "Obtain Two No-Foreign-Transaction-Fee Backup Credit and Debit Cards",
+          summary:
+            "Apply for travel-friendly debit and credit cards that reimburse Thailand's 220 THB ($6.50) ATM withdrawal fee.",
+          description:
+            "Thai ATMs charge a flat 220 THB fee on every foreign card withdrawal, and cards can occasionally be swallowed by machines. Carry at least two zero-FX-fee Visa/Mastercard cards kept in separate wallets, ideally including a debit card that rebates global ATM fees.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-05-20",
+            conclude: "2027-06-05",
+          },
+          vendors: [
+            {
+              id: "v-schwab-investor-checking",
+              name: "Schwab Bank Investor Checking",
+              category: "Expat Banking",
+              overview:
+                "Fee-free checking account featuring unlimited global ATM fee rebates and zero foreign transaction fees.",
+              fit: "Refunds every 220 THB Thai ATM fee at the end of each month when you withdraw cash in Bangkok.",
+              url: "https://www.schwab.com/checking",
+            },
+            {
+              id: "v-revolut",
+              name: "Revolut Multi-Currency Card",
+              category: "Digital Banking",
+              overview:
+                "Global financial app offering physical and virtual Visa/Mastercard cards with competitive THB exchange rates.",
+              fit: "Provides instant card freeze/unfreeze controls and disposable virtual cards for online shopping in Thailand.",
+              url: "https://www.revolut.com",
+            },
+          ],
+        },
+        {
+          id: "task-209",
+          stage: "stage-02",
+          slug: "liquidate-or-lease-home-country-vehicles-property",
+          title:
+            "Liquidate Home-Country Vehicles and Finalize Home Property Plan",
+          summary:
+            "Sell personal vehicles (Thailand imposes 200%+ import tax on cars) and appoint a property manager or sell your home.",
+          description:
+            "Importing a personal car into Thailand is financially prohibitive due to customs duties exceeding 200% and strict right-hand-drive rules. Sell your vehicles prior to departure and finalize either the sale or turnkey property management of your domestic residence.",
+          completed: false,
+          timeline: {
+            duration: "4 weeks",
+            commence: "2027-05-25",
+            conclude: "2027-06-25",
+          },
+          vendors: [],
+        },
+        {
+          id: "task-210",
+          stage: "stage-02",
+          slug: "update-cross-border-wills-and-beneficiaries",
+          title: "Draft Separate Home-Country and Thai Last Wills & Testaments",
+          summary:
+            "Prepare a jurisdiction-specific Thai Will to cover your 800,000 THB Thai bank deposit and local assets.",
+          description:
+            "Probating a foreign Will in Thai courts requires translating and legalizing documents through multiple ministries, often freezing your 800,000 THB Thai bank account for over a year. Having a simple, bilingual Thai Will restricted solely to your assets inside Thailand streamlines estate settlement.",
+          completed: false,
+          timeline: {
+            duration: "2.5 weeks",
+            commence: "2027-06-01",
+            conclude: "2027-06-18",
+          },
+          vendors: [
+            {
+              id: "v-siamlegal-will",
+              name: "Siam Legal Estate Planning",
+              category: "Thai Legal Services",
+              overview:
+                "Full-service Thai legal practice drafting bilingual Thai/English Last Wills under the Thai Civil and Commercial Code.",
+              fit: "Drafts a standalone Thai Will specifically covering your Thai bank accounts and condo lease/assets without invalidating your home Will.",
+              url: "https://www.siam-legal.com/other-services/thailand-last-will-and-testament.php",
+            },
+          ],
+        },
+        {
+          id: "task-211",
+          stage: "stage-02",
+          slug: "configure-automated-thb-exchange-rate-alerts",
+          title: "Set Up Automated Currency Rate Alerts and Forward Contracts",
+          summary:
+            "Configure target exchange rate triggers to convert tranches of savings when the Thai Baht weakens.",
+          description:
+            "The Thai Baht can fluctuate by 8% to 12% within a single year against USD, GBP, EUR, and AUD. Set automated rate alerts and automatic conversion orders so you lock in favorable exchange rates ahead of your November move.",
+          completed: false,
+          timeline: {
+            duration: "5 days",
+            commence: "2027-06-10",
+            conclude: "2027-06-15",
+          },
+          vendors: [
+            {
+              id: "v-xe",
+              name: "XE Currency Alerts & Transfers",
+              category: "FX Market Tools",
+              overview:
+                "Trusted global currency data provider offering live rate alerts, limit orders, and forward contracts.",
+              fit: "Emails or notifies you immediately when your home currency hits a multi-month high against the Thai Baht (THB).",
+              url: "https://www.xe.com",
+            },
+          ],
+        },
+        {
+          id: "task-212",
+          stage: "stage-02",
+          slug: "establish-emergency-repatriation-reserve",
+          title: "Establish a Dedicated $10,000 USD Emergency Reserve Fund",
+          summary:
+            "Keep an instant-access emergency fund separate from your 800,000 THB visa balance for urgent flights or medical deductibles.",
+          description:
+            "Because touching your 800,000 THB Thai bank deposit during the visa seasoning window can invalidate your residency extension, you must never rely on that money for emergencies. Maintain a separate high-yield liquid reserve for emergency flights home or hospital deductibles.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-06-15",
+            conclude: "2027-06-25",
+          },
+          vendors: [],
+        },
+        {
+          id: "task-213",
+          stage: "stage-02",
+          slug: "obtain-certified-bank-proof-of-funds-statements",
+          title:
+            "Request Certified Bank Proof-of-Funds Statements for Visa Submission",
+          summary:
+            "Prepare official bank statements and a bank reference letter showing at least 800,000 THB equivalent.",
+          description:
+            "When applying for your initial Non-Immigrant O-A (or Non-Immigrant O) visa via the Thai e-Visa portal from your home country, you must upload official bank statements showing the required balance in your home currency equivalent.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-06-22",
+            conclude: "2027-06-30",
+          },
+          vendors: [],
+        },
+
+        // ================= STAGE 03: GET READY (14 TASKS) =================
+        {
+          id: "task-301",
+          stage: "stage-03",
+          slug: "verify-passport-validity-18-months",
+          title: "Verify Passport Has At Least 18 Months Remaining Validity",
+          summary:
+            "Renew your passport now if it expires within 18 months of November 2027 or has fewer than 6 blank visa pages.",
+          description:
+            "Thai Non-Immigrant O-A retirement visas require a minimum of 18 months remaining passport validity at the time of application. Furthermore, annual extensions and re-entry permits consume full passport pages, and transferring a Thai visa to a new passport at Chaeng Watthana Immigration takes extra trips.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-07-01",
+            conclude: "2027-07-07",
+          },
+          vendors: [
+            {
+              id: "v-rushmypassport",
+              name: "RushMyPassport Courier",
+              category: "Passport Expediting",
+              overview:
+                "Expedited passport renewal and courier tracking service for travelers facing tight visa submission windows.",
+              fit: "Accelerates passport renewal turnaround times so your new passport number is ready before purchasing visa insurance and e-Visas.",
+              url: "https://www.rushmypassport.com",
+            },
+          ],
+        },
+        {
+          id: "task-302",
+          stage: "stage-03",
+          slug: "secure-tgia-thai-health-insurance",
+          title: "Secure TGIA-Approved Thai Health Insurance ($100k USD Cover)",
+          summary:
+            "Purchase a mandatory $100,000 USD (3M THB) medical policy with an official Foreign Insurance Certificate.",
+          description:
+            "Applicants for the Non-Immigrant O-A retirement visa must hold health insurance covering at least 3,000,000 THB ($100,000 USD) for medical treatment, including inpatient and outpatient care. Your insurer must issue a Thai General Insurance Association (TGIA) Foreign Insurance Certificate—standard travel insurance policies will be rejected.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-07-08",
+            conclude: "2027-07-18",
+          },
+          vendors: [
+            {
+              id: "v-pacific-cross",
+              name: "Pacific Cross Health Insurance",
+              category: "Thai Medical Insurer",
+              overview:
+                "Thailand-based health insurer specializing in expat and retiree medical policies up to age 80.",
+              fit: "Directly integrated with the TGIA database; automatically issues the mandatory Foreign Insurance Certificate within 24 hours of purchase.",
+              url: "https://www.pacificcrosshealth.com",
+            },
+            {
+              id: "v-axa-th",
+              name: "AXA SmartCare Executive Thailand",
+              category: "International Insurer",
+              overview:
+                "Global insurance carrier with a licensed Thai subsidiary and cashless direct-billing across Bangkok private hospitals.",
+              fit: "Provides O-A retirement visa compliant plans and generates the official Thai Embassy insurance certificate online.",
+              url: "https://www.axa.co.th/en/health-insurance-axa-smartcare-executive",
+            },
+          ],
+        },
+        {
+          id: "task-303",
+          stage: "stage-03",
+          slug: "apply-national-criminal-record-check",
+          title: "Obtain National Police Clearance / Criminal Background Check",
+          summary:
+            "Order a fingerprint or national criminal record certificate issued within 90 days of your visa application.",
+          description:
+            "The Non-Immigrant O-A retirement visa requires an official criminal record clearance from your country of nationality or residence (such as an FBI Identity History Summary in the US, ACRO Police Certificate in the UK, or AFP Check in Australia) showing no criminal convictions.",
+          completed: false,
+          timeline: {
+            duration: "4 weeks",
+            commence: "2027-07-15",
+            conclude: "2027-08-12",
+          },
+          vendors: [
+            {
+              id: "v-accurate-bio",
+              name: "Accurate Biometrics",
+              category: "Criminal Background Check",
+              overview:
+                "Authorized live-scan fingerprinting and background check channeler.",
+              fit: "Digitally submits fingerprints to generate official national police clearance reports in days rather than weeks.",
+              url: "https://accuratebiometrics.com",
+            },
+          ],
+        },
+        {
+          id: "task-304",
+          stage: "stage-03",
+          slug: "complete-medical-certificate-exam",
+          title:
+            "Complete Medical Examination & Official Thai Medical Certificate",
+          summary:
+            "Have a licensed physician sign and stamp the Royal Thai Embassy Medical Certificate form.",
+          description:
+            "Download the official Medical Certificate form from the Royal Thai Embassy website and take it to your physician. The doctor must certify that you are free from the five prohibitive diseases under Thai immigration law: Leprosy, Tuberculosis (TB), Elephantiasis, Drug Addiction, and Third-Stage Syphilis.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-08-01",
+            conclude: "2027-08-14",
+          },
+          vendors: [
+            {
+              id: "v-passport-health",
+              name: "Passport Health Travel Clinics",
+              category: "Travel Medical Clinic",
+              overview:
+                "Network of international travel medicine clinics experienced with foreign embassy physicals and immunization records.",
+              fit: "Completes physical exams, signs foreign embassy medical forms, and updates routine boosters (Tetanus, Hep A/B) in one visit.",
+              url: "https://www.passporthealthusa.com",
+            },
+          ],
+        },
+        {
+          id: "task-305",
+          stage: "stage-03",
+          slug: "apostille-and-legalize-visa-documents",
+          title: "Notarize and Legalize Police & Medical Certificates",
+          summary:
+            "Complete notary certification and state/embassy authentication on your medical and police documents if required.",
+          description:
+            "Depending on your local Royal Thai Embassy's jurisdiction rules, your medical certificate and criminal background check may require notarization before uploading to the Thai e-Visa portal. Verify your specific consulate's checklist and complete notarization early.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-08-12",
+            conclude: "2027-08-26",
+          },
+          vendors: [
+            {
+              id: "v-siamlegal-doc",
+              name: "Siam Legal Document Pre-Check",
+              category: "Visa Legal Support",
+              overview:
+                "Immigration legal team that reviews all supporting paperwork prior to Thai Embassy submission.",
+              fit: "Inspects your scanned medical, police, and bank certificates for missing stamps that commonly trigger e-Visa rejection.",
+              url: "https://www.siam-legal.com",
+            },
+          ],
+        },
+        {
+          id: "task-306",
+          stage: "stage-03",
+          slug: "submit-non-immigrant-oa-evisa",
+          title: "Submit Non-Immigrant O-A e-Visa Application",
+          summary:
+            "Upload your passport, financial proof, police clearance, medical form, and TGIA insurance certificate to thaievisa.go.th.",
+          description:
+            "Submit your complete digital application package through the official Thai e-Visa portal roughly 6 to 8 weeks before your November 1 departure. Once approved, download and print at least three physical copies of your e-Visa confirmation PDF to carry in your hand luggage.",
+          completed: false,
+          timeline: {
+            duration: "4 weeks",
+            commence: "2027-08-25",
+            conclude: "2027-09-22",
+          },
+          vendors: [
+            {
+              id: "v-thaievisa",
+              name: "Official Thai e-Visa Portal",
+              category: "Government Portal",
+              overview:
+                "Ministry of Foreign Affairs of the Kingdom of Thailand official electronic visa application system.",
+              fit: "The mandatory government platform where you create your account, upload documents, pay the visa fee, and download your approved e-Visa.",
+              url: "https://www.thaievisa.go.th",
+            },
+            {
+              id: "v-thaivisacentre",
+              name: "Thai Visa Centre",
+              category: "Visa Agency Partner",
+              overview:
+                "Dedicated Thai visa processing agency assisting retirees with both overseas applications and in-country Non-O conversions.",
+              fit: "Manages application formatting, photo specification checks, and follow-ups for retirees who want hands-off processing.",
+              url: "https://thaivisacentre.com",
+            },
+          ],
+        },
+        {
+          id: "task-307",
+          stage: "stage-03",
+          slug: "apply-thai-fda-permit-prescription-meds",
+          title:
+            "Obtain 90-Day Prescription Supply & Thai FDA Medication Permit",
+          summary:
+            "Check if any personal medications are classified as controlled narcotics/psychotropics by the Thai FDA.",
+          description:
+            "Travelers may bring up to a 30-day supply of controlled medications (or 90 days of non-controlled maintenance medications) in original labeled pharmacy bottles with a doctor's letter. If you take sleeping aids, anxiety medication, or strong painkillers, you must apply online to the Thai FDA at least 2 weeks before flying.",
+          completed: false,
+          timeline: {
+            duration: "2.5 weeks",
+            commence: "2027-09-01",
+            conclude: "2027-09-18",
+          },
+          vendors: [
+            {
+              id: "v-thaifda",
+              name: "Thai FDA Medication Permit Portal",
+              category: "Government Health Portal",
+              overview:
+                "Food and Drug Administration of Thailand division regulating personal importation of prescription medications.",
+              fit: "Lets you check your active ingredients against Thailand's controlled substances list and apply for a free carry-in permit.",
+              url: "https://permitfortraveler.fda.moph.go.th",
+            },
+          ],
+        },
+        {
+          id: "task-308",
+          stage: "stage-03",
+          slug: "obtain-international-driving-permit",
+          title: "Obtain a 1949 Convention International Driving Permit (IDP)",
+          summary:
+            "Secure an official 1949-convention IDP in your home country before departure to simplify Thai license conversion.",
+          description:
+            "Thailand recognizes the 1949 Geneva Convention International Driving Permit. Holding a valid home driver's license paired with an IDP not only lets you drive legally during your first 90 days, but also waives the practical driving test when you convert to a Thai Driver's License in Bangkok.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-09-10",
+            conclude: "2027-09-17",
+          },
+          vendors: [
+            {
+              id: "v-aaa-idp",
+              name: "AAA / National Auto Club IDP Desk",
+              category: "Motoring Authority",
+              overview:
+                "Official government-authorized issuer of 1949 International Driving Permits.",
+              fit: "Issues the physical IDP booklet over the counter in 15 minutes with two passport photos.",
+              url: "https://www.aaa.com/vacation/idpf.html",
+            },
+          ],
+        },
+        {
+          id: "task-309",
+          stage: "stage-03",
+          slug: "downsize-and-book-modular-shipping",
+          title: "Downsize Household Goods and Book Modular Freight",
+          summary:
+            "Ship only sentimental items and personal clothing; Bangkok condos come fully furnished with appliances.",
+          description:
+            "Importantly, Thai Customs does NOT grant duty-free household goods privileges to Retirement Visa (Non-O / O-A) holders—full containers of furniture face steep import tariffs. Since Bangkok condos rent fully furnished, ship only compact boxes of personal clothing, books, and keepsakes.",
+          completed: false,
+          timeline: {
+            duration: "4 weeks",
+            commence: "2027-09-15",
+            conclude: "2027-10-15",
+          },
+          vendors: [
+            {
+              id: "v-sevenseas",
+              name: "Seven Seas Worldwide (MoveCube)",
+              category: "International Relocation",
+              overview:
+                "Door-to-door international personal effects shipping company operating modular MoveCubes and box freight to Thailand.",
+              fit: "Provides compact MoveCube shipping and manages Thai customs clearance at Laem Chabang/Bangkok port on your behalf.",
+              url: "https://www.sevenseasworldwide.com",
+            },
+            {
+              id: "v-santafe",
+              name: "Santa Fe Relocation Bangkok",
+              category: "Full-Service Movers",
+              overview:
+                "Global relocation company with a dedicated customs brokerage and warehousing team in Bangkok.",
+              fit: "Advises on Thai customs tariff minimization and stores your shipment until you sign your long-term condo lease.",
+              url: "https://www.santaferelo.com",
+            },
+          ],
+        },
+        {
+          id: "task-310",
+          stage: "stage-03",
+          slug: "complete-pet-rabies-titer-and-microchip",
+          title:
+            "Complete Pet ISO Microchipping and Rabies Vaccination Protocol",
+          summary:
+            "Ensure dogs or cats have an ISO 11784/11785 15-digit microchip and valid rabies/core vaccine certificates.",
+          description:
+            "If you are relocating with a dog or cat, Thailand requires an ISO-compliant 15-digit microchip implanted prior to rabies vaccination (administered at least 21 days before departure) plus an official Veterinary Health Certificate endorsed by your home agriculture department.",
+          completed: false,
+          timeline: {
+            duration: "3.5 weeks",
+            commence: "2027-09-10",
+            conclude: "2027-10-05",
+          },
+          vendors: [
+            {
+              id: "v-relo4paws",
+              name: "Relo4Paws Bangkok Pet Relocation",
+              category: "Pet Relocation Specialist",
+              overview:
+                "Bangkok-based pet import agency handling veterinary paperwork verification and airport customs clearance.",
+              fit: "Provides a step-by-step vaccine timeline for your home vet so your pet passes Suvarnabhumi inspection with zero quarantine.",
+              url: "https://www.petrelocation.com",
+            },
+          ],
+        },
+        {
+          id: "task-311",
+          stage: "stage-03",
+          slug: "secure-suvarnabhumi-pet-import-permit",
+          title: "Obtain Suvarnabhumi Airport Animal Quarantine Import Permit",
+          summary:
+            "Apply for Form R.1/1 from the Department of Livestock Development (DLD) within 60 days of your flight.",
+          description:
+            "Thailand requires an advance Animal Import Permit issued by the Suvarnabhumi Airport Animal Quarantine Station (AQS). The permit is valid for 60 days from issue and must be presented in original or printed copy upon arrival at the Red Channel.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-10-05",
+            conclude: "2027-10-20",
+          },
+          vendors: [
+            {
+              id: "v-relo4paws-permit",
+              name: "Relo4Paws Airport VIP Clearance",
+              category: "Airport Pet Customs",
+              overview:
+                "Local licensed clearing agent stationed at Suvarnabhumi Airport Animal Quarantine.",
+              fit: "Submits your R.1/1 application in person in Bangkok and meets you airside at baggage claim to walk your pet through customs.",
+              url: "https://www.petrelocation.com",
+            },
+          ],
+        },
+        {
+          id: "task-312",
+          stage: "stage-03",
+          slug: "port-home-number-to-cloud-voip-for-2fa",
+          title: "Port Home Mobile Number to Cloud VoIP for Bank 2FA SMS Codes",
+          summary:
+            "Move your home phone number to a low-cost Wi-Fi calling / eSIM plan so you never lose access to banking SMS codes.",
+          description:
+            "Canceling your home-country mobile plan before moving abroad is a critical mistake: your home banks, tax authorities, and pension portals will still send 2FA verification SMS messages to that number. Port your number to an inexpensive Wi-Fi calling eSIM or VoIP provider before leaving.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-10-10",
+            conclude: "2027-10-18",
+          },
+          vendors: [
+            {
+              id: "v-tello",
+              name: "Tello Mobile eSIM (Wi-Fi Calling)",
+              category: "2FA Roaming Telecom",
+              overview:
+                "Low-cost mobile carrier ($5/month) supporting overseas eSIM Wi-Fi calling and real cellular SMS reception.",
+              fit: "Keeps your real home mobile number active over Bangkok condo Wi-Fi so bank 2FA texts arrive reliably.",
+              url: "https://tello.com",
+            },
+          ],
+        },
+        {
+          id: "task-313",
+          stage: "stage-03",
+          slug: "notify-home-banks-and-set-mail-forwarding",
+          title: "Set Up Digital Mail Scanning and Bank Travel Notices",
+          summary:
+            "Subscribe to a virtual mailbox that scans physical tax forms and forwards replacement credit cards to Bangkok.",
+          description:
+            "You will still receive occasional paper mail from tax agencies, pension funds, and banks issuing replacement debit/credit cards. Set up a permanent digital mailbox address that opens, scans to PDF, and internationally couriers physical cards via DHL/FedEx to Bangkok.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-10-15",
+            conclude: "2027-10-24",
+          },
+          vendors: [
+            {
+              id: "v-travelingmailbox",
+              name: "Traveling Mailbox",
+              category: "Digital Mail Scanning",
+              overview:
+                "Secure virtual mailbox service providing a physical street address with same-day envelope and document PDF scanning.",
+              fit: "Lets you read physical mail online from Bangkok, shred junk mail, and forward replacement bank cards via DHL.",
+              url: "https://travelingmailbox.com",
+            },
+            {
+              id: "v-anytimemailbox",
+              name: "Anytime Mailbox",
+              category: "Global Virtual Address",
+              overview:
+                "International network of digital mailrooms across the US, UK, Canada, Europe, and Australia.",
+              fit: "Provides a permanent residential-style street address in your home country managed via a mobile app.",
+              url: "https://www.anytimemailbox.com",
+            },
+          ],
+        },
+        {
+          id: "task-314",
+          stage: "stage-03",
+          slug: "book-one-way-relocation-flight-and-arrival-fast-track",
+          title:
+            "Book Relocation Flight and Suvarnabhumi VIP Fast-Track Arrival",
+          summary:
+            "Book your November 1, 2027 flight to Bangkok and reserve an electric buggy + VIP Immigration Fast-Track escort.",
+          description:
+            "After an 11-to-20 hour flight with extra luggage, standing for an hour in the standard Suvarnabhumi immigration queue is exhausting. Book a VIP Meet & Greet service that meets you at the arrival gate with an electric golf buggy, escorts you through Fast-Track Immigration, and loads your bags into a private van.",
+          completed: false,
+          timeline: {
+            duration: "11 days",
+            commence: "2027-10-20",
+            conclude: "2027-10-31",
+          },
+          vendors: [
+            {
+              id: "v-bfs-fasttrack",
+              name: "Bangkok Flight Services (BFS) VIP Fast Track",
+              category: "Airport Arrival Concierge",
+              overview:
+                "Official ground handling partner at Suvarnabhumi Airport offering airside buggy and Fast-Track immigration clearance.",
+              fit: "Meets you at the aircraft bridge, verifies your e-Visa printout with the immigration officer, and handles heavy luggage.",
+              url: "https://www.bangkokflightservices.com",
+            },
+          ],
+        },
+
+        // ================= STAGE 04: RETIRE & SETTLE IN (12 TASKS) =================
+        {
+          id: "task-401",
+          stage: "stage-04",
+          slug: "clear-suvarnabhumi-immigration-verify-stamp",
+          title:
+            "Clear Suvarnabhumi Immigration and Verify 1-Year Permission Stamp",
+          summary:
+            "Inspect your passport arrival stamp before leaving the immigration desk to confirm you received the full 1-year Non-O-A stay.",
+          description:
+            "Mistakes happen at busy airport booths: occasionally an officer overlooks a printed e-Visa and stamps a traveler in on a 60-day visa-exempt entry instead of their 1-year Non-Immigrant O-A permission. Check the 'Admitted Until' date stamped in your passport immediately before walking to baggage claim.",
+          completed: false,
+          timeline: {
+            duration: "2 days",
+            commence: "2027-11-01",
+            conclude: "2027-11-02",
+          },
+          vendors: [
+            {
+              id: "v-bfs-stamp",
+              name: "BFS Airport Concierge Escort",
+              category: "Arrival Assistance",
+              overview:
+                "Uniformed bilingual airport liaison accompanying arriving expats through Suvarnabhumi Immigration.",
+              fit: "Hands your printed e-Visa and TGIA insurance certificate directly to the officer and double-checks the 1-year stamp date on the spot.",
+              url: "https://www.bangkokflightservices.com",
+            },
+          ],
+        },
+        {
+          id: "task-402",
+          stage: "stage-04",
+          slug: "check-in-temporary-landing-apartment",
+          title: "Move Into Initial 14-Day Temporary Landing Apartment",
+          summary:
+            "Check into a serviced residence for your first two weeks while you inspect exact condo units in person.",
+          description:
+            "Give yourself two pressure-free weeks to recover from jet lag and view currently available long-term units. Confirm with the serviced apartment front desk that they have logged your initial TM.30 arrival notification in the immigration system.",
+          completed: false,
+          timeline: {
+            duration: "2 weeks",
+            commence: "2027-11-01",
+            conclude: "2027-11-14",
+          },
+          vendors: [
+            {
+              id: "v-oakwood-bkk",
+              name: "Oakwood Studios Sukhumvit Bangkok",
+              category: "Landing Serviced Residence",
+              overview:
+                "Expat-friendly serviced apartment in Thong Lo (Sukhumvit 36) offering washer/dryers, kitchens, and pet-friendly rooms.",
+              fit: "Automatically files your initial hotel TM.30 within 24 hours of check-in and provides a comfortable base for condo hunting.",
+              url: "https://www.discoverasr.com",
+            },
+          ],
+        },
+        {
+          id: "task-403",
+          stage: "stage-04",
+          slug: "inspect-and-sign-1-year-bangkok-condo-lease",
+          title: "Inspect Shortlisted Units and Sign a 1-Year Condo Lease",
+          summary:
+            "Negotiate a 12-month lease (2 months security deposit + 1 month advance rent) with a bilingual contract.",
+          description:
+            "Bangkok's condo rental market moves fast—units available today will be gone next week, which is why you finalize your lease upon arrival. Inspect the air-conditioning units, water pressure, and appliance inventory list, and ensure the lease includes a clause requiring landlord cooperation with TM.30 and immigration paperwork.",
+          completed: false,
+          timeline: {
+            duration: "12 days",
+            commence: "2027-11-03",
+            conclude: "2027-11-15",
+          },
+          vendors: [
+            {
+              id: "v-propertyscout-lease",
+              name: "PropertyScout Leasing Desk",
+              category: "Residential Brokerage",
+              overview:
+                "Leading Bangkok expat agency providing standardized English/Thai lease contracts and defect check-in reports.",
+              fit: "Protects your 2-month security deposit by documenting room conditions on move-in and verifying landlord title ownership (Chanote).",
+              url: "https://propertyscout.co.th",
+            },
+            {
+              id: "v-savills-th",
+              name: "Savills Thailand Residential",
+              category: "Luxury Property Agency",
+              overview:
+                "International real estate consultancy managing prime condominiums in Sathorn, Wireless Road, and Sukhumvit.",
+              fit: "Specializes in high-end managed residences with professional corporate landlords.",
+              url: "https://www.savills.co.th",
+            },
+          ],
+        },
+        {
+          id: "task-404",
+          stage: "stage-04",
+          slug: "verify-landlord-tm30-immigration-filing",
+          title:
+            "Verify Landlord Files Mandatory TM.30 Notification Within 24 Hours",
+          summary:
+            "Obtain a printed screenshot of your landlord's official TM.30 receipt—you cannot open a bank account or extend a visa without it.",
+          description:
+            "Under Section 38 of the Thai Immigration Act, your condo owner must register your stay via the online TM.30 portal within 24 hours of your move-in. Insist on receiving the digital PDF receipt and keep a printed copy stapled inside your passport; Chaeng Watthana Immigration requires it for every transaction.",
+          completed: false,
+          timeline: {
+            duration: "2 days",
+            commence: "2027-11-15",
+            conclude: "2027-11-17",
+          },
+          vendors: [
+            {
+              id: "v-siamlegal-tm30",
+              name: "Siam Legal Immigration Desk",
+              category: "Immigration Compliance",
+              overview:
+                "Thai legal team that assists foreign tenants and landlords with TM.30 portal registration.",
+              fit: "Liaises directly with Thai-speaking landlords who are unfamiliar with the online TM.30 system to ensure your receipt is issued.",
+              url: "https://www.siam-legal.com",
+            },
+          ],
+        },
+        {
+          id: "task-405",
+          stage: "stage-04",
+          slug: "obtain-immigration-residence-certificate",
+          title: "Obtain Official Certificate of Residence at Chaeng Watthana",
+          summary:
+            "Use your lease and TM.30 receipt to obtain a Certificate of Residence required for opening Thai bank accounts and driver's licenses.",
+          description:
+            "To open a local Thai bank account or apply for a Thai Driver's License, you need an official Certificate of Residence issued by Thai Immigration at Government Complex Building B (Chaeng Watthana) or by your home Embassy in Bangkok.",
+          completed: false,
+          timeline: {
+            duration: "6 days",
+            commence: "2027-11-18",
+            conclude: "2027-11-24",
+          },
+          vendors: [
+            {
+              id: "v-bkksettler",
+              name: "BKK Settler Immigration Concierge",
+              category: "Relocation Concierge",
+              overview:
+                "On-the-ground Bangkok administrative concierge accompanying retirees to Chaeng Watthana Immigration.",
+              fit: "Pre-fills your TM.18 application forms, secures your queue ticket early in the morning, and fast-tracks your Residence Certificate.",
+              url: "https://thaivisacentre.com",
+            },
+          ],
+        },
+        {
+          id: "task-406",
+          stage: "stage-04",
+          slug: "open-local-thai-bank-account",
+          title: "Open a Local Thai Savings Account for 800,000 THB Seasoning",
+          summary:
+            "Open a passbook savings account in your sole name at Bangkok Bank or Kasikornbank.",
+          description:
+            "To renew your retirement stay inside Thailand each year, the 800,000 THB must sit in a Thai bank account held solely in your name (joint accounts do not qualify). Because individual bank branches enforce strict rules on foreign account openings, use a banking concierge to visit a retirement-friendly branch.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-11-22",
+            conclude: "2027-11-29",
+          },
+          vendors: [
+            {
+              id: "v-bangkokbank",
+              name: "Bangkok Bank Public Company Ltd.",
+              category: "Thai Retail Bank",
+              overview:
+                "Thailand's largest commercial bank with a flagship headquarters on Silom Road experienced with foreign retirees.",
+              fit: "Provides physical passbooks and same-day Immigration Bank Letters required for annual 800,000 THB retirement extensions.",
+              url: "https://www.bangkokbank.com/en",
+            },
+            {
+              id: "v-bahtsmart",
+              name: "BahtSmart Banking Concierge",
+              category: "Account Opening Agent",
+              overview:
+                "Bangkok relocation specialist that pre-clears your documents with specific branch managers.",
+              fit: "Walks into the branch with you so your passbook, debit card, and mobile banking app are activated in a single 45-minute visit.",
+              url: "https://www.siam-legal.com/other-services/opening-a-bank-account-in-thailand.php",
+            },
+          ],
+        },
+        {
+          id: "task-407",
+          stage: "stage-04",
+          slug: "transfer-800k-thb-for-annual-extension-seasoning",
+          title:
+            "Transfer 800,000 THB Into Thai Bank Account and Obtain FET Form",
+          summary:
+            "Wire your ring-fenced 800,000 THB into your new Thai passbook account so it is seasoned well ahead of future renewals.",
+          description:
+            "Transfer at least 805,000 THB (to cover incoming wire fees) from your overseas or Wise account into your new Thai passbook account. Request a credit advice / Foreign Exchange Transaction (FET) confirmation from the bank showing the funds arrived from abroad.",
+          completed: false,
+          timeline: {
+            duration: "1 week",
+            commence: "2027-11-28",
+            conclude: "2027-12-05",
+          },
+          vendors: [
+            {
+              id: "v-wise-seasoning",
+              name: "Wise International THB Wire",
+              category: "Cross-Border Transfer",
+              overview:
+                "Regulated FX transfer service delivering THB directly into Bangkok Bank and Kasikornbank accounts.",
+              fit: "Delivers your 800,000 THB deposit coded as an international transfer for long-term stay.",
+              url: "https://wise.com",
+            },
+          ],
+        },
+        {
+          id: "task-408",
+          stage: "stage-04",
+          slug: "activate-promptpay-qr-and-postpaid-sim",
+          title:
+            "Convert to Postpaid Thai SIM and Activate PromptPay QR Payments",
+          summary:
+            "Link your Thai mobile number and Thai bank app to PromptPay so you can pay everywhere by scanning QR codes.",
+          description:
+            "Bangkok is a nearly cashless society driven by 'PromptPay'—from high-end malls and hospital pharmacies down to street-food stalls and BTS ticket machines, everyone accepts instant QR scans from a Thai banking app. Visit an AIS or True shop at EmQuartier or CentralWorld with your passport to register a permanent postpaid number.",
+          completed: false,
+          timeline: {
+            duration: "5 days",
+            commence: "2027-12-01",
+            conclude: "2027-12-05",
+          },
+          vendors: [
+            {
+              id: "v-ais-postpaid",
+              name: "AIS Serenade Flagship Store",
+              category: "Mobile Carrier",
+              overview:
+                "Premier Thai telecom operator with English-speaking staff at CentralWorld, Siam Paragon, and EmQuartier.",
+              fit: "Registers your passport to a permanent monthly 5G number that matches your Thai bank's security requirements.",
+              url: "https://www.ais.th/en/consumers",
+            },
+          ],
+        },
+        {
+          id: "task-409",
+          stage: "stage-04",
+          slug: "install-condo-fiber-internet-and-utilities",
+          title:
+            "Install High-Speed Condo Fiber Internet and Set Up MEA Electricity Auto-Pay",
+          summary:
+            "Schedule 1Gbps fiber broadband installation and link Metropolitan Electricity Authority (MEA) bills to your bank app.",
+          description:
+            "Thai electricity bills (MEA) have short payment windows before disconnection. Link your condo's MEA meter number and water billing to your Thai mobile banking app for automatic payment, and have AIS Fibre or TrueOnline install a dedicated fiber router in your unit.",
+          completed: false,
+          timeline: {
+            duration: "6 days",
+            commence: "2027-12-04",
+            conclude: "2027-12-10",
+          },
+          vendors: [
+            {
+              id: "v-ais-fibre",
+              name: "AIS Fibre Home Broadband",
+              category: "Home Internet ISP",
+              overview:
+                "High-speed fiber-optic home broadband provider covering virtually all Bangkok condominium buildings.",
+              fit: "Installs 1Gbps fiber internet within 48 hours and bundles nicely with your AIS mobile number.",
+              url: "https://www.ais.th/consumers/fibre",
+            },
+          ],
+        },
+        {
+          id: "task-410",
+          stage: "stage-04",
+          slug: "register-patient-file-international-hospital",
+          title:
+            "Register Patient File and Direct Insurance Billing at Local Hospital",
+          summary:
+            "Visit the International Patient Counter at Bumrungrad, Samitivej, or BNH Hospital to pre-register your passport and insurance.",
+          description:
+            "Do not wait for a medical emergency to do hospital paperwork. Take your passport and health insurance card to your nearest international hospital in Bangkok to receive your hospital ID number, set up cashless direct-billing pre-authorization, and schedule an initial baseline check-up with a primary care physician.",
+          completed: false,
+          timeline: {
+            duration: "6 days",
+            commence: "2027-12-08",
+            conclude: "2027-12-14",
+          },
+          vendors: [
+            {
+              id: "v-bumrungrad-reg",
+              name: "Bumrungrad Expat Registration Desk",
+              category: "Hospital Registration",
+              overview:
+                "Dedicated international insurance and registration desk on the 10th floor of the Bumrungrad Clinic Building.",
+              fit: "Links your Pacific Cross or AXA policy directly to your hospital chart for cashless inpatient and outpatient visits.",
+              url: "https://www.bumrungrad.com/en/insurance",
+            },
+            {
+              id: "v-bnh",
+              name: "BNH Hospital (Convent Road, Silom)",
+              category: "Boutique Expat Hospital",
+              overview:
+                "Historic non-profit heritage international hospital in Sathorn/Silom founded to care for expatriates in Bangkok.",
+              fit: "Ideal primary hospital for retirees living in the Sathorn, Silom, Lumphini, or Riverside areas.",
+              url: "https://www.bnhhospital.com",
+            },
+          ],
+        },
+        {
+          id: "task-411",
+          stage: "stage-04",
+          slug: "convert-idp-to-thai-driving-license",
+          title:
+            "Convert Foreign License & IDP to a 2-Year Thai Driving License",
+          summary:
+            "Visit the Department of Land Transport (Chatuchak or Bang Chak) to obtain your Thai Driving License (doubles as local Thai ID).",
+          description:
+            "Even if you never plan to drive a car in Bangkok, a Thai Driving License is the single most useful card an expat can carry: it includes your Thai identification number and lets you leave your passport locked safely in your condo safe while boarding domestic flights, banking, or getting Thai resident pricing at national parks.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-12-12",
+            conclude: "2027-12-22",
+          },
+          vendors: [
+            {
+              id: "v-fatboys-dlt",
+              name: "Fatboy's Bangkok DLT License Concierge",
+              category: "License Conversion Service",
+              overview:
+                "Bangkok administrative service that books your Department of Land Transport appointment and escorts you through testing.",
+              fit: "Handles the clinic medical certificate, DLT queue booking, color-blindness/reaction checks, and same-day plastic card printing.",
+              url: "https://fatboysmotorbikes.com/thai-drivers-license/",
+            },
+          ],
+        },
+        {
+          id: "task-412",
+          stage: "stage-04",
+          slug: "schedule-first-90-day-immigration-report",
+          title: "Set Up 90-Day Address Reporting Calendar and Courier Service",
+          summary:
+            "Schedule your first mandatory TM.47 90-day address notification (due 90 days after your November 1 arrival).",
+          description:
+            "Every retiree staying in Thailand longer than 90 consecutive days must report their current residential address to Thai Immigration every 90 days (Form TM.47). Your very first report must be filed in person or via courier at Chaeng Watthana; subsequent reports can be filed online or handled by a local courier agency.",
+          completed: false,
+          timeline: {
+            duration: "10 days",
+            commence: "2027-12-20",
+            conclude: "2027-12-30",
+          },
+          vendors: [
+            {
+              id: "v-bkksettler-90",
+              name: "BKK Settler 90-Day Courier Service",
+              category: "Immigration Compliance",
+              overview:
+                "Automated 90-day reporting reminder and messenger service for Bangkok retirees.",
+              fit: "Sends a courier to your condo reception to collect your passport, stamps your 90-day receipt at Chaeng Watthana, and returns it the same afternoon.",
+              url: "https://thaivisacentre.com",
+            },
+          ],
+        },
+      ];
+
+      /*************************************************************************
+       * 3. APPLICATION STATE & STORAGE INITIALIZATION
+       *************************************************************************/
+      const STORAGE_KEY = "retireaway_bangkok_completed_v1";
+
+      const state = {
+        tasks: JSON.parse(JSON.stringify(INITIAL_TASKS)),
+        activeStage: "stage-01", // "all" | "stage-01" | "stage-02" | "stage-03" | "stage-04"
+        viewMode: "checklist", // "checklist" | "timeline"
+        statusFilter: "all", // "all" | "incomplete" | "completed"
+        searchQuery: "",
+        selectedTaskId: "task-101",
+      };
+
+      function loadSavedState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            state.tasks.forEach((task) => {
+              if (typeof parsed[task.id] === "boolean") {
+                task.completed = parsed[task.id];
+              }
+            });
+          }
+        } catch (e) {
+          // Fallback silently to default seed state if localStorage is blocked
+        }
+      }
+
+      function saveCompletionState() {
+        try {
+          const map = {};
+          state.tasks.forEach((task) => {
+            map[task.id] = Boolean(task.completed);
+          });
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+        } catch (e) {
+          // Ignore storage write errors in restricted browsing modes
+        }
+      }
+
+      /*************************************************************************
+       * 4. HELPER UTILITIES (DATE FORMATTING & GANTT GEOMETRY)
+       *************************************************************************/
+      const MONTHS_SHORT = [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec",
+      ];
+
+      function formatHumanDate(isoStr) {
+        const parts = isoStr.split("-");
+        if (parts.length !== 3) return isoStr;
+        const year = parts[0];
+        const monthIndex = parseInt(parts[1], 10) - 1;
+        const day = parseInt(parts[2], 10);
+        return `${MONTHS_SHORT[monthIndex]} ${day}, ${year}`;
+      }
+
+      function getDayOfYear2027(isoStr) {
+        const start2027 = Date.UTC(2027, 0, 1);
+        const parts = isoStr.split("-").map(Number);
+        const current = Date.UTC(parts[0], parts[1] - 1, parts[2]);
+        const diffDays = Math.floor(
+          (current - start2027) / (1000 * 60 * 60 * 24),
+        );
+        return Math.max(0, Math.min(365, diffDays));
+      }
+
+      function computeGanttGeometry(commence, conclude) {
+        const startDay = getDayOfYear2027(commence);
+        const endDay = Math.max(startDay + 2, getDayOfYear2027(conclude));
+        const leftPercent = (startDay / 365) * 100;
+        const widthPercent = Math.max(2.2, ((endDay - startDay) / 365) * 100);
+        return {
+          left: `${leftPercent.toFixed(2)}%`,
+          width: `${Math.min(100 - leftPercent, widthPercent).toFixed(2)}%`,
+        };
+      }
+
+      function getStageObject(stageId) {
+        return STAGES.find((s) => s.id === stageId);
+      }
+
+      function getFilteredTasks() {
+        const q = state.searchQuery.trim().toLowerCase();
+        return state.tasks.filter((task) => {
+          if (state.activeStage !== "all" && task.stage !== state.activeStage) {
+            return false;
+          }
+          if (state.statusFilter === "incomplete" && task.completed) {
+            return false;
+          }
+          if (state.statusFilter === "completed" && !task.completed) {
+            return false;
+          }
+          if (q.length > 0) {
+            const inTitle = task.title.toLowerCase().includes(q);
+            const inSummary = task.summary.toLowerCase().includes(q);
+            const inDesc = task.description.toLowerCase().includes(q);
+            const inVendors = task.vendors.some(
+              (v) =>
+                v.name.toLowerCase().includes(q) ||
+                v.category.toLowerCase().includes(q),
+            );
+            if (!inTitle && !inSummary && !inDesc && !inVendors) {
+              return false;
+            }
+          }
+          return true;
+        });
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      /*************************************************************************
+       * 5. RENDER FUNCTIONS FOR ALL FOUR SYNCHRONIZED SURFACES
+       *************************************************************************/
+      function renderHeaderReadiness() {
+        const total = state.tasks.length;
+        const done = state.tasks.filter((t) => t.completed).length;
+        const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+        document.getElementById("headerPercentText").textContent = `${pct}%`;
+        document.getElementById("headerCountText").textContent =
+          `${done} of ${total} Tasks Completed`;
+        document.getElementById("headerProgressBar").style.width = `${pct}%`;
+      }
+
+      function renderStageSidebar() {
+        const navContainer = document.getElementById("stageNavList");
+        const totalAll = state.tasks.length;
+        const doneAll = state.tasks.filter((t) => t.completed).length;
+        const pctAll =
+          totalAll > 0 ? Math.round((doneAll / totalAll) * 100) : 0;
+
+        let html = `
+        <button type="button" class="stage-btn ${state.activeStage === "all" ? "active" : ""}" data-stage="all">
+          <div class="stage-btn-top">
+            <span class="stage-num-badge">ALL</span>
+            <span class="stage-count">${doneAll}/${totalAll} Done</span>
+          </div>
+          <div class="stage-title">All 4 Stages (Master View)</div>
+          <div class="stage-desc">View the entire 52-task Bangkok relocation roadmap from start to finish.</div>
+          <div class="stage-mini-track">
+            <div class="stage-mini-fill" style="width: ${pctAll}%;"></div>
+          </div>
+        </button>
+      `;
+
+        STAGES.forEach((stage) => {
+          const stageTasks = state.tasks.filter((t) => t.stage === stage.id);
+          const stageDone = stageTasks.filter((t) => t.completed).length;
+          const stagePct =
+            stageTasks.length > 0
+              ? Math.round((stageDone / stageTasks.length) * 100)
+              : 0;
+          const isActive = state.activeStage === stage.id;
+
+          html += `
+          <button type="button" class="stage-btn ${isActive ? "active" : ""}" data-stage="${stage.id}">
+            <div class="stage-btn-top">
+              <span class="stage-num-badge">STAGE ${stage.number}</span>
+              <span class="stage-count">${stageDone}/${stageTasks.length} Done</span>
+            </div>
+            <div class="stage-title">${escapeHtml(stage.name)}</div>
+            <div class="stage-desc">${escapeHtml(stage.description)}</div>
+            <div class="stage-mini-track">
+              <div class="stage-mini-fill" style="width: ${stagePct}%;"></div>
+            </div>
+          </button>
+        `;
+        });
+
+        navContainer.innerHTML = html;
+
+        navContainer.querySelectorAll(".stage-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const targetStage = btn.getAttribute("data-stage");
+            state.activeStage = targetStage;
+
+            // Ensure selected task belongs to the newly selected stage if applicable
+            const filtered = getFilteredTasks();
+            if (
+              filtered.length > 0 &&
+              !filtered.some((t) => t.id === state.selectedTaskId)
+            ) {
+              state.selectedTaskId = filtered[0].id;
+            }
+            renderAll();
+          });
+        });
+      }
+
+      function renderWorkspaceBannerAndControls() {
+        const titleEl = document.getElementById("workspaceStageTitle");
+        const descEl = document.getElementById("workspaceStageDesc");
+
+        if (state.activeStage === "all") {
+          titleEl.textContent =
+            "All Stages — Complete Bangkok Retirement Roadmap (2027)";
+          descEl.textContent =
+            "Showing all 4 stages from initial destination research through settling into your Bangkok condo.";
+        } else {
+          const st = getStageObject(state.activeStage);
+          titleEl.textContent = `${st.number} ${st.name}`;
+          descEl.textContent = st.description;
+        }
+
+        document
+          .getElementById("btnViewChecklist")
+          .classList.toggle("active", state.viewMode === "checklist");
+        document
+          .getElementById("btnViewTimeline")
+          .classList.toggle("active", state.viewMode === "timeline");
+
+        document.querySelectorAll(".filter-pill").forEach((pill) => {
+          pill.classList.toggle(
+            "active",
+            pill.getAttribute("data-status") === state.statusFilter,
+          );
+        });
+      }
+
+      function renderCenterWorkspace() {
+        const container = document.getElementById("workspaceContent");
+        const filteredTasks = getFilteredTasks();
+
+        if (filteredTasks.length === 0) {
+          container.innerHTML = `
+          <div class="empty-state">
+            <h3>No tasks match your current filters.</h3>
+            <p>Try clearing your search query or switching the completion status filter back to All.</p>
+            <button type="button" class="btn-primary" id="btnResetFilters">Reset Filters</button>
+          </div>
+        `;
+          const resetBtn = document.getElementById("btnResetFilters");
+          if (resetBtn) {
+            resetBtn.addEventListener("click", () => {
+              state.searchQuery = "";
+              state.statusFilter = "all";
+              document.getElementById("searchInput").value = "";
+              renderAll();
+            });
+          }
+          return;
+        }
+
+        if (state.viewMode === "checklist") {
+          renderChecklistView(container, filteredTasks);
+        } else {
+          renderTimelineView(container, filteredTasks);
+        }
+      }
+
+      function buildTaskCardHtml(task) {
+        const isSelected = task.id === state.selectedTaskId;
+        const vendorCount = task.vendors.length;
+        const vendorLabel =
+          vendorCount === 1
+            ? "1 Verified Partner"
+            : `${vendorCount} Verified Partners`;
+
+        return `
+        <div
+          class="task-card focusable-row ${task.completed ? "completed" : ""} ${isSelected ? "selected" : ""}"
+          data-task-id="${task.id}"
+          tabindex="0"
+          role="button"
+          aria-label="Inspect task ${escapeHtml(task.title)}"
+        >
+          <div class="task-checkbox-wrap">
+            <input
+              type="checkbox"
+              class="task-checkbox"
+              data-check-id="${task.id}"
+              ${task.completed ? "checked" : ""}
+              aria-label="Mark ${escapeHtml(task.title)} as complete"
+            />
+          </div>
+          <div class="task-card-body">
+            <div class="task-card-header">
+              <div class="task-card-title">${escapeHtml(task.title)}</div>
+            </div>
+            <div class="task-card-summary">${escapeHtml(task.summary)}</div>
+            <div class="task-card-meta">
+              ${task.completed ? `<span class="meta-badge done-badge">✓ Completed</span>` : ""}
+              <span class="meta-badge">📅 ${formatHumanDate(task.timeline.commence)} → ${formatHumanDate(task.timeline.conclude)}</span>
+              <span class="meta-badge">⏱️ Duration: ${escapeHtml(task.timeline.duration)}</span>
+              ${vendorCount > 0 ? `<span class="meta-badge vendor-count">🤝 ${vendorLabel}</span>` : `<span class="meta-badge">Self-Guided</span>`}
+            </div>
+          </div>
+        </div>
+      `;
+      }
+
+      function renderChecklistView(container, filteredTasks) {
+        let html = "";
+
+        if (state.activeStage === "all") {
+          STAGES.forEach((stage) => {
+            const groupTasks = filteredTasks.filter(
+              (t) => t.stage === stage.id,
+            );
+            if (groupTasks.length === 0) return;
+            const doneCount = groupTasks.filter((t) => t.completed).length;
+            html += `
+            <div class="stage-group-header">
+              <span class="stage-group-title">Stage ${stage.number}: ${escapeHtml(stage.name)}</span>
+              <span class="stage-group-meta">${doneCount} of ${groupTasks.length} Completed</span>
+            </div>
+            <div class="task-list">
+              ${groupTasks.map(buildTaskCardHtml).join("")}
+            </div>
+          `;
+          });
+        } else {
+          html = `<div class="task-list">${filteredTasks.map(buildTaskCardHtml).join("")}</div>`;
+        }
+
+        container.innerHTML = html;
+        attachWorkspaceRowListeners(container);
+      }
+
+      function renderTimelineView(container, filteredTasks) {
+        // Nov 1, 2027 is Day 304 of 365 -> 83.29%
+        const arrivalPercent = (
+          (getDayOfYear2027("2027-11-01") / 365) *
+          100
+        ).toFixed(2);
+        const monthsHeader = [
+          "JAN",
+          "FEB",
+          "MAR",
+          "APR",
+          "MAY",
+          "JUN",
+          "JUL",
+          "AUG",
+          "SEP",
+          "OCT",
+          "NOV",
+          "DEC",
+        ]
+          .map((m) => `<div class="timeline-month-cell">${m}</div>`)
+          .join("");
+
+        const stagesToRender =
+          state.activeStage === "all"
+            ? STAGES
+            : STAGES.filter((s) => s.id === state.activeStage);
+
+        let rowsHtml = "";
+        stagesToRender.forEach((stage) => {
+          const groupTasks = filteredTasks.filter((t) => t.stage === stage.id);
+          if (groupTasks.length === 0) return;
+
+          rowsHtml += `
+          <div class="timeline-stage-banner">
+            Stage ${stage.number}: ${escapeHtml(stage.name)} (${groupTasks.length} Tasks)
+          </div>
+        `;
+
+          groupTasks.forEach((task) => {
+            const isSelected = task.id === state.selectedTaskId;
+            const geom = computeGanttGeometry(
+              task.timeline.commence,
+              task.timeline.conclude,
+            );
+            rowsHtml += `
+            <div
+              class="timeline-row focusable-row ${task.completed ? "completed" : ""} ${isSelected ? "selected" : ""}"
+              data-task-id="${task.id}"
+              tabindex="0"
+              role="button"
+              aria-label="Timeline task ${escapeHtml(task.title)}"
+            >
+              <div class="timeline-row-label">
+                <input
+                  type="checkbox"
+                  class="task-checkbox"
+                  data-check-id="${task.id}"
+                  ${task.completed ? "checked" : ""}
+                  aria-label="Mark ${escapeHtml(task.title)} as complete"
+                />
+                <span class="timeline-row-title" title="${escapeHtml(task.title)}">${escapeHtml(task.title)}</span>
+              </div>
+              <div class="timeline-row-track">
+                <div class="arrival-marker-line" style="left: ${arrivalPercent}%;" title="Target Bangkok Arrival: Nov 1, 2027"></div>
+                <div
+                  class="gantt-bar"
+                  style="left: ${geom.left}; width: ${geom.width};"
+                  title="${escapeHtml(task.title)} (${task.timeline.commence} to ${task.timeline.conclude})"
+                >
+                  ${task.completed ? "✓ " : ""}${escapeHtml(task.timeline.duration)}
+                </div>
+              </div>
+            </div>
+          `;
+          });
+        });
+
+        container.innerHTML = `
+        <div class="timeline-container">
+          <div class="timeline-legend">
+            <div class="legend-items">
+              <div class="legend-item">
+                <span class="legend-swatch" style="background: var(--color-primary);"></span>
+                <span>Scheduled / Incomplete</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-swatch" style="background: var(--color-primary-light);"></span>
+                <span>Completed</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-swatch" style="border: 2px solid var(--color-accent); background: transparent;"></span>
+                <span>Selected in Right Drawer</span>
+              </div>
+            </div>
+            <div>
+              <strong style="color: var(--color-accent);">┆ Dashed Red Line:</strong> Target Bangkok Landing (Nov 1, 2027)
+            </div>
+          </div>
+          <div class="timeline-header">
+            <div class="timeline-header-label">Task Title</div>
+            <div class="timeline-months">${monthsHeader}</div>
+          </div>
+          <div class="timeline-body">
+            ${rowsHtml}
+          </div>
+        </div>
+      `;
+
+        attachWorkspaceRowListeners(container);
+      }
+
+      function attachWorkspaceRowListeners(container) {
+        // Checkbox toggle (stop propagation so clicking checkbox does not switch active drawer if undesired)
+        container.querySelectorAll(".task-checkbox").forEach((cb) => {
+          cb.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const taskId = cb.getAttribute("data-check-id");
+            toggleTaskCompletion(taskId);
+          });
+        });
+
+        // Row selection (opens task in Right Detail Drawer)
+        container.querySelectorAll("[data-task-id]").forEach((row) => {
+          row.addEventListener("click", () => {
+            state.selectedTaskId = row.getAttribute("data-task-id");
+            renderAll();
+          });
+          row.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              state.selectedTaskId = row.getAttribute("data-task-id");
+              renderAll();
+            }
+          });
+        });
+      }
+
+      function renderDetailDrawer() {
+        const drawer = document.getElementById("detailDrawer");
+        const task =
+          state.tasks.find((t) => t.id === state.selectedTaskId) ||
+          state.tasks[0];
+        if (!task) return;
+
+        const stageObj = getStageObject(task.stage);
+
+        let vendorsHtml = "";
+        if (task.vendors && task.vendors.length > 0) {
+          vendorsHtml = task.vendors
+            .map(
+              (v) => `
+          <div class="vendor-card">
+            <div class="vendor-card-top">
+              <div class="vendor-name">${escapeHtml(v.name)}</div>
+              <span class="vendor-category">${escapeHtml(v.category)}</span>
+            </div>
+            <div class="vendor-block">
+              <strong>Vendor Overview:</strong> ${escapeHtml(v.overview)}
+            </div>
+            <div class="vendor-fit-box">
+              <strong>How They Fit This Task</strong>
+              ${escapeHtml(v.fit)}
+            </div>
+            <a
+              href="${escapeHtml(v.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="vendor-link-btn"
+            >
+              Visit ${escapeHtml(v.name)} Platform ↗
+            </a>
+          </div>
+        `,
+            )
+            .join("");
+        } else {
+          vendorsHtml = `
+          <div class="vendor-card">
+            <div class="vendor-block">
+              <strong>Self-Guided Milestone:</strong> This planning step is completed directly by you using your personal records—no external third-party vendor is required.
+            </div>
+          </div>
+        `;
+        }
+
+        drawer.innerHTML = `
+        <div class="drawer-top-bar">
+          <div class="drawer-badges">
+            <span class="drawer-stage-tag">Stage ${stageObj.number} • ${escapeHtml(stageObj.name)}</span>
+            <span class="drawer-slug-tag">#${escapeHtml(task.slug)}</span>
+          </div>
+          <button
+            type="button"
+            class="btn-toggle-complete ${task.completed ? "is-completed" : ""}"
+            id="drawerToggleBtn"
+          >
+            ${task.completed ? "✓ Completed" : "Mark as Complete"}
+          </button>
+        </div>
+
+        <h2 class="drawer-title">${escapeHtml(task.title)}</h2>
+        <p class="drawer-summary">${escapeHtml(task.summary)}</p>
+
+        <div class="drawer-section-heading">Scheduled Timeline</div>
+        <div class="drawer-timeline-box">
+          <div class="tl-stat">
+            <span class="tl-stat-label">Commence</span>
+            <span class="tl-stat-value">${formatHumanDate(task.timeline.commence)}</span>
+          </div>
+          <div class="tl-stat">
+            <span class="tl-stat-label">Conclude</span>
+            <span class="tl-stat-value">${formatHumanDate(task.timeline.conclude)}</span>
+          </div>
+          <div class="tl-stat">
+            <span class="tl-stat-label">Est. Duration</span>
+            <span class="tl-stat-value">${escapeHtml(task.timeline.duration)}</span>
+          </div>
+        </div>
+
+        <div class="drawer-section-heading">Requirement & Process Overview</div>
+        <div class="drawer-description">
+          ${escapeHtml(task.description)}
+        </div>
+
+        <div class="drawer-section-heading">
+          Verified Partners & Vendors (${task.vendors.length})
+        </div>
+        <div class="vendors-list">
+          ${vendorsHtml}
+        </div>
+      `;
+
+        const toggleBtn = document.getElementById("drawerToggleBtn");
+        if (toggleBtn) {
+          toggleBtn.addEventListener("click", () => {
+            toggleTaskCompletion(task.id);
+          });
+        }
+      }
+
+      /*************************************************************************
+       * 6. STATE MUTATORS & EVENT BINDINGS
+       *************************************************************************/
+      function toggleTaskCompletion(taskId) {
+        const target = state.tasks.find((t) => t.id === taskId);
+        if (!target) return;
+        target.completed = !target.completed;
+        saveCompletionState();
+        renderAll();
+      }
+
+      function renderAll() {
+        renderHeaderReadiness();
+        renderStageSidebar();
+        renderWorkspaceBannerAndControls();
+        renderCenterWorkspace();
+        renderDetailDrawer();
+      }
+
+      function initEventListeners() {
+        // View Mode Switcher
+        document
+          .getElementById("btnViewChecklist")
+          .addEventListener("click", () => {
+            state.viewMode = "checklist";
+            renderAll();
+          });
+
+        document
+          .getElementById("btnViewTimeline")
+          .addEventListener("click", () => {
+            state.viewMode = "timeline";
+            renderAll();
+          });
+
+        // Search Input
+        document
+          .getElementById("searchInput")
+          .addEventListener("input", (e) => {
+            state.searchQuery = e.target.value;
+            renderAll();
+          });
+
+        // Status Filter Pills
+        document.querySelectorAll(".filter-pill").forEach((pill) => {
+          pill.addEventListener("click", () => {
+            state.statusFilter = pill.getAttribute("data-status");
+            renderAll();
+          });
+        });
+
+        // Reset Demo Progress Button
+        document
+          .getElementById("resetDemoBtn")
+          .addEventListener("click", () => {
+            try {
+              window.localStorage.removeItem(STORAGE_KEY);
+            } catch (e) {}
+            state.tasks = JSON.parse(JSON.stringify(INITIAL_TASKS));
+            state.searchQuery = "";
+            state.statusFilter = "all";
+            document.getElementById("searchInput").value = "";
+            renderAll();
+          });
+      }
+
+      // Boot Application
+      loadSavedState();
+      initEventListeners();
+      renderAll();
+    </script>
+  </body>
+</html>
