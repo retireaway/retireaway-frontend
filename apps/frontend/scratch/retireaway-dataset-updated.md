@@ -1,32 +1,79 @@
-## **Chapter 1: PANAMA (Data Fields and Values)**
+# RetireAway 40-Country Dataset (Updated)
 
-**1. COUNTRY:** Panama
+## Table of Contents
 
-&#x20; - \*\*a. Description:\*\* Panama is a Central American country presented as an attractive destination for foreigners, especially retirees, due to its residency programs, services, and lifestyle options.
+- [Chapter 1: Panama](#chapter-1-panama-data-fields-and-values)
+- [Chapter 2: Portugal](#chapter-2-portugal-data-fields-and-values)
+- [Chapter 3: Costa Rica](#chapter-3-costa-rica-data-fields-and-values)
+- [Chapter 4: Mexico](#chapter-4-mexico-data-fields-and-values)
+- [Chapter 5: France](#chapter-5-france-data-fields-and-values)
+- [Chapter 6: Spain](#chapter-6-spain-data-fields-and-values)
+- [Chapter 7: Malaysia](#chapter-7-malaysia-data-fields-and-values)
+- [Chapter 8: Greece](#chapter-8-greece-data-fields-and-values)
+- [Chapter 9: Italy](#chapter-9-italy-data-fields-and-values)
+- [Chapter 10: Thailand](#chapter-10-thailand-data-fields-and-values)
+- [Chapter 11: Belize](#chapter-11-belize-data-fields-and-values)
+- [Chapter 12: Czech Republic](#chapter-12-czech-republic-data-fields-and-values)
+- [Chapter 13: Ecuador](#chapter-13-ecuador-data-fields-and-values)
+- [Chapter 14: Colombia](#chapter-14-colombia-data-fields-and-values)
+- [Chapter 15: Peru](#chapter-15-peru-data-fields-and-values)
+- [Chapter 16: Dominican Republic](#chapter-16-dominican-republic-data-fields-and-values)
+- [Chapter 17: Germany](#chapter-17-germany-data-fields-and-values)
+- [Chapter 18: Bolivia](#chapter-18-bolivia-data-fields-and-values)
+- [Chapter 19: South Africa](#chapter-19-south-africa-data-fields-and-values)
+- [Chapter 20: Cuba](#chapter-20-cuba-data-fields-and-values)
+- [Chapter 21: Singapore](#chapter-21-singapore-data-fields-and-values)
+- [Chapter 22: El Salvador](#chapter-22-el-salvador-data-fields-and-values)
+- [Chapter 23: Chile](#chapter-23-chile-data-fields-and-values)
+- [Chapter 24: Aruba](#chapter-24-aruba-data-fields-and-values)
+- [Chapter 25: Brazil](#chapter-25-brazil-data-fields-and-values)
+- [Chapter 26: Cambodia](#chapter-26-cambodia-data-fields-and-values)
+- [Chapter 27: Australia](#chapter-27-australia-data-fields-and-values)
+- [Chapter 28: Indonesia](#chapter-28-indonesia-data-fields-and-values)
+- [Chapter 29: Nicaragua](#chapter-29-nicaragua-data-fields-and-values)
+- [Chapter 30: Vietnam](#chapter-30-vietnam-data-fields-and-values)
+- [Chapter 31: Honduras](#chapter-31-honduras-data-fields-and-values)
+- [Chapter 32: Croatia](#chapter-32-croatia-data-fields-and-values)
+- [Chapter 33: England (UK-wide proxies where England-only data are unavailable)](#chapter-33-england-uk-wide-proxies-where-england-only-data-are-unavailable-data-fields-and-values)
+- [Chapter 34: Albania](#chapter-34-albania-data-fields-and-values)
+- [Chapter 35: Philippines](#chapter-35-philippines-data-fields-and-values)
+- [Chapter 36: Uruguay](#chapter-36-uruguay-data-fields-and-values)
+- [Chapter 37: Argentina](#chapter-37-argentina-data-fields-and-values)
+- [Chapter 38: Ireland](#chapter-38-ireland-data-fields-and-values)
+- [Chapter 39: Malta](#chapter-39-malta-data-fields-and-values)
+- [Chapter 40: New Zealand](#chapter-40-new-zealand-data-fields-and-values)
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/panama/</u>
+---
 
-**2. CONTINENT:** Central America
+## Chapter 1: Panama (Data Fields and Values)
 
-&#x20; - \*\*a. Description:\*\* Specifies the geographical area or continental grouping where the country is located.
+### 1. COUNTRY: Panama
 
-      - \*\*b. Source(s):\*\* <u>https://en.wikipedia.org/wiki/Panama</u>
+- **a. Description:** Panama is a Central American country presented as an attractive destination for foreigners, especially retirees, due to its residency programs, services, and lifestyle options.
 
-**3. POPULATION:** 3,705,246
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/panama/)
 
-&#x20; - \*\*a. Description:\*\* Represents the total number of inhabitants living in the country, based on the latest available demographic data.
+### 2. CONTINENT: Central America
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/panama/</u>
+- **a. Description:** Specifies the geographical area or continental grouping where the country is located.
 
-**4. EXPAT COMMUNITY SIZE:**
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Panama)
+
+### 3. POPULATION: 3,705,246
+
+- **a. Description:** Represents the total number of inhabitants living in the country, based on the latest available demographic data.
+
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/panama/)
+
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 140,631
 - **Category:** Low Community Size
 
   - **a. Description:** Indicates the estimated number of foreign-born residents or expatriates living in the country. The categories for this are: Less than 1 million size – Low community size, 1 million to 5 million size - Medium size, and above 5 million size – Large community Size.
-  - **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+  - **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical Climate
 - **Average Temperature:** 28.9°C
@@ -34,44 +81,44 @@
 - **Min Temperature (Coolest Temp):** 23.3°C
 
   - **a. Description:** Panama has a tropical climate with consistently warm weather; average temperatures are around 28.9°C and typically range from about 23.3°C at the coolest to above 23.3°C at the hottest.
-  - **b. Source(s):** <u>https://weatherspark.com/y/19385/Average-Weather-in-Panam</u>
+  - **b. Source(s):** [WeatherSpark](https://weatherspark.com/y/19385/Average-Weather-in-Panam)
 
-<u>https://tinyurl.com/ma292cpu</u>
+[Source Reference](https://tinyurl.com/ma292cpu)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 60.2
 
   - **a. Description:** The healthcare index score of 60.2 reflects reported perceptions of the quality, accessibility, and responsiveness of Panama’s healthcare system compared with other countries.
-  - **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_current.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_current.jsp)
 
 - **Average Life Expectancy at 65:** 20.58
 
   - **a. Description:** An average life expectancy of 20.58 additional years at age 65 means that, on average, a person in Panama who reaches 65 years old is expected to live roughly 20.58 more years.
-  - **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 
 - **Health Expenditure Per Capita ($):** 1,415.2
 
   - **a. Description:** Health expenditure per capita of $1,415.2 indicates the average amount of money spent on healthcare per person in Panama, expressed in U.S. dollars.
-  - **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=PAN https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD</u>
+  - **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=PAN) [World Bank](https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD)
 
-## **7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 44.3
 
   - **a. Description:** A cost of living index of 44.3 indicates that overall consumer prices, including housing and daily expenses, are comparatively low relative to higher‑cost countries.
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings.jsp)
 
 - **Amount per Month:** Family of four (4) - $2,808.6
 
 Single person (1) - $769
 
 - **a. Description:** These amounts represent the estimated monthly cost of living in Panama for a family of four and for a single individual, excluding rent. The figures are based on typical expenses such as food, transportation, utilities, and basic daily needs excluding rents.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Panama</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Panama)
 - **Groceries Index:** 48.6
 
   - **a. Description:** Groceries index of 48.6 indicates that overall prices for groceries are comparatively low relative to higher‑cost countries
-  - **b. Source:** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source:** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
 - **Restaurant Index:** 39.5
 
@@ -79,23 +126,23 @@ Single person (1) - $769
 
 within the Panama are comparatively low relative to higher‑cost countries
 
-- **b. Source:** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source:** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 52.7
+### 8. SAFETY INDEX: 52.7
 
 - **a. Description:** A safety index of 52.7 reflects reported perceptions of safety and crime in Panama; higher values indicate people generally feel safer.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-<u>https://www.worldnomads.com/travel-safety/central-america/panama/crime-anddrugs-panama</u>
+[World Nomads](https://www.worldnomads.com/travel-safety/central-america/panama/crime-anddrugs-panama)
 
-## **9. CRIME INDEX:** 47.3
+### 9. CRIME INDEX: 47.3
 
 - **a. Description:** A crime index of 47.3 indicates that the country experiences a moderate crime rate, meaning it is neither particularly dangerous nor exceptionally safe, requiring normal safety awareness in daily activities.
-- **b. Sources:** <u>https://www.numbeo.com/crime/rankings.jsp</u>
+- **b. Sources:** [Numbeo](https://www.numbeo.com/crime/rankings.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-1. **Name:** 180-Day Visa Waiver for Tourists
+#### 1. Name:** 180-Day Visa Waiver for Tourists
 
 - **Duration:** 6 months
 - **Requirements:** Passport
@@ -105,7 +152,7 @@ within the Panama are comparatively low relative to higher‑cost countries
 
 - **Description:** Short‑term entry permission that allows eligible visitors to enter Panama for a limited stay by presenting a valid passport, proof of return or onward travel, and proof of sufficient funds.
 
-2. **Name:** Pensionado Visa
+#### 2. Pensionado Visa
 
 - **Duration:** permanent
 - **Requirements: -** Must be a retiree or pensioner with a lifetime pension of at least $1,000
@@ -116,9 +163,9 @@ within the Panama are comparatively low relative to higher‑cost countries
 
 - **Description:** Long‑term residency program aimed at retirees or pensioners; applicants must show a lifetime pension of at least $1,000 per month or qualify through the purchase of Panamanian real estate valued at $100,000 or more.
 
-3. **Name:** Friendly Nations Visa
+#### 3. Friendly Nations Visa
 
-   - **Duration:** 2 Years
+- **Duration:** 2 Years
 
 - **Requirements: -** Must show proof of economic and professional ties to Panama (this can be employment, business, purchase of real estate)
 
@@ -128,12 +175,12 @@ $5,000 USD.
 
 - **Description:** Residency option for citizens of qualifying nations; applicants must prove economic or professional ties to Panama—such as employment, business activity, or real estate—and open a Panamanian bank account with at least $5,000 USD.
 
-## **Source(s):** <u>https://internationalliving.com/countries/panama/visa/</u>
+- **Source(s):** [International Living](https://internationalliving.com/countries/panama/visa/)
 
 - **Visa Easiness Category:** Super Easy
 - **a. Description:** Panama offers established residency pathways that may appeal to retirees, including options linked to qualifying pension income. Eligibility depends on the selected programme and its documentation requirements.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographics:**
@@ -146,20 +193,20 @@ $5,000 USD.
 - **a. Description:** Spanish is the official and majority language, while English, French, and Arabic are also present in smaller portions of the population as shown by the listed percentages.
 - **b. Source(s):**
 
-<u>https://en.wikipedia.org/wiki/Panamanians#Languages https://internationalliving.com/countries/panama/</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Panamanians#Languages) [International Living](https://internationalliving.com/countries/panama/)
 
-## **12. ENGLISH PROFICIENCY:**
+### 12. ENGLISH PROFICIENCY
 
-## **- English Proficiency Index (EPI):** 486
+- **English Proficiency Index (EPI):** 486
 
 - Category: Low
 - **a. Description:** An English Proficiency Index (EPI) score of 486 indicates a low national level of English ability. The EF EPI is scored from 0 to about 800 **,** with higher scores
 
 meaning stronger English proficiency
 
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -173,11 +220,11 @@ meaning stronger English proficiency
 
 amount ranges from $1,706.48 to $2,956.27, indicating comparatively accessible real estate for renters and buyers.
 
-- **b. Source(s):** <u>https://www.redfin.com/city/9705/NE/Panama/housing-market</u>
+- **b. Source(s):** [Redfin](https://www.redfin.com/city/9705/NE/Panama/housing-market)
 
-<u>https://www.globalcitizensolutions.com/cost-of-living-in-panama/</u>
+[Global Citizen Solutions](https://www.globalcitizensolutions.com/cost-of-living-in-panama/)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 33
 
@@ -188,11 +235,11 @@ amount ranges from $1,706.48 to $2,956.27, indicating comparatively accessible r
   - Category: Stable
 
 - **a. Description:** A Corruption Perception Index (CPI) score of 33 is categorized as High Corruption, while a Fragile States Index (FSI) score of 47.7 is categorized as Stable. These indicators summarize perceived corruption levels and overall state stability.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-## **15. RELIGION: Christianity** – 89.88%
+### 15. RELIGION: Christianity** – 89.88%
 
 **Islam** – 0.71%
 
@@ -204,9 +251,9 @@ amount ranges from $1,706.48 to $2,956.27, indicating comparatively accessible r
 
 “Agnostics” and “Atheist” (4.59%) communities.
 
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=174c#</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=174c#)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** - 0% - 15% Tax
 - **Property Tax** : -0% - 1% Tax
@@ -214,33 +261,33 @@ amount ranges from $1,706.48 to $2,956.27, indicating comparatively accessible r
 - **Capital Gain Tax:** 10% Tax
 - **Sales Tax (ITBMS):** 7%
 - **a. Description** : This tax section outlines Panama’s tax structure, including personal income tax brackets, property tax rates based on property type and value, the real estate transfer tax, capital gains tax, sales tax (ITBMS), and taxes on certain goods and services such as hotel stays, alcohol, and tobacco.
-- **b. Source(s):** <u>https://internationalliving.com/countries/panama/taxes/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/panama/taxes/)
 
-## **Chapter 2: PORTUGAL (Data Fields and Values)**
+## Chapter 2: Portugal (Data Fields and Values)
 
-**1. COUNTRY:** Portugal
+### 1. COUNTRY: Portugal
 
 - **a. Description:** Favored for mild climate, safety, relatively low costs in many areas, and retiree-friendly residency options (e.g., NHR regime noted in other IL coverage).
-- **b. Source(s):** <u>https://internationalliving.com/the-best-places-to-retire/#2.-portugal</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/the-best-places-to-retire/#2.-portugal)
 
-**2. CONTINENT:** Europe
+### 2. CONTINENT: Europe
 
 - **a. Description:** Specifies the geographical area or continental grouping where the country is located.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Portugal#</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Portugal#)
 
-**3. Population:** 10,833,816
+### 3. POPULATION: 10,833,816
 
 - **a. Description:** Represents the total number of inhabitants living in the country, based on the latest available demographic data.
-- **b. Source(s):** <u>https://internationalliving.com/countries/portugal/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/portugal/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 1,268,726
 - **Category:** Medium
 - **a. Description:** Indicates the estimated number of foreign-born residents or expatriates living in the country. The categories for this are: Less than 1 million size – Low community size, 1 million to 5 million size - Medium size, and above 5 million size – Large community Size.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Temperate Climate
 - **Average Temperature:** 22.78°C
@@ -248,97 +295,97 @@ amount ranges from $1,706.48 to $2,956.27, indicating comparatively accessible r
 - **Min Temperature (Coolest Temp):** 3.89°C
 - **a. Description:** Portugal has a temperate Mediterranean climate characterized by warm, dry summers and mild, wet winters. Average annual temperatures hover around 22.78°C, with coastal areas remaining moderate due to Atlantic influences. The interior Continents can experience higher summer temperatures, while northern and highland areas tend to be cooler. Overall, the climate supports outdoor living and agriculture year-round.
 
-**b. Source(s):** <u>https://weatherspark.com/countries/PT#Sections-Temperature https://bluegreenatlas.com/climate/portugal\_climate.html</u>
+**b. Source(s):** [WeatherSpark](https://weatherspark.com/countries/PT#Sections-Temperature) [Bluegreenatlas](https://bluegreenatlas.com/climate/portugal_climate.html)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 72.0
 - **a. Description:** A healthcare index of 72.0 reflects Portugal’s well-developed and accessible healthcare system, combining public and private services. The score indicates strong medical infrastructure and service efficiency compared to global standards.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 20.88
 - **a. Description:** An average life expectancy of 20.88 years at age 65 indicates that individuals in Portugal who reach 65 can expect to live nearly 21 additional years. This reflects effective healthcare services, healthy lifestyle patterns, and overall good living conditions for older adults.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 2,746.7
 - **a. Description:** Health expenditure per capita of $2,746.7 represents the average annual amount spent on healthcare services per person in Portugal. This figure includes both public and private spending and indicates a moderate to high national investment in healthcare compared to other European nations.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=PRT</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=PRT)
 
-## **7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **Index:** 45.8
 - **a. Description:** A cost of living index of 45.8 suggests that Portugal is considerably more affordable than many Western European countries. Daily expenses, rent, and transportation costs remain relatively low while maintaining good quality of life and access to modern amenities.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Amount Per Month:** Family of four (4): $2,788.2
 
 Single Person (1): $770.9
 
 - **a. Description:** These amounts represent the estimated monthly cost of living in Portugal for a family of four and for a single individual, excluding rent. The figures are based on typical expenses such as food, transportation, utilities, and basic daily need.
-- **b. Source:** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Portugal</u>
+- **b. Source:** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Portugal)
 
   - **Groceries Index:** 44.7
   - **a. Description:** A groceries index of 44.7 indicates moderate food prices, with local markets and supermarkets offering affordable produce, dairy, and household essentials.
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
   - **Restaurant Index:** 40.5
   - **a. Description:** A restaurant index of 40.5 reflects moderate dining costs in Portugal, where eating out is relatively inexpensive, particularly in local and traditional establishments. This affordability contributes to the country’s strong appeal among expatriates and tourists.
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 67.6
+### 8. SAFETY INDEX: 67.6
 
 - **a. Description:** A safety index of 67.6 signifies a high level of safety in Portugal. Residents and visitors generally experience low crime rates, with violent crime being rare.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **9. CRIME INDEX:** 32.4
+### 9. CRIME INDEX: 32.4
 
 - **a. Description:** A crime index of 32.4 indicates a low overall crime level. This score places Portugal among the safer countries globally, where crimes are mostly minor (such as petty theft or pickpocketing in tourist areas) and serious offenses are infrequent.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-1. **Name:** 180-Day Visa Waiver for Tourists
+#### 1. Name:** 180-Day Visa Waiver for Tourists
 
-   - **Duration:** 90 days
-   - **Requirements:** - Passport
+- **Duration:** 90 days
+- **Requirements:** - Passport
 
-     - Proof of return or onward ticket
-     - Proof of sufficient funds
+  - Proof of return or onward ticket
+  - Proof of sufficient funds
 
 - **Description:** Short-term entry permission that allows eligible visitors to enter Portugal for a limited stay by presenting a valid passport, proof of return or onward travel, and proof of sufficient funds.
 
-2. **Name:** Short-Stay Visa for Remote Workers
+#### 2. Short-Stay Visa for Remote Workers
 
-   - **Duration:** 12 months
-   - **Requirements:** - For people who work remotely for employers or clients outside Portugal
+- **Duration:** 12 months
+- **Requirements:** - For people who work remotely for employers or clients outside Portugal
 
-     - Minimum monthly income requirement: $3,300 USD or $4,900 USD (if
-     - you have dependents)
+  - Minimum monthly income requirement: $3,300 USD or $4,900 USD (if
+  - you have dependents)
 
 - You must prove employment and income
 
-## \- Duration: 1 year (renewable)
+- **Duration:** 1 year (renewable)
 
 - **Description:** Visa designed for digital nomads and remote workers, allowing individuals employed by foreign companies to live and work in Portugal temporarily while meeting income and documentation requirements.
 
-3. **Name:** Retirement (D7) Visa
+#### 3. Retirement (D7) Visa
 
-   - **Duration:** 2 Years
-   - **Requirements:** - Must be a retiree, pensioner, or person with passive income (such as
-   - investments, rent, or savings) of at least $820 USD per month
+- **Duration:** 2 Years
+- **Requirements:** - Must be a retiree, pensioner, or person with passive income (such as
+- investments, rent, or savings) of at least $820 USD per month
 
-     - Proof of accommodation in Portugal (rental agreement or property
-     - ownership)
+  - Proof of accommodation in Portugal (rental agreement or property
+  - ownership)
 
-## \- Valid health insurance
+- **Valid health insurance**
 
 - **Description:** Long-term residency visa intended for retirees and passive income earners;
 - applicants must demonstrate stable income and residence in Portugal, with the opportunity
 
 to transition to permanent residency after five years.
 
-4. **Name:** Golden Visa Program
+#### 4. Golden Visa Program
 
-   - **Duration:** 2 Years
-   - **Requirements:** - Minimum investment of $540,000 USD in real estate or $380,000 USD
-   - in research, cultural projects, or investment funds
+- **Duration:** 2 Years
+- **Requirements:** - Minimum investment of $540,000 USD in real estate or $380,000 USD
+- in research, cultural projects, or investment funds
 
 - Must maintain the investment for a minimum of 5 years
 
@@ -348,24 +395,24 @@ to transition to permanent residency after five years.
 
 Portugal’s economy, offering a path to permanent residency and citizenship after five years.
 
-5. **Name:** Startup / Business Visa
+#### 5. Startup / Business Visa
 
-   - **Duration:** 2 Years
-   - **Requirements:** - Must establish or co-own a startup or innovative business project in
-   - Portugal
+- **Duration:** 2 Years
+- **Requirements:** - Must establish or co-own a startup or innovative business project in
+- Portugal
 
-     - Proof of sufficient financial means to support living expenses
-     - Approval from Startup Portugal or an incubator program
+  - Proof of sufficient financial means to support living expenses
+  - Approval from Startup Portugal or an incubator program
 
 - **Description:** Residency visa for entrepreneurs and innovators seeking to develop or invest in business ventures in Portugal, designed to attract talent and foster economic growth.
 
-**Source(s):** <u>https://internationalliving.com/countries/portugal/portugal-visa-and-residency/</u>
+**Source(s):** [International Living](https://internationalliving.com/countries/portugal/portugal-visa-and-residency/)
 
-## \- **Visa Easiness Category:** Difficult
+- **Visa Easiness Category:** Difficult
 
 - **a. Description:** Retirement residency generally requires careful preparation of financial evidence, accommodation documentation, health coverage where applicable, and a compliant visa application. Meeting the income and documentation requirements is essential.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Portuguese
 - **Demographic:**
@@ -376,17 +423,17 @@ Portugal’s economy, offering a path to permanent residency and citizenship aft
   - **Spanish:** 14.8%
 
 - **a. Description:** Portuguese is the official and dominant language in Portugal, spoken by the vast majority of the population. English is widely taught and understood, especially among younger generations and in major cities, while French and Spanish are also spoken due to historical and geographical connections.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Portugal</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Portugal)
 
-<u>https://en.wikipedia.org/wiki/Portuguese\_language</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Portuguese_language)
 
-## **12. ENGLISH PROFICIENCY:** 607
+### 12. ENGLISH PROFICIENCY: 607
 
 - Category: Very High
 - **a. Description:** An English Proficiency Index score of 607 places Portugal in the “Very High” proficiency category, meaning that most adults demonstrate strong English comprehension and communication skills.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -401,11 +448,11 @@ Portugal’s economy, offering a path to permanent residency and citizenship aft
 
 varying between $450 for modest apartments and $3,000 for premium urban or coastal housing. The purchase amount ranges from $3,086.60 to $4,283.27, reflects a growing real estate market driven by foreign investment, tourism demand, and urban development in Lisbon, Porto, and the Algarve Continent.
 
-- **b. Source(s):** <u>https://www.globalcitizensolutions.com/cost-of-living-portugal-vs-usa/</u>
+- **b. Source(s):** [Global Citizen Solutions](https://www.globalcitizensolutions.com/cost-of-living-portugal-vs-usa/)
 
-<u>https://www.engelvoelkers.com/de/en/resources/property-prices-portugal</u>
+[Engelvoelkers](https://www.engelvoelkers.com/de/en/resources/property-prices-portugal)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 57
 
@@ -416,22 +463,22 @@ varying between $450 for modest apartments and $3,000 for premium urban or coast
   - Category: Very Sustainable
 
 - **a. Description:** Portugal’s CPI score of 57 reflects moderate perceptions of public-sector corruption, indicating transparent governance with some bureaucratic challenges. It’s FSI score of 25.90 places the country in the “Very Sustainable” category, signifying strong institutional resilience, social cohesion, and stable political structures that support democratic governance and low conflict risk.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: - Christianity:** 84.78%
+### 15. RELIGION: - Christianity:** 84.78%
 
-&#x20; - \*\*Islam:\*\* 0.42%
+- **Islam:** 0.42%
 
-      - \*\*Jews:\*\* 0.03%
+  - **Jews:** 0.03%
 
-      - \*\*Non-Religious:\*\* 14.1%
+  - **Non-Religious:** 14.1%
 
 - **a. Description:** Portugal is predominantly Christian, with Roman Catholicism being the largest denomination and deeply rooted in its cultural traditions. Smaller religious groups include Muslims, Jews, and others, while an increasing proportion of the population identifies as nonreligious. The country maintains high levels of religious tolerance and freedom of worship.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Religion\_in\_Portugal</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Religion_in_Portugal)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** 12.5% - 48% Tax
 - **Property Tax (Annual property tax):** 0.3% - 0.8% Tax
@@ -440,74 +487,74 @@ varying between $450 for modest apartments and $3,000 for premium urban or coast
 - **Value-added tax (VAT – IVA):** 6% - 23% Tax
 
   - **a. Description** : Portugal’s tax system features progressive income tax rates ranging from 12.5% to 48%. Property owners pay annual municipal taxes based on property type and value, while buyers incur transfer and stamp taxes upon purchase. A flat 28% applies to capital gains, and valueadded tax (IVA) is levied on goods and services at standard, intermediate, or reduced rates, depending on category. This structure balances public revenue generation with incentives for investment and property ownership.
-  - **b. Source(s):** <u>https://internationalliving.com/countries/portugal/taxes-in-portugal/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/portugal/taxes-in-portugal/)
 
-## **Chapter 3: Costa Rica (Data Fields and Values)**
+## Chapter 3: Costa Rica (Data Fields and Values)
 
-**1. COUNTRY:** Costa Rica
+### 1. COUNTRY: Costa Rica
 
 - **a. Description:** Costa Rica is a Central American nation known for its political stability, biodiversity, and strong focus on environmental conservation. It is popular among retirees and expats for its warm climate, friendly culture, and relatively high quality of life.
-- **b. Source(s):** <u>https://internationalliving.com/countries/costa-rica/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/costa-rica/)
 
-**2. CONTINENT:** Central America
+### 2. CONTINENT: Central America
 
-&#x20; - \*\*a. Description:\*\* Specifies the geographical area or continental grouping where the country is located.
+- **a. Description:** Specifies the geographical area or continental grouping where the country is located.
 
-      - \*\*b. Source(s):\*\* <u>https://en.wikipedia.org/wiki/Costa\_Rica</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Costa_Rica)
 
-**3. POPULATION:** 5,097,988
+### 3. POPULATION: 5,097,988
 
-&#x20; - \*\*a. Description:\*\* Represents the total number of inhabitants living in the country, based on the latest available demographic data.
+- **a. Description:** Represents the total number of inhabitants living in the country, based on the latest available demographic data.
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/costa-rica/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/costa-rica/)
 
-## **4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 76,112
 - **Category:** Low
 - **a. Description:** Indicates the estimated number of foreign-born residents or expatriates living in the country. The categories for this are: Less than 1 million size – Low community size, 1 million to 5 million size - Medium size, and above 5 million size – Large community Size.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical Climate
 - **Average Temperature:** 26.7°C
 - **Max Temperature (Hottest Temp):** 35.6°C
 - **Min Temperature (Coolest Temp):** 17.2°C
 - **a. Description:** Costa Rica has a tropical climate with consistently warm weather; average temperatures are around 26.7°C and typically range from about 17.2°C at the coolest to above 35.6°C at the hottest.
-- **b. Source(s):** <u>https://weatherspark.com/countries/CR</u>
+- **b. Source(s):** [WeatherSpark](https://weatherspark.com/countries/CR)
 
-<u>https://tinyurl.com/bdddactw</u>
+[Source Reference](https://tinyurl.com/bdddactw)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 61.2
 - **a. Description:** The healthcare index score of 61.2 reflects reported perceptions of the quality, accessibility, and responsiveness of Costa Rica’s healthcare system compared with other countries.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
   - **Average Life Expectancy at 65:** 20.74
 
 - **a. Description:** An average life expectancy of 20.74 additional years at age 65 means that, on average, a person in Costa Rica who reaches 65 years old is expected to live roughly 21 more years.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 
   - **Health Expenditure Per Capita ($):** 948.9
 
 - **a. Description:** Health expenditure per capita of $948.9 indicates the average amount of money spent on healthcare per person in Costa Rica, expressed in U.S. dollars.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=CRI</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=CRI)
 
-## **7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 **index:** 50.3
 
 - **a. Description:** A cost of living index of 50.3 indicates that overall consumer prices, including housing and daily expenses, are comparatively low relative to higher‑cost countries.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Amount per month:** Family of four (4): $3,340.6
 
 Single person (1): $899.7
 
 - **a. Description:** These amounts represent the estimated monthly cost of living in Costa Rica for a family of four and for a single individual, excluding rent. The figures are based on typical expenses such as food, transportation, utilities, and basic daily needs.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Costa+Rica</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Costa+Rica)
 
   - **Groceries Index:** 56.5
 
@@ -515,26 +562,26 @@ Single person (1): $899.7
 
 comparatively low relative to higher‑cost countries
 
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 45.1
 
 **17. Description:** Restaurant index of 45.1 indicates that overall prices spent for meal at restaurants within the Costa Rica are comparatively low relative to higher‑cost countries
 
-**18. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+**18. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-## **8. SAFETY INDEX:** 46.3
+### 8. SAFETY INDEX: 46.3
 
 - **a. Description:** A safety index of 46.3 reflects reported perceptions of safety in Costa Rica; higher values indicate people generally feel safer.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **9. CRIME INDEX:** 53.7
+### 9. CRIME INDEX: 53.7
 
 - **a. Description:** A crime index of 53.7 indicates that the country experiences a moderate crime rate, meaning it is neither particularly dangerous nor exceptionally safe, requiring normal safety awareness in daily activities.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-1. **Name:** Tourist Entry (for U.S. and Canadian Citizens)
+#### 1. Name:** Tourist Entry (for U.S. and Canadian Citizens)
 
 - **Duration:** 90 days
 - **Requirements:** - Valid passport
@@ -544,7 +591,7 @@ comparatively low relative to higher‑cost countries
 
 - **Description** : Entry permission allowing U.S. and Canadian citizens to visit Costa Rica for up to 180 days without a visa, provided they can show proof of onward travel and adequate financial means.
 
-2. **Name:** Digital Nomad Visa
+#### 2. Digital Nomad Visa
 
 - **Duration:** 1 Year
 - **Requirements: -** Must work remotely for an employer or clients outside Costa Rica
@@ -553,13 +600,13 @@ comparatively low relative to higher‑cost countries
 
 - **Description:** A visa designed for remote workers who earn income from foreign sources. It allows an initial one-year stay, with an option to extend for another year if at least six months are spent in the country during the first year.
 
-3. **Name:** Pensionado Residency
+#### 3. Pensionado Residency
 
 - **Duration:** 2 Years
 - **Requirements:** - Proof of lifetime pension income of at least $1,000 per month
 - **Description:** A long-term residency program for retirees who can demonstrate a permanent monthly pension income of at least $1,000. The residency is valid for two years and renewable under the same financial qualification.
 
-4. **Name:** Rentista Residency
+#### 4. Rentista Residency
 
 - **Duration:** 2 Years
 - **Requirements:** - Proof of guaranteed income of $2,500 per month for at least two years
@@ -568,18 +615,18 @@ comparatively low relative to higher‑cost countries
 
 - **Description:** A two-year renewable residency program for individuals with reliable income or deposited savings sufficient to sustain living expenses in Costa Rica.
 
-5. **Name:** Inversionista Residency
+#### 5. Inversionista Residency
 
 - **Duration** : 2 Years
 - **Requirements:** - Minimum investment of $150,000 in a business, property, or other approved Costa Rican venture
 - **Description** : Long-term residency for investors who commit qualifying capital to Costa Rica’s economy. The permit is valid for two years and can be renewed if the investment is maintained.
 
-**Source(s):** <u>https://internationalliving.com/countries/costa-rica/visa/</u>
+**Source(s):** [International Living](https://internationalliving.com/countries/costa-rica/visa/)
 
 - **Visa Easiness Category:** Easy
 - **a. Description:** Retirees can apply through residency pathways designed for people with qualifying pension income or other eligible financial circumstances. Applicants must provide evidence of eligibility and meet the relevant administrative requirements **.**
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 70%
@@ -592,15 +639,15 @@ comparatively low relative to higher‑cost countries
 
 percentages.
 
-- **b. Source(s):** <u>https://www.graphicmaps.com/costa-rica/languages</u>
+- **b. Source(s):** [Graphicmaps](https://www.graphicmaps.com/costa-rica/languages)
 
-## **12. ENGLISH PROFICIENCY:** 534
+### 12. ENGLISH PROFICIENCY: 534
 
 - Category: Moderate
 - **a. Description:** An English Proficiency Index (EPI) score of 534 indicates a moderate national level of English ability. The EF EPI is scored from 0 to about 800 **,** with higher scores meaning stronger English proficiency
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -611,11 +658,11 @@ percentages.
 - Min purchase price: $ 1,581.22
 - Max purchase price: $ 2,365.77
 - **a. Description:** Typical rental costs in Costa Rica range from $400 to $3,500, and the purchase amount ranges from $1,581.22 to $2,365.77, indicating comparatively accessible real estate for renters and buyers.
-- **b. Source(s):** <u>https://www.finder.com/uk/mortgages/world-cost-of-a-flat</u>
+- **b. Source(s):** [Finder](https://www.finder.com/uk/mortgages/world-cost-of-a-flat)
 
-<u>https://tinyurl.com/mr2h47jw</u>
+[Source Reference](https://tinyurl.com/mr2h47jw)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 58
 
@@ -626,23 +673,23 @@ percentages.
   - Category: Stable
 
 - **c. Description:** A Corruption Perception Index (CPI) score of 58 is categorized as moderate Corruption, while a Fragile States Index (FSI) score of 39.4 is categorized as Stable. These indicators summarize perceived corruption levels and overall state stability.
-- **d. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **d. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 95.38%
+### 15. RELIGION: -** Christianity: 95.38%
 
-&#x20; - Islam: 0.02%
+- Islam: 0.02%
 
-      - Jew: 0.06%
+  - Jew: 0.06%
 
-      - Non-Religious: 3.42%
+  - Non-Religious: 3.42%
 
 - **a. Description:** The religious profile shows that the population is predominantly Christian (95.38%) alongside Non-Religious which includes “Agnostics” and “Atheist” (3.42%) Islam (0.02%), and Jewish (0.06%) communities.
 
-  - **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=60c\&u=23r</u>
+  - **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=60c&u=23r)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** 5% - 25% Tax
 - **Property Tax:** 0.25% Tax
@@ -652,33 +699,33 @@ percentages.
 
   - **a. Description** : Costa Rica’s tax system is based on territorial taxation, only income earned within the country is taxed. Employment and self-employment income are subject to progressive rates, while capital gains and property transfers are taxed at fixed percentages. The value-added tax (VAT) applies at a standard 13% on goods and services, and foreign-source income remains exempt.
 
-- **b. Source(s):** <u>https://internationalliving.com/countries/costa-rica/taxes/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/costa-rica/taxes/)
 
-## **Chapter 4: Mexico (Data Fields and Values)**
+## Chapter 4: Mexico (Data Fields and Values)
 
-**1. Country:** Mexico
+### 1. COUNTRY: Mexico
 
 - **a. Description:** Close to the U.S., diverse Continents with affordable living, strong expat enclaves and accessible services.
-- **b. Source(s):** <u>https://internationalliving.com/countries/mexico/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/mexico/)
 
-**2. CONTINENT:** North America
+### 2. CONTINENT: North America
 
 - **a. Description:** Specifies the geographical area or continental grouping where the country is located.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Mexico</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Mexico)
 
-**3. POPULATION:** 116,220,947
+### 3. POPULATION: 116,220,947
 
 - **a. Description:** Represents the total number of inhabitants living in the country, based on the latest available demographic data.
-- **b. Source(s):** <u>https://internationalliving.com/countries/mexico/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/mexico/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 8,431,381
 - **Category:** High
 - **a. Description:** Indicates the estimated number of foreign-born residents or expatriates living in the country. The categories for this are: Less than 1 million size – Low community size, 1 million to 5 million size - Medium size, and above 5 million size – Large community Size.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. Climate and Environment:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical Climate
 
@@ -688,25 +735,25 @@ percentages.
   - **a. Description:** Mexico has a tropical climate with consistently warm weather; average temperatures are around 27.2°C and typically range from about 16.1°C at the coolest to above 48.9°C at the hottest.
   - **b. Source(s):**
 
-<u>https://bluegreenatlas.com/climate/mexico\_climate.htm l https://en.wikipedia.org/wiki/Climate\_of\_Mexico</u>
+[Bluegreenatlas](https://bluegreenatlas.com/climate/mexico_climate.html) [Wikipedia](https://en.wikipedia.org/wiki/Climate_of_Mexico)
 
-**6. Healthcare Quality:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 72.7
 - **a. Description:** The healthcare index score of 72.7 reflects reported perceptions of the quality, accessibility, and responsiveness of Mexico’s healthcare system compared with other countries.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 17.70
 - **a. Description:** An average life expectancy of 17.70 additional years at age 65 means that, on average, a person in Mexico who reaches 65 years old is expected to live roughly 18 more years.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 610.7
 - **a. Description:** Health expenditure per capita of $610.7 indicates the average amount of money spent on healthcare per person in Mexico, expressed in U.S. dollars.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=MEX</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=MEX)
 
-**7. Cost of living:**
+### 7. COST OF LIVING
 
 - **index:** 37.6
 - **a. Description:** A cost of living index of 37.6 indicates that overall consumer prices, including housing and daily expenses, are comparatively low relative to higher‑cost countries.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $2,519.3
 
 Single person (1): $678.6
@@ -715,30 +762,30 @@ Single person (1): $678.6
 
 as food, transportation, utilities, and basic daily needs.
 
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Mexico</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Mexico)
 - **Groceries Index:** 41.8
 - **a. Description:** Groceries index of 41.8 indicates that overall prices for groceries are comparatively low relative to higher‑cost countries
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 37.4
 - **a. Description:** Restaurant index of 37.4 indicates that overall prices spent for meal at restaurants within Mexico are comparatively low relative to higher‑cost countries
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. Safety Index:** 46.8
+### 8. SAFETY INDEX: 46.8
 
 - **a. Description:** A safety index of 46.8 reflects reported perceptions of safety in Mexico; higher values indicate people generally feel safer.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. Crime Index:** 53.2
+### 9. CRIME INDEX: 53.2
 
 - **a. Description:** A crime index of 53.2 indicates that the country experiences a moderate crime
 
 rate, meaning it is neither particularly dangerous nor exceptionally safe.
 
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**10. Visa and Residency**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Temporary Resident Visa
+#### 1. Temporary Resident Visa
 
 - **Duration:** 4 Years
 - **Requirements:** - Valid passport
@@ -747,7 +794,7 @@ rate, meaning it is neither particularly dangerous nor exceptionally safe.
 
 - **Description:** This visa permits foreign nationals to enter Mexico and remain in the territory under temporary resident status for purposes specified by immigration law. The foreigner’s purpose is to remain in Mexico for a period longer than 180 days and not longer than 4 years.
 
-**2. Name:** Permanent Resident Visa
+#### 2. Permanent Resident Visa
 
 - **Duration:** Permanent
 - **Requirements:** - Valid passport, original and copy.
@@ -760,7 +807,7 @@ rate, meaning it is neither particularly dangerous nor exceptionally safe.
 
 - **Description:** A visa for foreign nationals who wish to enter Mexico as permanent residents; it grants indefinite residence status once issued.
 
-**3. Name:** Temporary Resident Student Visa
+#### 3. Temporary Resident Student Visa
 
 - **Duration:** 6 months
 - **Requirements:** - Valid passport or travel document recognized under international law
@@ -773,12 +820,12 @@ rate, meaning it is neither particularly dangerous nor exceptionally safe.
 
 - **Description:** This visa is granted to foreign nationals who plan to enter Mexico as temporary resident students for studies lasting more than 180 days. It requires a valid passport, proof of legal stay if applicable, documents showing acceptance or enrollment in studies, and the completed visa application with a compliant photo.
 
-  - **Source(s):** <u>https://www.gob.mx/public/componentes/busqueda/resultadoBusqueda.xhtml</u>
+  - **Source(s):** [Gob](https://www.gob.mx/public/componentes/busqueda/resultadoBusqueda.xhtml)
 
 - **Visa Easiness Category:** Easy
 - **a. Description:** Mexico offers temporary and permanent residency routes for applicants who meet the relevant financial solvency or other eligibility requirements. The documentation and qualifying thresholds can vary by consulate.
 
-## **11. Language and Integration:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 93.8%
@@ -787,19 +834,19 @@ rate, meaning it is neither particularly dangerous nor exceptionally safe.
   - English: 12%
 
 - **a. Description:** Spanish is the official and majority language, while English and French are also present in smaller portions of the population as shown by the listed percentages.
-- **b. Source(s):** <u>https://tinyurl.com/yx3ydwpd</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/yx3ydwpd)
 
-<u>https://tinyurl.com/3ye7b8z8</u>
+[Source Reference](https://tinyurl.com/3ye7b8z8)
 
-<u>https://tinyurl.com/ynhe9phw</u>
+[Source Reference](https://tinyurl.com/ynhe9phw)
 
-## **12. English Proficiency:** 451
+### 12. ENGLISH PROFICIENCY: 451
 
 - Category: Low
 - **a. Description:** An English Proficiency Index (EPI) score of 451 indicates a low national level of English ability. The EF EPI is scored from 0 to about 800 **,** with higher scores meaning stronger English proficiency
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. Property Prices:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -812,11 +859,11 @@ rate, meaning it is neither particularly dangerous nor exceptionally safe.
 Max purchase price: $ 2,633.26
 
 - **a. Description:** Typical rental costs in Mexico range from $700 to $1,000, and the purchase amount ranges from $1,555.67 to $2,633.6, indicating comparatively accessible real estate for renters and buyers.
-- **b. Source(s):** <u>https://www.finder.com/uk/mortgages/world-cost-of-a-flat</u>
+- **b. Source(s):** [Finder](https://www.finder.com/uk/mortgages/world-cost-of-a-flat)
 
-<u>https://tinyurl.com/359x3h5b</u>
+[Source Reference](https://tinyurl.com/359x3h5b)
 
-## **14. Cultural and Political Stability:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 26
 
@@ -827,20 +874,20 @@ Max purchase price: $ 2,633.26
   - Category: Warning
 
 - **a. Description:** A Corruption Perception Index (CPI) score of 26 is categorized as High Corruption, while a Fragile States Index (FSI) score of 69.0 is categorized as Warning. These indicators summarize perceived corruption levels and overall state stability.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. Religion: -** Christianity: 95.69%
+### 15. RELIGION: -** Christianity: 95.69%
 
 - Islam: 0.09%
 - Jew: 0.03%
 - Non-Religious: 3.03%
 - **a. Description:** The religious profile shows that the population is predominantly Christian (95.69%) alongside Muslim (0.09%), Jewish (0.03%), and Non-Religious which includes “Agnostics” and “Atheist” (3.03%) communities.
 
-  - **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=149c\&u=23r</u>
+  - **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=149c&u=23r)
 
-## **16. Tax rates:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** 1.92% – 35%
 - **Property Transfer Tax:** 2%
@@ -848,38 +895,38 @@ Max purchase price: $ 2,633.26
 - **VAT:** 16%
 - **Capital Gains Tax (on property sale):** 25% - 30%
 - **a. Description** : Mexico’s tax system for individuals features progressive income-tax rates for residents starting at 1.92% up to 35%; non-residents pay 15% to 30% on Mexican-sourced earnings. On real estate, buyers pay a 2% acquisition tax, and property-owners pay very low annual “predial” taxes (commonly just a few hundred dollars). When selling property, capital-gains tax may require payment of either 25% of the declared value or 30% of the net gain, depending on method. The corporate-tax rate for businesses is set at 30%.
-- **b. Source(s):** <u>https://internationalliving.com/countries/mexico/taxes/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/mexico/taxes/)
 
-<u>https://taxsummaries.pwc.com/mexico/corporate/other-taxes</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/mexico/corporate/other-taxes)
 
-## **Chapter 5: France (Data Fields and Values)**
+## Chapter 5: France (Data Fields and Values)
 
-**1. Country:** France
+### 1. COUNTRY: France
 
-&#x20; - \*\*a. Description:\*\* Offers rich culture, excellent cuisine, strong public services and healthcare appealing to retirees who prioritize quality of life and amenities.
+- **a. Description:** Offers rich culture, excellent cuisine, strong public services and healthcare appealing to retirees who prioritize quality of life and amenities.
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/france/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/france/)
 
-**2. CONTINENT:** Europe
+### 2. CONTINENT: Europe
 
 - **a. Description:** Specifies the geographical area or continental grouping where the country is located.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/France</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/France)
 
-**3. POPULATION:** 67,848,156
+### 3. POPULATION: 67,848,156
 
 - **a. Description:** Represents the total number of inhabitants living in the country, based on the latest available demographic data.
-- **b. Source(s):** <u>https://internationalliving.com/countries/france/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/france/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
-&#x20; - \*\*Size:\*\* 1,013,581
+- **Size:** 1,013,581
 
-      - \*\*Category:\*\* Medium
+  - **Category:** Medium
 
 - **a. Description:** Indicates the estimated number of foreign-born residents or expatriates living in the country. The categories for this are: Less than 1 million size – Low community size, 1 million to 5 million size - Medium size, and above 5 million size – Large community Size.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **5. Climate and Environment:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Temperate
 - **Average Temperature:** 12.1°C
@@ -888,56 +935,56 @@ Max purchase price: $ 2,633.26
   - **Min Temperature (Coolest Temp):** -4.4°C
 
 - **a. Description:** France has a temperate climate with consistently warm weather; average temperatures are around 12.1°C and typically range from about -4.4°C at the coolest to above 28.9°C at the hottest.
-- **b. Source(s):** <u>https://weatherspark.com/countries/FR</u>
+- **b. Source(s):** [WeatherSpark](https://weatherspark.com/countries/FR)
 
-<u>https://bluegreenatlas.com/climate/finland\_climate.html</u>
+[Bluegreenatlas](https://bluegreenatlas.com/climate/finland_climate.html)
 
-**6. Healthcare Quality:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 77.2
 - **c. Description:** The healthcare index score of 77.2 reflects reported perceptions of the quality, accessibility, and responsiveness of France’s healthcare system compared with other countries.
-- **d. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 22.03
 - **a. Description:** An average life expectancy of 22.03 additional years at age 65 means that, on average, a person in France who reaches 65 years old is expected to live roughly 22.03 more years.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 5,380.9
 - **c. Description:** Health expenditure per capita of $5,380.9 indicates the average amount of money spent on healthcare per person in France, expressed in U.S. dollars.
-- **d. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=FRA</u>
+- **d. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=FRA)
 
-**7. Cost of living:**
+### 7. COST OF LIVING
 
 **index:** 64.4
 
 - **a. Description:** A cost of living index of 64.4 indicates that overall consumer prices, including housing and daily expenses, are comparatively low relative to higher‑cost countries.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $3,851.9
 
 Single person (1): $1,068.9
 
 - **a. Description:** These amounts represent the estimated monthly cost of living in France for a family of four and for a single individual, excluding rent. The figures are based on typical expenses such as food, transportation, utilities, and basic daily needs.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=France</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=France)
 - **Groceries Index:** 70.1
 
   - **a. Description:** Groceries index of 70.1 indicates that overall prices for groceries are comparatively high relative to lower‑cost countries
 
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 60.0
 - **Description:** Restaurant index of 60.0 indicates that overall prices spent for meal at restaurants within France are comparatively high relative to lower‑cost countries
-- **Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. Safety Index:** 44.4
+### 8. SAFETY INDEX: 44.4
 
 - **a. Description:** A safety index of 44.4 reflects reported perceptions of safety in France; higher values indicate people generally feel safer.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. Crime Index:** 55.6
+### 9. CRIME INDEX: 55.6
 
 - **a. Description:** A crime index of 55.6 indicates that the country experiences a moderate crime rate, meaning it is neither particularly dangerous nor exceptionally safe, requiring normal safety awareness in daily activities.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. Visa and Residency**
+### 10. VISA AND RESIDENCY
 
-1. **Name:** Short-Stay Visit (Tourist/90-day)
+#### 1. Name:** Short-Stay Visit (Tourist/90-day)
 
 - **Duration:** 3 Months
 - **Requirements:**
@@ -947,7 +994,7 @@ Single person (1): $1,068.9
 
 - **Description:** Visitors from certain countries may enter France with this type of visa for up to 90 days at a time; U.S. and French reciprocal treaty allows for an additional 90 days in some cases.
 
-2. **Name:** Long-Stay Visa (Visa de Long Séjour)
+#### 2. Long-Stay Visa (Visa de Long Séjour)
 
 - **Duration:** 1 year
 - **Requirements:**
@@ -959,7 +1006,7 @@ Single person (1): $1,068.9
 - required (for Visitor variant).
 - **Description:** The standard visa for those wanting to live, retire, or stay in France beyond the short-stay period; though France does not offer a specific “retirement visa”, the LongStay “Visitor” visa is suited for retirees or passive-income holders.
 
-3. **Name:** Permanent Residency Path (Carte de Séjour / Residence Renewal)
+#### 3. Permanent Residency Path (Carte de Séjour / Residence Renewal)
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -977,12 +1024,12 @@ renew three months before expiry of your long-stay visa.
 
 you may obtain a residence card (Carte de Séjour); over time you may move toward longterm or permanent status.
 
-**Source(s):** <u>https://internationalliving.com/countries/france/visa/</u>
+**Source(s):** [International Living](https://internationalliving.com/countries/france/visa/)
 
 - **Visa Easiness Category:** Difficult
 - **a. Description:** Long-term retirement stays require applicants to meet the appropriate long-stay visa conditions, demonstrate adequate financial means, and provide supporting accommodation and insurance documentation where required.
 
-## **11. Language and Integration:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** French
 - **Demographic: -** French: 87.2%
@@ -992,15 +1039,15 @@ you may obtain a residence card (Carte de Séjour); over time you may move towar
   - English: 39%
 
 - **a. Description:** French is the official and majority language, while English, Spanish, and German are also present in smaller portions of the population as shown by the listed percentages.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_France</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_France)
 
-## **12. English Proficiency:** 531
+### 12. ENGLISH PROFICIENCY: 531
 
 - Category: Moderate
 - **a. Description:** An English Proficiency Index (EPI) score of 531 indicates a Moderate national level of English ability. The EF EPI is scored from 0 to about 800 **,** with higher scores meaning stronger English proficiency
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. Property Prices:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -1011,11 +1058,11 @@ you may obtain a residence card (Carte de Séjour); over time you may move towar
 - Min purchase price: $ 4,069.25
 - Max purchase price: $ 6,084.16
 - **a. Description:** Typical rental costs in France range from $900 to $1,300, and the purchase amount ranges from $4,069.25 to $6,084.16, indicating comparatively accessible real estate for renters and buyers.
-- **b. Source(s):** <u>https://internationalliving.com/countries/france/cost-of-living-in-france/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/france/cost-of-living-in-france/)
 
-<u>https://www.seloger.com/prix-de-l-immo/vente/pays/france.htm</u>
+[Seloger](https://www.seloger.com/prix-de-l-immo/vente/pays/france.htm)
 
-## **14. Cultural and Political Stability:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 67
 
@@ -1026,22 +1073,22 @@ you may obtain a residence card (Carte de Séjour); over time you may move towar
   - Category: Very Sustainable
 
 - **a. Description:** A Corruption Perception Index (CPI) score of 67 is categorized as Low Corruption, while a Fragile States Index (FSI) score of 28.30 is categorized as very sustainable. These indicators summarize perceived corruption levels and overall state stability.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. Religion: -** Christianity: 63.32%
+### 15. RELIGION: -** Christianity: 63.32%
 
-&#x20; - Islam: 9.69%
+- Islam: 9.69%
 
-      - Jew: 0.68%
+  - Jew: 0.68%
 
-      - Non-Religious: 24.5%
+  - Non-Religious: 24.5%
 
 - **a. Description:** The religious profile shows that the population is predominantly Christian (63.32%) alongside Islam (9.69%), Jewish (0.68%), and Non-Religious which includes “Agnostics” and “Atheist” (24.5%) communities.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=174c#</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=174c#)
 
-## **16. Tax rates:**
+### 16. TAX RATES
 
 - **Personal Income Tax for Resident:** 0% - 45% Tax
 - **Property Tax:** 0.2% – 1.5% Tax
@@ -1049,100 +1096,100 @@ you may obtain a residence card (Carte de Séjour); over time you may move towar
 - **VAT:** 20% Tax
 - **Capital Gain:** 30% Tax
 - **a. Description** : France applies a progressive income-tax system for residents, with rates rising to 33% for high-income brackets, and additional exceptional surtaxes of 3% or 4% on very high incomes. Social contributions (CSG/CRDS) apply to employment income as well as passive income, with total surcharges reaching 17.2% for investment and capital-gain categories. Non-residents are taxed on French-source income under minimum tax rules of 20% or 30%, depending on income level.
-- **b. Source(s):** <u>https://www.expat.hsbc.com/expat-explorer/expat-guides/france/tax-in-france/</u>
+- **b. Source(s):** [Expat Hsbc](https://www.expat.hsbc.com/expat-explorer/expat-guides/france/tax-in-france/)
 
-<u>https://taxsummaries.pwc.com/france/individual/other-taxes https://tinyurl.com/55498495</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/france/individual/other-taxes) [Source Reference](https://tinyurl.com/55498495)
 
-## **CHAPTER 6: SPAIN (DATA FIELDS AND VALUES)**
+## Chapter 6: Spain (Data Fields and Values)
 
-**1. COUNTRY:** Spain
+### 1. COUNTRY: Spain
 
 - **a. Description:** Mediterranean lifestyle with excellent healthcare and affordable living costs in many Continents.
-- **b. Source(s):** <u>https://internationalliving.com/countries/spain/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/spain/)
 
-**2. CONTINENT:** Europe
+### 2. CONTINENT: Europe
 
-&#x20; - \*\*a. Description:\*\* Specifies the geographical area/continental grouping where Spain is located.
+- **a. Description:** Specifies the geographical area/continental grouping where Spain is located.
 
-         - \*\*b. Source(s):\*\* <u>https://en.wikipedia.org/wiki/Spain</u>
+        - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Spain)
 
-**3. POPULATION:** 49,331,076
+### 3. POPULATION: 49,331,076
 
-&#x20; - \*\*a. Description:\*\* Represents the total number of people living in Spain, indicating the country’s overall demographic size and population density.
+- **a. Description:** Represents the total number of people living in Spain, indicating the country’s overall demographic size and population density.
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/spain/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/spain/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 763,014
 - **Category:** Low
 - **a. Description:** Shows the estimated number of foreign nationals living in Spain. The “Low” category indicates that, compared with other global expat destinations, Spain’s foreign-resident population is relatively small in proportion to its total population.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Mediterranean climate.
 - **Average Temperature:** 15.1°C
 - **Max Temperature (Hottest Temp):** 32.2°C
 - **Min Temperature (Coolest Temp):** -2.78°C
 - **a. Description:** Spain’s Mediterranean climate features warm, dry summers and mild, wet winters, with an average annual temperature of about 15.1°C. Seasonal extremes can reach highs around 32.2°C and lows near -2.78°C, reflecting diverse Continental weather patterns influenced by coastal and inland geography.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Climate\_of\_Spain</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Climate_of_Spain)
 
-<u>https://weatherspark.com/countries/ES</u>
+[WeatherSpark](https://weatherspark.com/countries/ES)
 
-<u>https://tradingeconomics.com/spain/temperature</u>
+[Trading Economics](https://tradingeconomics.com/spain/temperature)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 77.3
 - **a. Description:** A healthcare quality score of 77.3 indicates that Spain offers a highly developed and efficient healthcare system, with strong patient outcomes, accessibility, and medical infrastructure compared to global averages.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 21.54
 - **a. Description:** Reflects the number of additional years a person aged 65 is expected to live in Spain, highlighting the country’s strong health standards and longevity rates among older adults.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 2,746.7
 - **a. Description:** Represents the average annual amount spent on healthcare per person, indicating strong national investment in public health services and medical resources.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=PRT</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=PRT)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 **index:** 48.6
 
 - **a. Description:** A cost-of-living index of 48.6 shows that Spain offers relatively affordable living expenses compared to many Western countries, covering housing, transportation, food, and everyday costs.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Amount Per Month:** Family of four (4): $2,941.8
 
 Single person (1): $814.1
 
-&#x20; - \*\*Purchase:\*\*
+- **Purchase:**
 
-      - Min purchase price: $ 2,711.22
+  - Min purchase price: $ 2,711.22
 
-      - Max purchase price: $ 4,423.42
+  - Max purchase price: $ 4,423.42
 
 - **a. Description:** Indicates the typical monthly expenses required to maintain a standard lifestyle in Spain for both a family and a single resident, including housing, groceries, utilities, and transportation.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Spain</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Spain)
 - **Groceries Index:** 47.9
 - **a. Description:** Measures the relative price level of food and household grocery items, showing that Spain’s grocery costs are moderate and below the global high-cost benchmark.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 48.9
 - **a. Description:** Reflects the average cost of dining out, including meals and beverages, suggesting that Spain offers reasonably priced restaurant options compared to many other countries.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 62.8
+### 8. SAFETY INDEX: 62.8
 
 - **a. Description:** A safety score of 62.8 indicates that Spain is generally safe, with relatively low crime levels and strong public security compared to many international destinations.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 37.2
+### 9. CRIME INDEX: 37.2
 
 - **a. Description:** A crime index of 37.2 signifies a relatively low level of crime, meaning that incidents such as theft, vandalism, and violent crime occur less frequently than in higher-risk countries.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Tourist Stay (Schengen Short-Stay)
+#### 1. Tourist Stay (Schengen Short-Stay)
 
 -
 -
@@ -1154,7 +1201,7 @@ Single person (1): $814.1
 
 - Description: Visitors from many countries (including the U.S. and Canada) may enter Spain without a long-stay visa for up to 90 days during any 180-day window; this route is for short-term stays only and cannot be used for applying for residency from within Spain.
 
-**2. Name:** Non-Lucrative Visa
+#### 2. Non-Lucrative Visa
 
 - Duration: 1 year
 -
@@ -1167,20 +1214,20 @@ Single person (1): $814.1
 
 - Description: A residency route for persons who have passive income (such as pensions, dividends or investments) and wish to live in Spain long-term without working; the visa is valid for one year and renewable for two-year periods as long as requirements are maintained.
 
-**3. Name:** Digital Nomad Visa
+#### 3. Digital Nomad Visa
 
 - Duration: 1 year
 -
 
-&#x20; - Requirements:
+- Requirements:
 
-         - Non-EU/EEA nationals working remotely for employers or clients outside Spain, with no more than 20% of income derived from Spanish sources.
+        - Non-EU/EEA nationals working remotely for employers or clients outside Spain, with no more than 20% of income derived from Spanish sources.
 
-         - Applicants generally need to prove a stable income of around €2,000–€2,500/month, though amounts may vary slightly.
+        - Applicants generally need to prove a stable income of around €2,000–€2,500/month, though amounts may vary slightly.
 
 - Description: A visa designed for remote workers who want to live in Spain while working for foreign (non-Spanish) employers; valid up to one year and renewable for up to five years under certain conditions.
 
-**4. Name:** Investor Visa (Golden Visa)
+#### 4. Investor Visa (Golden Visa)
 
 - Duration: 2 year
 -
@@ -1193,7 +1240,7 @@ Single person (1): $814.1
 
 - Description: A residency route for investors willing to make significant investments in Spain (real estate, companies, funds or bonds); allows initial two-year permit followed by five-year residency and counts toward permanent residency/citizenship under certain conditions.
 
-**5. Name:** Permanent Residency
+#### 5. Permanent Residency
 
 - Duration: Permanent
 - Requirements:
@@ -1202,11 +1249,11 @@ Single person (1): $814.1
 
 - Description: After meeting residency and stay conditions under a long-term visa route, foreigners can apply for permanent residency in Spain, which grants the right to work and live indefinitely in the country.
 
-**Source:** <u>https://internationalliving.com/countries/spain/spain-visa-and-residency-information/</u>
+**Source:** [International Living](https://internationalliving.com/countries/spain/spain-visa-and-residency-information/)
 
 **Retirees who can demonstrate sufficient financial resources and appropriate health coverage may qualify for a non-lucrative residence visa. Applicants must satisfy the financial thresholds and supporting-document requirements.**
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spain
 - **Demographic: -** Spanish: 81.53%
@@ -1218,15 +1265,15 @@ Single person (1): $814.1
   - German: 0.44
 
 - **a. Description:** This field describes the linguistic environment of Spain, showing the dominant official language (Spanish) and the distribution of other spoken languages within the population. It highlights how widely Spanish is used while also noting the presence of minority and foreign languages, which affects ease of communication and cultural integration for newcomers.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Spain</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Spain)
 
-## **12. ENGLISH PROFICIENCY:** 535
+### 12. ENGLISH PROFICIENCY: 535
 
 - Category: Moderate
 - **a. Description:** This score reflects Spain’s overall ability to use English as a second language. A moderate ranking indicates that while many citizens have basic to intermediate English skills, proficiency varies across Continents and age groups, which may influence how easily expats communicate without knowing Spanish.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 **Rent:**
 
@@ -1234,11 +1281,11 @@ Single person (1): $814.1
 - Max Rent Price: $1,250
 - **Buy (Average Price):** $2,000
 - **a. Description:** This summarizes typical housing costs in Spain. The rent figures represent the approximate minimum and maximum monthly rental prices, while the average purchase price gives an estimate of the general cost of buying property. These values help assess affordability for both renters and property buyers.
-- **b. Source(s):** <u>https://tinyurl.com/bdzymhtp</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdzymhtp)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Spain</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Spain)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 56
 
@@ -1249,22 +1296,22 @@ Single person (1): $814.1
   - Category: Stable
 
 - **a. Description:** The Corruption Perception Index (CPI) score indicates Spain’s perceived level of publicsector corruption, with a moderate rating suggesting manageable but present governance concerns. The Fragile States Index (FSI) reflects Spain’s overall stability, with a score in the “Stable” range showing strong institutional resilience and low risk of conflict or governmental breakdown.
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 85.54%
+### 15. RELIGION: -** Christianity: 85.54%
 
-&#x20; - Islam:2.76%
+- Islam:2.76%
 
-      - Jews: 0.11%
+  - Jews: 0.11%
 
-      - Non-Religious: 11.25%
+  - Non-Religious: 11.25%
 
 - **a. Description:** This field outlines the religious composition of Spain’s population, showing that Christianity is the dominant faith, followed by smaller Muslim, Jewish, and non-religious groups. These proportions illustrate the country’s cultural identity and the diversity of belief systems within its society.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=174c#</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=174c#)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - Value-Added Tax (VAT – IVA): 21%
 - Personal Income Tax: 19% - 30%
@@ -1275,109 +1322,109 @@ Single person (1): $814.1
 
 are relatively low, calculated as a small percentage of the property’s cadastral value and varying by local province.
 
-- **b. Source(s):** <u>https://internationalliving.com/countries/spain/taxes-in-spain/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/spain/taxes-in-spain/)
 
-<u>https://taxsummaries.pwc.com/spain/individual/other-taxes https://tinyurl.com/3td6k4tx https://tinyurl.com/5yw7ru8d</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/spain/individual/other-taxes) [Source Reference](https://tinyurl.com/3td6k4tx) [Source Reference](https://tinyurl.com/5yw7ru8d)
 
-## **Chapter 7: MALAYSIA (Data Fields and Values)**
+## Chapter 7: Malaysia (Data Fields and Values)
 
-**1. Country:** Malaysia
+### 1. COUNTRY: Malaysia
 
 - **a. Description:** Affordable healthcare, English usage in many areas, and a mix of modern cities and quieter coastal or highland retreats.
-- **b. Source(s):** <u>https://internationalliving.com/countries/malaysia/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/malaysia/)
 
-**2. CONTINENT:** Asia
+### 2. CONTINENT: Asia
 
-&#x20; - \*\*a. Description:\*\* Indicates that Malaysia is geographically located in the Asian continent, specifically in Southeast Asia, which shapes its cultural diversity, climate, and Continental economic ties.
+- **a. Description:** Indicates that Malaysia is geographically located in the Asian continent, specifically in Southeast Asia, which shapes its cultural diversity, climate, and Continental economic ties.
 
-      - \*\*b. Source(s):\*\* <u>https://en.wikipedia.org/wiki/Malaysia</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Malaysia)
 
-**3. POPULATION:** 32,652,083
+### 3. POPULATION: 32,652,083
 
-&#x20; - \*\*a. Description:\*\* Represents the total number of people living in Malaysia, reflecting the country's demographic size and population distribution.
+- **a. Description:** Represents the total number of people living in Malaysia, reflecting the country's demographic size and population distribution.
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/malaysia/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/malaysia/)
 
-## **4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 209,910
 - **Category:** Low
 
   - **a. Description:** Indicates the estimated number of foreign nationals residing in Malaysia, categorized as a low-sized expat community relative to global expat population levels.
-  - **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+  - **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. Climate and Environment:**
+### 5. CLIMATE AND ENVIRONMENT
 
-&#x20; - \*\*Type:\*\* Tropical
+- **Type:** Tropical
 
-      - \*\*Average Temperature:\*\* 25.99°C
+  - **Average Temperature:** 25.99°C
 
-      - \*\*Max Temperature (Hottest Temp):\*\* 33°C
+  - **Max Temperature (Hottest Temp):** 33°C
 
-      - \*\*Min Temperature (Coolest Temp):\*\* 8.4°C
+  - **Min Temperature (Coolest Temp):** 8.4°C
 
-      - \*\*a. Description:\*\* Malaysia has a tropical climate characterized by consistently warm temperatures, high humidity, and significant rainfall, with seasonal variations influenced by monsoon patterns.
+  - **a. Description:** Malaysia has a tropical climate characterized by consistently warm temperatures, high humidity, and significant rainfall, with seasonal variations influenced by monsoon patterns.
 
-      - \*\*b. Source(s):\*\* <u>https://www.intrepidtravel.com/en/malaysia/weather-in-malaysia</u>
+  - **b. Source(s):** [Intrepidtravel](https://www.intrepidtravel.com/en/malaysia/weather-in-malaysia)
 
-<u>https://tradingeconomics.com/malaysia/temperature</u>
+[Trading Economics](https://tradingeconomics.com/malaysia/temperature)
 
-**6. Healthcare Quality:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 70.7
 - **a. Description:** The healthcare index score reflects the perceived quality, accessibility, and efficiency of Malaysia’s healthcare system based on user-reported metrics.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 17.60
 - **a. Description:** Indicates the additional number of years an average person aged 65 in Malaysia is expected to live, based on national health and longevity data.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 487.0
 - **a. Description:** Represents the average annual spending on healthcare per person in Malaysia, including both public and private expenditures.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=MYS</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=MYS)
 
-**7. Cost of living:**
+### 7. COST OF LIVING
 
 - **index:** 48.6
 - **a. Description:** The cost-of-living index compares Malaysia’s overall living costs such as food, transportation, housing, and utilities to other countries, with lower values indicating more affordable living.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $2,945.5
 
 Single person (1): $815.2
 
 - **Purchase:**
 
-&#x20; - Min purchase price: $ 1,184.10
+- Min purchase price: $ 1,184.10
 
-         - Max purchase price: $ 2,078.52
+        - Max purchase price: $ 2,078.52
 
 - **a. Description:** Estimated monthly expenses required to cover basic living costs for a family of four and a single individual, including housing, food, transportation, and utilities.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Malaysia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Malaysia)
 
   - **Groceries Index:** 47.9
 
     - **a. Description:** Measures the relative price level of groceries in Malaysia compared to other countries, with lower scores indicating lower grocery costs.
 
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 48.9
 
 - **a. Description:** Reflects the cost of dining out in Malaysia compared to global averages, including meals, snacks, and drinks at local restaurants.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. Safety Index:** 62.8
+### 8. SAFETY INDEX: 62.8
 
-&#x20; - \*\*a. Description:\*\* Indicates the perceived safety level in Malaysia based on surveys regarding crime rates, safety concerns, and public confidence in security.
+- **a. Description:** Indicates the perceived safety level in Malaysia based on surveys regarding crime rates, safety concerns, and public confidence in security.
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. Crime Index:** 37.2
+### 9. CRIME INDEX: 37.2
 
-&#x20; - \*\*a. Description:\*\* Represents the perceived level of crime in Malaysia, with lower values indicating fewer crime concerns compared to global averages.
+- **a. Description:** Represents the perceived level of crime in Malaysia, with lower values indicating fewer crime concerns compared to global averages.
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. Visa and Residency**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Temporary Visa (for North-American visitors)
+#### 1. Temporary Visa (for North-American visitors)
 
 - **Duration:** 3 months
 - **Requirements:**
@@ -1386,7 +1433,7 @@ Single person (1): $815.2
 
 - **Description:** Visitors from North America may enter Malaysia without a visa and stay for up to three months under the standard temporary visitor arrangement.
 
-**2. Name:** Multiple Entry Visa
+#### 2. Multiple Entry Visa
 
 - **Duration:** 1 year
 - **Requirements:**
@@ -1396,7 +1443,7 @@ Single person (1): $815.2
 
 - **Description:** A visa option for business-visiting foreign nationals, allowing multiple entries into Malaysia for periods of three to twelve months depending on business activities.
 
-**3. Name:** Residence Pass-Talent (RP-T)
+#### 3. Residence Pass-Talent (RP-T)
 
 - **Duration:** 10 years
 - **Requirements:**
@@ -1407,7 +1454,7 @@ Single person (1): $815.2
 - **Description:** A 10-year renewable pass for highly qualified foreign professionals to live and work in Malaysia under flexible conditions, including job-change eligibility and inclusion of spouses.
 - **Description:** A long-term residency permit targeted at foreigners seeking to live in Malaysia for extended periods. The programme features tiered financial thresholds (deposit, income, property) and allows renewal based on maintaining those conditions.
 
-**4. Name:** Permanent Residency
+#### 4. Permanent Residency
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -1419,12 +1466,12 @@ Single person (1): $815.2
 
 - **Description:** A pathway to indefinite residence in Malaysia available to select foreign nationals satisfying high value, expertise, or family sponsorship criteria; grants full residency rights once approved.
 
-**Source(s):** <u>https://internationalliving.com/countries/malaysia/visa-and-residence-in-malaysia/</u>
+**Source(s):** [International Living](https://internationalliving.com/countries/malaysia/visa-and-residence-in-malaysia/)
 
 - **Visa Easiness Category:** Easy
 - **a. Description:** Malaysia provides long-term stay options through programmes such as Malaysia My Second Home, subject to financial, age, deposit, and other programme-specific conditions. Requirements can differ by programme category and may change over time.
 
-**11. Language and Integration:**
+### 11. LANGUAGE AND INTEGRATION
 
 **Official Language:** Malay
 
@@ -1435,15 +1482,15 @@ Single person (1): $815.2
   - English:1.6%
 
 - **a. Description:** This field identifies the official language of Spain and outlines the major linguistic groups spoken within the population. It provides insight into cultural integration, communication ease for foreigners, and the linguistic diversity present in the country.
-- **b. Source(s):** <u>https://tinyurl.com/mwyu23t5</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/mwyu23t5)
 
-## **12. English Proficiency:** 568
+### 12. ENGLISH PROFICIENCY: 568
 
 - Category: High
 - **a. Description:** The score indicates Spain’s English proficiency level based on EF EPI rankings. A “moderate” category means that average residents can handle basic communication in English but may struggle with complex or professional language.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. Property Prices:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $402
@@ -1457,11 +1504,11 @@ Single person (1): $815.2
 
 entering the housing market either as a renter or buyer.
 
-- **b. Source(s):** <u>https://tinyurl.com/ms5evurx</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/ms5evurx)
 
-<u>http://wise.com/gb/cost-of-living/malaysia/kuala-lumpur</u>
+[Wise](http://wise.com/gb/cost-of-living/malaysia/kuala-lumpur)
 
-## **14. Cultural and Political Stability:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 50
 
@@ -1472,20 +1519,20 @@ entering the housing market either as a renter or buyer.
   - Category: Stable
 
 - **a. Description:** The CPI score suggests a moderate perception of corruption, indicating that governance is relatively stable but with room for improvement. The FSI score classifies Spain as stable, meaning the country experiences low levels of social, economic, and political pressure.
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. Religion: - Islam:** 55.03%
+### 15. RELIGION: - Islam:** 55.03%
 
 - **Christianity:** 9.7%
 - **Hindus:** 6.81%
 - **Chinese folk-religionists:** 18.80%
 - **Non-Religious:** 0.49%
 - **a. Description:** These percentages outline the major religious affiliations within Spain, highlighting the country’s predominantly Christian population while also showing the presence of minority faiths and secular groups.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=174c#</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=174c#)
 
-## **16. Tax rates:**
+### 16. TAX RATES
 
 - Personal Income Tax (residents): 0% - 30%
 - Sales Tax/ VAT: 5% - 10%
@@ -1494,33 +1541,33 @@ entering the housing market either as a renter or buyer.
 - Capital Gain: null
 
   - **a. Description** : Malaysia’s taxation system consists of both direct and indirect taxes. Resident individuals pay tax on income at progressive rates up to 30%. Companies are taxed at 24% standard, with SME relief. The SST framework handles consumption taxes (10%/5% goods, 6% services). Gains on property disposals are taxed under RPGT, escalating if the asset is sold soon after acquisition. Stamp duty is levied on certain instruments at specified percentages. The system also offers tax incentives for certain industries and regimes.
-  - **b. Source(s):** <u>https://malaysia.acclime.com/guides/taxation-introduction/</u>
+  - **b. Source(s):** [Malaysia Acclime](https://malaysia.acclime.com/guides/taxation-introduction/)
 
-**Chapter 8: GREECE (Data Fields and Values)**
+## Chapter 8: Greece (Data Fields and Values)
 
-**1. Country:** Greece
+### 1. COUNTRY: Greece
 
 - **a. Description:** Islands and mainland areas offering Mediterranean climate, relaxed pace and low living costs.
-- **b. Source(s):** <u>https://internationalliving.com/countries/greece/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/greece/)
 
-**2. CONTINENT:** Europe
+### 2. CONTINENT: Europe
 
 - **a. Description:** Indicates that Greece is geographically located in the continent of Europe, classifying it within the European geopolitical and cultural Continent.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Greece</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Greece)
 
-**3. POPULATION:** 10,607,051
+### 3. POPULATION: 10,607,051
 
 - **a. Description:** Represents the total number of people residing in Greece, providing an overview of the country’s demographic size.
-- **b. Source(s):** <u>https://internationalliving.com/countries/greece/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/greece/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 735,430
 - **Category:** Low
 - **a. Description:** Shows the estimated number of foreign nationals living in Greece; categorized as “Low,” indicating a relatively small expat presence compared to global destinations.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. Climate and Environment:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Mediterranean
 - **Average Temperature:** 0 °C
@@ -1530,66 +1577,66 @@ entering the housing market either as a renter or buyer.
 
 and warm summers, with listed temperature averages reflecting national climatic variations.
 
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Climate\_of\_Greece</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Climate_of_Greece)
 
-<u>https://tradingeconomics.com/greece/temperature</u>
+[Trading Economics](https://tradingeconomics.com/greece/temperature)
 
-**6. Healthcare Quality:**
+### 6. HEALTHCARE QUALITY
 
-&#x20; - \*\*Index\*\* : 58.5
+- **Index** : 58.5
 
 - **a. Description:** The healthcare index score reflects public opinions and measures of medical service quality, accessibility, and system efficiency in Greece.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
   - **Average Life Expectancy at 65:** 19.92
 
 - **a. Description:** Indicates the average remaining years a 65-year-old individual in Greece is expected to live, serving as a measure of elderly health outcomes.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 
 **Health Expenditure Per Capita ($):** 1 845.8
 
 - **a. Description:** Represents the average annual amount spent on healthcare per person in Greece, indicating national investment in the health sector.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=GRC</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=GRC)
 
-**7. Cost of living:**
+### 7. COST OF LIVING
 
-&#x20; - \*\*index:\*\* 51.0
+- **index:** 51.0
 
 - **a. Description:** The cost-of-living index reflects relative consumer expenses including housing, transportation, food, and services compared to global averages.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Amount Per Month:** Family of four (4): $3,169.6
 
 Single person (1): $898.3
 
 - **a. Description:** Shows the estimated monthly expenses required for a family and a single individual to cover essential living costs in Greece.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Greece</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Greece)
 
   - **Groceries Index:** 48.6
 
 - **a. Description:** Indicates the relative price level of food and grocery items in Greece compared to other countries.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 53.9
 
 - **a. Description:** Measures the relative cost of dining out, including meals and beverages, across restaurants in Greece.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. Safety Index:** 53.6
+### 8. SAFETY INDEX: 53.6
 
-&#x20; - \*\*a. Description:\*\* Represents perceived safety in Greece, based on crime rates and public surveys; higher scores indicate safer conditions.
+- **a. Description:** Represents perceived safety in Greece, based on crime rates and public surveys; higher scores indicate safer conditions.
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. Crime Index:** 46.4
+### 9. CRIME INDEX: 46.4
 
-&#x20; - \*\*a. Description:\*\* Reflects the overall level of crime in Greece; higher values indicate a greater perception of criminal activity.
+- **a. Description:** Reflects the overall level of crime in Greece; higher values indicate a greater perception of criminal activity.
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. Visa and Residency**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Tourist Entry (Schengen Short-Stay)
+#### 1. Tourist Entry (Schengen Short-Stay)
 
 -
 -
@@ -1602,18 +1649,18 @@ Single person (1): $898.3
   - Up to 90 days stay for many nationalities under tourist status.
   - **Description:** Visitors may stay in Greece for up to 90 days without a long-term visa.
 
-**2. Name:** National D-Visa (Long-Stay Visa)
+#### 2. National D-Visa (Long-Stay Visa)
 
 - **Duration:** 3 months
 - **Requirements:**
 
-&#x20; - Apply from a Greek consulate/embassy in your home country.
+- Apply from a Greek consulate/embassy in your home country.
 
-         - File for a residence permit once in Greece before the visa expires.
+        - File for a residence permit once in Greece before the visa expires.
 
 - **Description:** A national visa (category D) for stays longer than 90 days, to be followed by application for a residence permit.
 
-**3. Name:** Financially Independent Person (FIP) Permit
+#### 3. Financially Independent Person (FIP) Permit
 
 - **Duration:** 3 years
 - **Requirements:**
@@ -1632,7 +1679,7 @@ Single person (1): $898.3
 
   - valid for three years and renewable under same conditions.
 
-**4. Name:** Digital Nomad Visa / Residence Permit
+#### 4. Digital Nomad Visa / Residence Permit
 
 - **Duration:** 2 years
 - **Requirements:**
@@ -1647,7 +1694,7 @@ Single person (1): $898.3
 
 - **Description:** For remote workers who wish to live in Greece while working for employers/clients outside Greece; includes two-year residence permit renewable under conditions.
 
-**5. Name:** Golden Visa / Investor Residency
+#### 5. Golden Visa / Investor Residency
 
 - **Duration:** permanent
 - **Requirements:**
@@ -1663,7 +1710,7 @@ Single person (1): $898.3
 
 - **Description:** Residency via investment in Greece allowing long-term stay and eventually permanent residency; property investment levels vary by location and type of property.
 
-**6. Name:** Permanent Residency
+#### 6. Permanent Residency
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -1672,7 +1719,7 @@ Single person (1): $898.3
 
 - **Description:** After five years of legal long-term residency, applicants may apply for permanent residency status in Greece.
 
-**7. Name:** Citizenship by Naturalization
+#### 7. Citizenship by Naturalization
 
 - **Duration:** Citizenship (Permanent)
 - **Requirements:**
@@ -1686,12 +1733,12 @@ Single person (1): $898.3
 
 - **Description:** Naturalization route giving Greek citizenship enables full rights including EU mobility after meeting residence and integration criteria.
 
-**Source(s):** <u>https://internationalliving.com/countries/greece/greece-visa-and-residency/</u>
+**Source(s):** [International Living](https://internationalliving.com/countries/greece/greece-visa-and-residency/)
 
 - **Visa Easiness Category:** Easy
 - **a. Description:** Retirement residency is relatively accessible to applicants who can demonstrate sufficient financial resources, suitable health insurance, and the required documentation. Applicants must still satisfy the applicable residence permit conditions.
 
-## **11. Language and Integration:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Greek
 - **Demographic: -** Greek **:** 99%
@@ -1702,15 +1749,15 @@ Single person (1): $898.3
   - Italian: 8%
 
 - **a. Description:** This field describes the linguistic makeup of Greece, highlighting Greek as the dominant national language while also showing the presence of several foreign languages spoken within the population. It reflects the country’s degree of linguistic diversity and the level of integration potential for expatriates based on common second-language use.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Greece</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Greece)
 
-## **12. English Proficiency:** 602
+### 12. ENGLISH PROFICIENCY: 602
 
 - Category: Very High
 - **a. Description:** This score represents Greece’s performance in the EF English Proficiency Index, indicating that the population demonstrates very strong English skills, which enhances communication, integration, and accessibility for English-speaking expatriates.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. Property Prices:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -1721,11 +1768,11 @@ Single person (1): $898.3
 - Min purchase price: $ 2,552.28
 - Max purchase price: $ 3,287.29
 - **a. Description:** This field outlines the typical housing costs in Greece, showing the estimated rental price range for apartments as well as the average purchase price for residential property. It reflects the general affordability of accommodation and helps evaluate living expenses.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Greece</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Greece)
 
-<u>https://tinyurl.com/3p25p46h</u>
+[Source Reference](https://tinyurl.com/3p25p46h)
 
-## **14. Cultural and Political Stability:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 49
 
@@ -1736,19 +1783,19 @@ Single person (1): $898.3
   - Category: Stable
 
 - **a. Description:** These indicators measure Greece’s institutional integrity and overall level of stability. The CPI score reflects perceived levels of public-sector corruption, while the FSI value shows the country’s resilience and risk profile. Together, they provide insight into governance quality and societal stability.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. Religion: - Christianity:** 88.79%
+### 15. RELIGION: - Christianity:** 88.79%
 
 - **Hindus:** 0.13%
 - **Islam:** 5.83%
 - **Non-Religious:** 4.98%
 - **a. Description:** This describes the religious composition of Greece’s population, showing Christianity as the overwhelmingly predominant faith while also acknowledging minority religious groups. It helps illustrate cultural identity, societal norms, and the religious landscape relevant to expatriates.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=93c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=93c&u=23r)
 
-## **16. Tax rates:**
+### 16. TAX RATES
 
 - Personal Income Tax (Residents): 9% - 44%
 - Value-Added Tax (VAT): 6% - 24%
@@ -1758,95 +1805,95 @@ Single person (1): $898.3
 
 **a. Description** : Greece applies a progressive tax system for individuals, with rates rising to 44% for higher income brackets. Non-employment income such as dividends, interest, and royalties are subject to specific withholding tax rates. Companies are taxed at a standard rate of 22%. Consumption tax via VAT is applied at a 24% standard rate, with reduced bands at 13% and 6%. Real estate transfers incur a tax of 3% on the taxable value, and contract stamp duties apply in a range of approximately 1% to 4%.
 
-- **b. Source(s):** <u>https://global.ecovis.com/greece/tax-guide/</u>
+- **b. Source(s):** [Global Ecovis](https://global.ecovis.com/greece/tax-guide/)
 
-<u>https://www.globalcitizensolutions.com/property-taxes-greece/</u>
+[Global Citizen Solutions](https://www.globalcitizensolutions.com/property-taxes-greece/)
 
-## **Chapter 9: ITALY (Data Fields and Values)**
+## Chapter 9: Italy (Data Fields and Values)
 
-**1. Country:** Italy
+### 1. COUNTRY: Italy
 
 - **a. Description:** Celebrated for slow living and culinary excellence; attractive for retirees seeking lifestyle and culture.
-- **b. Source(s):** <u>https://internationalliving.com/countries/italy/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/italy/)
 
-**2. CONTINENT:** Europe
+### 2. CONTINENT: Europe
 
 - **a. Description:** Indicates that Italy is geographically situated within the European continent, belonging to the EU Continent and sharing cultural, economic, and political frameworks common to Europe.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Italy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Italy)
 
-**3. POPULATION:** 62,007,540
+### 3. POPULATION: 62,007,540
 
 - **a. Description:** Represents the total number of people residing in Italy, reflecting its status as one of Europe’s most populous countries with a diverse and aging population.
-- **b. Source(s):** <u>https://internationalliving.com/countries/italy/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/italy/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 2,430,339
 - **Category:** Medium
 - **a. Description:** Indicates the estimated number of foreign-born residents living in Italy. A mediumsized expat community shows that the country attracts a significant but not overwhelming number of long-term foreign residents.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. Climate and Environment:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Mediterranean climate
 - **Average Temperature:** 12.45°C
 - **Max Temperature (Hottest Temp):** 12.1°C
 - **Min Temperature (Coolest Temp):** 3.3°C
 - **a. Description:** Italy’s Mediterranean climate features mild, wet winters and warm, dry summers, with temperatures varying across its northern, central, and southern Continents. The provided values reflect an aggregated national temperature pattern.
-- **b. Source(s):** <u>https://tradingeconomics.com/italy/temperature</u>
+- **b. Source(s):** [Trading Economics](https://tradingeconomics.com/italy/temperature)
 
-<u>https://tinyurl.com/2pfa84yz</u>
+[Source Reference](https://tinyurl.com/2pfa84yz)
 
-**6. Healthcare Quality:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 64.9
 
   - **a. Description:** The healthcare index reflects overall system performance, including medical service quality, staff competency, equipment efficiency, and accessibility of healthcare facilities within Italy.
-  - **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
   - **Average Life Expectancy at 65:** 21.31
   - **a. Description:** Indicates the average number of additional years a person aged 65 in Italy is expected to live, reflecting the quality of healthcare, lifestyle, and social welfare.
-  - **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
   - **Health Expenditure Per Capita ($): 3,349.6**
   - **a. Description:** Represents the average annual spending on healthcare per person, showing the level of investment in medical services, public health programs, and healthcare infrastructure.
-  - **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=ITA</u>
+  - **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=ITA)
 
-**7. Cost of living:**
+### 7. COST OF LIVING
 
 - **index:** 57.2
 - **a. Description:** This index measures the overall cost required to maintain a standard lifestyle in Italy, including expenses for housing, transportation, food, and services relative to global benchmarks.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $3,594.2
 
 Single person (1): $1,005.8
 
 - **a. Description:** Represents estimated monthly living expenses for both a family and a single individual, covering basic needs such as rent, food, transport, and utilities in Italy.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Italy</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Italy)
 
   - **Groceries Index:** 59.5
 
 - **a. Description:** Reflects the relative cost of food and household grocery items compared to global averages, highlighting affordability of essential goods in Italy.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 57.4
 
 - **a. Description:** Indicates the comparative cost of dining out in Italy, including restaurant meals, drinks, and related services.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. Safety Index:** 52.8
+### 8. SAFETY INDEX: 52.8
 
-&#x20; - \*\*a. Description:\*\* Measures perceived safety in Italy, including crime levels, personal security, and public safety conditions; a moderate score suggests balanced safety with some urban-area variations.
+- **a. Description:** Measures perceived safety in Italy, including crime levels, personal security, and public safety conditions; a moderate score suggests balanced safety with some urban-area variations.
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. Crime Index:** 47.2
+### 9. CRIME INDEX: 47.2
 
-&#x20; - \*\*a. Description:\*\* Reflects the overall crime perceptions in Italy, covering petty crimes, property crime, and safety concerns, with the score indicating moderate crime levels.
+- **a. Description:** Reflects the overall crime perceptions in Italy, covering petty crimes, property crime, and safety concerns, with the score indicating moderate crime levels.
 
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. Visa and Residency**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Temporary Visa (Short-Stay Tourist/Business)
+#### 1. Temporary Visa (Short-Stay Tourist/Business)
 
 - **Duration:** 3 months
 - **Requirements:**
@@ -1859,7 +1906,7 @@ Single person (1): $1,005.8
 
 - **Description:** Entry for short visits to Italy (tourism or business) for up to 90 days; no visa needed for North Americans per the page. Longer stays require moving to a long-term visa/residence permit track.
 
-**2. Name:** Investor Visa (Italy)
+#### 2. Investor Visa (Italy)
 
 - **Duration:** 2 years
 - **Requirements:**
@@ -1876,7 +1923,7 @@ Single person (1): $1,005.8
 
   - making one of several specified investment or donation options in Italy; once approved, the resident receives a Permesso di Soggiorno and may eventually qualify for permanent residency.
 
-**3. Name:** Permanent Residency (Long-Term EU Residence Permit)
+#### 3. Permanent Residency (Long-Term EU Residence Permit)
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -1891,7 +1938,7 @@ Single person (1): $1,005.8
 
 - **Description:** After five years of legal residency under a valid visa and permit, a foreign national in Italy may apply for the “Long-Term EU Residence Permit” which grants indefinite residency rights, similar to permanence.
 
-**4. Name:** Citizenship by Naturalization
+#### 4. Citizenship by Naturalization
 
 - **Duration:** Citizenship (Permanent)
 - **Requirements:**
@@ -1903,7 +1950,7 @@ Single person (1): $1,005.8
 
 - **Description:** After meeting legal-residency and integration requirements, foreign nationals may apply for Italian citizenship through naturalization; those with Italian ancestry may follow a faster route depending on their documentation.
 
-**5. Name:** National Visa (Long-Stay Visa for Non-EU Nationals)
+#### 5. National Visa (Long-Stay Visa for Non-EU Nationals)
 
 - **Duration:** 3 months
 - **Requirements:**
@@ -1914,12 +1961,12 @@ Single person (1): $1,005.8
 
 - **Description:** This long-stay type visa enables non-EU nationals to travel to Italy for stays longer than 90 days; once in Italy, they must obtain a residence permit (Permesso di Soggiorno) to live and/or study/work legally.
 
-## **Source(s):** <u>https://internationalliving.com/countries/italy/visa/</u>
+- **Source(s):** [International Living](https://internationalliving.com/countries/italy/visa/)
 
 - **Visa Easiness Category:** Difficult
 - **a. Description:** Retirees generally need to demonstrate sufficient independent income and meet accommodation, insurance, and other long-stay visa requirements. The application process can be documentation-intensive, and employment is generally not permitted under the elective residence route.
 
-## **11. Language and Integration:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Italian
 - **Demographic: -** Italian: 90%
@@ -1929,15 +1976,15 @@ Single person (1): $1,005.8
   - Spanish: 11%
 
 - **a. Description:** This identifies the primary languages spoken in Italy and the degree of multilingualism present in the population. Italian is the dominant national language, while notable portions of the population possess varying levels of English, French, and Spanish proficiency, reflecting Italy’s cultural ties, tourism influence, and educational patterns.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Italy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Italy)
 
-## **12. English Proficiency:** 535
+### 12. ENGLISH PROFICIENCY: 535
 
 - Category: Moderate
 - **a. Description:** The score represents Italy’s performance on an international English-proficiency index, categorizing the country as having a moderate level of English skills. This indicates that, while many Italians can communicate in English, overall proficiency remains at a mid-range competency level.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. Property Prices:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $650.97
@@ -1949,11 +1996,11 @@ Single person (1): $1,005.8
 
 property. This helps estimate affordability for both renters and potential homeowners.
 
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Italy</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Italy)
 
-<u>https://tinyurl.com/ybz79phr</u>
+[Source Reference](https://tinyurl.com/ybz79phr)
 
-## **14. Cultural and Political Stability:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 54
 
@@ -1964,22 +2011,22 @@ property. This helps estimate affordability for both renters and potential homeo
   - Category: Stable
 
 - **a. Description:** These metrics reflect Italy’s governance environment and institutional stability. A moderate CPI score indicates a mid-level perception of public-sector corruption, while the stable FSI rating signals resilience in political, social, and economic structures relative to global benchmarks.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. Religion: -** Christianity: 75.77%
+### 15. RELIGION: -** Christianity: 75.77%
 
-&#x20; - Islam: 4.63%
+- Islam: 4.63%
 
-      - Jews: 0.04%
+  - Jews: 0.04%
 
-      - Non-Religious: 18.69%
+  - Non-Religious: 18.69%
 
 - **a. Description:** These figures summarize Italy’s religious composition, showing that Christianity primarily Roman Catholicism remains the predominant faith, while smaller communities identify with Islam, Judaism, or no religion. This breakdown provides insight into Italy’s cultural and social identity.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?CONTINENT=0\&u=115c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?CONTINENT=0&u=115c&u=23r)
 
-**16. Tax rates:**
+### 16. TAX RATES
 
 - Personal Income Tax (IRPEF): 23% – 43%
 - Value-Added Tax (VAT/IVA): 22%
@@ -1988,64 +2035,64 @@ property. This helps estimate affordability for both renters and potential homeo
 - Capital Gain: 26%
 
   - **a. Description** : Italy’s tax system features progressive national income tax rates for residents, augmented by Continental and municipal levies, reaching a combined top rate around mid-40 percent for higher incomes. Companies are generally taxed at 24%, with special reduced conditions available. Consumption is taxed via a 22% standard VAT rate with lower bands for selected goods and services. Inheritance/gift tax privileges direct descendants with thresholds up to €1 million before applying low rates of 4%-6%. Property tax obligations for second homes and luxury properties vary by location and are charged on cadastral value.
-  - **b. Source(s):** <u>https://www.expatica.com/it/finance/taxes/taxes-in-italy-79671/</u>
+  - **b. Source(s):** [Expatica](https://www.expatica.com/it/finance/taxes/taxes-in-italy-79671/)
 
-<u>https://taxsummaries.pwc.com/malaysia/individual/other-taxes</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/malaysia/individual/other-taxes)
 
-<u>https://taxsummaries.pwc.com/italy</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/italy)
 
-## **Chapter 10: THAILAND (Data Fields and Values)**
+## Chapter 10: Thailand (Data Fields and Values)
 
-**1. Country:** Thailand
+### 1. COUNTRY: Thailand
 
 - **a. Description:** Ultra low cost of living and excellent healthcare system distinguish Thailand; tropical and adventurous option.
-- **b. Source(s):** <u>https://internationalliving.com/countries/thailand/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/thailand/)
 
-**2. CONTINENT:** Asia
+### 2. CONTINENT: Asia
 
 - **a. Description:** Indicates that Thailand is located within the Asian continent, placing it geographically in Southeast Asia.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Thailand</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Thailand)
 
-**3. POPULATION:** 68,200,824
+### 3. POPULATION: 68,200,824
 
 - **a. Description:** Represents the total number of people living in Thailand as reported by the referenced source.
-- **b. Source(s):** <u>https://internationalliving.com/countries/thailand/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/thailand/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 249,951
 - **Category:** Low
 - **a. Description:** Reflects the estimated number of foreign nationals living in Thailand; the size is categorized as low compared to global expat populations.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. Climate and Environment:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 26.5°C
 - **Max Temperature (Hottest Temp):** 45.4°C
 - **Min Temperature (Coolest Temp):** -1.4°C
 - **a. Description:** Thailand experiences a tropical climate characterized by consistently warm temperatures year-round, with very hot peak temperatures and mild to cool minimums in certain Continents.
-- **b. Source(s):** <u>https://tradingeconomics.com/thailand/temperature</u>
+- **b. Source(s):** [Trading Economics](https://tradingeconomics.com/thailand/temperature)
 
-<u>https://tinyurl.com/4h2dc68p</u>
+[Source Reference](https://tinyurl.com/4h2dc68p)
 
-## **6. Healthcare Quality:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 77.3
 - **a. Description:** The healthcare index score reflects public perceptions of Thailand’s healthcare system in areas such as accessibility, quality, and efficiency, with a score of 77.3 indicating strong overall performance.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 19.61
 - **a. Description:** Represents the expected additional years of life for individuals at age 65 in Thailand, reflecting general health outcomes and healthcare effectiveness.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 364.4
 - **a. Description:** Indicates the average annual amount spent on healthcare per person in Thailand, covering public and private health expenditures.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=THA</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=THA)
 
-**7. Cost of living:**
+### 7. COST OF LIVING
 
 - **index:** 35.3
 - **a. Description:** This cost-of-living index shows that Thailand has relatively low general living expenses compared to many countries globally.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): <mark>$2,183.0</mark>
 
 Single person (1): $598.4
@@ -2054,33 +2101,33 @@ Single person (1): $598.4
 
 patterns for both a family of four and a single individual in Thailand.
 
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Thailand</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Thailand)
 
   - **Groceries Index:** 41.5
 
 - **a. Description:** Reflects the relative cost of food and grocery items compared to global benchmarks, indicating moderate affordability.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 22.0
 
 - **a. Description:** Indicates the relative cost of dining out in Thailand, showing that restaurant prices are significantly lower than in many other countries.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. Safety Index:** 63.2
+### 8. SAFETY INDEX: 63.2
 
 - **a. Description:** A safety index score of 63.2 suggests Thailand is perceived as generally safe, with reasonably low levels of crime and good overall security conditions.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. Crime Index:** 36.8
+### 9. CRIME INDEX: 36.8
 
 - **a. Description:** A crime index score of 36.8 reflects a relatively low perception of crime, indicating overall moderate safety with some localized risks depending on Continent.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**10. Visa and Residency**
+### 10. VISA AND RESIDENCY
 
-## **7. Visa and Residency**
+#### 1. Visa and Residency
 
-**1. Name:** Non-Immigrant O Visa (Retirement Visa)
+#### 1. Non-Immigrant O Visa (Retirement Visa)
 
 - **Duration:** 1 year
 - **Requirements:**
@@ -2091,7 +2138,7 @@ patterns for both a family of four and a single individual in Thailand.
 
 - **Description:** A long-term visa for retirees aged 50+ who wish to live in Thailand; it does not allow employment and requires proof of insurance and clean legal status.
 
-**2. Name:** Long-Term Resident Visa
+#### 2. Long-Term Resident Visa
 
 - **Duration:** 10 years
 - **Requirements:**
@@ -2102,7 +2149,7 @@ patterns for both a family of four and a single individual in Thailand.
 
 - **Description:** A long-stay visa option for applicants 50+ who meet higher financial thresholds and insurance requirements, allowing extended residency in Thailand.
 
-**3. Name:** Thailand Elite Visa
+#### 3. Thailand Elite Visa
 
 - **Duration:** 20 years
 - **Requirements:**
@@ -2112,7 +2159,7 @@ patterns for both a family of four and a single individual in Thailand.
 
 - **Description:** A premium long-term visa scheme requiring membership in the Thailand Elite programme allows extended stays for up to five or ten years depending on the plan.
 
-**4. Name:** Wealthy Pensioner Visa
+#### 4. Wealthy Pensioner Visa
 
 - **Duration:** 10 years
 - **Requirements:**
@@ -2123,7 +2170,7 @@ patterns for both a family of four and a single individual in Thailand.
 
 - **Description:** A specialized long-term residency visa for affluent retirees or pensioners who wish to live in Thailand, with higher income or investment thresholds and health/insurance prerequisites.
 
-**5. Name:** Permanent Residency
+#### 5. Permanent Residency
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -2134,7 +2181,7 @@ patterns for both a family of four and a single individual in Thailand.
 
 - **Description:** The pathway to indefinite residence in Thailand for select candidates who meet criteria for skills, investment, or long-term commitment; limited availability, with language and financial prerequisites.
 
-**Source(s):** <u>https://internationalliving.com/countries/thailand/thailand-visa-information/</u>
+**Source(s):** [International Living](https://internationalliving.com/countries/thailand/thailand-visa-information/)
 
 - **Visa Easiness Category:** Super Easy
 
@@ -2142,7 +2189,7 @@ patterns for both a family of four and a single individual in Thailand.
 
 visa routes based on age and financial qualifications. Applicants must meet the relevant income or deposit requirements, insurance conditions where applicable, and renewal rules.
 
-## **11. Language and Integration:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Thai
 - **Demographic: -** Thai: 53%
@@ -2152,17 +2199,17 @@ visa routes based on age and financial qualifications. Applicants must meet the 
   - English: 44%
 
 - **a. Description:** This data reflects the main languages spoken in Thailand, showing Thai as the dominant national language, with additional linguistic communities such as Lao and Chinese present across different Continents. The presence of English spoken by 44% indicates moderate accessibility for foreigners in urban areas, though integration still largely depends on familiarity with Thai for daily communication.
-- **b. Source(s):** <u>https://tinyurl.com/4h2dc68p</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4h2dc68p)
 
-<u>https://tinyurl.com/bddct5xf</u>
+[Source Reference](https://tinyurl.com/bddct5xf)
 
-## **12. English Proficiency:** 416
+### 12. ENGLISH PROFICIENCY: 416
 
 - Category: Very Low
 - **a. Description:** A score of 416 in the English Proficiency Index places Thailand in the “Very Low” proficiency category, indicating that the general population has limited English ability, which may pose language barriers for expats in daily interactions outside major tourist and business hubs.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. Property Prices:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $276.13
@@ -2171,37 +2218,37 @@ visa routes based on age and financial qualifications. Applicants must meet the 
 - Min purchase price: $ 2,137.75
 - Max purchase price: $ 4,079.59
 - **a. Description:** These values represent the typical rental range and average property-purchase cost in Thailand. Rental prices vary widely depending on location, with lower costs in rural areas and higher rents in major cities like Bangkok. The average buying price reflects the relative affordability of property in Thailand compared to many Western countries.
-- **b. Source(s):** <u>https://tinyurl.com/9bm8f66d</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/9bm8f66d)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Thailand</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Thailand)
 
-## **14. Cultural and Political Stability:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 **Corruption Perception Index (CPI):** 34
 
-&#x20; - Category: High
+- Category: High
 
 - **Fragile states index (FSI):** 66.2
 
   - Category: Warning
 
 - **a. Description:** A CPI score of 34 indicates a relatively high perceived level of corruption in public institutions. The FSI score of 66.2 places Thailand in the “Warning” category, suggesting moderate vulnerability to political, economic, and social pressures that can affect long-term stability and governance.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. Religion:** - Buddhist: 86.87%
+### 15. RELIGION: - Buddhist: 86.87%
 
-&#x20; - Christianity: 1.42%
+- Christianity: 1.42%
 
-      - Islam: 5.90%
+  - Islam: 5.90%
 
-      - Non-Religious: 1.82%
+  - Non-Religious: 1.82%
 
 - **a. Description:** Religion in Thailand is predominantly Buddhist, with the vast majority of the population practicing Theravada Buddhism. Minority groups include Muslims, Christians, and small non-religious communities. These religious demographics influence Thailand’s cultural norms, festivals, traditions, and social values.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?CONTINENT=0\&u=220c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?CONTINENT=0&u=220c&u=23r)
 
-**16. Tax rates:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** 0% - 35%
 - Property Transfer Tax: 2.5% - 6.3%
@@ -2209,95 +2256,95 @@ visa routes based on age and financial qualifications. Applicants must meet the 
 - VAT: 7%
 - Capital Gain: 20%
 - **a. Description** : These tax rates outline how Thailand taxes income for both individuals and businesses. Personal income is taxed progressively from 0% to 35%, depending on income level. Corporate taxes apply at a standard rate of 20%, with reduced rates for small companies and specific rules for foreign companies earning income from Thai sources. Withholding taxes apply to dividends, interest, royalties, and service payments, ensuring taxes are collected at the source. Property-related taxes vary by the number of years the property has been held, with rates ranging from 5% to 35%.
-- **b. Source(s):** <u>https://taxsummaries.pwc.com/thailand/individual/other-taxes</u>
+- **b. Source(s):** [PwC Tax Summaries](https://taxsummaries.pwc.com/thailand/individual/other-taxes)
 
-<u>https://tinyurl.com/4fudh8w4</u>
+[Source Reference](https://tinyurl.com/4fudh8w4)
 
-## **CHAPTER 11: BELIZE (DATA FIELDS AND VALUES)**
+## Chapter 11: Belize (Data Fields and Values)
 
-## **17. COUNTRY:** Belize
+### 1. COUNTRY: Belize
 
 - **a. Description:** A country complimented by the lush, wild jungles of the Maya Mountains, with tumbling rivers, mysterious Maya ruins, and awe-inspiring rainforests
-- **b. Source(s):** <u>https://internationalliving.com/countries/belize/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/belize/)
 
-## **18. CONTINENT:** North America
+### 2. CONTINENT: North America
 
 - **c. Description:** This identifies the broader geographical area where the country is situated, helping contextualize its cultural, political, and economic environment.
-- **d. Source(s):** <u>https://en.wikipedia.org/wiki/Belize</u>
+- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Belize)
 
-## **19. POPULATION:** 353,858
+### 3. POPULATION: 353,858
 
 - **a. Description:** This provides the total number of people residing in the country, offering insight into demographic scale and population density.
-- **b. Source(s):** <u>https://internationalliving.com/countries/belize/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/belize/)
 
-## **20. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 43,023
 - **Category:** Low
 
   - **a. Description:** This classification summarizes the relative status or level for this metric, indicating how the country compares within global or Continental benchmarks.
-  - **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+  - **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **21. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 25.21°C
 - **Max Temperature (Hottest Temp):** 32°C
 - **Min Temperature (Coolest Temp):** 21°C
 - **c. Description:** This indicates the lowest average temperature typically recorded, reflecting the country's cooler seasonal climate patterns.
-- **d. Source(s):** <u>https://internationalliving.com/countries/belize/</u>
+- **d. Source(s):** [International Living](https://internationalliving.com/countries/belize/)
 
-<u>https://tradingeconomics.com/belize/temperature</u>
+[Trading Economics](https://tradingeconomics.com/belize/temperature)
 
-<u>https://www.timeanddate.com/weather/belize/belize-city/climate</u>
+[Time and Date](https://www.timeanddate.com/weather/belize/belize-city/climate)
 
-## **22. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 **Index** : 47.37
 
 - **c. Description:** This numerical index reflects comparative performance or conditions related to this category, enabling standardized cross‑country evaluation.
-- **d. Source(s):** <u>https://www.numbeo.com/health-care/country\_result.jsp?country=Belize\&utm</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/health-care/country_result.jsp?country=Belize&utm)
 - **Average Life Expectancy at 65:** 15.42
 - **c. Description:** This measures the average number of additional years a person aged 65 is expected to live, indicating the quality of senior health and longevity.
-- **d. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 310.2
 - **c. Description:** This shows the average amount spent per person on healthcare, providing insight into the country’s investment in medical services.
-- **d. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=BLZ</u>
+- **d. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=BLZ)
 
-## **23. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 42.3
 - **a. Description:** This explains the significance of this metric within the country profile, clarifying how it contributes to understanding national conditions.
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
   - **Amount Per Month:** Family of four (4): $2,829.1
 
 Single person (1): $790.8
 
 - **c. Description:** This represents the estimated monthly cost of living for one individual, capturing typical expenses such as housing, food, and utilities.
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Belize</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Belize)
 
   - **Groceries Index:** 47.5
 
 - **c. Description:** This numerical index reflects comparative performance or conditions related to this category, enabling standardized cross‑country evaluation.
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 33.8
 - **c. Description:** This numerical index reflects comparative performance or conditions related to this category, enabling standardized cross‑country evaluation.
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-## **24. SAFETY INDEX:** 47.9
+### 8. SAFETY INDEX: 47.9
 
 - **a. Description:** This index evaluates overall safety conditions, including crime levels and perceived security, offering insight into public safety realities.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **25. CRIME INDEX:** 52.1
+### 9. CRIME INDEX: 52.1
 
 - **a. Description:** This index quantifies the prevalence and severity of criminal activity, helping assess general security risks in the country.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **26. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-## **1. Name:** Visitor’s Permit (Tourist Visa)
+#### 1. Visitor’s Permit (Tourist Visa)
 
 - **Duration:** 30 days
 - **Requirements:**
@@ -2309,7 +2356,7 @@ Single person (1): $790.8
 
 - **Description:** Standard entry permit for visitors from eligible countries; allows stays of up to 30 days, with the option to renew monthly for \~US$100 at an immigration office.
 
-**2. Name:** Digital Nomad Visa
+#### 2. Digital Nomad Visa
 
 - **Duration** : 6 months
 - **Requirements:**
@@ -2320,7 +2367,7 @@ Single person (1): $790.8
 
 - **Description:** A long-stay visa tailored for remote workers whose income is derived from outside Belize; enables living in Belize for up to six months (or more) under eligibility conditions.
 
-## **3. Name:** Qualified Retirement Program (QRP)
+#### 3. Qualified Retirement Program (QRP)
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -2331,7 +2378,7 @@ Single person (1): $790.8
 
 - **Description:** A residency program designed for retirees with sufficient income; allows indefinite stay in Belize under conditions, with benefits such as duty-free importation of vehicle and personal items in the first year.
 
-**4. Name:** Permanent Residency
+#### 4. Permanent Residency
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -2341,7 +2388,7 @@ Single person (1): $790.8
 
 - **Description:** A pathway to indefinite residency in Belize that becomes available after just one year of legal stay under specified conditions; simplifies application for work permits, bank services and more.
 
-**5. Name:** Citizenship by Naturalization
+#### 5. Citizenship by Naturalization
 
 - **Duration:** Permanent (Citizenship)
 - **Requirements:**
@@ -2351,7 +2398,7 @@ Single person (1): $790.8
 
 - **Description:** After five years as a permanent resident and satisfying residence requirements, foreign nationals may apply for Belizean citizenship and passport under naturalization.
 
-**Source:** <u>https://internationalliving.com/countries/belize/belize-visa-and-residency-information/</u>
+**Source:** [International Living](https://internationalliving.com/countries/belize/belize-visa-and-residency-information/)
 
 - **Visa Easiness Category:** Super Easy
 
@@ -2359,7 +2406,7 @@ Single person (1): $790.8
 
 demonstrate qualifying retirement income and meet age, financial, and documentation conditions. The programme can provide a structured route to long-term residence.
 
-## **27. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** English
 - **Demographic: -** English: 75.5%
@@ -2370,15 +2417,15 @@ demonstrate qualifying retirement income and meet age, financial, and documentat
   - Chinese: 0.4%
 
 - **a. Description:** This explains the significance of this metric within the country profile, clarifying how it contributes to understanding national conditions.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Belize</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Belize)
 
-## **28. ENGLISH PROFICIENCY: Null**
+### 12. ENGLISH PROFICIENCY: Null
 
 - Category: Null
 - **a. Description: null**
 - **b. Source(s): null**
 
-## **29. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $ 476.87
@@ -2387,11 +2434,11 @@ demonstrate qualifying retirement income and meet age, financial, and documentat
 - Min purchase price: $1,383.16
 - Max purchase price: $1,445.49
 - **c. Description:** This indicates the average market price for purchasing property, reflecting real‑estate affordability in the country.
-- **d. Source(s):** <u>https://www.properstar.co.nz/belize/house-price</u>
+- **d. Source(s):** [Properstar](https://www.properstar.co.nz/belize/house-price)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Belize</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Belize)
 
-## **30. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI): null**
 
@@ -2402,22 +2449,22 @@ demonstrate qualifying retirement income and meet age, financial, and documentat
   - Category: Stable
 
 - **c. Description:** This classification summarizes the relative status or level for this metric, indicating how the country compares within global or Continental benchmarks.
-- **d. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **d. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-## **31. RELIGION: - Christianity:** 91.49%
+### 15. RELIGION: - Christianity:** 91.49%
 
 - **Islam:** 0.64%
 
-\- \*\*Hindus:\*\* 2.57%
+\- **Hindus:** 2.57%
 
-      - \*\*Baha’is:\*\* 2.59%
+      - **Baha’is:** 2.59%
 
-      - \*\*Non-Religious:\*\* 0.58%
+      - **Non-Religious:** 0.58%
 
 - **a. Description:** This shows the proportion of the population that identify with any or no religion, highlighting cultural and belief‑system diversity.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?CONTINENT=0\&u=23c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?CONTINENT=0&u=23c&u=23r)
 
-## **32. TAX RATES:**
+### 16. TAX RATES
 
 - Personal Income Tax: 25%
 - Capital Gain Tax: null
@@ -2425,35 +2472,35 @@ demonstrate qualifying retirement income and meet age, financial, and documentat
 - Property Taxes: 1% - 1.5%
 - VAT: Null (Although Belize has a general sales tax of 12.5%)
 - **c. Description** : Belize applies a flat personal income tax rate of 25% to taxable income above the exemption threshold, and it does not impose a separate capital gains tax. Property transfer tax stands at 5% for buyers, with additional typical closing costs. Annual property taxes on undeveloped land range from 1% to 1.5% of land value, with very low taxes on developed residential properties.
-- **d. Source(s):** <u>https://internationalliving.com/countries/belize/taxes/</u>
+- **d. Source(s):** [International Living](https://internationalliving.com/countries/belize/taxes/)
 
-<u>https://tradingeconomics.com/belize/sales-tax-rate</u>
+[Trading Economics](https://tradingeconomics.com/belize/sales-tax-rate)
 
-## **CHAPTER 12: CZECH REPUBLIC (DATA FIELDS AND VALUES)**
+## Chapter 12: Czech Republic (Data Fields and Values)
 
-**1. COUNTRY:** Czech Republic
+### 1. COUNTRY: Czech Republic
 
 - **a. Description:** Czech Republic, also called Czechia, landlocked country located in central Europe. It comprises the historical provinces of Bohemia and Moravia along with the southern tip of Silesia, collectively often called the Czech Lands
-- **b. Source(s):** <u>https://internationalliving.com/countries/czech-republic/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/czech-republic/)
 
-**2. CONTINENT:** Europe
+### 2. CONTINENT: Europe
 
 - **a. Description:** This identifies the broader geographical area where the country is situated, helping contextualize its cultural, political, and economic environment.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Czech\_Republic</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Czech_Republic)
 
-**3. POPULATION:** 10,649,800
+### 3. POPULATION: 10,649,800
 
 - **a. Description:** This provides the total number of people residing in the country, offering insight into demographic scale and population density.
-- **b. Source(s):** <u>https://internationalliving.com/countries/czech-republic/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/czech-republic/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 215,879
 - **Category:** Low
 - **a. Description:** This classification summarizes the relative status of expat community size, indicating how the country compares within global or Continental benchmarks.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Continental
 - **Average Temperature:** 20°C
@@ -2461,15 +2508,15 @@ demonstrate qualifying retirement income and meet age, financial, and documentat
 - **Min Temperature (Coolest Temp):** 5,49°C
 - **a. Description:** This indicates the lowest, highest and average temperature typically recorded, reflecting the country's cooler seasonal climate patterns.
 
-  - **b. Source(s):** <u>https://tinyurl.com/mr745wnn</u>
+  - **b. Source(s):** [Source Reference](https://tinyurl.com/mr745wnn)
 
-<u>https://tradingeconomics.com/czech-republic/temperature</u>
+[Trading Economics](https://tradingeconomics.com/czech-republic/temperature)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 75.65
 - **a. Description:** This numerical index reflects comparative performance or conditions related to healthcare quality, enabling standardized cross‑country evaluation.
-- **b. Source(s):** <u>https://tinyurl.com/5cf944r6</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/5cf944r6)
 
   - **Average Life Expectancy at 65:** 18.66
 
@@ -2477,7 +2524,7 @@ demonstrate qualifying retirement income and meet age, financial, and documentat
 
 live, indicating the quality of senior health and longevity.
 
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 
   - **Health Expenditure Per Capita ($):** 2,498.5
 
@@ -2485,45 +2532,45 @@ live, indicating the quality of senior health and longevity.
 
 country’s investment in medical services.
 
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=CZE</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=CZE)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
-&#x20; - \*\*index:\*\* 48.2
+- **index:** 48.2
 
 - **a. Description:** This explains the significance of this metric within the country profile, clarifying how it contributes to understanding national conditions.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Amount Per Month:** Family of four (4): $3,066.2
 
 Single person (1): $904.4
 
 - **a. Description:** This represents the estimated monthly cost of living for one individual and family of four (4), capturing typical expenses such as housing, food, and utilities aside rent.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Czech+Republic</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Czech+Republic)
 
   - **Groceries Index:** 46.4
 
 - **a. Description:** This numerical index reflects comparative performance or conditions related to Groceries index, enabling standardized cross‑country evaluation.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 37.9
 
 - a. **Description:** This numerical index reflects comparative performance or conditions related to Restaurant Index, enabling standardized cross‑country evaluation.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 73.4
+### 8. SAFETY INDEX: 73.4
 
 - **a. Description:** This index evaluates overall safety conditions, including crime levels and perceived security, offering insight into public safety realities.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 26.6
+### 9. CRIME INDEX: 26.6
 
 - **a. Description:** This index quantifies the prevalence and severity of criminal activity, helping assess general security risks in the country.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Schengen Visa (Type C)
+#### 1. Schengen Visa (Type C)
 
 - **Duration:** 3 months
 - **Requirements:**
@@ -2533,7 +2580,7 @@ Single person (1): $904.4
 
 - **Description:** A short stay visa that allows eligible foreign nationals to enter the Czech Republic and stay for up to 90 days within the Schengen Area for the listed purposes.
 
-**2. Name:** Long-Term Visa (Type D)
+#### 2. Long-Term Visa (Type D)
 
 - **Duration:** 1 Year
 - **Requirements:**
@@ -2544,7 +2591,7 @@ Single person (1): $904.4
 
   - **Description:** A visa issued to third-country nationals wishing to stay in the Czech Republic for longer than 90 days up to one year under a defined purpose, allowing limited eligibility to travel in the rest of the Schengen Area.
 
-**3. Name:** Long-Term Residence Permit (via Long-Term Visa)
+#### 3. Long-Term Residence Permit (via Long-Term Visa)
 
 - **Duration:** Long Term
 - **Requirements:**
@@ -2556,7 +2603,7 @@ investment, family unification, study, scientific research, or stay of persons w
 
 - **Description:** A route whereby foreign nationals enter the Czech Republic under a long-term visa and then obtain a residence permit allowing them to stay for a longer term under specific categories like work, study or family.
 
-**4. Name:** Permanent Residence Permit
+#### 4. Permanent Residence Permit
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -2565,12 +2612,12 @@ investment, family unification, study, scientific research, or stay of persons w
 
 - **Description:** A permit that grants indefinite residency in the Czech Republic after eligibility, enabling long-term stay under the permanent residence regime.
 
-**Source:** <u>https://mzv.gov.cz/jnp/en/information\_for\_aliens/types\_of\_visas/index.html</u>
+**Source:** [Mzv](https://mzv.gov.cz/jnp/en/information_for_aliens/types_of_visas/index.html)
 
 - **Visa Easiness Category:** Difficult
 - **a. Description:** Retirees may face additional challenges because the country does not offer a straightforward, dedicated retirement visa equivalent to those in some popular retirement destinations. Applicants must identify an appropriate legal basis for long-term residence and satisfy its conditions.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Czech
 - **Demographic:** - Czech: 95.4%
@@ -2579,17 +2626,17 @@ investment, family unification, study, scientific research, or stay of persons w
   - English: 50.65%
 
 - a. **Description:** This explains the significance of this metric within the country profile, clarifying how it contributes to understanding national conditions.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_English-speaking\_population</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_English-speaking_population)
 
-<u>https://en.wikipedia.org/wiki/Demographics\_of\_the\_Czech\_Republic</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Demographics_of_the_Czech_Republic)
 
-## **12. ENGLISH PROFICIENCY:** 565
+### 12. ENGLISH PROFICIENCY: 565
 
 - Category: High
 - **a. Description:** This classification summarizes the relative status of high level of English proficiency, indicating how the country compares within global or Continental benchmarks.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -2600,13 +2647,13 @@ investment, family unification, study, scientific research, or stay of persons w
   - Max purchase price: $5,582.17
 
 - **a. Description:** This indicates the average market price for renting and purchasing property, reflecting real‑estate affordability in the country.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Czech+Republic</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Czech+Republic)
 
-<u>https://csu.gov.cz/prices-of-real-estate?pocet=10\&start=0\&podskupiny=014\&razeni=-</u>
+[Czech Statistical Office](https://csu.gov.cz/prices-of-real-estate?pocet=10&start=0&podskupiny=014&razeni=-)
 
-- <u>datumVydani</u>
+- datumVydani
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 56
 
@@ -2617,22 +2664,22 @@ investment, family unification, study, scientific research, or stay of persons w
   - Category: Stable
 
 - **a. Description:** This classification summarizes the corruption perception index and the fragile states index, indicating how the country compares within global or Continental benchmarks.
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 34.98%
+### 15. RELIGION: -** Christianity: 34.98%
 
-&#x20; - Islam: 0.13%
+- Islam: 0.13%
 
-      - Buddhist: 0.48%
+  - Buddhist: 0.48%
 
-      - Non-Religion: 64.27%
+  - Non-Religion: 64.27%
 
 - a. **Description:** This explains the significance of this metric within the country profile, clarifying how it contributes to understanding national conditions in terms of religion.
-- b. **Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=65c\&u=23r</u>
+- b. **Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=65c&u=23r)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 **1. Personal Income Tax:** 15% - 23%
 
@@ -2648,51 +2695,51 @@ investment, family unification, study, scientific research, or stay of persons w
 
 Property tax varies by structure and land use, with buildings taxed per square metre and agricultural land at 0.75%.
 
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Taxation\_in\_the\_Czech\_Republic</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Taxation_in_the_Czech_Republic)
 
-## **CHAPTER 13: ECUADOR (DATA FIELDS AND VALUES)**
+## Chapter 13: Ecuador (Data Fields and Values)
 
-**1. COUNTRY:** Ecuador
+### 1. COUNTRY: Ecuador
 
-&#x20; - \*\*a. Description:\*\* Ecuador is a representative democratic presidential republic and a developing country whose economy is highly dependent on exports of commodities, primarily petroleum and agricultural products.
+- **a. Description:** Ecuador is a representative democratic presidential republic and a developing country whose economy is highly dependent on exports of commodities, primarily petroleum and agricultural products.
 
-- **b. Source(s):** <u>https://internationalliving.com/countries/ecuador/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/ecuador/)
 
-**2. CONTINENT:** South America
+### 2. CONTINENT: South America
 
 - **a. Description:** This identifies the broader geographical area where the country is situated, helping contextualize its cultural, political, and economic environment.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Ecuador</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Ecuador)
 
-**3. POPULATION:** 16,080,778
+### 3. POPULATION: 16,080,778
 
-&#x20; - \*\*a. Description:\*\* This provides the total number of people residing in the country, offering insight into demographic scale and population density.
+- **a. Description:** This provides the total number of people residing in the country, offering insight into demographic scale and population density.
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/ecuador/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/ecuador/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 490,267
 - **Category:** Low
 - **a. Description:** This classification summarizes the relative status of expat community size, indicating how the country compares within global or Continental benchmarks.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 21.24°C
 - **Max Temperature (Hottest Temp):** 21.5°C
 - **Min Temperature (Coolest Temp):** 19.7°C
 - **a. Description:** This indicates the lowest, highest and average temperature typically recorded, reflecting the country's cooler seasonal climate patterns.
-- **b. Source(s):** <u>https://tradingeconomics.com/ecuador/temperature</u>
+- **b. Source(s):** [Trading Economics](https://tradingeconomics.com/ecuador/temperature)
 
-<u>https://www.climatestotravel.com/temperatures/ecuador</u>
+[Climatestotravel](https://www.climatestotravel.com/temperatures/ecuador)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
-&#x20; - \*\*Index\*\* : 78.0
+- **Index** : 78.0
 
 - **a. Description:** This numerical index reflects comparative performance or conditions related to this category, enabling standardized cross‑country evaluation.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
   - **Average Life Expectancy at 65:** 18.75
 
@@ -2700,64 +2747,64 @@ Property tax varies by structure and land use, with buildings taxed per square m
 
 live, indicating the quality of senior health and longevity
 
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 494.3
 - **a. Description:** This shows the average amount spent per person on healthcare, providing insight into the country’s investment in medical services.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=ECU</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=ECU)
 
-## **7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 **index:** 29.3
 
 - **a. Description:** This index reflects Ecuador’s overall cost of living relative to global benchmarks. A score of 29.3 indicates that everyday expenses such as housing, food, transportation, and services are comparatively low, positioning the country as more affordable than many international destinations.
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
   - **Amount Per Month:** Family of four (4): $1,893.3
 
 Single person (1): $513.0
 
 - **a. Description:** This figure represents the estimated monthly expenses required to maintain a moderate standard of living. It covers essential costs including groceries, utilities, transportation, and basic leisure activities. The significant difference between family and single-person expenses highlights how household size influences overall cost efficiency in Ecuador.
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Ecuador</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Ecuador)
 
     - **Groceries Index:** 32.3
 
   - a. **Description:** This index measures the relative cost of purchasing common food and household grocery items in Ecuador. A score of 32.3 indicates that groceries are generally inexpensive compared to global norms, suggesting strong affordability for both residents and expatriates.
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
     - **Restaurant Index:** 24.2
 
   - **a. Description:** This index reflects the typical prices of eating out in Ecuador, including meals at both casual and mid-range restaurants. A score of 24.2 indicates notably low dining costs, making restaurant meals more affordable than in many other countries.
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 37.4
+### 8. SAFETY INDEX: 37.4
 
-&#x20; - \*\*a. Description:\*\* This index reflects the general perception of safety within the country, including factors such as the likelihood of crime, personal security, and public confidence in day-to-day safety. A score of 37.4 indicates a relatively low safety level, suggesting that residents and visitors may experience moderate to frequent concerns about security in certain areas.
+- **a. Description:** This index reflects the general perception of safety within the country, including factors such as the likelihood of crime, personal security, and public confidence in day-to-day safety. A score of 37.4 indicates a relatively low safety level, suggesting that residents and visitors may experience moderate to frequent concerns about security in certain areas.
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 62.6
+### 9. CRIME INDEX: 62.6
 
-&#x20; - \*\*a. Description:\*\* This index represents the overall level of crime as perceived by residents, capturing experiences with petty crime, violent crime, vandalism, and general law-and-order concerns. A score of 62.6 places the country in a higher crime range, indicating that criminal activity is considered prevalent and may significantly impact quality of life and safety perceptions.
+- **a. Description:** This index represents the overall level of crime as perceived by residents, capturing experiences with petty crime, violent crime, vandalism, and general law-and-order concerns. A score of 62.6 places the country in a higher crime range, indicating that criminal activity is considered prevalent and may significantly impact quality of life and safety perceptions.
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Visitor’s Permit (Tourist Permit Visa)
+#### 1. Visitor’s Permit (Tourist Permit Visa)
 
 - **Duration:** 1 Year
 -
 
-&#x20; - \*\*Requirements:\*\*
+- **Requirements:**
 
-         - Citizens of the U.S., Canada and most EU countries: valid passport, proof of return travel, sufficient funds.
+        - Citizens of the U.S., Canada and most EU countries: valid passport, proof of return travel, sufficient funds.
 
-         - Tourist permit valid up to 90 days within a 12-month period.
+        - Tourist permit valid up to 90 days within a 12-month period.
 
 - **Description:** Entry permit to visit Ecuador for up to 90 days in a 12-month period for eligible nationals; not designed for long-term residency.
 
-**2. Name:** Retirement / Rentista Visa (Long-Term Temporary Visa)
+#### 2. Retirement / Rentista Visa (Long-Term Temporary Visa)
 
  **Duration:** 2 years
 
@@ -2769,7 +2816,7 @@ Single person (1): $513.0
 
 - **Description:** Long-term visa route for people with sufficient passive income (retirement or investment-based) allowing residence in Ecuador for two years with renewal once.
 
-**3. Name:** Investor Visa (Long-Term Temporary Visa)
+#### 3. Investor Visa (Long-Term Temporary Visa)
 
 - **Duration:** 2 years
 - **Requirements:**
@@ -2778,7 +2825,7 @@ Single person (1): $513.0
 
 - **Description:** Residency route for foreign investors willing to commit capital in Ecuador in real estate, business or bank deposit; enables two-year residency with potential renewal.
 
-## **4. Name:** Permanent Residency
+#### 4. Permanent Residency
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -2788,7 +2835,7 @@ Single person (1): $513.0
 
 - **Description:** Pathway to indefinite residency in Ecuador for those who meet stay and eligibility criteria after their temporary visa period.
 
-**5. Name:** Citizenship by Naturalization
+#### 5. Citizenship by Naturalization
 
 -
 -
@@ -2800,12 +2847,12 @@ Single person (1): $513.0
 
 - **Description:** Full citizenship route in Ecuador allowing dual nationality, available after meeting residency and integration criteria; grants full rights as Ecuadorian citizen.
 
-**Source:** <u>https://internationalliving.com/countries/ecuador/visa/</u>
+**Source:** [International Living](https://internationalliving.com/countries/ecuador/visa/)
 
 - **Visa Easiness Category:** Easy
 - **a. Description:** Ecuador offers residency pathways that may suit retirees, including a pensioner visa for applicants who meet the applicable qualifying pension income and documentation requirements.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 93%
@@ -2815,17 +2862,17 @@ Single person (1): $513.0
       - English: 10%
 
 - **a. Description:** This outlines the linguistic landscape of the country, highlighting both the official language and the distribution of commonly spoken languages. The dominance of Spanish (93%) reflects strong national linguistic cohesion, while the presence of indigenous languages such as Quechua indicates cultural diversity. The share of English speakers (10%) provides insight into how easily expatriates may integrate socially and navigate daily interactions.
-- **b. Source(s):** <u>https://www.indexmundi.com/ecuador/languages.html</u>
+- **b. Source(s):** [Indexmundi](https://www.indexmundi.com/ecuador/languages.html)
 
-  - <u>https://www.quora.com/What-percentage-of-people-in-Ecuador-speak-English</u>
+  - [Quora](https://www.quora.com/What-percentage-of-people-in-Ecuador-speak-English)
 
-## **12. ENGLISH PROFICIENCY:** 467
+### 12. ENGLISH PROFICIENCY: 467
 
 - Category: Low
 - **a. Description:** This proficiency score reflects the country’s ranking on an international Englishlanguage skills assessment. A score of 467, categorized as “Low,” indicates that the general population has limited English proficiency, which may affect communication ease for expatriates, international business operations, and access to English-language services.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -2837,9 +2884,9 @@ Single person (1): $513.0
 - Max purchase price: $1,492.25
 - **a. Description:** These figures provide an overview of real estate affordability within the country. The rent range highlights typical monthly costs for housing, while the average property purchase price illustrates broader market conditions for buyers. Together, these values help determine the financial requirements for accommodation and long-term settlement.
 
-**b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Ecuador</u>
+**b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Ecuador)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 32
 
@@ -2850,22 +2897,22 @@ Single person (1): $513.0
   - Category: Warning
 
 - **a. Description:** This section evaluates the country’s governance environment and institutional stability. The Corruption Perception Index (CPI) score of 32, categorized as “High,” indicates notable concerns regarding public-sector corruption. Meanwhile, the Fragile States Index (FSI) score of 68.0, categorized as “Warning,” reflects moderate vulnerability to political, economic, and social pressures. Combined, these metrics provide a snapshot of the nation’s political reliability and societal resilience.
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 94.75%
+### 15. RELIGION: -** Christianity: 94.75%
 
-&#x20; - Islam: 0.01%
+- Islam: 0.01%
 
-      - Buddhist: 0.11%
+  - Buddhist: 0.11%
 
-      - Non-Religious: 4.08%
+  - Non-Religious: 4.08%
 
 - **a. Description:** These values represent the country’s religious composition, illustrating the predominant role of Christianity while also reflecting smaller communities of other faiths and those who identify as non-religious. This data helps explain cultural norms, societal values, and the general religious climate of the country.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?CONTINENT=0\&u=72c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?CONTINENT=0&u=72c&u=23r)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - Personal Income Tax: 5% - 35%
 - Sales Tax / Value-Added Tax (VAT): 12%
@@ -2874,92 +2921,92 @@ Single person (1): $513.0
 - Property Transfer Tax: 0.5%
 
   - **a. Description** : Ecuador’s tax regime for individuals living in the country is anchored on domesticsourced income, with residents taxed progressively from 5% to 35% and an initial tax-free threshold of $11,310. A 12% VAT applies broadly to purchases, with special reimbursement provisions for seniors. Property tax for residential real estate is modest, often under $200 yearly, with age-related exemptions in place. Capital gains from real estate are subject to a 10% tax on the gain between purchase and sale values as assessed by municipal valuation.
-  - **b. Source(s):** <u>https://internationalliving.com/countries/ecuador/taxes/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/ecuador/taxes/)
 
-<u>https://taxsummaries.pwc.com/ecuador/individual/other-taxes</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/ecuador/individual/other-taxes)
 
-## **CHAPTER 14: COLUMBIA (DATA FIELDS AND VALUES)**
+## Chapter 14: Colombia (Data Fields and Values)
 
-**1. COUNTRY:** Columbia
+### 1. COUNTRY: Columbia
 
 - **a. Description:** This identifies Colombia as the nation under review, serving as the foundation for all subsequent data points related to its demographics, lifestyle, costs, risks, and quality-of-life metrics.
 
-  - **b. Source(s):** <u>https://internationalliving.com/countries/colombia/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/colombia/)
 
-**2. CONTINENT:** South America
+### 2. CONTINENT: South America
 
 - **a. Description:** This places Colombia within the South American continent, providing geographical context that influences its culture, climate, economic relations, and Continental connectivity.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Colombia</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Colombia)
 
-**3. POPULATION:** 47,220,856
+### 3. POPULATION: 47,220,856
 
 - **a. Description:** This represents the estimated total number of residents in Colombia, offering insight into the country’s demographic scale, workforce size, urbanization patterns, and potential market opportunities.
-- **b. Source(s):** <u>https://internationalliving.com/countries/colombia/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/colombia/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 682,156
 - **Category:** Low
 - **a. Description:** This figure reflects the number of foreign-born residents living in Colombia. A “Low” category indicates that while expatriates are present, they make up a relatively small share of the total population, suggesting moderate but not widespread expat integration across the country.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 26.67°C
 - **Max Temperature (Hottest Temp):** 33.3°C
 - **Min Temperature (Coolest Temp):** 18.3°F
 - **a. Description:** This section describes Colombia’s overall climate profile. As a tropical country, it maintains warm temperatures year-round, with average, maximum, and minimum temperatures indicating stable warmth with Continental variations. These conditions shape the country’s biodiversity, lifestyle patterns, and agricultural potential.
-- **b. Source(s):** <u>https://weatherspark.com/y/23310/Average-Weather-in-Colombia-Year-Round</u>
+- **b. Source(s):** [WeatherSpark](https://weatherspark.com/y/23310/Average-Weather-in-Colombia-Year-Round)
 
-<u>https://internationalliving.com/countries/colombia/</u>
+[International Living](https://internationalliving.com/countries/colombia/)
 
-<u>https://www.liveandinvestoverseas.com/country-hub/colombia/climate-in-colombia/</u>
+[Liveandinvestoverseas](https://www.liveandinvestoverseas.com/country-hub/colombia/climate-in-colombia/)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 68.9
 - **a. Description:** This index evaluates the performance of Colombia’s healthcare system, including service availability, quality of medical facilities, staff competence, and patient satisfaction. A score of 68.9 reflects a healthcare system that performs above global average standards.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 18.38
 - **a. Description:** This represents the average number of additional years a person aged 65 is expected to live, indicating the effectiveness of healthcare, lifestyle quality, and long-term public health outcomes.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 557.5
 
   - **a. Description:** This value indicates the average annual healthcare spending per person. It provides insight into the country’s financial investment in medical care and overall health-system capacity.
-  - **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=COL</u>
+  - **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=COL)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 28.0
 - **a. Description:** This index reflects Colombia’s overall cost of living compared to global standards. A score of 28.0 suggests relatively affordable daily expenses, including housing, transportation, food, and services.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $1,967.3
 
   - Single person (1): $547.2
 
 - **a. Description:** These figures estimate the typical monthly expenses for both a family and a single individual. They capture essential spending such as food, utilities, and transportation, providing a practical view of financial requirements for living in Colombia.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Colombia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Colombia)
 - **Groceries Index:** 29.4
 - a. **Description:** This index measures the relative cost of groceries and household food items. A score of 29.4 indicates that everyday food purchases are generally affordable compared to global averages.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 23.1
 - **a. Description:** This value reflects the cost of dining out across restaurants and cafés. A score of 23.1 suggests affordable meal prices, supporting a low overall cost-of-living profile.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 39.0
+### 8. SAFETY INDEX: 39.0
 
 - **a. Description:** This index captures the perceived level of safety and security within Colombia. A score of 39.0 indicates lower safety conditions, reflecting concerns about crime risk, personal security, and general public safety in some areas.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 61.0
+### 9. CRIME INDEX: 61.0
 
 - **a. Description:** This index measures the overall prevalence and severity of crime as experienced or reported by residents. A score of 61.0 places Colombia in a higher crime range, highlighting safety challenges that may influence quality of life and risk management for residents and visitors.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** V-Type Visa (Visitor / Temporary Visa)
+#### 1. V-Type Visa (Visitor / Temporary Visa)
 
  **Duration:** 6 months
 
@@ -2971,7 +3018,7 @@ Single person (1): $513.0
 
 - **Description:** A temporary visa route (V-type) for foreigners wishing to stay in Colombia for extended visits, including tourism, retirement-style living, digital nomadism or business exploration.
 
-## **2. Name:** M-Type Visa (Migrant / Long-Term Residence Visa)
+#### 2. M-Type Visa (Migrant / Long-Term Residence Visa)
 
 - **Duration:** 3 years
 - **Requirements:**
@@ -2982,7 +3029,7 @@ Single person (1): $513.0
 
 - **Description:** A long-term visa option (M-type) enabling foreign nationals to live in Colombia with secondary paths to permanent residency; covers retirees, investors and family-based migrants.
 
-**3. Name:** R-Type Visa (Resident Visa / Permanent Residency)
+#### 3. R-Type Visa (Resident Visa / Permanent Residency)
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -2992,7 +3039,7 @@ Single person (1): $513.0
 
 - **Description:** The resident visa (R-type) is designed for foreigners who have lived in Colombia on a migrant visa long-term and wish to establish indefinite residence; once granted, residents gain more freedom including work and investment rights.
 
-## **4. Name:** Citizenship by Naturalization
+#### 4. Citizenship by Naturalization
 
 - **Duration:** Permanent (Citizenship)
 - **Requirements:**
@@ -3003,12 +3050,12 @@ Single person (1): $513.0
 - Must submit forms, reason statement, address, criminal background check, translation of documents, basic knowledge of Colombia’s constitution, history, geography and Spanish language (unless over 65 or university-level education).
 - **Description:** After fulfilling long-term residency and integration requirements, foreign nationals may apply for Colombian citizenship, which gives full civil rights and broader Continental mobility.
 
-**Source:** <u>https://internationalliving.com/countries/colombia/visas-and-residency-in-colombia/</u>
+**Source:** [International Living](https://internationalliving.com/countries/colombia/visas-and-residency-in-colombia/)
 
 - **Visa Easiness Category:** Easy
 - **a. Description:** Colombia has a migrant visa pathway for qualifying pensioners. Applicants generally need to document their pension income and provide the required identity, insurance, and other supporting documents.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 99.5%
@@ -3018,17 +3065,17 @@ Single person (1): $513.0
   - Paez: 0.20%
 
 - **a. Description:** This section outlines the linguistic composition of Colombia, highlighting the dominance of Spanish as the national language while also recognizing minority indigenous languages such as Guajiro and Paez. The percentage of English speakers (3.82%) provides insight into how easily foreign residents may communicate and integrate. Together, these data points help assess cultural accessibility, linguistic diversity, and potential language barriers for expatriates.
-- **b. Source(s):** <u>https://www.ethnologue.com/country/CO/#languages</u>
+- **b. Source(s):** [Ethnologue](https://www.ethnologue.com/country/CO/#languages)
 
-<u>https://tinyurl.com/4vps2mt7 https://tinyurl.com/yc8endyz</u>
+[Source Reference](https://tinyurl.com/4vps2mt7) [Source Reference](https://tinyurl.com/yc8endyz)
 
-## **12. ENGLISH PROFICIENCY:** 480
+### 12. ENGLISH PROFICIENCY: 480
 
 - Category: Low
 - **a. Description:** This score reflects Colombia’s performance on an international English skills assessment. A score of 480, categorized as “Low,” suggests that English-language ability among the general population is limited. This may impact communication for non-Spanish-speaking expatriates, as well as influence the availability of English-speaking services and professional environments.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $327.16
@@ -3037,9 +3084,9 @@ Single person (1): $513.0
 - Min purchase price: $1,207.48
 - Max purchase price: $1,833.27
 - **a. Description:** These figures represent market trends for both rental and purchase housing costs within Colombia. The rent range indicates the approximate monthly price for accommodation, while the average property purchase price reflects broader real-estate affordability. Together, these values help evaluate the financial requirements for short-term living and long-term investment.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Colombia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Colombia)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 39
 
@@ -3050,20 +3097,20 @@ Single person (1): $513.0
   - Category: warning
 
 - **a. Description:** This section assesses Colombia’s institutional stability and governance quality. A Corruption Perception Index (CPI) score of 39 (classified as “High”) points to significant public-sector corruption concerns. Meanwhile, the Fragile States Index (FSI) score of 75.6 (“Warning” category) highlights moderate vulnerabilities in political, social, and economic structures. Combined, these indicators offer insight into the country’s political climate and long-term stability risks.
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 95.40%
+### 15. RELIGION: -** Christianity: 95.40%
 
 - Islam: 0.05%
 - Spiritism: 0.98%
 - Baha’is: 0.15%
 - Non-Religious: 2.73%
 - **a. Description:** This breakdown presents the religious composition of Colombia, demonstrating the strong presence of Christianity alongside smaller communities practicing Islam, Spiritism, and the Baha’i faith. The percentage of non-religious individuals provides additional context about belief diversity. These proportions help explain cultural norms, social values, and the overall religious environment within the country.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=55c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=55c&u=23r)
 
-**16. TAX RATES:**
+### 16. TAX RATES
 
 - **Capital Gains Tax (Corporate \& Individual):** 15%.
 - **Individual Income Tax:** 0% up to 39%.
@@ -3072,93 +3119,93 @@ Single person (1): $513.0
 - **Property Transfer Tax:** 1% - 5%
 
   - **a. Description** : Colombia’s tax system for businesses imposes a 35% corporate income tax plus an alternative minimum tax of 15% of adjusted profits when applicable. Individual residents face rates up to 39% on their worldwide income, and non-residents are taxed on Colombian-source income. Withholding taxes apply on dividends, interest and royalties. The VAT standard rate is 19%, with reduced or zero bands for certain goods and services. Social security contributions are levied on both employer and employee at specified percentages. Additional taxes include municipal property tax (0.3%-3.3%), a wealth tax (0%-1.5% above threshold), and inheritance/gift tax of 15%.
-  - **b. Source(s):** <u>https://www.moore-global.com/services/tax/international-corporate-tax/colombia/</u>
+  - **b. Source(s):** [Moore-global](https://www.moore-global.com/services/tax/international-corporate-tax/colombia/)
 
-<u>https://bcrealestatelawyers.com/pricing/property-transfer-tax/</u>
+[Bcrealestatelawyers](https://bcrealestatelawyers.com/pricing/property-transfer-tax/)
 
-## **CHAPTER 15: PERU (DATA FIELDS AND VALUES)**
+## Chapter 15: Peru (Data Fields and Values)
 
-**1. COUNTRY:** Peru
+### 1. COUNTRY: Peru
 
 - **a. Description:** This identifies Peru as the focus of the data profile, serving as the reference point for all demographic, economic, cultural, and quality-of-life indicators that follow.
-- **b. Source(s):** <u>https://internationalliving.com/countries/peru/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/peru/)
 
-**2. CONTINENT:** South America
+### 2. CONTINENT: South America
 
 - **a. Description:** This places Peru within the South American continent, providing Continental context that influences its cultural heritage, climate patterns, geopolitical relationships, and economic dynamics.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Peru</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Peru)
 
-**3. POPULATION:** 29,849,303
+### 3. POPULATION: 29,849,303
 
 - **a. Description:** This represents the total number of people residing in Peru, offering critical insight into the nation’s demographic size, workforce potential, market scale, and population-driven economic indicators.
-- **b. Source(s):** <u>https://internationalliving.com/countries/peru/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/peru/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 361,506
 - **Category:** Low
 - **a. Description:** This figure reflects the estimated number of foreign residents living in Peru. The “Low” category indicates that expatriates make up a relatively small portion of the population, suggesting limited but notable international presence and varying levels of foreign community support.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 20.17°C
 - **Max Temperature (Hottest Temp):** 28°C
 - **Min Temperature (Coolest Temp):** 14°C
 - **a. Description:** This section outlines Peru’s climate characteristics, noting its tropical classification and moderate temperature range. These measurements illustrate the country’s varied environmental conditions, which influence lifestyle patterns, agricultural productivity, and ecological diversity across its coastal, Andean, and jungle Continents.
-- **b. Source(s):** <u>https://internationalliving.com/countries/peru/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/peru/)
 
-<u>https://www.timeanddate.com/weather/peru</u>
+[Time and Date](https://www.timeanddate.com/weather/peru)
 
-<u>https://tradingeconomics.com/peru/temperature</u>
+[Trading Economics](https://tradingeconomics.com/peru/temperature)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
-&#x20; - \*\*Index\*\* : 56.7
+- **Index** : 56.7
 
 - **a. Description:** This score evaluates the performance of Peru’s healthcare system, including service quality, medical infrastructure, and patient experience. A rating of 56.7 reflects moderate healthcare quality relative to global benchmarks.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
   - **Average Life Expectancy at 65:** 19.54
 
 - **a. Description:** This value represents the average number of years a 65-year-old individual in Peru is expected to live, offering insight into senior health outcomes, longevity, and the effectiveness of longterm public health measures.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 412.2
 - **a. Description:** This metric shows the annual average healthcare spending per person, indicating the level of financial investment directed toward the country’s health services and medical system capacity.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=PER</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=PER)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 30.0
 - **a. Description:** This index summarizes the general affordability of daily life in Peru. A score of 30.0 indicates relatively low living costs, covering essential expenses such as housing, transportation, food, and basic services.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $1,971.2
 
   - Single person (1): $534.5
 
 - **a. Description:** These figures estimate the typical monthly cost of maintaining a moderate standard of living. They reflect the combined expenses associated with housing, utilities, groceries, transportation, and other essential needs for both families and individuals.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Peru</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Peru)
 - **Groceries Index:** 33.6
 - a. **Description:** This index measures the relative cost of purchasing food and household grocery items. A score of 33.6 suggests that grocery prices in Peru are generally affordable compared to global averages.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 24.2
 - **a. Description:** This value captures the cost of dining out, including meals at both casual and mid-range restaurants. The score of 24.2 indicates that restaurant prices are relatively low, contributing to Peru’s overall affordability.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 33.3
+### 8. SAFETY INDEX: 33.3
 
 - **a. Description:** This index measures the perceived level of safety within Peru, reflecting residents’ experiences and concerns regarding crime, personal security, and public safety. A score of 33.3 indicates relatively low safety levels in comparison with global averages.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 66.7
+### 9. CRIME INDEX: 66.7
 
 - **a. Description:** This index reflects the prevalence and severity of crime throughout the country. A score of 66.7 indicates a high level of reported or perceived criminal activity, highlighting safety challenges that may influence daily living conditions and expatriate risk assessments.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-## **1. Name:** Visitor’s Permit (Tourist Visa)
+#### 1. Visitor’s Permit (Tourist Visa)
 
 - **Duration:** 6 months
 - **Requirements:**
@@ -3168,7 +3215,7 @@ Single person (1): $513.0
 
 - **Description:** Allows eligible nationals to visit Peru for up to 180 days (with option to extend by another 3 months) while on a tourist permit; not designed for full-time residency.
 
-**2. Name:** Pensionado / Rentista Visa (Long-Term)
+#### 2. Pensionado / Rentista Visa (Long-Term)
 
 - **Duration:** 2 years
 - **Requirements:**
@@ -3180,7 +3227,7 @@ Single person (1): $513.0
 
 residency without needing to work; qualifies you for permanent visa status.
 
-**3. Name:** 2 years
+#### 3. 2 years
 
 - **Duration:** Long Term
 - **Requirements:**
@@ -3189,7 +3236,7 @@ residency without needing to work; qualifies you for permanent visa status.
 
 - **Description:** Residency route available to those who invest the required minimum in Peru; allows long-term stay and potential path to permanent status
 
-**4. Name:** Permanent Residency
+#### 4. Permanent Residency
 
 - **Duration:** Permanent
 - **Requirements:**
@@ -3199,7 +3246,7 @@ residency without needing to work; qualifies you for permanent visa status.
 
 - **Description:** A pathway to indefinite residence in Peru for foreign nationals who have met the stayand-eligibility conditions under a qualifying visa.
 
-**5. Name:** Citizenship by Naturalization
+#### 5. Citizenship by Naturalization
 
 - **Duration:** Permanent (Citizenship)
 - **Requirements:**
@@ -3210,12 +3257,12 @@ residency without needing to work; qualifies you for permanent visa status.
 
 - **Description:** Full citizenship route in Peru available to foreign nationals after fulfilling residency and integration requirements; allows dual nationality.
 
-**Source:** <u>https://internationalliving.com/countries/peru/peru-visa-and-residence/</u>
+**Source:** [International Living](https://internationalliving.com/countries/peru/peru-visa-and-residence/)
 
 - **Visa Easiness Category:** Easy
 - **b. Description:** Retirees may qualify for a resident visa based on a qualifying pension or lifelong income, subject to the applicable minimum income, documentation, and legalisation requirements.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic:** - Spanish: 84.25%
@@ -3228,17 +3275,17 @@ residency without needing to work; qualifies you for permanent visa status.
 
 demographics provide insight into cultural diversity, integration potential, and daily communication expectations.
 
-- **b. Source(s):** <u>https://tinyurl.com/yck5yepp</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/yck5yepp)
 
-<u>https://tinyurl.com/twne5hpv</u>
+[Source Reference](https://tinyurl.com/twne5hpv)
 
-## **12. ENGLISH PROFICIENCY:** 521
+### 12. ENGLISH PROFICIENCY: 521
 
 - Category: Moderate
 - **a. Description:** This score represents Peru’s ranking on an international English-language proficiency scale. A score of 521, categorized as “Moderate,” indicates that a meaningful portion of the population has functional English skills, improving accessibility for travelers, expatriates, and international business interactions compared to countries with low proficiency.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $295.43
@@ -3249,9 +3296,9 @@ demographics provide insight into cultural diversity, integration potential, and
 
 **a. Description:** These figures summarize the cost of housing in Peru. The rental price range reflects typical monthly costs for accommodation, while the average property purchase price provides an estimate of the financial investment required for homeownership. Together, these metrics help assess real estate affordability and long-term living considerations.
 
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Peru</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Peru)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 31
 
@@ -3263,11 +3310,11 @@ demographics provide insight into cultural diversity, integration potential, and
 
 **a. Description:** This section evaluates Peru’s institutional and political environment. The Corruption Perception Index (CPI) score of 31, categorized as “High,” signals significant concerns regarding public-sector corruption. Meanwhile, the Fragile States Index (FSI) score of 72.0 (“Warning” category) points to moderate structural vulnerabilities in governance, economic stability, and social cohesion. These indicators help assess the broader risk climate within the country.
 
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 96.47%
+### 15. RELIGION: -** Christianity: 96.47%
 
 - Baha’is: 0.14%
 
@@ -3276,9 +3323,9 @@ demographics provide insight into cultural diversity, integration potential, and
       - Non- Religious: 1.38%
 
 - **a. Description:** This breakdown highlights Peru’s religious composition, showing a predominantly Christian population alongside smaller groups practicing the Baha’i faith and Buddhism. The proportion of non-religious individuals provides additional insight into the country’s cultural landscape, reflecting the diversity of beliefs present within its society.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?CONTINENT=0\&u=177c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?CONTINENT=0&u=177c&u=23r)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Value-Added Tax (VAT / IGV):** 18%
 - **Personal Income Tax:** 8% - 30%
@@ -3287,101 +3334,101 @@ demographics provide insight into cultural diversity, integration potential, and
 - **Capital Gain:** 5%
 
   - **a. Description** : Peru’s tax system for corporations and business activities applies a standard 29.5% corporate tax rate under the General Income Tax Regime, with monthly advance payments of 1.5% of net income (or via a comparative coefficient method). Consumption is taxed via an 18% VAT on goods, services, 0%, 6%, or 11% may also apply depending on tariff classification.
-  - **b. Source(s):** <u>https://www.primerus.com/article/general-tax-treatment-peru https://taxsummaries.pwc.com/peru/corporate/income-determination https://tinyurl.com/zxcp9pp8</u>
+  - **b. Source(s):** [Primerus](https://www.primerus.com/article/general-tax-treatment-peru) [PwC Tax Summaries](https://taxsummaries.pwc.com/peru/corporate/income-determination) [Source Reference](https://tinyurl.com/zxcp9pp8)
 
-## **CHAPTER 16: DOMINICAN REPUBLIC (DATA FIELDS AND VALUES)**
+## Chapter 16: Dominican Republic (Data Fields and Values)
 
-**1. COUNTRY:** Dominican Republic
+### 1. COUNTRY: Dominican Republic
 
 - **a. Description:** This identifies the Dominican Republic as the subject of the country profile. All subsequent demographic, economic, cultural, and social indicators relate specifically to this nation.
 
-  - **b. Source(s):** <u>https://internationalliving.com/countries/dominican-republic/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/dominican-republic/)
 
-**2. CONTINENT:** North America (Caribbean Continent)
+### 2. CONTINENT: North America (Caribbean Continent)
 
 - **a. Description:** This situates the Dominican Republic geographically within the Caribbean, a SubContinent of North America. This location shapes the country's climate, culture, economic activity, and Continental connectivity within the greater Caribbean basin.
-- **b. Source(s):** <u>https://internationalliving.com/countries/dominican-republic/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/dominican-republic/)
 
-**3. POPULATION:** 10,597,348
+### 3. POPULATION: 10,597,348
 
-&#x20; - \*\*a. Description:\*\* This figure represents the total number of people living in the Dominican Republic. It provides insight into the nation’s demographic size, potential labor force, and overall societal structure.
+- **a. Description:** This figure represents the total number of people living in the Dominican Republic. It provides insight into the nation’s demographic size, potential labor force, and overall societal structure.
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/dominican-republic/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/dominican-republic/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 25,738
 - **Category:** Low
 
   - **a. Description:** This number reflects the estimated foreign-born population residing in the country. The “Low” category indicates that expatriates make up a small portion of the overall population, suggesting a modest but established international community.
 
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 23.82°C
 - **Max Temperature (Hottest Temp):** 28°C
 - **Min Temperature (Coolest Temp):** 31°C
 - **a. Description:** This section describes the Dominican Republic’s tropical climate, characterized by warm temperatures and distinct wet and dry seasons. The country’s average, maximum, and minimum temperatures help illustrate its year-round warmth, shaping lifestyle patterns, tourism, agriculture, and natural biodiversity.
-- **b. Source(s):** <u>https://internationalliving.com/countries/dominican-republic/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/dominican-republic/)
 
-<u>https://www.timeanddate.com/weather/dominican-republic</u>
+[Time and Date](https://www.timeanddate.com/weather/dominican-republic)
 
-<u>https://tradingeconomics.com/dominican-republic/temperature</u>
+[Trading Economics](https://tradingeconomics.com/dominican-republic/temperature)
 
-<u>https://tinyurl.com/bd9duypr</u>
+[Source Reference](https://tinyurl.com/bd9duypr)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
-&#x20; - \*\*Index\*\* : 58.4
+- **Index** : 58.4
 
 - **a. Description:** This score evaluates the Dominican Republic’s healthcare system based on service availability, medical proficiency, and patient satisfaction. A rating of 58.4 reflects moderate healthcare quality relative to global benchmarks.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
   - **Average Life Expectancy at 65:** 17.13
 
 - **a. Description:** This number indicates the average additional years a 65-year-old person in the Dominican Republic is projected to live. It serves as a measure of senior health outcomes and overall longevity trends.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 
   - **Health Expenditure Per Capita ($):** 416.9
 
 - **a. Description:** This value represents the average annual amount spent per person on healthcare. It provides insight into the country’s investment in medical services and the capacity of its health system.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=DOM</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=DOM)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 **index:** 34.7
 
 - **a. Description:** This score reflects the relative affordability of living in the Dominican Republic. A value of 34.7 indicates low-to-moderate daily expenses compared to global standards.
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
   - **Amount Per Month:** Family of four (4): $3,553.8
 
 Single person (1): $974.4
 
 - **a. Description:** These amounts estimate typical monthly living costs for households and individuals, covering essential expenses such as housing, food, utilities, transportation, and basic services. The higher values reflect the country’s moderately elevated cost of living within the Caribbean context.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Dominica</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Dominica)
 - **Groceries Index:** 36.2
 - a. **Description:** This index measures the cost of common grocery items and household food products. A score of 36.2 suggests moderate grocery prices relative to international averages.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 32.4
 - **a. Description:** This figure reflects the cost of dining out, including both low-cost and mid-range restaurants. A value of 32.4 indicates that eating out is moderately priced compared to other countries.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 39.6
+### 8. SAFETY INDEX: 39.6
 
 - **a. Description:** This index captures residents’ perceptions of safety in the Dominican Republic. A score of 39.6 suggests relatively low safety levels, reflecting concerns about crime and general public security.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 39.6
+### 9. CRIME INDEX: 39.6
 
 - **a. Description:** This score measures the perceived level of criminal activity within the country. A value of 39.6 indicates a moderate crime environment, highlighting ongoing safety considerations for both residents and visitors.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Tourist Visa / Visa-Free Entry
+#### 1. Tourist Visa / Visa-Free Entry
 
 - Duration: 30 days
 -
@@ -3392,7 +3439,7 @@ Single person (1): $974.4
 
 - Description: A short-term entry route for tourism or cultural visits, often visa-free for eligible countries; allows up to 30 days stay under tourism status.
 
-**2. Name:** Tourist Visa (when tourist visa required)
+#### 2. Tourist Visa (when tourist visa required)
 
 - Duration: 2 months
 - Requirements:
@@ -3402,7 +3449,7 @@ Single person (1): $974.4
 
 - Description: For tourists from countries that do not have visa-free access; allows stay for up to 60 days in the Dominican Republic under tourism conditions.
 
-## **3. Name:** Business Visa
+#### 3. Business Visa
 
 - Duration: 2 months
 - Requirements:
@@ -3412,7 +3459,7 @@ Single person (1): $974.4
 
 - Description: A visa for business or professional travel to the Dominican Republic, allowing shortterm entry with possible multiple entries within a year under specified limits.
 
-**4. Name:** Residence Visa (for those wishing to establish residency)
+#### 4. Residence Visa (for those wishing to establish residency)
 
 - Duration: 60 days – 1 year (renewable)
 - Requirements:
@@ -3421,7 +3468,7 @@ Single person (1): $974.4
 
 - Description: A route to residency for foreign nationals seeking more permanent stay in the Dominican Republic, beginning with a residence visa and followed by residency application.
 
-## **6. Name:** Employment Visa
+#### 6. Employment Visa
 
 - Duration: 1 year
 - Requirements:
@@ -3431,7 +3478,7 @@ Single person (1): $974.4
 
 - Description: A work visa for expatriates engaged in employment in the Dominican Republic, allowing legal work, bank accounts, driving license and more for duration of employment.
 
-## **8. Name:** Dependent Visa (Family Reunification)
+#### 8. Dependent Visa (Family Reunification)
 
 - Duration: 1 year
 - Requirements:
@@ -3440,12 +3487,12 @@ Single person (1): $974.4
 
 - Description: Visa category for family travel, enabling dependents or spouses of migrants/residents in the Dominican Republic to join them for reunification purposes.
 
-**Source:** <u>https://visaindex.com/visa/dominican-republic-visa/</u>
+**Source:** [Visaindex](https://visaindex.com/visa/dominican-republic-visa/)
 
 - **Visa Easiness Category:** Easy
 - **a. Description:** The Dominican Republic offers residency options for eligible pensioners and people with qualifying independent income. Applicants must provide proof of income and comply with medical, police-clearance, and other applicable requirements.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 98.0%
@@ -3456,18 +3503,18 @@ Single person (1): $974.4
   - Italian: 0.03%
 
 - **a. Description:** This section outlines the linguistic makeup of the Dominican Republic, where Spanish is overwhelmingly dominant at 98%. The presence of minority languages such as English, French, Arabic, and Italian reflects small immigrant and cultural communities. These linguistic proportions help illustrate communication norms and the degree of cultural diversity, as well as potential language barriers for newcomers.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Dominican\_Republic</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Dominican_Republic)
 
-## **12. ENGLISH PROFICIENCY:** 512
+### 12. ENGLISH PROFICIENCY: 512
 
 - Category: Moderate
 - **a. Description:** This score represents the Dominican Republic’s ranking on an international English proficiency assessment. A score of 512, categorized as “Moderate,” suggests that while English is
 
 not widely spoken, a measurable portion of the population possesses functional English skills, supporting moderate communication accessibility for expatriates and international visitors.
 
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $250
@@ -3479,11 +3526,11 @@ not widely spoken, a measurable portion of the population possesses functional E
 
 helps assess both short-term living costs and long-term investment opportunities.
 
-- **b. Source(s):** <u>https://esim.holafly.com/digital-nomad/live-dominican-republic/</u>
+- **b. Source(s):** [Esim Holafly](https://esim.holafly.com/digital-nomad/live-dominican-republic/)
 
-<u>https://thelatinvestor.com/blogs/news/average-house-dominican-republic</u>
+[Thelatinvestor](https://thelatinvestor.com/blogs/news/average-house-dominican-republic)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 36
 
@@ -3494,22 +3541,22 @@ helps assess both short-term living costs and long-term investment opportunities
   - Category: Warning
 
 - **a. Description:** This section evaluates the Dominican Republic’s governance and stability using recognized international indices. The Corruption Perception Index (CPI) score of 36, categorized as “High,” indicates significant concerns about public-sector corruption. The Fragile States Index (FSI) score of 60.2, in the “Warning” category, highlights moderate vulnerability in political, social, and economic structures. Together, these indicators help assess the country’s risk climate and institutional reliability.
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 94.91%
+### 15. RELIGION: -** Christianity: 94.91%
 
-&#x20; - Islam: 0.02%
+- Islam: 0.02%
 
-      - Spiritism: 2.18%
+  - Spiritism: 2.18%
 
-      - Non-Religious: 2.68%
+  - Non-Religious: 2.68%
 
 - **a. Description:** This breakdown illustrates the religious landscape of the Dominican Republic, showing a predominantly Christian population alongside smaller groups of Spiritists, Muslims, and individuals with no religious affiliation. These proportions provide insight into cultural traditions, social norms, and the diversity of belief systems within the country.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=70c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=70c&u=23r&rem=1)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax (Individuals** ): 0% - 25%
 - **Capital Gains Tax:** 27%
@@ -3518,91 +3565,91 @@ helps assess both short-term living costs and long-term investment opportunities
 - **Property Transfer Tax:** 3%
 
   - **a. Description** : Personal income tax for individuals starts at 0% and rises through 15%, 20% and 25% brackets based on income levels. Corporate income tax is a flat 27% regardless of entity type. Capital gains are integrated into the personal or corporate income tax systems. Consumption is taxed via an 18% GST (ITBIS) with some exemptions and a reduced 16% rate for certain foods. Other levies include excise taxes on select goods/services, a 1% annual real-estate property tax above a high threshold for individuals, a 1% company-asset tax for corporations, and withholding taxes on payments made abroad, dividends, rents and service fees.
-  - **b. Source(s):** <u>https://taxsummaries.pwc.com/dominican-republic/individual/taxes-on-personal-income https://tinyurl.com/5y2xvdsb</u>
+  - **b. Source(s):** [PwC Tax Summaries](https://taxsummaries.pwc.com/dominican-republic/individual/taxes-on-personal-income) [Source Reference](https://tinyurl.com/5y2xvdsb)
 
-## **CHAPTER 17: GERMANY (DATA FIELDS AND VALUES)**
+## Chapter 17: Germany (Data Fields and Values)
 
-**1. COUNTRY:** Germany
+### 1. COUNTRY: Germany
 
 - **a. Description:** This identifies Germany as the subject of the country profile, establishing the foundation for all demographic, economic, cultural, and social data that follow.
-- **b. Source(s):** <u>https://internationalliving.com/countries/germany/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/germany/)
 
-**2. CONTINENT:** Europe
+### 2. CONTINENT: Europe
 
 - **a. Description:** This places Germany within the European continent, a Continent known for strong economic integration, cultural diversity, and advanced political institutions. The location influences Germany’s climate, mobility, and international relationships.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Germany</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Germany)
 
-**3. POPULATION:** 83,000,000
+### 3. POPULATION: 83,000,000
 
 - **a. Description:** This figure represents the total number of residents in Germany, reflecting a large and economically significant population that supports a robust workforce, diverse industries, and a strong consumer market.
-- **b. Source(s):** <u>https://internationalliving.com/countries/germany/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/germany/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 2,933,757
 - **Category:** Medium
 - **a. Description:** This number reflects the sizeable expatriate population living in Germany. The “Medium” category indicates a well-established foreign community, supported by international businesses, universities, and multicultural integration programs.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Temperate
 - **Average Temperature:** 11.19°C
 - **Max Temperature (Hottest Temp):** 6°C
 - **Min Temperature (Coolest Temp):** -2°C
 - **a. Description:** This section summarizes Germany’s temperate climate, characterized by mild summers, cool winters, and moderate year-round temperatures. These climate conditions influence seasonal lifestyles, agricultural patterns, and environmental characteristics across the country’s Continents.
-- **b. Source(s):** <u>https://internationalliving.com/countries/germany/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/germany/)
 
-<u>https://tradingeconomics.com/germany/temperature</u>
+[Trading Economics](https://tradingeconomics.com/germany/temperature)
 
-<u>https://www.timeanddate.com/weather/germany</u>
+[Time and Date](https://www.timeanddate.com/weather/germany)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 71.7
 - **a. Description:** This score reflects Germany’s high-performing healthcare system, known for advanced medical facilities, comprehensive insurance coverage, and strong health outcomes. A rating of 71.7 indicates above-average service quality in global comparison.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 19.78
 - **a. Description:** This value represents the average additional years a 65-year-old individual in Germany can expect to live, serving as an indicator of long-term health standards and overall quality of care for older adults.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 6,626.0
 
   - **a. Description:** This amount illustrates the high level of investment Germany makes in healthcare services per person. It reflects strong government funding, advanced medical technology, and extensive health insurance infrastructure.
-  - **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=DEU</u>
+  - **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=DEU)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
-&#x20; - \*\*index:\*\* 64.7
+- **index:** 64.7
 
 - **a. Description:** This index measures the relative expense of living in Germany compared to global standards. A score of 64.7 indicates a moderately high cost of living, reflecting advanced infrastructure, high-quality services, and strong purchasing power.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Amount Per Month:** Family of four (4): $3,939.0
 
 Single person (1): $1,139.4
 
 - **a. Description:** These values estimate the monthly cost of maintaining a standard lifestyle in Germany. They incorporate essential expenses such as food, transportation, healthcare, and everyday services for both families and individuals.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Germany</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Germany)
 - **Groceries Index:** 62.1
 - **a. Description:** This index reflects the cost of household food items and groceries. A score of 62.1 suggests moderately high grocery prices, consistent with Germany’s developed consumer market and high-quality food standards.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 60.8
 - **a. Description:** This index represents the average cost of dining out in Germany. A value of 60.8 indicates that restaurant meals are relatively expensive, reflecting service quality, labor costs, and overall price levels in the country.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 60.4
+### 8. SAFETY INDEX: 60.4
 
 - **a. Description:** This score reflects the general level of perceived safety across Germany, indicating that residents and visitors experience relatively stable and secure living conditions with comparatively low crime concerns.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 39.6
+### 9. CRIME INDEX: 39.6
 
 - **a. Description:** This index measures the perceived prevalence of crime throughout the country. A score of 39.6 indicates moderate crime levels, with most incidents concentrated in urban centers but generally manageable within an advanced law enforcement framework.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Short-Term / Schengen Visa (Type C)
+#### 1. Short-Term / Schengen Visa (Type C)
 
 - **Duration:** 6 months
 - **Requirements:**
@@ -3612,7 +3659,7 @@ Single person (1): $1,139.4
 
 - **Description:** Visa that allows non-EU visitors to enter Germany (and other Schengen states) for short stays (e.g. tourism, business, and visitor), usually up to 90 days within a 180-day period.
 
-**2. Name:** Work / Employment Visa (for Non-EU Residents with job offer)
+#### 2. Work / Employment Visa (for Non-EU Residents with job offer)
 
 - **Duration:** 6 months
 - **Requirements:**
@@ -3622,7 +3669,7 @@ Single person (1): $1,139.4
 
 - **Description:** Visa + residence permit combination for non-EU nationals who have obtained a job in Germany, enabling legal long-term stay for work under German immigration laws.
 
-**4. Name:** Residence Permit via National Visa (Long-Term Visa / Type D)
+#### 4. Residence Permit via National Visa (Long-Term Visa / Type D)
 
 - **Duration:** 2 years
 - **Requirements:**
@@ -3634,7 +3681,7 @@ Single person (1): $1,139.4
 
 entry they must apply for the proper residence permit matching their purpose (employment, study, family, etc.).
 
-**5. Name:** Residence Permit for Job-Seeking / Opportunity Card
+#### 5. Residence Permit for Job-Seeking / Opportunity Card
 
 - **Duration:** 1 year
 - **Requirements:**
@@ -3643,18 +3690,18 @@ entry they must apply for the proper residence permit matching their purpose (em
 
 - **Description:** Allows a non-EU foreigner to live in Germany for up to one year to look for suitable employment. Serves as a pathway toward obtaining a residence permit once a job is found.
 
-**Source:** <u>https://www.germany-visa.org/</u>
+**Source:** [Germany-visa](https://www.germany-visa.org/)
 
 # **Visa Easiness Category:** Difficult
 
 - **a. Description:** Germany does not have a universal retirement visa. Retirees must establish an appropriate legal basis for residence and demonstrate adequate financial support, health insurance, and compliance with the applicable immigration rules.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** German
 - **Demographic: -** German: 95%
 
-  - <u>Romani: 0.09%</u>
+  - Romani: 0.09%
   - Danish: 0.06%
   - French: 15%
   - Spanish: 5%
@@ -3662,17 +3709,17 @@ entry they must apply for the proper residence permit matching their purpose (em
   - English: 56%
 
 - **a. Description:** This section highlights Germany’s linguistic landscape, where German is the predominant official language spoken by the vast majority of the population. The presence of minority languages such as Romani, Danish, French, Spanish, and Russian reflects cultural diversity and migration influences. The high share of English speakers (56%) demonstrates strong foreign-language competency and indicates that communication barriers for expatriates and international visitors are significantly reduced.
-- **b. Source(s):** <u>https://tinyurl.com/46686mdv</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/46686mdv)
 
-<u>https://tinyurl.com/3w98xubd https://tinyurl.com/3fxf9t5p</u>
+[Source Reference](https://tinyurl.com/3w98xubd) [Source Reference](https://tinyurl.com/3fxf9t5p)
 
-## **12. ENGLISH PROFICIENCY:** 604
+### 12. ENGLISH PROFICIENCY: 604
 
 - Category: Very High
 - **a. Description:** This score represents Germany’s ranking on a global English proficiency scale. A score of 604, categorized as “Very High,” indicates that large portions of the population possess strong English skills, enabling effective communication in professional, educational, and social settings. This high proficiency level significantly enhances integration opportunities for nonGerman-speaking expatriates.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $771.81
@@ -3683,9 +3730,9 @@ entry they must apply for the proper residence permit matching their purpose (em
   - Max purchase price: $ 6,504.54
 
 - **a. Description:** These figures outline typical housing costs across Germany. The rental range reflects monthly accommodation prices, while the average purchase cost shows the financial requirement for buying property. These values indicate a relatively expensive real estate market, characteristic of Germany’s strong economy, high housing demand, and developed urban infrastructure.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Germany</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Germany)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 75
 
@@ -3696,24 +3743,24 @@ entry they must apply for the proper residence permit matching their purpose (em
   - Category: Very Sustainable
 
 - **a. Description:** This section assesses Germany’s political environment using international governance indices. A Corruption Perception Index (CPI) score of 75, categorized as “Low Corruption,” indicates strong institutional integrity and public-sector transparency. The Fragile States Index (FSI) score of 24.0, categorized as “Very Sustainable,” reflects high political stability, resilient social structures, and strong state capacity. Together, these scores illustrate one of the most stable governance environments globally.
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 59.48%
+### 15. RELIGION: -** Christianity: 59.48%
 
-&#x20; - Islam: 6.42%
+- Islam: 6.42%
 
-      - Buddhist: 0.10%
+  - Buddhist: 0.10%
 
-      - Jews: 0.15%
+  - Jews: 0.15%
 
-      - Non-Religious: 33.61%
+  - Non-Religious: 33.61%
 
 - **a. Description:** This section presents Germany’s religious composition, showing a society where Christianity remains the largest faith group, followed by a significant non-religious population. Minority groups, including Muslims, Buddhists, and Jews, contribute to the country’s diverse cultural and religious landscape. These proportions offer insight into social values, cultural practices, and the pluralistic nature of German society.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=90c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=90c&u=23r&rem=1)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax (residents):** 0% - 45%
 - **Sales Tax / VAT:** 19%
@@ -3721,90 +3768,90 @@ entry they must apply for the proper residence permit matching their purpose (em
 - **Property Transfer Tax:** 3.5% - 6.5%
 - **Capital Gain:** <mark>26.375%</mark>
 - **a. Description** :
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Taxation\_in\_Germany</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Taxation_in_Germany)
 
-<u>https://taxsummaries.pwc.com/germany/individual/income-determination</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/germany/individual/income-determination)
 
-## **CHAPTER 18: BOLIVIA (DATA FIELDS AND VALUES)**
+## Chapter 18: Bolivia (Data Fields and Values)
 
-**1. COUNTRY:** Bolivia
+### 1. COUNTRY: Bolivia
 
 - **a. Description:** This identifies Bolivia as the subject of the profile, providing the national context for all demographic, economic, environmental, and social indicators that follow.
-- **b. Source(s):** <u>https://internationalliving.com/countries/bolivia/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/bolivia/)
 
-**2. CONTINENT:** South America
+### 2. CONTINENT: South America
 
 - **a. Description:** This places Bolivia within the South American continent, shaping its cultural identity, climate patterns, Continental trade links, and geographic characteristics such as its high-altitude Andean Continents and Amazonian lowlands.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Bolivia</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Bolivia)
 
-**3. POPULATION:**
+### 3. POPULATION
 
 - **a. Description:** This represents the total number of people living in Bolivia. The figure provides insight into the country’s demographic scale, labor force size, and market potential.
-- **b. Source(s):** <u>https://internationalliving.com/countries/bolivia/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/bolivia/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 72,400
 - **Category:** Low
 - **a. Description:** This figure represents the estimated number of expatriates living in Bolivia. The “Low” category indicates a relatively small foreign-resident population, suggesting that while expatriates are present, international community networks and foreign-language support may be limited.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 21.8°C
 - **Max Temperature (Hottest Temp):** 30°C
 - **Min Temperature (Coolest Temp):** 13°C
 - **a. Description:** This section highlights Bolivia’s diverse climatic conditions, shaped by its significant altitude variations. With a wide temperature range across Continents, the averages provided offer a generalized view of national climate trends. The figures reflect a mixture of warm lowland environments and cooler high-altitude zones, influencing lifestyle, agriculture, and biodiversity.
-- **b. Source(s):** <u>https://www.timeanddate.com/weather/bolivia</u>
+- **b. Source(s):** [Time and Date](https://www.timeanddate.com/weather/bolivia)
 
-<u>https://tradingeconomics.com/bolivia/temperature</u>
+[Trading Economics](https://tradingeconomics.com/bolivia/temperature)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 40.5
 - **a. Description:** This index evaluates the performance and accessibility of Bolivia’s healthcare system. A score of 40.5 indicates relatively limited medical infrastructure and service quality when compared globally, highlighting challenges in healthcare delivery.
-- **b. Source(s):** <u>https://www.thelancet.com/pdfs/journals/langlo/PIIS2214-109X(22)00429-6.pdf</u>
+- **b. Source(s):** [Thelancet](<https://www.thelancet.com/pdfs/journals/langlo/PIIS2214-109X(22)00429-6.pdf>)
 - **Average Life Expectancy at 65:** 14.94
 - **a. Description:** This value represents the average number of additional years that an individual aged 65 in Bolivia is expected to live. It reflects overall senior health outcomes and the effectiveness of longterm healthcare systems.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** $273
 - **a. Description:** This amount captures the average annual healthcare spending per person. It indicates relatively low financial investment in the health sector, contributing to limitations in medical capacity, public health programs, and healthcare accessibility.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=BOL</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=BOL)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
-&#x20; - \*\*index:\*\* 25.5
+- **index:** 25.5
 
 - **a. Description:** This index reflects the overall affordability of living in Bolivia. A score of 25.5 indicates a low cost of living, with daily expenses significantly below global and Continental averages.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Amount Per Month:** Family of four (4): $1,740.4
 
 Single person (1): $475.2
 
 - **a. Description:** These figures estimate the monthly expenses for individuals and families living in Bolivia. They include typical costs such as housing, food, utilities, and transportation, illustrating Bolivia’s reputation as a budget-friendly country.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Bolivia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Bolivia)
 - **Groceries Index:** 26.6
 - a. **Description:** This index reflects the cost of food and essential grocery items. A score of 26.6 suggests inexpensive prices for basic household goods compared to global norms.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 20.7
 - **a. Description:** This score represents the cost of dining out in Bolivia. A value of 20.7 indicates that restaurant meals are highly affordable, contributing to the country’s low overall cost of living.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 35.4
+### 8. SAFETY INDEX: 35.4
 
 - **a. Description:** This index measures perceived safety conditions in Bolivia, based on resident feedback and crime experiences. A score of 35.4 indicates relatively low safety, highlighting concerns that may affect daily living and travel.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 64.6
+### 9. CRIME INDEX: 64.6
 
 - **a. Description:** This score reflects the prevalence and severity of criminal activity in Bolivia. A value of 64.6 indicates a high level of perceived crime, suggesting safety challenges that may influence residential decisions and risk assessments.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Tourist / Visitor Visa
+#### 1. Tourist / Visitor Visa
 
 - **Duration:** 1 year
 - **Requirements: -** Passport valid for at least 6 months from entry date.
@@ -3814,7 +3861,7 @@ Single person (1): $475.2
 
 - **Description:** Visa/permit for tourism or leisure, allowing non-residents to visit Bolivia for short stays.
 
-**2. Name:** Business / Commercial Visa
+#### 2. Business / Commercial Visa
 
 - **Duration:** 3 months
 - **Requirements:** - Passport valid for at least 6 months.
@@ -3825,7 +3872,7 @@ Single person (1): $475.2
 
 - **Description:** Visa allowing business travelers or professionals to enter Bolivia for commercial activities, meetings or short-term professional visits.
 
-**4. Name:** Work / Employment Visa \& Temporary Residence Visa
+#### 4. Work / Employment Visa \& Temporary Residence Visa
 
 - **Duration:** 1 year
 - **Requirements:** - Copy of work contract from Bolivian employer
@@ -3837,7 +3884,7 @@ Single person (1): $475.2
 
 - **Description:** Allows foreigners to legally work in Bolivia. Entry may be via a short-term “specific purpose” visa (often 30 days) which must then be converted within Bolivia into a temporary residency/work permit for long-term stay and employment.
 
-**5. Name:** Specific Purpose Visa (for long-term stay / residency initiation)
+#### 5. Specific Purpose Visa (for long-term stay / residency initiation)
 
 - **Duration:** 30 days (initial).
 - **Requirements: -** Must be obtained at Bolivian consulate before arrival if coming for residency/work/retirement.
@@ -3847,12 +3894,12 @@ Single person (1): $475.2
 
 - **Description:** Entry visa for foreigners intending to stay long-term (live, work or retire) in Bolivia; it does not itself grant residency or work rights — these are processed after arrival via migration authorities.
 
-**Source:** <u>https://visarun.ai/knowledge-base/bolivia</u>
+**Source:** [Visarun Ai](https://visarun.ai/knowledge-base/bolivia)
 
 - **Visa Easiness Category:** Easy
 - **a. Description:** Long-term residence may be accessible through an appropriate temporary residence category, followed by further residence procedures where eligible. Applicants must satisfy the relevant financial, background-check, and documentation requirements.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 75.01%
@@ -3863,17 +3910,17 @@ Single person (1): $475.2
   - English: 3.62%
 
 - **a. Description:** This section outlines Bolivia’s multilingual landscape, characterized by a strong presence of indigenous languages alongside Spanish. While Spanish is the dominant language, Quechua and Aymara remain widely spoken, reflecting Bolivia’s rich indigenous heritage. The presence of Portuguese and a small share of English speakers demonstrates limited but notable linguistic diversity. These language distributions help illustrate cultural identity, integration dynamics, and the potential language barriers expatriates may encounter.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Bolivia</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Bolivia)
 
-<u>https://tinyurl.com/4b3e7y7s https://tinyurl.com/4b4phuwf</u>
+[Source Reference](https://tinyurl.com/4b3e7y7s) [Source Reference](https://tinyurl.com/4b4phuwf)
 
-## **12. ENGLISH PROFICIENCY:** 532
+### 12. ENGLISH PROFICIENCY: 532
 
 - Category: Moderate
 - **a. Description:** This proficiency score indicates Bolivia’s placement within the global Englishlanguage assessment framework. A score of 532, categorized as “Moderate,” suggests that a portion of the population has functional English skills but overall proficiency remains limited. This affects how easily expatriates can navigate communication in everyday interactions and professional settings.
-- **b. Source(s):** <u>https://tinyurl.com/3t6rwxs2</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/3t6rwxs2)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $251.27
@@ -3882,9 +3929,9 @@ Single person (1): $475.2
 - Min purchase price: $ 717.82
 - Max purchase price: $ 1,244.14
 - **a. Description:** These values summarize Bolivia’s housing affordability. The rent range reflects typical monthly housing costs, while the average property purchase price offers insight into long-term investment requirements. Overall, these figures indicate relatively low real estate prices compared to global averages, contributing to Bolivia’s reputation as a cost-effective destination.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Bolivia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Bolivia)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 28
 
@@ -3896,24 +3943,24 @@ Single person (1): $475.2
 
 **a. Description:** This section evaluates Bolivia’s governance environment using internationally recognized indices. The Corruption Perception Index (CPI) score of 28, classified as “High,” signals substantial corruption concerns within public institutions. Meanwhile, the Fragile States Index (FSI) score of 69.4, categorized as “Warning,” reflects moderate vulnerability across political, economic, and social structures. Combined, these indicators highlight potential challenges related to institutional stability and governance quality.
 
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 92.83%
+### 15. RELIGION: -** Christianity: 92.83%
 
-&#x20; - Baha’is: 2.16%
+- Baha’is: 2.16%
 
-      - Islam: 0.02%
+  - Islam: 0.02%
 
-      - Ethnic Religionist: 2.81%
+  - Ethnic Religionist: 2.81%
 
-      - Non-Religious: 2.04%
+  - Non-Religious: 2.04%
 
 - **a. Description:** This breakdown presents Bolivia’s religious composition, showing Christianity as the overwhelmingly dominant faith. Minority groups such as Baha’is, ethnic religionists, and Muslims contribute to the country’s spiritual diversity. The presence of a small non-religious population further illustrates varying belief systems and cultural expressions within the country.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=27c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=27c&u=23r&rem=1)
 
-**16. TAX RATES:**
+### 16. TAX RATES
 
 - Value-Added Tax (VAT): 13%
 - Property Tax: 0.35% to 1.5% (Progressive)
@@ -3921,97 +3968,97 @@ Single person (1): $475.2
 - Personal Income Tax: 13%
 - Capital Gain: null
 - **a. Description** : Bolivia applies a 13% VAT on goods, services, and imports. Salary income is taxed under the RC-IVA system at a rate of 13%, while employers contribute 17.21% (or 19.51% for mining) in social charges. Real estate and vehicles are taxed annually at municipal rates ranging from 0.35% to 1.5% for property and 1.5% to 5% for vehicles. Real estate transfers incur a 3% tax. Import duties vary widely from 0% to 40% depending on product classification. Financial transactions are subject to a 0.30% tax, and gambling activities incur 30% tax on gross income (less VAT) or 10% of prize value for promotions.
-- **b. Source(s):** <u>https://global.ecovis.com/bolivia/tax-guide/</u>
+- **b. Source(s):** [Global Ecovis](https://global.ecovis.com/bolivia/tax-guide/)
 
-  - <u>https://taxsummaries.pwc.com/bolivia</u>
+  - [PwC Tax Summaries](https://taxsummaries.pwc.com/bolivia)
 
-## **CHAPTER 19: SOUTH AFRICA (DATA FIELDS AND VALUES)**
+## Chapter 19: South Africa (Data Fields and Values)
 
-**1. COUNTRY:** South Africa
+### 1. COUNTRY: South Africa
 
 - **a. Description:** This identifies South Africa as the subject of the profile, providing the national context for evaluating its demographics, economic environment, quality-of-life factors, and social indicators.
 
-  - **b. Source(s):** <u>https://internationalliving.com/countries/south-africa/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/south-africa/)
 
-**2. CONTINENT:** South Africa
+### 2. CONTINENT: South Africa
 
 - **a. Description:** This places the country within the southernmost part of the African continent. Its Continental position influences climate, biodiversity, cultural diversity, economic activities, and geopolitical relationships across the broader Southern African Continent.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/South\_Africa</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/South_Africa)
 
-**3. POPULATION:** 48,601,098
+### 3. POPULATION: 48,601,098
 
-&#x20; - \*\*a. Description:\*\* This figure represents the total number of people living in South Africa. It highlights the country's sizable and diverse population, which supports a large labor force and shapes national social dynamics and economic demand.
+- **a. Description:** This figure represents the total number of people living in South Africa. It highlights the country's sizable and diverse population, which supports a large labor force and shapes national social dynamics and economic demand.
 
-      - \*\*b. Source(s):\*\* <u>https://internationalliving.com/countries/south-africa/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/south-africa/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 342,947
 - **Category:** Low
 
   - **a. Description:** This number reflects the estimated expatriate population residing in South Africa. The “Low” category indicates that while foreign residents are present, they represent a relatively small proportion of the overall population, suggesting moderate but localized expatriate communities.
 
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Subtropical
 - **Average Temperature:** 18.99°C
 - **Max Temperature (Hottest Temp):** 23°C
 - **Min Temperature (Coolest Temp):** 7°C
 - **a. Description:** This section describes South Africa’s predominantly subtropical climate, marked by warm summers, mild to cool winters, and significant Continental variation due to the country’s diverse geography. The temperature range demonstrates the balance between coastal warmth and cooler inland conditions, influencing lifestyle, agriculture, and tourism patterns.
-- **b. Source(s):** <u>https://www.timeanddate.com/weather/south-africa</u>
+- **b. Source(s):** [Time and Date](https://www.timeanddate.com/weather/south-africa)
 
-<u>https://tradingeconomics.com/south-africa/temperature</u>
+[Trading Economics](https://tradingeconomics.com/south-africa/temperature)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 64.0
 - **a. Description:** This index assesses the effectiveness and accessibility of South Africa’s healthcare system. A score of 64.0 reflects moderate performance, with a mix of well-developed private healthcare services and more limited public-sector resources.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
   - **Average Life Expectancy at 65:** 14.96
 
 - **a. Description:** This number represents the average additional number of years a 65-year-old South African is expected to live. It reflects overall senior health conditions, healthcare quality, and long-term public health outcomes.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 
   - **Health Expenditure Per Capita ($):** 583.7
 
 - **a. Description:** This amount indicates the average annual health spending per resident. It highlights the country’s investment in healthcare infrastructure, service delivery, and medical resources across both public and private systems.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=ZAF</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=ZAF)
 
-## **7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 32.0
 - **a. Description:** This index captures the overall affordability of living in South Africa. A score of 32.0 indicates relatively low costs for housing, food, transport, and everyday expenses when compared with global averages.
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
   - **Amount Per Month:** Family of four (4): $2,248.7
 
 Single person (1): $631.9
 
 - **a. Description:** These amounts estimate typical monthly living expenses for households and individuals. They cover essential costs such as housing, food, transportation, utilities, and general consumption, providing a practical view of the financial requirements for residing in South Africa.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=South+Africa</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=South+Africa)
 - **Groceries Index:** 29.2
 - a. **Description:** This metric represents the relative cost of purchasing food and everyday household goods. A score of 29.2 indicates that grocery prices are generally affordable compared with international benchmarks.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 29.7
 - **a. Description:** This index reflects the cost of dining out in South Africa, including meals at inexpensive and mid-range restaurants. A value of 29.7 suggests that restaurant prices are modest, contributing to the country’s low overall cost of living.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 25.4
+### 8. SAFETY INDEX: 25.4
 
 - **a. Description:** This score reflects residents’ perceptions of personal safety and security. A value of 25.4 indicates low safety levels, signaling widespread concerns about crime risk, especially in urban areas.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 74.6
+### 9. CRIME INDEX: 74.6
 
 - **a. Description:** This index measures the prevalence and severity of crime in South Africa. A high score of 74.6 indicates significant safety challenges, including high rates of both petty and violent crime, which can affect daily living conditions and personal security.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Visitor’s Visa / Port-of-Entry Visa (Tourist / Short Stay)
+#### 1. Visitor’s Visa / Port-of-Entry Visa (Tourist / Short Stay)
 
 - **Duration:** 3 months
 - **Requirements:** - Valid travel document / passport as per immigration regulations.
@@ -4020,13 +4067,13 @@ Single person (1): $631.9
 
 - **Description:** Visa for foreigners visiting South Africa for tourism, short-term business, family or friend visits, or short stay (less than or equal to 90 days).
 
-**2. Name:** Visitor’s Visa — Short-Term / Urgent Work Permit
+#### 2. Visitor’s Visa — Short-Term / Urgent Work Permit
 
 - **Duration:** 3 months
 - **Requirements:** Authorization before travel (issued by relevant SA embassy/consulate abroad).
 - **Description:** Allows individuals to enter South Africa to conduct short-term or urgent work (e.g. technicians, trainers, film crews) under special permission, without long-term residence rights.
 
-**3. Name:** Business / Investment Visa
+#### 3. Business / Investment Visa
 
 - **Duration:** 3 years
 - **Requirements:** - Proof of investment capital
@@ -4035,7 +4082,7 @@ Single person (1): $631.9
 
 - **Description:** Visa for foreign nationals who wish to establish, invest in or manage a business in South Africa as their primary activity. Allows residence tied to business activity rather than employment.
 
-**4. Name:** Work Visa — General Work Visa
+#### 4. Work Visa — General Work Visa
 
 - **Duration:** 5 years
 - **Requirements:** - Valid passport
@@ -4048,7 +4095,7 @@ Single person (1): $631.9
 
 - **Description:** Visa for foreign nationals offered a job by a South African employer for positions where suitably qualified locals are unavailable — allows stay for the contract duration under lawful employment.
 
-**5. Name:** Work Visa — Intra-Company Transfer (ICT) Work Visa
+#### 5. Work Visa — Intra-Company Transfer (ICT) Work Visa
 
 - **Duration:** 4 years
 - **Requirements:** - Valid passport
@@ -4065,7 +4112,7 @@ Single person (1): $631.9
 
   - branch or affiliate — permits work and residence for the duration of the assignment.
 
-**6. Name:** Retired Person’s Visa
+#### 6. Retired Person’s Visa
 
 - **Duration:** 4 years
 - **Requirements:** - Valid passport
@@ -4076,12 +4123,12 @@ Single person (1): $631.9
 
 - **Description:** Visa for retirees wishing to live in South Africa on retirement income or investments, granting residency for a period under the retirement-residence category.
 
-**Source:** <u>https://www.dha.gov.za/index.php/immigration-services/types-of-visas</u>
+**Source:** [Dha](https://www.dha.gov.za/index.php/immigration-services/types-of-visas)
 
 - **Visa Easiness Category:** Difficult
 - **a. Description:** Retirees may apply for a retired-person visa if they meet the prescribed financial means or income requirements. Supporting financial evidence, medical and other documentation, and immigration procedures can make the process demanding.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Zulu/Xhosa
 - **Demographic: -** Zulu: 23%
@@ -4091,15 +4138,15 @@ Single person (1): $631.9
   - English: 9.6%
 
 - **a. Description:** This section highlights South Africa’s multilingual environment, where Zulu and Xhosa serve as official and widely spoken indigenous languages. Afrikaans and English also make up significant portions of the linguistic landscape, reflecting the country’s complex cultural history and diverse population. The distribution of languages provides insight into daily communication norms, cultural identity, and integration pathways for newcomers.
-- **b. Source(s):** <u>https://tinyurl.com/afre8k2p</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/afre8k2p)
 
-## **12. ENGLISH PROFICIENCY:** 605
+### 12. ENGLISH PROFICIENCY: 605
 
 - Category: Very High
 - **a. Description:** This score reflects South Africa’s strong performance on a global English proficiency assessment. A rating of 605, categorized as “Very High,” indicates that a significant portion of the population has advanced English-language skills. This enhances accessibility for expatriates, supports international business operations, and facilitates cross-cultural communication.
-- **b. Source(s):** <u>https://tinyurl.com/3t6rwxs2</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/3t6rwxs2)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $385.25
@@ -4108,9 +4155,9 @@ Single person (1): $631.9
 - Min purchase price: $ 807.55
 - Max purchase price: $ 1,114.20
 - **a. Description:** These values summarize South Africa’s real estate market. The rental range indicates typical monthly housing costs across urban and suburban areas, while the average property purchase price reflects the affordability of buying residential property. Overall, these figures point to a generally accessible housing market relative to many global standards.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=South+Africa</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=South+Africa)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 41
 
@@ -4121,24 +4168,24 @@ Single person (1): $631.9
   - Category: Warning
 
 - **a. Description:** This section evaluates the country’s governance environment. A Corruption Perception Index (CPI) score of 41, categorized as “Moderate,” suggests ongoing challenges with public-sector transparency. The Fragile States Index (FSI) score of 69.6, categorized as “Warning,” indicates the presence of political, economic, and social pressures that may affect long-term stability. Together, these indicators highlight areas of both resilience and vulnerability within South Africa’s institutional landscape.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 81.53%
+### 15. RELIGION: -** Christianity: 81.53%
 
-&#x20; - Ethnic Religionist: 7.45%
+- Ethnic Religionist: 7.45%
 
-      - Hindus: 2.38%
+  - Hindus: 2.38%
 
-      - Islam: 1.72%
+  - Islam: 1.72%
 
-      - Non-Religious: 5.6%
+  - Non-Religious: 5.6%
 
 - **a. Description:** This breakdown reflects South Africa’s diverse religious profile, dominated by Christianity while also encompassing ethnic traditional religions, Hinduism, Islam, and a notable nonreligious segment. These proportions illustrate the country’s pluralistic cultural identity and the varied belief systems present across its population.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=207c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=207c&u=23r&rem=1)
 
-**16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax (Residents):** 45%
 - **Value-Added Tax (VAT):** 15%
@@ -4146,91 +4193,91 @@ Single person (1): $631.9
 - **Property Tax:** 7.5%
 - **Capital Gain:** 18%
 - **a. Description** : South Africa applies a progressive personal income tax schedule, with a top marginal rate of 45%. Non-employment income for individuals such as dividends and royalties is subject to withholding tax: dividends at 20%, royalties (paid to non-residents) at 15%, subject to treaty variations. Companies are taxed under a flat 27% corporate income tax (for standard companies, after March 2023). Consumption of goods and services is taxed via a 15% VAT, with some zero-rated or exempt categories. In addition, wages/salaries are subject to social-insurance–type contributions via the Unemployment Insurance Fund at a combined 2% rate (shared between employee and employer).
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Taxation\_in\_South\_Africa https://taxsummaries.pwc.com/south-africa</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Taxation_in_South_Africa) [PwC Tax Summaries](https://taxsummaries.pwc.com/south-africa)
 
-## **CHAPTER 20: CUBA (DATA FIELDS AND VALUES)**
+## Chapter 20: Cuba (Data Fields and Values)
 
-**1. COUNTRY:** Cuba
+### 1. COUNTRY: Cuba
 
 - **a. Description:** This identifies Cuba as the subject of the profile, providing the national context for all demographic, economic, social, and environmental indicators that follow.
-- **b. Source(s):** <u>https://internationalliving.com/countries/cuba/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/cuba/)
 
-**2. CONTINENT:** North America
+### 2. CONTINENT: North America
 
 - **a. Description:** This places Cuba within the North American Continent, specifically the Caribbean subContinent. Its location influences the country’s climate, culture, trade patterns, and geopolitical relationships with neighboring island nations and continental North America.
-- **b. Source(s):** <u>https://www.worldatlas.com/articles/what-continent-is-cuba-in.html</u>
+- **b. Source(s):** [Worldatlas](https://www.worldatlas.com/articles/what-continent-is-cuba-in.html)
 
-**3. POPULATION:** 11,061,866
+### 3. POPULATION: 11,061,866
 
 - **a. Description:** This figure represents the total number of people living in Cuba. It provides insight into the country's demographic size, labor force potential, and societal structure.
-- **b. Source(s):** <u>https://internationalliving.com/countries/cuba/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/cuba/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 914,501
 - **Category:** Low
 - **a. Description:** This number reflects the estimated size of Cuba’s expatriate population. The “Low” category indicates that while foreign residents are present, they constitute a relatively small proportion of the total population, suggesting limited but notable international community presence.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 26.42°C
 - **Max Temperature (Hottest Temp):** 28°C
 - **Min Temperature (Coolest Temp):** 23°F
 - **a. Description:** This section summarizes Cuba’s tropical climate, characterized by warm temperatures year-round and distinct wet and dry seasons. The reported temperature range highlights the island’s consistently warm weather, which influences lifestyle, agriculture, and tourism.
-- **b. Source(s):** <u>https://www.timeanddate.com/weather/cuba</u>
+- **b. Source(s):** [Time and Date](https://www.timeanddate.com/weather/cuba)
 
-  - <u>https://tradingeconomics.com/cuba/temperature</u>
+  - [Trading Economics](https://tradingeconomics.com/cuba/temperature)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 21.3
 
   - **a. Description:** This index evaluates the overall performance and accessibility of Cuba’s healthcare system. A score of 21.3 indicates notable limitations in service quality, infrastructure, or accessibility when compared to global benchmarks.
-  - **b. Source(s):** <u>https://tinyurl.com/bdhkyuau</u>
+  - **b. Source(s):** [Source Reference](https://tinyurl.com/bdhkyuau)
   - **Average Life Expectancy at 65:** 18.23
   - **a. Description:** This value represents the average number of additional years a 65-year-old in Cuba is expected to live, offering insight into senior health outcomes and long-term public health conditions.
-  - **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
   - **Health Expenditure Per Capita ($):** $1,186.2
   - **a. Description:** This figure reflects the average annual healthcare spending per person. It indicates the level of national investment in medical services, preventive care, and health infrastructure.
-  - **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=CUB</u>
+  - **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=CUB)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 40.1
 - **a. Description:** This index reflects overall living costs in Cuba relative to international standards. A score of 40.1 indicates moderately low expenses, although affordability varies due to supply constraints and import-dependent pricing.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $2,288.3
 
 Single person (1): $658.4
 
 - **a. Description:** These values estimate typical monthly living expenses, including food, utilities, and essential services. They provide a realistic view of what families and individuals might expect to spend when residing in Cuba.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Cuba</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Cuba)
 
   - **Groceries Index:** 40.0
 
 - a. **Description:** This index measures the relative cost of everyday food and household grocery items. A score of 40.0 suggests moderate grocery prices influenced by import reliance and domestic supply variability.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 24.4
 
 - **a. Description:** This score reflects the cost of dining out across different types of restaurants. A value of 24.4 indicates that restaurant meals are generally affordable, though availability and pricing can vary by Continent due to economic conditions.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 64.6
+### 8. SAFETY INDEX: 64.6
 
 - **a. Description:** This score captures residents’ perceptions of safety in Cuba. A value of 64.6 indicates relatively high safety levels, with lower rates of violent crime compared to Continental averages, contributing to a stable day-to-day environment.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 35.4
+### 9. CRIME INDEX: 35.4
 
 - **a. Description:** This index measures the perceived level of crime in the country. A score of 35.4 indicates a generally low to moderate crime rate, with most issues relating to petty crime rather than severe criminal activity.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** e-Visa / Tourist Visa (formerly “Tourist Card”)
+#### 1. e-Visa / Tourist Visa (formerly “Tourist Card”)
 
 - **Duration:** 90 days
 - **Requirements: -** Valid passport.
@@ -4244,7 +4291,7 @@ Single person (1): $658.4
 
 - **Description:** Entry visa allowing travelers to visit Cuba for tourism or short-term stay. Since July 1, 2025, the previous “Tourist Card” system has been replaced by this mandatory e-Visa for nearly all international visitors.
 
-**2. Name:** Business / Congress / Trade-Fair / Commercial Visit Visa
+#### 2. Business / Congress / Trade-Fair / Commercial Visit Visa
 
 - **Duration:** 2 months
 - **Requirements:** - Valid passport
@@ -4253,13 +4300,13 @@ Single person (1): $658.4
 
 - **Description:** Visa for travelers visiting Cuba for business purposes — e.g., congresses, trade fairs, commercial meetings/trade — under a non-tourist entry category.
 
-**3. Name:** Transit Visa
+#### 3. Transit Visa
 
 - **Duration:** 3 days
 - **Requirements:** Standard travel requirements (passport, valid travel documents, visa application etc.) when applicable.
 - **Description:** Visa allowing travelers to transit through Cuba en route to their final destination.
 
-**4. Name:** Work (Short-term) Visa
+#### 4. Work (Short-term) Visa
 
 - **Duration:** 30 days
 - **Requirements:** - Valid passport
@@ -4269,7 +4316,7 @@ Single person (1): $658.4
 
 - **Description:** Visa permitting foreigners to enter Cuba to do short-term work.
 
-**5. Name:** Work / Employment (Long-term) Visa
+#### 5. Work / Employment (Long-term) Visa
 
 - **Duration:** 1 year
 - **Requirements:** - Valid passport
@@ -4279,7 +4326,7 @@ Single person (1): $658.4
 
 - **Description:** Visa for foreign nationals seeking to work and reside in Cuba for an extended period.
 
-**6. Name:** Long-Term Visa (General / Residency-purpose)
+#### 6. Long-Term Visa (General / Residency-purpose)
 
 - **Duration:** 1 year
 - **Requirements:** - Valid passport
@@ -4289,14 +4336,14 @@ Single person (1): $658.4
 
 - **Description:** General long-stay visa allowing residence in Cuba under certain conditions (work, study, family reunion, long stay).
 
-**Source:** <u>https://eta-cuba.com/cuba-visa-types/</u>
+**Source:** [Eta-cuba](https://eta-cuba.com/cuba-visa-types/)
 
 - **Visa Easiness Category:** Very Difficult
 - **b. Description:** Cuba has more limited and less straightforward options for foreign retirees seeking long-term residence than many established retirement destinations. Applicants
 
 need to confirm the appropriate legal residence category and its specific eligibility conditions before planning a move.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 90%
@@ -4305,17 +4352,17 @@ need to confirm the appropriate legal residence category and its specific eligib
   - French: 0.003%
 
 - **a. Description:** This section outlines Cuba’s linguistic composition, with Spanish serving as the dominant language spoken by the vast majority of the population. The presence of Haitian Creole and French reflects cultural ties to neighboring Caribbean nations and immigrant communities. These linguistic patterns highlight Cuba’s cultural influences, communication norms, and integration dynamics, offering insight into how easily newcomers may adapt linguistically.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Cuba</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Cuba)
 
-<u>https://tinyurl.com/4acdffy6 https://languagemagazine.com/cuba/ https://tinyurl.com/384zsv4h</u>
+[Source Reference](https://tinyurl.com/4acdffy6) [Languagemagazine](https://languagemagazine.com/cuba/) [Source Reference](https://tinyurl.com/384zsv4h)
 
-## **12. ENGLISH PROFICIENCY:** 531
+### 12. ENGLISH PROFICIENCY: 531
 
 - Category: Moderate
 - **a. Description:** This score reflects Cuba’s performance on an international English proficiency index. A rating of 531, classified as “Moderate,” suggests that while English is not widely spoken, a segment of the population possesses functional English skills, particularly in tourism-related areas. This impacts how easily expatriates and visitors can communicate without Spanish fluency.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -4328,9 +4375,9 @@ need to confirm the appropriate legal residence category and its specific eligib
 
 **a. Description:** These figures summarize the cost of housing in Cuba. The rental range represents typical monthly accommodation prices, while the average property purchase cost illustrates the affordability of buying real estate. The low purchase prices reflect Cuba’s unique housing market structure and limited private property ownership regulations.
 
-**b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Cuba</u>
+**b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Cuba)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 41
 
@@ -4341,20 +4388,20 @@ need to confirm the appropriate legal residence category and its specific eligib
   - Category: Stable
 
 - **a. Description:** This section assesses Cuba’s governance and institutional resilience. A Corruption Perception Index (CPI) score of 41, categorized as “Moderate,” indicates ongoing challenges with public transparency. Meanwhile, the Fragile States Index (FSI) score of 59.1, categorized as “Stable,” reflects relatively strong political and social resilience compared to more fragile states. Together, these indicators help evaluate the country’s overall stability and governance environment.
-- **c. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **c. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 60.66%
+### 15. RELIGION: -** Christianity: 60.66%
 
 - Islam: 0.08%
 - Spiritism: 17.18%
 - Hindus: 0.21
 - Non-Religious: 21.61%
 - **a. Description:** This breakdown highlights Cuba’s religious landscape, dominated by Christianity but also influenced by Spiritism, a significant cultural tradition blending African and Caribbean spiritual beliefs. Smaller groups, including Muslims and Hindus, contribute to Cuba’s religious diversity, while the notable non-religious population reflects evolving social attitudes towards faith and spirituality.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=63c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=63c&u=23r&rem=1)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** Progressive rate from 15% - 50%.
 - **Consumption Tax / Sales Tax (instead of VAT):** 2% - 10%
@@ -4367,58 +4414,58 @@ need to confirm the appropriate legal residence category and its specific eligib
 
 decreasing gradually, and other taxes apply for land use, forestry exploitation, agriculture, and local resource utilization or environmental features, according to land type and usage.
 
-- **b. Source(s):** <u>https://tradeportal.accio.gencat.cat/ca/mercats-potencials/cuba/impostos</u>
+- **b. Source(s):** [Tradeportal Accio Gencat Cat](https://tradeportal.accio.gencat.cat/ca/mercats-potencials/cuba/impostos)
 
-## **CHAPTER 21: Country (DATA FIELDS AND VALUES)**
+## Chapter 21: Singapore (Data Fields and Values)
 
-**1. COUNTRY:** Singapore
+### 1. COUNTRY: Singapore
 
 - **a. Description:** Singapore is a sovereign city-state in Southeast Asia known for its strong economy, advanced infrastructure, high standard of living, and role as a major global financial and business hub.
 
-  - **b. Source(s):** <u>https://internationalliving.com/countries/singapore/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/singapore/)
 
-**2. CONTINENT:** Asia
+### 2. CONTINENT: Asia
 
-&#x20; - \*\*a. Description:\*\* Singapore is geographically located in Southeast Asia, a subregion of the Asian continent, positioned near the southern tip of the Malay Peninsula.
+- **a. Description:** Singapore is geographically located in Southeast Asia, a subregion of the Asian continent, positioned near the southern tip of the Malay Peninsula.
 
-         - \*\*b. Source(s):\*\* <u>https://en.wikipedia.org/wiki/Singapore</u>
+        - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Singapore)
 
-**3. POPULATION:** 6,110,200
+### 3. POPULATION: 6,110,200
 
 - **a. Description:** This figure represents the estimated total population of Singapore, reflecting both citizens and non-resident populations, including expatriates and foreign workers.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Singapore</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Singapore)
 
-<u>https://internationalliving.com/countries/singapore/</u> (5,460,302)
+[International Living](https://internationalliving.com/countries/singapore/) (5,460,302)
 
-## **4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 105,805
 - **Category:** Low
 
   - **a. Description:** The expatriate community size represents the number of foreign residents living in Singapore relative to its total population, categorized as low based on the defined population scale used.
-  - **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+  - **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
-&#x20; - \*\*Type:\*\* Tropical
+- **Type:** Tropical
 
-      - \*\*Average Temperature:\*\* 28.41 °C
+  - **Average Temperature:** 28.41 °C
 
-      - \*\*Max Temperature (Hottest Temp):\*\* 33 °C
+  - **Max Temperature (Hottest Temp):** 33 °C
 
-      - \*\*Min Temperature (Coolest Temp):\*\* 25 °C
+  - **Min Temperature (Coolest Temp):** 25 °C
 
-      - \*\*a. Description:\*\* Singapore has a tropical rainforest climate characterized by consistently high temperatures, high humidity, and minimal seasonal variation throughout the year.
+  - **a. Description:** Singapore has a tropical rainforest climate characterized by consistently high temperatures, high humidity, and minimal seasonal variation throughout the year.
 
-      - \*\*b. Source(s):\*\* <u>https://tinyurl.com/3xprzutr</u>
+  - **b. Source(s):** [Source Reference](https://tinyurl.com/3xprzutr)
 
-## <u>https://tradingeconomics.com/singapore/temperature</u>
+## [Trading Economics](https://tradingeconomics.com/singapore/temperature)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 71.9
 - **a. Description:** The healthcare quality index reflects Singapore’s strong healthcare system, including access to medical services, modern facilities, and overall efficiency of healthcare delivery.
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_current.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_current.jsp)
 
   - **Average Life Expectancy at 65:** 21.87
 
@@ -4426,44 +4473,44 @@ decreasing gradually, and other taxes apply for land use, forestry exploitation,
 
 Singapore is expected to live, reflecting overall health outcomes and healthcare effectiveness.
 
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 3,969.9
 - **a. Description:** Health expenditure per capita represents the average amount spent on healthcare services per person, covering both public and private healthcare spending.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=SGP</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=SGP)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 87.8
 - **a. Description:** The cost of living index measures the relative cost of consumer goods and services in Singapore compared to other countries, indicating a high cost environment.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_current.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_current.jsp)
 - **Amount Per Month:** Family of four (4): $4,154.2
 
 Single person (1): $1,132.1
 
 - **a. Description:** These estimates represent average monthly living expenses excluding rent, based on typical consumption patterns for households and individuals.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Singapore</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Singapore)
 - **Groceries Index:** 76.1
 
   - a. **Description:** The groceries index reflects the relative cost of food and everyday grocery items in Singapore compared to global averages.
 
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_current.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_current.jsp)
 - **Restaurant Index:** 54.9
 - **a. Description:** The restaurant index indicates the relative cost of dining out in Singapore, including meals at inexpensive and mid-range restaurants.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_current.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_current.jsp)
 
-**8. SAFETY INDEX:** 77.5
+### 8. SAFETY INDEX: 77.5
 
 - **a. Description:** The safety index measures residents’ and visitors’ perceptions of safety, indicating that Singapore is generally considered a very safe country.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_current.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_current.jsp)
 
-**9. CRIME INDEX:** 22.5
+### 9. CRIME INDEX: 22.5
 
 - **a. Description:** The crime index reflects the perceived level of crime in Singapore, with a low score indicating low crime rates and strong law enforcement.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_current.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_current.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-## **1. Name: Singapore Entry Visa**
+#### 1. Singapore Entry Visa
 
 - **Duration:** 2 Months
 - **Requirements:** Required for visa-restricted nationalities and must be approved before travel. Submission of
@@ -4472,13 +4519,13 @@ Single person (1): $1,132.1
 
 authorization and does not determine the length of stay or guarantee entry.
 
-## **2. Name: Short-Term Visit Pass (STVP)**
+#### 2. Short-Term Visit Pass (STVP)
 
 - **Duration** : 30 days (extendable up to 90 days in some cases)
 - **Requirements:** Travelers are expected to hold a valid passport, submit the SG Arrival Card prior to arrival, demonstrate sufficient funds for their stay, and present an onward or return travel ticket.
 - **Description:** This pass allows short-term entry into Singapore for tourism, social visits, or limited medical purposes and is issued at the immigration checkpoint upon arrival.
 
-## **3. Name: Employment Pass (EP)**
+#### 3. Employment Pass (EP)
 
 - **Duration:** Up to 2 years (renewable for up to 3 years)
 - **Requirements:** Applicants are typically expected to have a confirmed job offer from a Singaporebased employer, meet the prevailing minimum salary threshold ($4,334.03), and satisfy qualification and assessment criteria under Singapore’s work pass framework.
@@ -4495,17 +4542,17 @@ authorization and does not determine the length of stay or guarantee entry.
 
 - **Description:** This status permits foreign nationals to reside in Singapore on a long-term basis, offering greater stability and broader rights compared to temporary visas.
 
-  - **Source:** <u>https://www.ica.gov.sg/reside/PR</u>
+  - **Source:** [Ica Sg](https://www.ica.gov.sg/reside/PR)
 
-<u>https://www.mom.gov.sg/passes-and-permits/s-pass</u>
+[Mom Sg](https://www.mom.gov.sg/passes-and-permits/s-pass)
 
-<u>https://visaindex.com/visa/singapore-visa/tourist-visa/</u>
+[Visaindex](https://visaindex.com/visa/singapore-visa/tourist-visa/)
 
-&#x20; - \*\*Visa Easiness Category:\*\* Difficult
+- **Visa Easiness Category:** Difficult
 
 - **a. Description:** Singapore does not offer a general retirement visa. Foreign retirees typically need to qualify under another available immigration or residence route, which may involve substantial financial, employment, family, or investment-related requirements.
 
-**11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 **Official Language:** English
 
@@ -4516,15 +4563,15 @@ authorization and does not determine the length of stay or guarantee entry.
   - Tamil: 2.5%
 
 - **a. Description:** English is the primary working and administrative language in Singapore and is widely used in education, government, and business, alongside other commonly spoken languages reflecting the country’s multicultural population
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Singapore</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Singapore)
 
-## **12. ENGLISH PROFICIENCY:** 631
+### 12. ENGLISH PROFICIENCY: 631
 
 - Category: Very High Proficiency
 - **a. Description:** The English Proficiency Index score indicates a very high level of English language ability among the population, supporting ease of communication, integration, and professional engagement for English speakers.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $2,199.04
@@ -4533,9 +4580,9 @@ authorization and does not determine the length of stay or guarantee entry.
 - Min purchase price: $16,242.12
 - Max purchase price: $23,192.96
 - **a. Description:** Property price data reflects the average market cost of renting and purchasing residential properties in Singapore, highlighting a high-cost real estate market driven by demand, limited land supply, and strong economic conditions.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Singapore</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Singapore)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 84
 
@@ -4546,11 +4593,11 @@ authorization and does not determine the length of stay or guarantee entry.
   - Category: Very sustainable
 
 - **a. Description:** Singapore demonstrates strong political stability and effective governance, characterized by low perceived corruption and a very low fragility score, indicating institutional resilience and longterm stability.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 60.66%
+### 15. RELIGION: -** Christianity: 60.66%
 
 Islam: 0.08%
 
@@ -4558,9 +4605,9 @@ Islam: 0.08%
 - Spiritism: 17.18%
 - Non-Religious: 21.61%
 - **a. Description:** Singapore has a religiously diverse population with significant representation across multiple belief systems, alongside a substantial non-religious population, reflecting high levels of religious tolerance and coexistence.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=63c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=63c&u=23r&rem=1)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** 0% - 24% (Progressive rate)
 - **Property Tax: 15%**
@@ -4568,91 +4615,91 @@ Islam: 0.08%
 - **Property Transfer Tax (BSD):** 1% - 6%
 - **Capital Gain:** Null
 - **a. Description** : Singapore operates a progressive personal income tax system with relatively low tax rates, no capital gains tax, and moderate indirect and property-related taxes, contributing to its reputation as a business-friendly and investment-attractive jurisdiction
-- **b. Source(s):** <u>https://tinyurl.com/ywhrefjs</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/ywhrefjs)
 
-<u>https://tinyurl.com/yfsear82 https://tinyurl.com/3fdztdbx</u>
+[Source Reference](https://tinyurl.com/yfsear82) [Source Reference](https://tinyurl.com/3fdztdbx)
 
-## **CHAPTER 22: Country (DATA FIELDS AND VALUES)**
+## Chapter 22: El Salvador (Data Fields and Values)
 
-**1. COUNTRY:** El Salvador
+### 1. COUNTRY: El Salvador
 
 - **a. Description:** El Salvador is a sovereign country in Central America known for its Pacific coastline, volcanic landscape, and growing role in regional economic and security reforms
 
-  - **b. Source(s):** <u>https://en.wikipedia.org/wiki/El\_Salvador</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/El_Salvador)
 
-**2. CONTINENT:** America
+### 2. CONTINENT: America
 
 - **a. Description:** El Salvador is geographically located in Central America, which forms part of the American continent
 
-  - **b. Source(s):** <u>https://en.wikipedia.org/wiki/El\_Salvador</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/El_Salvador)
 
-**3. POPULATION:** 6,528,135
+### 3. POPULATION: 6,528,135
 
 - **a. Description:** This figure represents the estimated total population of El Salvador, including citizens and resident populations
-- **b. Source(s):** <u>https://internationalliving.com/countries/el-salvador/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/el-salvador/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 839,511
 - **Category:**
 - **a. Description:** The expatriate community size reflects the number of foreign-born residents or longterm foreign nationals living in El Salvador relative to the country’s total population, categorized as high based on the applied population scale.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 26.01°C
 - **Max Temperature (Hottest Temp):** 38°C
 - **Min Temperature (Coolest Temp):** 6°C
 - **a. Description:** El Salvador has a tropical climate with warm temperatures year-round, influenced by elevation and seasonal rainfall patterns, resulting in regional temperature variations
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/El\_Salvador#Climate</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/El_Salvador#Climate)
 
-\- <u>https://tradingeconomics.com/el-salvador/temperature</u>
+\- [Trading Economics](https://tradingeconomics.com/el-salvador/temperature)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 40.8
 - **a. Description:** The healthcare quality index reflects the general accessibility, quality, and efficiency of healthcare services available in El Salvador.
-- **b. Source(s):** <u>https://tinyurl.com/2cydjf4b</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/2cydjf4b)
 - **Average Life Expectancy at 65:** 16.12
 - **a. Description:** This value represents the average number of additional years a person aged 65 in El Salvador is expected to live, based on national life expectancy data.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** $442.2
 - **a. Description:** Health expenditure per capita indicates the average annual healthcare spending per individual, covering both public and private health services.
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=SLV</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=SLV)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 40.7
 - **a. Description:** The cost of living index measures the relative cost of consumer goods and services in El Salvador compared to global benchmarks, indicating a lower-cost environment.
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_current.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_current.jsp)
   - **Amount Per Month:** Family of four (4): $2,402.3
 
 Single person (1): $662.0
 
 - **a. Description:** These estimates represent average monthly living expenses excluding rent, based on typical consumption patterns for households and individuals.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=El+Salvador</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=El+Salvador)
 - **Groceries Index:** 43.5
 - **a. Description:** The groceries index reflects the relative cost of food and everyday household items in El Salvador.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_current.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_current.jsp)
 - **Restaurant Index:** 34.3
 - **a. Description:** The restaurant index indicates the relative cost of dining out in El Salvador, including meals at inexpensive and mid-range establishments.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_current.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_current.jsp)
 
-**8. SAFETY INDEX:** 43.9
+### 8. SAFETY INDEX: 43.9
 
 - **a. Description:** The safety index reflects perceptions of personal safety and security, indicating moderate safety levels based on resident and visitor feedback.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings.jsp)
 
-**9. CRIME INDEX:** 56.1
+### 9. CRIME INDEX: 56.1
 
 - **a. Description:** The crime index represents perceived levels of crime, with a higher score indicating greater concern about crime-related issues.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name: Tourist entry**
+#### 1. Tourist entry
 
 - **Duration:** 3 Months
 - **Requirements:** Passport valid at time of entry; at least one blank passport page; purchase a tourist card (USD $12) upon arrival.
@@ -4675,16 +4722,16 @@ Single person (1): $662.0
 - **Duration:** 4 years
 - **Requirements:** DGME provides a process to download Form F-37, complete it, submit it to the stated email, and proceed to payment via link if the review is successful.
 - **Description:** DGME’s official pages list permanent residence categories (F32–F36) and provide an online workflow to renew (referenda) a permanent residence card.
-- **Source:** <u>https://www.migracion.gob.sv/servicios/refrenda-de-residencia-definitiva/</u>
+- **Source:** [Migracion Gob Sv](https://www.migracion.gob.sv/servicios/refrenda-de-residencia-definitiva/)
 
-<u>https://www.migracion.gob.sv/servicios/residencias-temporales/</u>
+[Migracion Gob Sv](https://www.migracion.gob.sv/servicios/residencias-temporales/)
 
-<u>https://tinyurl.com/yzckbkcc</u>
+[Source Reference](https://tinyurl.com/yzckbkcc)
 
 - **Visa Easiness Category:** Easy
 - **b. Description:** El Salvador provides residency pathways that may accommodate eligible pensioners or applicants with qualifying stable income. Applicants must demonstrate the relevant financial eligibility and provide the required supporting documents.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 96%
@@ -4696,19 +4743,19 @@ Single person (1): $662.0
   -
 
 - **a. Description:** Spanish is the dominant language used in government, education, and daily communication in El Salvador, while indigenous languages and foreign languages are spoken by small portions of the population, reflecting limited linguistic diversity.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/El\_Salvador#Etymology</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/El_Salvador#Etymology)
 
-<u>https://tinyurl.com/mrxucvp7</u>
+[Source Reference](https://tinyurl.com/mrxucvp7)
 
-<u>https://tinyurl.com/59ch2san</u>
+[Source Reference](https://tinyurl.com/59ch2san)
 
-## **12. ENGLISH PROFICIENCY:** 524
+### 12. ENGLISH PROFICIENCY: 524
 
 - Category: Moderate
 - **a. Description:** The English Proficiency Index score places El Salvador in the moderate category, indicating functional but limited nationwide English usage, with higher proficiency concentrated in urban and professional settings.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $654.73
@@ -4717,9 +4764,9 @@ Single person (1): $662.0
 - Min purchase price: $ 1,548.02
 - Max purchase price: $ 2,602.16
 - **a. Description:** Property price data reflects average residential rental and purchase costs in El Salvador, indicating a comparatively affordable housing market relative to higher-income countries.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=El+Salvador</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=El+Salvador)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 30
 
@@ -4729,22 +4776,22 @@ Single person (1): $662.0
     - Category: Warning
 
 - **a. Description:** El Salvador shows elevated governance and stability challenges, with higher perceived corruption levels and a fragile state classification that signals institutional and social pressures
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 96.68%
+### 15. RELIGION: -** Christianity: 96.68%
 
-&#x20; - Islam: 0.04%
+- Islam: 0.04%
 
-      - Baha’is: 0.09%
+  - Baha’is: 0.09%
 
-         - Non-Religious: 2.57%
+    - Non-Religious: 2.57%
 
 - **a. Description:** The population of El Salvador is predominantly Christian, with very small representations of other religious groups and a minor non-religious population, reflecting a largely homogeneous religious landscape.
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=74c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=74c&u=23r&rem=1)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** 30% (Progressive rate)
 - **Property Tax:** null
@@ -4752,118 +4799,118 @@ Single person (1): $662.0
 - **Property Transfer Tax:** 3%
 - **Capital Gain Tax:** 10%
 - **a. Description** : El Salvador applies a progressive personal income tax system alongside a value-added tax, property transfer tax, and capital gains tax, while property ownership itself is not subject to a recurring property tax.
-- **b. Source(s):** <u>https://tinyurl.com/apmtkeuh</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/apmtkeuh)
 
-<u>https://tinyurl.com/528r9hfa https://tinyurl.com/3vh62w3n</u>
+[Source Reference](https://tinyurl.com/528r9hfa) [Source Reference](https://tinyurl.com/3vh62w3n)
 
-## **CHAPTER 23: Chile (DATA FIELDS AND VALUES)**
+## Chapter 23: Chile (Data Fields and Values)
 
-**1. COUNTRY:** Chile
+### 1. COUNTRY: Chile
 
 - **a. Description:** Chile is a sovereign country in South America known for its long, narrow geography, stable economic framework, and diverse natural environments ranging from deserts to glaciers.
-- **b. Source(s):** <u>https://internationalliving.com/countries/chile/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/chile/)
 
-**2. CONTINENT:** South America
+### 2. CONTINENT: South America
 
 - **a. Description:** Chile is geographically located in South America, extending along the continent’s western edge and bordering the Pacific Ocean.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Chile</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Chile)
 
-**3. POPULATION:** 17,216,945
+### 3. POPULATION: 17,216,945
 
 - **a. Description:** This figure represents the estimated total population of Chile, including citizens and resident populations across its urban and rural regions.
-- **b. Source(s):** <u>https://internationalliving.com/countries/chile/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/chile/)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 200,366
 - **Category:**
 - **a. Description:** The expatriate community size reflects the number of foreign-born or long-term foreign residents living in Chile relative to the total population, categorized as low based on the applied population scale.
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Temperate
 - **Average Temperature:** 9.73°C
 - **Max Temperature (Hottest Temp):** 24 °C
 - **Min Temperature (Coolest Temp):** 6 °C
 - **a. Description:** Chile has a predominantly temperate climate, with conditions varying significantly by region due to its extensive north–south length and diverse geography.
-- **b. Source(s):** <u>https://www.tandfonline.com/doi/full/10.1080/17445647.2016.1259592#d1e428</u>
+- **b. Source(s):** [Tandfonline](https://www.tandfonline.com/doi/full/10.1080/17445647.2016.1259592#d1e428)
 
-<u>https://www.timeanddate.com/weather/chile</u>
+[Time and Date](https://www.timeanddate.com/weather/chile)
 
-## **6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 65.8
 
   - **a. Description:** The healthcare quality index reflects Chile’s relatively well-developed healthcare system, including access to services, medical infrastructure, and overall care standards.
-  - **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings.jsp)
   - **Average Life Expectancy at 65:** 20.59
   - **a. Description:** This value indicates the average number of additional years a person aged 65 in Chile is expected to live, reflecting national health outcomes and longevity.
-  - **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
   - **Health Expenditure Per Capita ($):** $1,518.0
   - **a. Description:** Health expenditure per capita represents the average annual healthcare spending per person, encompassing both public and private healthcare expenditure.
-  - **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=CHL</u>
+  - **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=CHL)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 35.8
 - **a. Description:** The cost of living index indicates the relative cost of goods and services in Chile compared to global benchmarks, reflecting a moderate cost environment.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $2,423.4
 
 Single person (1): $669.2
 
 - **a. Description:** These figures represent average monthly living expenses excluding rent, based on typical household and individual consumption patterns
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Chile</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Chile)
 
   - **Groceries Index:** 38.9
 
 - a. **Description:** The groceries index reflects the relative cost of food and everyday grocery items in Chile.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 34.3
 
 - **a. Description:** The restaurant index measures the relative cost of dining out in Chile, including meals at restaurants of varying price ranges.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 39.5
+### 8. SAFETY INDEX: 39.5
 
-&#x20; - \*\*a. Description:\*\* The safety index reflects perceptions of personal safety and security in Chile, indicating moderate safety levels based on reported data.
+- **a. Description:** The safety index reflects perceptions of personal safety and security in Chile, indicating moderate safety levels based on reported data.
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 60.5
+### 9. CRIME INDEX: 60.5
 
 - **a. Description:** The crime index represents perceived crime levels, with a higher score indicating greater concern about crime-related issues.
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Permanencia Transitoria (Tourist / Short Stay)
+#### 1. Permanencia Transitoria (Tourist / Short Stay)
 
 - **Duration:** 3 Months
 - **Notes:** Granted to foreigners who enter Chile for a limited period without intention to settle, for purposes such as tourism or business.
 - **Description:** This is Chile’s standard short-stay permission for visitors entering temporarily without residence intentions.
 
-**2. Name:** Residencia Temporal
+#### 2. Residencia Temporal
 
 - **Duration** : 2 Years
 - **Requirements:** Intended for foreigners who seek to establish themselves in Chile for a limited period, under one of the official temporary residence subcategories.
 - **Description:** This is Chile’s main temporary residence status for longer stays beyond tourism, covering multiple lawful purposes.
 
-**3. Name:** Residencia Definitiva (Permanent Residence)
+#### 3. Residencia Definitiva (Permanent Residence)
 
 - **Duration:** Permanent
 - **Requirements:** Granted to foreigners who meet the legal conditions established by the migration authority and submit the required documentation.
 - **Description:** This status allows a foreign national to reside in Chile on a long-term basis without a predefined end date, subject to compliance with migration law.
-- **Source:** <u>https://serviciomigraciones.cl/</u>
+- **Source:** [Serviciomigraciones](https://serviciomigraciones.cl/)
 - **Visa Easiness Category:** Difficult
 
   - **b. Description:** Chile has temporary residence pathways, including categories for certain pensioners or people with regular income, but applicants must identify the appropriate category and satisfy its financial and documentation requirements.
 
-**11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
-&#x20; - \*\*Official Language:\*\* Spanish
+- **Official Language:** Spanish
 
 - **Demographic: -** Spanish: 99.5%
 
@@ -4874,17 +4921,17 @@ Single person (1): $669.2
       - Italian: 0.2%
 
 - **a. Description:** Spanish is the dominant and official language used in government, education, and daily life in Chile, while indigenous and foreign languages are spoken by small portions of the population, reflecting limited linguistic diversity.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Chile#Languages</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Chile#Languages)
 
-  - <u>https://tinyurl.com/yjrrjvay</u>
+  - [Source Reference](https://tinyurl.com/yjrrjvay)
 
-## **12. ENGLISH PROFICIENCY:** 518
+### 12. ENGLISH PROFICIENCY: 518
 
 - Category: Moderate
 - **a. Description:** The English Proficiency Index score places Chile in the moderate category, indicating functional but not widespread English usage, with higher proficiency typically found in urban, academic, and professional environments.
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $ 372.33
@@ -4893,9 +4940,9 @@ Single person (1): $669.2
 - Min purchase price: $ 2,207.50
 - Max purchase price: $ 2,311.78
 - **c. Description:** Property price data reflects average residential rental and purchase costs in Chile, indicating a relatively affordable housing market compared to higher-income economies, with variations across regions and cities.
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Chile</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Chile)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 63
 
@@ -4906,156 +4953,156 @@ Single person (1): $669.2
   - Category: Stable
 
 - **a. Description:** Chile demonstrates comparatively strong institutional stability, with low perceived corruption levels and a stable fragile-state classification, indicating resilient governance and social systems.
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 88.25%
+### 15. RELIGION: -** Christianity: 88.25%
 
-&#x20; - Islam: 0.10%
+- Islam: 0.10%
 
-      - Baha’is: 0.15%
+  - Baha’is: 0.15%
 
-      - Jews: 0.11%
+  - Jews: 0.11%
 
-      - Non-Religious: 10.52%
+  - Non-Religious: 10.52%
 
 - **a. Description:** Chile’s population is predominantly Christian, with small representations of other religious groups and a notable non-religious segment, reflecting increasing religious diversity and secularization trends
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=47c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=47c&u=23r&rem=1)
 
-**16. TAX RATES: -** Personal Income Tax: 0% - 40% (Progressively)
+### 16. TAX RATES: -** Personal Income Tax: 0% - 40% (Progressively)
 
-&#x20; - Property Tax: 1% - 1.4%
+- Property Tax: 1% - 1.4%
 
-      - VAT: 19%
+  - VAT: 19%
 
-      - Property Transfer Tax: null
+  - Property Transfer Tax: null
 
-      - Capital Gain Tax: 10%
+  - Capital Gain Tax: 10%
 
 - **a. Description** : Chile operates a progressive personal income tax system alongside value-added tax, property taxes, and capital gains tax, forming a structured taxation framework applicable to residents and investors.
-- **b. Source(s):** <u>https://tinyurl.com/5dxke25v</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/5dxke25v)
 
-<u>https://tinyurl.com/e7dpw76t</u>
+[Source Reference](https://tinyurl.com/e7dpw76t)
 
-## **CHAPTER 24: Aruba (DATA FIELDS AND VALUES)**
+## Chapter 24: Aruba (Data Fields and Values)
 
-**1. COUNTRY:** Aruba
+### 1. COUNTRY: Aruba
 
 - **a. Description:** Specifies the geographical area or continental grouping where the country is located.
-- **b. Source(s):** <u>https://internationalliving.com/countries/aruba/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/aruba/)
 
-**2. CONTINENT:** South America
+### 2. CONTINENT: South America
 
 - **a. Description:** a location that is geographically located in **among the continents on earth**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Aruba</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Aruba)
 
-**3. POPULATION:** 108,880
+### 3. POPULATION: 108,880
 
 - **a. Description:** Represents the total number of inhabitants living in the country, based on the latest available demographic data.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Aruba</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Aruba)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 5,744
 - **Category:**
 - **a. Description:** Indicates the estimated number of foreign-born residents or expatriates living in the country
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Dry
 - **Average Temperature:** 29.63°C
 - **Max Temperature (Hottest Temp):** 29.6 °C
 - **Min Temperature (Coolest Temp):** 27.0 °C
 - **a. Description:** Summarizes the country's climate characteristics, including temperature ranges and environmental conditions
-- **b. Source(s):** <u>https://tradingeconomics.com/aruba/temperature</u>
+- **b. Source(s):** [Trading Economics](https://tradingeconomics.com/aruba/temperature)
 
-<u>https://en.wikipedia.org/wiki/Aruba#Climate\_and\_natural\_hazards</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Aruba#Climate_and_natural_hazards)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 79.17
 - **a. Description:** Measures how well the healthcare system performs in terms of accessibility, efficiency, and patient outcomes
-- **b. Source(s):** <u>https://www.numbeo.com/quality-of-life/country\_result.jsp?country=Aruba</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/quality-of-life/country_result.jsp?country=Aruba)
 - **Average Life Expectancy at 65:** 16.40
 - **a. Description:** Shows the number of additional years a person aged 65 is expected to live on average.
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** null
 - **a. Description:** Null
 - **b. Source(s):** Null
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 74.64
 - **a. Description:** The cost of living index measures the relative cost of consumer goods and services in
 
 this country compared to global benchmarks, indicating a lower-cost environment
 
-- **b. Source(s):** <u>https://www.numbeo.com/quality-of-life/country\_result.jsp?country=Aruba</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/quality-of-life/country_result.jsp?country=Aruba)
 
   - **Amount Per Month:** Family of four (4): $4,638.9
 
 Single person (1): $1,287.6
 
 - **a. Description:** These estimates represent average monthly living expenses excluding rent, based on typical consumption patterns for households and individuals
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Aruba</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Aruba)
 
   - **Groceries Index:** 170.96
 
 - **a. Description:** The groceries index reflects the relative cost of food and everyday household item
 
-\- \*\*b. Source(s):\*\* <u>https://tinyurl.com/2umc23s5</u>
+\- **b. Source(s):** [Source Reference](https://tinyurl.com/2umc23s5)
 
 - **Restaurant Index:** 104.07
 - **a. Description:** The restaurant index indicates the relative cost of dining out in this country, including meals at inexpensive and mid-range establishments
-- **b. Source(s):** <u>https://www.theglobaleconomy.com/Aruba/hotel\_and\_restaurant\_prices\_wb/</u>
+- **b. Source(s):** [The Global Economy](https://www.theglobaleconomy.com/Aruba/hotel_and_restaurant_prices_wb/)
 
-**8. SAFETY INDEX:** 69.19
+### 8. SAFETY INDEX: 69.19
 
-&#x20; - \*\*a. Description:\*\* Reflects perceptions of safety and security based on crime rates and citizens’ experiences
+- **a. Description:** Reflects perceptions of safety and security based on crime rates and citizens’ experiences
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/quality-of-life/country\_result.jsp?country=Aruba</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/quality-of-life/country_result.jsp?country=Aruba)
 
-**9. CRIME INDEX:** 30.81
+### 9. CRIME INDEX: 30.81
 
 - **a. Description:** Represents the level of reported and perceived crime within the country
-- **b. Source(s):** <u>https://www.numbeo.com/crime/country\_result.jsp?country=Aruba</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Aruba)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-## **1. Name:** Visa-Free Entry
+#### 1. Visa-Free Entry
 
 - **Duration:** 3 months
 - **Requirements:** Valid passport; proof of onward or return travel; passport validity generally recommended to be valid for the period of stay.
 - **Description:** Aruba permits many visitors to enter visa-free for short stays for tourism or business purposes, subject to passport validity and entry conditions.
 
-## **2. Name:** Tourist/Business Visa
+#### 2. Tourist/Business Visa
 
 - **Duration** : 3 months
 - **Requirements:** Travelers from visa-required countries must obtain a visa in advance through the appropriate consulate/embassy.
 - **Description:** For visitors from countries where Aruba requires a visa, a short-stay visa is needed for tourism or short business.
 
-## **3. Name:** Residence Permit
+#### 3. Residence Permit
 
 - **Duration:** 2 years
 - **Requirements:** Longer stays generally require a residence permit processed with local authorities (e.g., a sponsor such as an employer or family member) in Aruba or through Netherlands diplomatic missions.
 - **Description:** For stays longer than 2 years for purposes such as work, family residence, or other longterm purposes, a formal residence permit is required.
 
-## **4. Name:** Work / Paid Employment Permit
+#### 4. Work / Paid Employment Permit
 
 - **Duration:** Tied to the specific residence/work permit.
 - **Requirements:** A valid residence permit that authorizes employment; generally employer sponsorship is required; application handled by Aruba local authorities (often via DIMAS).
 - **Description:** Foreigners seeking to work in Aruba must obtain the proper work authorization / residence permit; this typically requires sponsorship and compliance with Aruba’s immigration rules.
-- **Source:** <u>https://www.visahq.com/aruba/</u>
+- **Source:** [Visahq](https://www.visahq.com/aruba/)
 
-<u>https://www.aruba.com/uk/plan-your-visit-today/getting-to-aruba/passports-and-visas</u>
+[Aruba](https://www.aruba.com/uk/plan-your-visit-today/getting-to-aruba/passports-and-visas)
 
 - **Visa Easiness Category:** Super Easy
 
   - **b. Description:** Aruba may offer residence arrangements for qualifying pensioners or people with independent means, subject to local immigration approval and financial requirements. Because Aruba has territory-specific rules within the Kingdom of the Netherlands, applicants should verify the precise route available to their nationality and circumstances.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Papiamento/Dutch
 - **Demographic: -** Papiamento: 63.3%
@@ -5069,17 +5116,17 @@ Single person (1): $1,287.6
       - Chinese: 1.4%
 
 - **a. Description:** Describes the official language and linguistic demographics that influence cultural integration
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Aruba</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Aruba)
 
-  - <u>https://en.wikipedia.org/wiki/Aruba#Language</u>
+  - [Wikipedia](https://en.wikipedia.org/wiki/Aruba#Language)
 
-## **12. ENGLISH PROFICIENCY:** Null
+### 12. ENGLISH PROFICIENCY: Null
 
 - Category:
 - **a. Description:**
 - **b. Source(s):** Null
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $ 592.63
@@ -5088,9 +5135,9 @@ Single person (1): $1,287.6
 - Min purchase price: $ 1,732.18
 - Max purchase price: $ 2,248.27
 - **a. Description:** Summarizes typical rent and purchase costs for residential real estate within the country.
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Aruba</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Aruba)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** Null
 
@@ -5103,7 +5150,7 @@ Single person (1): $1,287.6
 - **a. Description:**
 - **b. Source(s):** Null
 
-**15. RELIGION: -** Christianity: 94.60%
+### 15. RELIGION: -** Christianity: 94.60%
 
 - Islam: 0.21%
 - Buddhist: 0.13
@@ -5113,144 +5160,144 @@ Single person (1): $1,287.6
   - Non-Religious: 3.55%
 
 - **a. Description:** Shows the religious composition of the population
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=13c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=13c&u=23r&rem=1)
 
-**16. TAX RATES: -** Personal Income Tax: 55%
+### 16. TAX RATES: -** Personal Income Tax: 55%
 
 - Property Tax: 0% - 0.6%
 - Property Transfer Tax: 3% - 6%
 - VAT: Null
 - Capital Gain: Null
 - **a. Description** : Provides the tax obligations imposed on individuals and businesses, including income, property, and sales taxes
-- **b. Source(s):** <u>https://tinyurl.com/5cf9jbpz</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/5cf9jbpz)
 
-<u>https://tinyurl.com/47mswym4</u>
+[Source Reference](https://tinyurl.com/47mswym4)
 
-## **CHAPTER 25: Brazil (DATA FIELDS AND VALUES)**
+## Chapter 25: Brazil (Data Fields and Values)
 
-**1. COUNTRY:** Brazil
-
-- **a. Description:**
-- **b. Source(s):** <u>https://internationalliving.com/countries/brazil/</u>
-
-**2. CONTINENT:** South America
+### 1. COUNTRY: Brazil
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Brazil</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/brazil/)
 
-**3. POPULATION:** 205,823,665
+### 2. CONTINENT: South America
 
 - **a. Description:**
-- **b. Source(s):** <u>https://internationalliving.com/countries/brazil/</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Brazil)
 
-## **4. EXPAT COMMUNITY SIZE:**
+### 3. POPULATION: 205,823,665
+
+- **a. Description:**
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/brazil/)
+
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 351,878
 - **Category:**
 
   - **a. Description:**
-  - **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+  - **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 26.02°C
 - **Max Temperature (Hottest Temp):** 33 °C
 - **Min Temperature (Coolest Temp):** 23 °C
 - **c. Description:**
-- **d. Source(s):** <u>https://www.timeanddate.com/weather/brazil</u>
+- **d. Source(s):** [Time and Date](https://www.timeanddate.com/weather/brazil)
 
-<u>https://tradingeconomics.com/brazil/temperature</u>
+[Trading Economics](https://tradingeconomics.com/brazil/temperature)
 
-<u>https://en.wikipedia.org/wiki/Brazil#Climate</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Brazil#Climate)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 59.2
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 17.79
 - **c. Description:**
-- **d. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** $761.3
 - **c. Description:**
-- **d. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=BRA</u>
+- **d. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=BRA)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 28.6
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $1,929.8
 
 Single person (1): $528.5
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Brazil</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil)
 
   - **Groceries Index:** 29.1
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 23.8
   - **a. Description:**
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 35.8
+### 8. SAFETY INDEX: 35.8
 
-&#x20; - \*\*a. Description:\*\*
+- **a. Description:**
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 64.2
+### 9. CRIME INDEX: 64.2
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Visitor Visa / Visa-Free Stay (VIVIS)
+#### 1. Visitor Visa / Visa-Free Stay (VIVIS)
 
 - **Duration:** 3 Months
 - **Requirements:** Valid passport; purpose limited to tourism, business activities that don’t involve paid work, transit, cultural/artistic/sports events, or voluntary work (as allowed under policy); consular visa if not visa-exempt
 - **Description:** The visitor category allows short-stay entry for leisure, business meetings, visits, or similar purposes. Holders of visitor visas are generally not authorized to work for Brazilian sources.
 
-**2. Name:** Temporary Residence Visa for Work (VITEM V)
+#### 2. Temporary Residence Visa for Work (VITEM V)
 
 - **Duration** : 2 Years
 - **Requirements:** Foreign worker sponsored by a Brazilian employer with work authorization approved by relevant Brazilian authorities; employer must initiate the process and obtain labor/work authorization before visa issuance
 - **Description:** This is the primary route for foreign nationals to live and work in Brazil under a formal employment relationship. After entry, the visitor must register with Federal Police and obtain a National Migratory Registry Card (CRNM).
 
-**3. Name:** Temporary Residence Visa for Investment (VITEM IX)
+#### 3. Temporary Residence Visa for Investment (VITEM IX)
 
 - **Duration:** Permanent
 - **Requirements:** Investment in Brazil via qualifying enterprise (employment creation, innovation, or minimum capital thresholds) or purchase of qualifying real estate per resolution criteria
 - **Description:** Under the migration policy, investment visas provide residency based on capital investment; categories include direct investment in business or real estate leading to either immediate permanent status or multi-year residence status before permanence.
 
-**4. Name:** Temporary Residence Visa – Family Reunion (VITEM XI)
+#### 4. Temporary Residence Visa – Family Reunion (VITEM XI)
 
 - **Duration:** 1 Year
 - **Requirements:** Proof of qualifying family relationship with a Brazilian citizen or legal permanent resident; documentation verifying the family link (e.g., marriage certificate or birth certificate)
 - **Description:** This visa category is for dependents or relatives of Brazilian citizens or residents; after coming to Brazil, applicants generally need to formalize their residency with the Federal Police and can pursue longer-term residence.
 
-**5. Name:** Permanent Residence (Residência Permanente)
+#### 5. Permanent Residence (Residência Permanente)
 
 - **Duration:** Permanent
 - **Requirements:** Multiple legal pathways including family reunification, investment, work residence conversion, or other special provisions as defined by Brazil’s migration policy (e.g., long-term temporary residence conversion)
 - **Description:** Permanent residency allows foreign nationals to reside in Brazil without a time limit and undertake most activities of daily life; eligibility arises from multiple qualifying categories under the migration policy.
 
-  - **Source:** <u>https://tinyurl.com/3aa92y4c</u>
+  - **Source:** [Source Reference](https://tinyurl.com/3aa92y4c)
 
-<u>https://tinyurl.com/4vc9v3mm</u>
+[Source Reference](https://tinyurl.com/4vc9v3mm)
 
-<u>https://en.wikipedia.org/wiki/Visa\_policy\_of\_Brazil</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Visa_policy_of_Brazil)
 
 - **Visa Easiness Category:** Difficult
 
   - **c. Description:** Brazil has a residence visa route for eligible retirees who can demonstrate the required pension or retirement income and meet applicable transfer, documentation, and legal requirements.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Portuguese
 - **Demographic: -** Portuguese: 97.9%
@@ -5259,18 +5306,18 @@ Single person (1): $528.5
   - English: 5%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Brazil#Language</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Brazil#Language)
 
-<u>https://www.britishcouncil.org.br/sites/default/files/learning\_english\_in\_brazil.pdf</u>
+[British Council](https://www.britishcouncil.org.br/sites/default/files/learning_english_in_brazil.pdf)
 
-**12. ENGLISH PROFICIENCY:** 487
+### 12. ENGLISH PROFICIENCY: 487
 
  Category: Low
 
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $ 239.48
@@ -5279,9 +5326,9 @@ Single person (1): $528.5
 - Min purchase price: $ 1,201.28
 - Max purchase price: $ 1,777.76
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Brazil</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 34
 
@@ -5292,121 +5339,121 @@ Single person (1): $528.5
   - Category: Warning
 
 - **a. Description:**
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 90.77%
+### 15. RELIGION: -** Christianity: 90.77%
 
-&#x20; - Islam: 0.10%
+- Islam: 0.10%
 
-      - Buddhist: 0.25%
+  - Buddhist: 0.25%
 
-      - Jews: 0.05%
+  - Jews: 0.05%
 
-      - Spiritism: 4.83%
+  - Spiritism: 4.83%
 
-      - Non-Religious: 3.03%
+  - Non-Religious: 3.03%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=31c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=31c&u=23r&rem=1)
 
-**16. TAX RATES: -** Personal Income Tax: 0% - 27%
+### 16. TAX RATES: -** Personal Income Tax: 0% - 27%
 
-&#x20; - Property Tax: 1% - 1.5%
+- Property Tax: 1% - 1.5%
 
-         - Property Transfer Tax: 3%
+        - Property Transfer Tax: 3%
 
-         - Capital Gain: 15% - 20%
+        - Capital Gain: 15% - 20%
 
 - **a. Description** :
-- **b. Source(s):** <u>https://taxsummaries.pwc.com/brazil/individual/other-taxes</u>
+- **b. Source(s):** [PwC Tax Summaries](https://taxsummaries.pwc.com/brazil/individual/other-taxes)
 
-## **CHAPTER 26: Cambodia (DATA FIELDS AND VALUES)**
+## Chapter 26: Cambodia (Data Fields and Values)
 
-**1. COUNTRY:** Cambodia
-
-- **a. Description:**
-
-**b. Source(s):** <u>https://www.numbeo.com/cost-of-living/</u>
-
-**2. CONTINENT:** Asia
+### 1. COUNTRY: Cambodia
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Cambodia</u>
 
-**3. POPULATION:** 15,205,539
+**b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/)
+
+### 2. CONTINENT: Asia
 
 - **a. Description:**
-- **b. Source(s):** <u>https://internationalliving.com/countries/cambodia/</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Cambodia)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 3. POPULATION: 15,205,539
+
+- **a. Description:**
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/cambodia/)
+
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 238,539
 - **Category:**
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 28.25°C
 - **Max Temperature (Hottest Temp):** 21°C
 - **Min Temperature (Coolest Temp):** 35°C
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Cambodia#Climate</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Cambodia#Climate)
 
-<u>https://tradingeconomics.com/cambodia/temperature</u>
+[Trading Economics](https://tradingeconomics.com/cambodia/temperature)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 51.6
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 15.20
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 122.4
 - **a. Description:**
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=KHM</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=KHM)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 33.0
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $2,078.4
 
 Single person (1): $576.1
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Cambodia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Cambodia)
 
   - **Groceries Index:** 40.0
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 22.6
 
 - **a. Description:**
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 49.8
-
-&#x20; - \*\*a. Description:\*\*
-
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
-
-**9. CRIME INDEX:** 50.2
+### 8. SAFETY INDEX: 49.8
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
 
-## **10. VISA AND RESIDENCY**
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **1. Name: Tourist Visa (Type-T)**
+### 9. CRIME INDEX: 50.2
+
+- **a. Description:**
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
+
+### 10. VISA AND RESIDENCY
+
+#### 1. Tourist Visa (Type-T)
 
 - **Duration:** 3 months
 -
@@ -5418,7 +5465,7 @@ Single person (1): $576.1
 
 - **Description:** This is the standard visa for short-term travel to Cambodia for tourism or visiting family/friends. It can be obtained online as an eVisa, at arrival (visa on arrival), or through a Cambodian embassy/consulate. Extensions are possible once within Cambodia for an additional fee. While the visa is valid for 3 months, the maximum duration of stay is 30 days.
 
-## **2. Name: Business Visa (Type-E)**
+#### 2. Business Visa (Type-E)
 
 - **Duration** :3 months
 -
@@ -5431,7 +5478,7 @@ Single person (1): $576.1
 
 - **Description:** This visa is for visitors engaging in business activities in Cambodia, such as attending meetings, negotiating contracts, or working under an employer’s sponsorship. It may be extended from within Cambodia to allow longer stays and multiple entries. While the visa is valid for 3 months, the maximum duration of stay is 30 days.
 
-## **3. Name: Khmer Visa (Type-K)**
+#### 3. Khmer Visa (Type-K)
 
 - **Duration:** Valid until passport expiry (multiple entries).
 - **Requirements:** - Valid foreign passport held by a Cambodian national.
@@ -5440,7 +5487,7 @@ Single person (1): $576.1
 
 - **Description:** Intended for Cambodian citizens who hold foreign passports. It allows indefinite multiple entries and stays up to the passport’s validity period. It cannot be transferred to a new passport.
 
-## **4. Name: Official Visa (Type-B)**
+#### 4. Official Visa (Type-B)
 
 - **Duration:** Typically short-term based on assignment
 - **Requirements: -** Valid passport
@@ -5449,7 +5496,7 @@ Single person (1): $576.1
 
 - **Description:** Issued to foreign officials or individuals traveling to Cambodia on official government business. Specific conditions and permissions are determined by the Cambodian Ministry of Foreign Affairs.
 
-## **5. Name: Long-Term/Expat Visa**
+#### 5. Long-Term/Expat Visa
 
 - **Duration:** 1 year (renewable)
 - **Requirements: -** Usually start with an Ordinary (Type-E Entry) visa
@@ -5460,16 +5507,16 @@ Single person (1): $576.1
 
 - **Description:** Expatriates often enter on a Type-E visa and then extend their stay using long-term extensions (1 month, 3 months, 6 months, or 12 months). Retirees typically obtain the ER extension (“retirement visa” equivalent) which can be renewed indefinitely with proof of retirement and financial self-sufficiency. Cambodia does not have a formal permanent residency category, but long-term stay can be sustained through consecutive extensions or investment-based arrangements. Usually start with an Ordinary (Type-E Entry) visa.
 
-  - **Source:** <u>https://visaindex.com/visa/cambodia-visa/</u>
+  - **Source:** [Visaindex](https://visaindex.com/visa/cambodia-visa/)
 
-<u>https://www.embassyofcambodiadc.org/business\_visa\_type-e.html</u>
+[Embassyofcambodiadc](https://www.embassyofcambodiadc.org/business_visa_type-e.html)
 
-<u>https://internationalliving.com/countries/cambodia/cambodia-visa-and-residence/</u>
+[International Living](https://internationalliving.com/countries/cambodia/cambodia-visa-and-residence/)
 
 - **Visa Easiness Category:** Super Easy
 - **a. Description:** Cambodia has visa and extension arrangements that can facilitate longer stays for some foreign nationals, including older visitors. However, eligibility, age requirements, permitted activities, and extension rules depend on the specific visa category and should be confirmed before relying on it for retirement.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Khmer
 - **Demographic: -** Khmer: 95.8%
@@ -5482,15 +5529,15 @@ Single person (1): $576.1
   - English: 2%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Demographics\_of\_Cambodia#Languages https://tinyurl.com/8a2pabyd</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Demographics_of_Cambodia#Languages) [Source Reference](https://tinyurl.com/8a2pabyd)
 
-## **12. ENGLISH PROFICIENCY:** 421
+### 12. ENGLISH PROFICIENCY: 421
 
 - Category: Very Low
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $ 276.15
@@ -5499,9 +5546,9 @@ Single person (1): $576.1
 - Min purchase price: $ 1,291.54
 - Max purchase price: $ 2,639.57
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Cambodia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Cambodia)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 21
 
@@ -5512,11 +5559,11 @@ Single person (1): $576.1
   - Category: Warning
 
 - **a. Description:**
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Buddhist: 86.96%
+### 15. RELIGION: -** Buddhist: 86.96%
 
 - Christianity: 2.86%
 
@@ -5525,8 +5572,11 @@ Single person (1): $576.1
       - Non-Religious: 2.05%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=39c\&u=23r\&rem=1</u>
-- **16. TAX RATES: -** Personal Income Tax: 0% - 20%
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=39c&u=23r&rem=1)
+
+### 16. TAX RATES
+
+- Personal Income Tax: 0% - 20%
 
 \- Property Tax:
 
@@ -5537,131 +5587,131 @@ Single person (1): $576.1
       - Capital Gain: 20%
 
 - **a. Description** :
-- **b. Source(s):** <u>https://cambodia.acclime.com/guides/taxation-introduction/</u>
+- **b. Source(s):** [Cambodia Acclime](https://cambodia.acclime.com/guides/taxation-introduction/)
 
-<u>https://taxsummaries.pwc.com/cambodia/corporate/other-taxes https://ips-cambodia.com/cambodia-to-implement-capital-gains-tax-in-2025/</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/cambodia/corporate/other-taxes) [Ips-cambodia](https://ips-cambodia.com/cambodia-to-implement-capital-gains-tax-in-2025/)
 
-## **CHAPTER 27: Australia (DATA FIELDS AND VALUES)**
+## Chapter 27: Australia (Data Fields and Values)
 
-**1. COUNTRY:** Australia
+### 1. COUNTRY: Australia
 
 **a. Description:**
 
-**b. Source(s):** <u>https://internationalliving.com/countries/australia/</u>
+**b. Source(s):** [International Living](https://internationalliving.com/countries/australia/)
 
-**2. CONTINENT:** Australia (Oceania)
+### 2. CONTINENT: Australia (Oceania)
 
 - **c. Description:**
 
-  - **d. Source(s):** <u>https://en.wikipedia.org/wiki/Australia\_(continent)</u>
+  - **d. Source(s):** [Wikipedia](<https://en.wikipedia.org/wiki/Australia_(continent)>)
 
-**3. POPULATION:** 39,357,469
+### 3. POPULATION: 39,357,469
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Australia\_(continent)</u>
+- **b. Source(s):** [Wikipedia](<https://en.wikipedia.org/wiki/Australia_(continent)>)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 267,314
 - **Category:**
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Dry
 - **Average Temperature:** 22.77°C
 - **Max Temperature (Hottest Temp):** 36 °C
 - **Min Temperature (Coolest Temp):** 5°C
 - **a. Description:**
-- **b. Source(s):** <u>https://www.timeanddate.com/weather/australia https://tradingeconomics.com/australia/temperature</u>
+- **b. Source(s):** [Time and Date](https://www.timeanddate.com/weather/australia) [Trading Economics](https://tradingeconomics.com/australia/temperature)
 
-<u>https://en.wikipedia.org/wiki/Australia\_(continent)#Climate</u>
+[Wikipedia](<https://en.wikipedia.org/wiki/Australia_(continent)#Climate>)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 73.1
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 21.65
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** 7,055.4
 - **a. Description:**
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=AUS</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=AUS)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 63.0
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $3,745.3
 
 Single person (1): $1,040.6
 
 - **a. Description:**
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Australia</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Australia)
 
     - **Groceries Index:** 71.1
 
   - **a. Description:**
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
     - **Restaurant Index:** 58.3
 
   - **a. Description:**
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 52.6
+### 8. SAFETY INDEX: 52.6
 
-&#x20; - \*\*a. Description:\*\*
+- **a. Description:**
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 47.4
+### 9. CRIME INDEX: 47.4
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-**1. Name:** Investor (Subclass 891) Visa
+#### 1. Investor (Subclass 891) Visa
 
 - **Duration:** Permanent
 - **Requirements:**
 - **Description:** This is a permanent visa, it lets you stay in Australia indefinitely. It allows you to travel to and from Australia for 5 years from the date we grant the visa
 
-**2. Name:** Global Special Humanitarian Visa
+#### 2. Global Special Humanitarian Visa
 
 - **Duration** : Permanent
 - **Requirements:** you must have a proposer, enter Australia by the date on your Visa and have you and your family adhere to Australian laws.
 - **Description:** With this visa you can move to Australia if you face human rights abuses and have a connection to Australia, or to join a member of your immediate family.
 
-## **3. Name:** eVisitor Visa
+#### 3. eVisitor Visa
 
 - **Duration:** 12 Months
 - **Requirements:** you must apply from outside Australia and hold a valid passport from a particular country
 - **Description:** you can visit Australia as often as you wish in a 12 month period. Staying up to 3 months each time you enter Australia.
 
-**4. Name:** Aged Parent Visa
+#### 4. Aged Parent Visa
 
 - **Duration:** Permanent
 - **Requirements:** Must have an eligible child who is a settled Australian citizen, Australian permanent resident or eligible New Zealand citizen. You must be old enough to receive the age pension in Australia. You must not have already applied for or hold a sponsored parent (Temporary)(Subclass 870) visa when applying for this visa
 - **Description:** This permanent visa lets an aged parent of a settled Australian citizen, Australian permanent resident or eligible New Zealand citizen stay in Australia
 
-**5. Name:** Investor Retirement Visa (Subclass 405)
+#### 5. Investor Retirement Visa (Subclass 405)
 
 - **Duration:** 4 years
 - **Requirements:** You be an existing Investor Retirement Visa ( Subclass 105) holder or a former investor Retirement visa (Subclass 405) holder who has not held another substantive visa since last entering Australia
 - **Description:** Investor Retirement visa (subclass 405). This temporary visa is for self-funded retirees who have no dependents and want to live in Australia during their retirement years.
 
-  - **Source:** <u>https://tinyurl.com/yw43srte</u>
+  - **Source:** [Source Reference](https://tinyurl.com/yw43srte)
   - **Visa Easiness Category:** Very Difficult
 
 - **a. Description:** Australia has limited options for new applicants seeking to move solely for retirement. Some retirement visa arrangements are closed to new applicants, so prospective retirees generally need to qualify under another available visa pathway.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** English (Main Language)
 - **Demographic: -** English: 72.7%
@@ -5675,17 +5725,17 @@ Single person (1): $1,040.6
          - Spanish: 0.6%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://simple.wikipedia.org/wiki/Languages\_of\_Australia</u>
+- **b. Source(s):** [Wikipedia](https://simple.wikipedia.org/wiki/Languages_of_Australia)
 
-**12. ENGLISH PROFICIENCY:** Null
+### 12. ENGLISH PROFICIENCY: Null
 
-&#x20; - Category:
+- Category:
 
 **a. Description:**
 
 **b. Source(s):** Null
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $1,133.73
@@ -5694,9 +5744,9 @@ Single person (1): $1,040.6
 - Min purchase price: $ 5,146.68
 - Max purchase price: $ 6,994.03
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Australia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Australia)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 77
 
@@ -5707,20 +5757,20 @@ Single person (1): $1,040.6
   - Category: Very Sustainable
 
 - **a. Description:**
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 53.59%
+### 15. RELIGION: -** Christianity: 53.59%
 
 - Buddhist: 3.13%
 - Islam: 2.92%
 - Daoists: 0.05%
 - Non-Religious: 35.56%
 - **a. Description:**
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?REGION=0\&u=14c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?REGION=0&u=14c&u=23r)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - Personal Income Tax: 0% - 45%
 - Property Tax: 7.5%
@@ -5728,101 +5778,101 @@ Single person (1): $1,040.6
 - VAT: 10%
 - Capital Gain: Null
 - **a. Description** :
-- **b. Source(s):** <u>https://www.dlapiperrealworld.com/law/index.html?t=taxes\&s=tax-on-acquisitions\&c=AU</u>
+- **b. Source(s):** [Dlapiperrealworld](https://www.dlapiperrealworld.com/law/index.html?t=taxes&s=tax-on-acquisitions&c=AU)
 
-<u>https://taxsummaries.pwc.com/australia/individual/other-taxes</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/australia/individual/other-taxes)
 
-## **CHAPTER 28: Indonesia (DATA FIELDS AND VALUES)**
+## Chapter 28: Indonesia (Data Fields and Values)
 
-**1. COUNTRY:** Indonesia
-
-- **a. Description:**
-- **b. Source(s):** <u>https://internationalliving.com/countries/indonesia/</u>
-
-**2. CONTINENT:** Asia
+### 1. COUNTRY: Indonesia
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Indonesia</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/indonesia/)
 
-**3. POPULATION:** 284,438,782
+### 2. CONTINENT: Asia
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Indonesia</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Indonesia)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 3. POPULATION: 284,438,782
+
+- **a. Description:**
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Indonesia)
+
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 289,167
 - **Category:**
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 26.38°C
 - **Max Temperature (Hottest Temp):** 28°C
 - **Min Temperature (Coolest Temp):** 22 °C
 - **a. Description:**
-- **b. Source(s):** <u>https://internationalliving.com/countries/indonesia/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/indonesia/)
 
-<u>https://www.timeanddate.com/weather/indonesia</u>
+[Time and Date](https://www.timeanddate.com/weather/indonesia)
 
-<u>https://tradingeconomics.com/indonesia/temperature</u>
+[Trading Economics](https://tradingeconomics.com/indonesia/temperature)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
-&#x20; - \*\*Index\*\* : 61.2
+- **Index** : 61.2
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
   - **Average Life Expectancy at 65:** 14.44
 
 - **c. Description:**
-- **d. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 
   - **Health Expenditure Per Capita ($):** $160.6
 
 - **c. Description:**
-- **d. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=IDN</u>
+- **d. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=IDN)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 24.6
 - **a. Description:**
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
   - **Amount Per Month:** Family of four (4): $1,540.5
 
 Single person (1): $433.5
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Indonesia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Indonesia)
 
   - **Groceries Index:** 32.4
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 14.4
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 53.9
-
-&#x20; - \*\*a. Description:\*\*
-
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
-
-**9. CRIME INDEX:** 46.1
+### 8. SAFETY INDEX: 53.9
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
 
-## **10. VISA AND RESIDENCY**
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**1. Name:** Visa on Arrival (VOA / e-VOA)
+### 9. CRIME INDEX: 46.1
+
+- **a. Description:**
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
+
+### 10. VISA AND RESIDENCY
+
+#### 1. Visa on Arrival (VOA / e-VOA)
 
 - **Duration:** 2 Months
 - **Requirements:**
@@ -5833,7 +5883,7 @@ Single person (1): $433.5
 
 - **Description:** A short-stay entry permit issued at ports of entry or online before arrival, designed for tourism, family visits, short meetings, transit, and simple business discussions. It is one of the most commonly used visas for short trips and can be extended once inside Indonesia.
 
-**2. Name:** Single-Entry Visit / Tourist Visa
+#### 2. Single-Entry Visit / Tourist Visa
 
 - **Duration** : 2 Months
 
@@ -5844,7 +5894,7 @@ Single person (1): $433.5
 - Supporting documentation depending on purpose (tourism, family visit, business meetings, etc.)
 - **Description:** A standard visa for visitors who plan to stay longer than VOA permits. It covers tourism, family visits, government visits, business meetings, goods purchasing, or transit, and holders must enter within the validity period (90 days) after approval.
 
-## **3. Name: Limited Stay Visa (KITAS) — Expat (Temporary Resident Permit)**
+#### 3. Limited Stay Visa (KITAS) — Expat (Temporary Resident Permit)
 
 - **Duration:** 5 years
 - **Requirements:**
@@ -5857,7 +5907,7 @@ Single person (1): $433.5
 
 who plan to live in Indonesia long-term. It includes categories like work permits, family stay, investor visas, and retirement visas. Many expats use KITAS to legally live and work (if applicable) or reside in Indonesia with regular renewals through immigration.
 
-## **4. Name: Second Home / Long-Term Stay Visa (E33 / Extended Residency) — Expat**
+#### 4. Second Home / Long-Term Stay Visa (E33 / Extended Residency) — Expat
 
 - **Duration:** 5 Years
 - **Requirements:**
@@ -5866,18 +5916,18 @@ who plan to live in Indonesia long-term. It includes categories like work permit
   - Cannot work in Indonesia in a traditional employment relationship (non-work permit).
 
 - **Description:** A specialized long-stay visa allowing foreigners to live in Indonesia for extended periods without requiring a local employer sponsor. It is often used by retirees, investors, and longterm residents who want residency stability but not a traditional work permit. It may serve as a pathway to further long-term stays under immigration law (including transition toward permanent stay).
-- **Source:** <u>https://evisa.imigrasi.go.id</u>
+- **Source:** [Evisa Imigrasi Go](https://evisa.imigrasi.go.id)
 
-<u>https://www.gov.uk/foreign-travel-advice/indonesia/entry-requirements</u>
+[Uk](https://www.gov.uk/foreign-travel-advice/indonesia/entry-requirements)
 
-<u>https://en.wikipedia.org/wiki/Visa\_policy\_of\_Indonesia</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Visa_policy_of_Indonesia)
 
 - **Visa Easiness Category:** Difficult
 - **b. Description:** Indonesia has long-stay visa options for eligible older foreigners, but applicants may need to meet age, financial, insurance, sponsorship, and other programme-specific
 
 requirements. The application and renewal rules can be complex.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Indonesian
 - **Demographic: -** Indonesian: 80.42%
@@ -5887,17 +5937,17 @@ requirements. The application and renewal rules can be complex.
   - English: 30.8%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Languages\_of\_Indonesia#English</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Indonesia#English)
 
-<u>https://asialocalize.com/blog/languages-spoken-in-indonesia/</u>
+[Asialocalize](https://asialocalize.com/blog/languages-spoken-in-indonesia/)
 
-## **12. ENGLISH PROFICIENCY:** 473
+### 12. ENGLISH PROFICIENCY: 473
 
 - Category: Low
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $189.31
@@ -5906,9 +5956,9 @@ requirements. The application and renewal rules can be complex.
 - Min purchase price: $ 1,025.83
 - Max purchase price: $ 1,734.30
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Indonesia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Indonesia)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 37
 
@@ -5919,11 +5969,11 @@ requirements. The application and renewal rules can be complex.
   - Category: Warning
 
 - **a. Description:**
-- **b. Source(s):** <u>https://fragilestatesindex.org/global-data/</u>
+- **b. Source(s):** [Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-<u>https://www.transparency.org/en/cpi/2024</u>
+[Transparency International](https://www.transparency.org/en/cpi/2024)
 
-**15. RELIGION: -** Christianity: 12.88%
+### 15. RELIGION: -** Christianity: 12.88%
 
 - Islam: 77.81%
 - Buddhist: 0.81%
@@ -5932,9 +5982,9 @@ requirements. The application and renewal rules can be complex.
   - Non- Religious: 1.52%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?REGION=0\&u=109c\&u=23r</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?REGION=0&u=109c&u=23r)
 
-**16. TAX RATES:**
+### 16. TAX RATES
 
 - Personal Income Tax: 0% - 35%
 - Property Tax: 0% – 1%
@@ -5942,126 +5992,126 @@ requirements. The application and renewal rules can be complex.
 - VAT: 12%
 - Capital Gain: 0.1% - 0.5%
 - **a. Description** :
-- **b. Source(s):** <u>https://taxsummaries.pwc.com/indonesia/individual/other-taxes</u>
+- **b. Source(s):** [PwC Tax Summaries](https://taxsummaries.pwc.com/indonesia/individual/other-taxes)
 
-<u>https://www.cekindo.com/blog/guide-property-tax-indonesia</u>
+[Cekindo](https://www.cekindo.com/blog/guide-property-tax-indonesia)
 
-## **CHAPTER 29: Nicaragua (DATA FIELDS AND VALUES)**
+## Chapter 29: Nicaragua (Data Fields and Values)
 
-**1. COUNTRY:** Nicaragua
-
-- **a. Description:**
-- **b. Source(s):** <u>https://internationalliving.com/countries/nicaragua/</u>
-
-**2. CONTINENT:** North America
+### 1. COUNTRY: Nicaragua
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Nicaragua</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/nicaragua/)
 
-**3. POPULATION:** 6,676,948
+### 2. CONTINENT: North America
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Nicaragua</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Nicaragua)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 3. POPULATION: 6,676,948
+
+- **a. Description:**
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Nicaragua)
+
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 224,531
 - **Category:**
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 26.56°C
 - **Max Temperature (Hottest Temp):** 33°C
 - **Min Temperature (Coolest Temp):** 23 °C
 - **c. Description:**
-- **d. Source(s):** <u>https://www.timeanddate.com/weather/nicaragua</u>
+- **d. Source(s):** [Time and Date](https://www.timeanddate.com/weather/nicaragua)
 
-<u>https://tradingeconomics.com/nicaragua/temperature</u>
+[Trading Economics](https://tradingeconomics.com/nicaragua/temperature)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
-&#x20; - \*\*Index\*\* : 36.3
+- **Index** : 36.3
 
 - **a. Description:**
-- **b. Source(s):** <u>https://ghsindex.org/country/nicaragua/</u>
+- **b. Source(s):** [Ghsindex](https://ghsindex.org/country/nicaragua/)
 
   - **Average Life Expectancy at 65:** 16.75
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u> - **Health Expenditure Per Capita ($):** $198.1
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy) - **Health Expenditure Per Capita ($):** $198.1
 - **a. Description:**
-- **b. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=NIC</u>
+- **b. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=NIC)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
-&#x20; - \*\*index:\*\* 32.5
+- **index:** 32.5
 
 - **a. Description:**
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
   - **Amount Per Month:** Family of four (4): $2,133.3
 
 Single person (1): $585.4
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Nicaragua</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Nicaragua)
 - **Groceries Index:** 39.9
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 23.0
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 49.2
-
-- **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
-
-**9. CRIME INDEX:** 50.8
+### 8. SAFETY INDEX: 49.2
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 9. CRIME INDEX: 50.8
 
-**1. Name:** Tourist Entry (Entry stamp / tourist stay)
+- **a. Description:**
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
+
+### 10. VISA AND RESIDENCY
+
+#### 1. Tourist Entry (Entry stamp / tourist stay)
 
 - **Duration:** 3 months
 - **Requirements:** Must enter Nicaragua legally and comply with immigration rules while in-country (general entry stay framework described by the U.S. State Department).
 - **Description:** Standard short-stay entry for visitors; Nicaragua commonly grants an entry stamp allowing a stay of up to 90 days.
 
-**2. Name:** Tourist Stay Extension
+#### 2. Tourist Stay Extension
 
 - **Duration** : 3 months
 - **Requirements:** Apply and pay the extension fee before the initial 90-day stay ends.
 - **Description:** Allows eligible visitors already in Nicaragua to lawfully stay beyond the initial tourist period, up to the extension limit stated.
 
-**3. Name:** Temporary Resident (Work / Employment)
+#### 3. Temporary Resident (Work / Employment)
 
 - **Duration:** 2 years
 - **Requirements:** Passport with minimum 6 months validity, Birth certificate and (if applicable) marriage certificate, Police/criminal record certificate from country of origin or residence for the last 5 years, Medical certificate from the relevant authority in country of origin/provenance.
 - **Description:** A lawful residency category for foreigners residing in Nicaragua based on specific purposes, including workers in a dependent employment relationship and other listed subcategories (professionals, managers, students, religious, refugees, etc.).
 
-**4. Name:** Pensionado (Retiree) Residency
+#### 4. Pensionado (Retiree) Residency
 
 - **Duration:** Permanent
 - **Requirements:** Must prove a monthly, regular, permanent income from abroad, Provide a certification issued by the competent authority (government/international body/public or private entity that pays the pension), and it must be authenticated by the competent consular official.
 - **Description:** Residency route for foreign retirees/pensioners who can document foreign-source pension income via the required official certification and consular authentication.
 
-**5. Name:** Rentista (Independent Income) Residency
+#### 5. Rentista (Independent Income) Residency
 
 - **Duration:** Permanent
 - **Requirements:** Must prove a monthly, regular, permanent income from abroad, Must present proof that the income is generated abroad via certification issued by banks/financial companies/social security/insurance or other private or official entity paying the income, and the certification must be authenticated by the competent consular official
 - **Description:** Residency route for foreigners living off stable foreign-source income, supported by institution-issued proof and consular authentication
 
-  - **Source:** <u>https://tinyurl.com/musfbh26</u>
+  - **Source:** [Source Reference](https://tinyurl.com/musfbh26)
 
-<u>https://www.gov.uk/foreign-travel-advice/nicaragua/entry-requirements</u>
+[Uk](https://www.gov.uk/foreign-travel-advice/nicaragua/entry-requirements)
 
-<u>https://tinyurl.com/5dpkjuv6</u>
+[Source Reference](https://tinyurl.com/5dpkjuv6)
 
 - **Visa Easiness Category:** Easy
 
@@ -6069,7 +6119,7 @@ Single person (1): $585.4
 
 qualifying lifetime pension income and meet the applicable legal and administrative requirements.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 95.3%
@@ -6078,17 +6128,17 @@ qualifying lifetime pension income and meet the applicable legal and administrat
   - English: 0.8%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Demographics\_of\_Nicaragua</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Demographics_of_Nicaragua)
 
-<u>https://www.indexmundi.com/nicaragua/languages.html</u>
+[Indexmundi](https://www.indexmundi.com/nicaragua/languages.html)
 
-## **12. ENGLISH PROFICIENCY:** 503
+### 12. ENGLISH PROFICIENCY: 503
 
 - Category: Moderate
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 
@@ -6099,9 +6149,9 @@ qualifying lifetime pension income and meet the applicable legal and administrat
 - Min purchase price: $ 679.27
 - Max purchase price: $ 1,195.11
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Nicaragua</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Nicaragua)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 14
 
@@ -6112,11 +6162,11 @@ qualifying lifetime pension income and meet the applicable legal and administrat
   - Category: Warning
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 95.05%
+### 15. RELIGION: -** Christianity: 95.05%
 
 - Islam: 0.02%
 - Spiritism: 1.46%
@@ -6127,9 +6177,9 @@ qualifying lifetime pension income and meet the applicable legal and administrat
 
 **a. Description:**
 
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=164c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=164c&u=23r&rem=1)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - **Personal Income Tax:** 0% - 30%
 - **Property Tax:** 1%
@@ -6137,119 +6187,119 @@ qualifying lifetime pension income and meet the applicable legal and administrat
 - **VAT:** 15%
 - **Capital Gain:** 1%
 - **a. Description** :
-- **b. Source(s):** <u>https://taxsummaries.pwc.com/nicaragua/corporate/other-taxes</u>
+- **b. Source(s):** [PwC Tax Summaries](https://taxsummaries.pwc.com/nicaragua/corporate/other-taxes)
 
-## **CHAPTER 30: Vietnam (DATA FIELDS AND VALUES)**
+## Chapter 30: Vietnam (Data Fields and Values)
 
-**1. COUNTRY:** Vietnam
+### 1. COUNTRY: Vietnam
 
 - **a. Description:**
 
-  - **b. Source(s):** <u>https://internationalliving.com/countries/vietnam/</u>
+  - **b. Source(s):** [International Living](https://internationalliving.com/countries/vietnam/)
 
-**2. CONTINENT:** Asia
+### 2. CONTINENT: Asia
 
 - **c. Description:**
 
-\- \*\*d. Source(s):\*\* <u>https://en.wikipedia.org/wiki/Vietnam</u>
+\- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Vietnam)
 
-**3. POPULATION:** 100,300,000
+### 3. POPULATION: 100,300,000
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Vietnam</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Vietnam)
 
-## **4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 1,507,164
 - **Category:**
 
   - **a. Description:**
 
-## **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-## **5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 25.54°C
 - **Max Temperature (Hottest Temp):** 26°C
 - **Min Temperature (Coolest Temp):** 16 °C
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Climate\_of\_Vietnam</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Climate_of_Vietnam)
 
-<u>https://tradingeconomics.com/vietnam/temperature</u>
+[Trading Economics](https://tradingeconomics.com/vietnam/temperature)
 
-<u>https://www.timeanddate.com/weather/vietnam</u>
+[Time and Date](https://www.timeanddate.com/weather/vietnam)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 61.9
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 17.37
 - **c. Description:**
-- **d. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** $172.6
 - **c. Description:**
-- **d. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=VNM</u>
+- **d. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=VNM)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 25.9
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $1,553.7
 
 Single person (1): $430.6
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Vietnam</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Vietnam)
 - **Groceries Index:** 30.8
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 15.3
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 59.6
+### 8. SAFETY INDEX: 59.6
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **9. CRIME INDEX:** 40.4
+### 9. CRIME INDEX: 40.4
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-## **1. Name:** Tourist Visa
+#### 1. Tourist Visa
 
 - **Duration:** 3 months
 - **Requirements:** Foreign nationals entering Vietnam for tourism purposes or visiting relatives must not engage in employment or investment activities.
 - **Description:** This visa allows foreign visitors to enter Vietnam for tourism, leisure, or family visits only. Holders are strictly prohibited from working, earning income, or carrying out business or investment activities during their stay.
 
-## **2. Name:** Business Visa
+#### 2. Business Visa
 
 - **Duration** :1 year
 - **Requirements:** Foreign nationals working with enterprises in Vietnam without having signed a longterm labor contract.
 - **Description:** This visa is issued to foreign nationals entering Vietnam for business-related activities such as meetings, negotiations, market research, or short-term cooperation with Vietnamese enterprises, without engaging in long-term employment.
 
-## **3. Name:** Work Visa (LD1, LD2)
+#### 3. Work Visa (LD1, LD2)
 
 - **Duration:** 2 Years
 - **Requirements:** Foreign nationals working in Vietnam under a lawful employment contract or exempt from work permit requirements in accordance with the law.
 - **Description:** This visa is granted to foreign employees legally working in Vietnam. LD1 applies to individuals exempt from work permits, while LD2 applies to those who are required to obtain a valid work permit before employment.
 
-**4. Name:** Dependent or Family Visit Visa
+#### 4. Dependent or Family Visit Visa
 
 - **Duration:** 1 Year
 - **Requirements:** Foreign nationals who are spouses, children, or close relatives of Vietnamese citizens or foreign residents legally living and working in Vietnam must provide valid proof of relationship.
 - **Description:** This visa allows eligible family members to reside in Vietnam for family reunification purposes. It does not permit employment unless the holder separately obtains the appropriate work authorization.
-- **Source:** <u>https://tinyurl.com/4mcz7s8a</u>
+- **Source:** [Source Reference](https://tinyurl.com/4mcz7s8a)
 - **Visa Easiness Category:** Easy
 - **a. Description:** Vietnam does not currently offer a dedicated retirement visa. Long-term residence generally requires another qualifying basis, such as employment, investment, or eligible family sponsorship, so retirement-only applicants should not assume that long-term residence is straightforward.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Vietnamese
 - **Demographic:** Vietnamese: 83.2%
@@ -6259,15 +6309,15 @@ Single person (1): $430.6
   - Mandarin: 0.8%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/ynwyvbrc</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/ynwyvbrc)
 
-## **12. ENGLISH PROFICIENCY:** 505
+### 12. ENGLISH PROFICIENCY: 505
 
 - Category: Moderate
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $259.95
@@ -6276,9 +6326,9 @@ Single person (1): $430.6
 - Min purchase price: $ 1,682.48
 - Max purchase price: $ 3,293.00
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Vietnam</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Vietnam)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 40
 
@@ -6289,11 +6339,11 @@ Single person (1): $430.6
   - Category: Stable
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.transparency.org/en/cpi/2024</u>
+- **b. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Buddhist: 47.77%
+### 15. RELIGION: -** Buddhist: 47.77%
 
 - Christianity: 9.32%
 - Ethnic Religionist: 11.93%
@@ -6301,127 +6351,127 @@ Single person (1): $430.6
 - New Religionist: 10.78%
 - Non-Religious: 18.47%
 - **a. Description:**
-- **b. Source(s):** https://www.thearda.com/world-religion/national-profiles?REGION=0\&u=239c\&u=23r
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?REGION=0&u=239c&u=23r)
 
-**16. TAX RATES: -** Personal Income Tax: 5% - 35%
+### 16. TAX RATES: -** Personal Income Tax: 5% - 35%
 
 - Property Tax: 0.03% - 0.15%
 - Property Transfer Tax: 2%
 - VAT: 10%
 - Capital Gain: 20%
 - **a. Description** :
-- **b. Source(s):** <u>https://taxsummaries.pwc.com/vietnam/corporate/other-taxes</u>
+- **b. Source(s):** [PwC Tax Summaries](https://taxsummaries.pwc.com/vietnam/corporate/other-taxes)
 
-<u>https://taxsummaries.pwc.com/vietnam/individual/other-taxes</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/vietnam/individual/other-taxes)
 
-<u>https://tinyurl.com/73s6cufs</u>
+[Source Reference](https://tinyurl.com/73s6cufs)
 
-## **CHAPTER 31: Honduras (DATA FIELDS AND VALUES)**
+## Chapter 31: Honduras (Data Fields and Values)
 
-**1. COUNTRY:** Honduras
+### 1. COUNTRY: Honduras
 
 - **a. Description:**
-- **b. Source(s):** <u>https://internationalliving.com/countries/honduras/</u>
+- **b. Source(s):** [International Living](https://internationalliving.com/countries/honduras/)
 
-**2. CONTINENT:** North America
+### 2. CONTINENT: North America
 
 - **c. Description:**
-- **d. Source(s):** <u>https://en.wikipedia.org/wiki/Honduras</u>
+- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Honduras)
 
-**3. POPULATION:** 9,571,352
+### 3. POPULATION: 9,571,352
 
 - **a. Description:**
 
-  - **b. Source(s):** <u>https://en.wikipedia.org/wiki/Honduras</u>
+  - **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Honduras)
 
-**4. EXPAT COMMUNITY SIZE:**
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 278,593
 - **Category:**
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Tropical
 - **Average Temperature:** 25.54°C
 - **Max Temperature (Hottest Temp):** 23 °C
 - **Min Temperature (Coolest Temp):** 15 °C
 - **c. Description:**
-- **d. Source(s):** <u>https://www.timeanddate.com/weather/honduras</u>
+- **d. Source(s):** [Time and Date](https://www.timeanddate.com/weather/honduras)
 
-## <u>https://tradingeconomics.com/honduras/temperature</u>
+## [Trading Economics](https://tradingeconomics.com/honduras/temperature)
 
-<u>https://en.wikipedia.org/wiki/Honduras#Climate</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Honduras#Climate)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 26.2
 - **c. Description:**
-- **d. Source(s):** <u>https://ghsindex.org/country/honduras/</u>
+- **d. Source(s):** [Ghsindex](https://ghsindex.org/country/honduras/)
 - **Average Life Expectancy at 65:** 15.09
 - **c. Description:**
-- **d. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** $253.9
 - **c. Description:**
-- **d. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=HND</u>
+- **d. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=HND)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 36.6
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $2,384.6
 
 Single person (1): $666.7
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Honduras</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Honduras)
 - **Groceries Index:** 39.8
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Restaurant Index:** 34.1
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 28.1
+### 8. SAFETY INDEX: 28.1
 
-&#x20; - \*\*a. Description:\*\*
+- **a. Description:**
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 71.9
+### 9. CRIME INDEX: 71.9
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-## **1. Name: Tourist Visa (Short-Stay Visa)**
+#### 1. Tourist Visa (Short-Stay Visa)
 
 - **Duration:** 3 Month
 - **Requirements:** Valid passport (usually 3–6 months beyond stay), proof of return/onward travel, completed application, passport-sized photos, visa fee (varies), proof of funds.
 - **Description:** For tourism, visiting family, or short business. Many nationalities enter visa-free for up to 90 days under CA-4 arrangements; others must apply at a Honduran consulate before travel.
 
-## **2. Name: Business Visa (Short-Stay Business)**
+#### 2. Business Visa (Short-Stay Business)
 
 - **Duration** : 2 Month
 - **Requirements:** Valid passport, filled application, photos, business invitation or purpose of visit, proof of funds, visa fee, proof of return/onward travel.
 - **Description:** For attending meetings, conferences, negotiations or short business activities without intent to work or immigrate. Applies for those who must secure visas in advance.
 
-## **3. Name: Rentista (Independent) Residency Visa**
+#### 3. Rentista (Independent) Residency Visa
 
 - **Duration:** 4 years
 - **Requirements:** Proof of stable passive income (e.g., pensions, rents, dividends) of at least US$2,500 per month (plus dependents) deposited into a Honduran bank; valid passport; other immigration documents (police record, health certificate).
 - **Description:** Designed for financially independent foreigners with non-local income who want longterm residency without employment in Honduras.
 
-## **4. Name: Pensionado (Retiree) Residency Visa**
+#### 4. Pensionado (Retiree) Residency Visa
 
 - **Duration:** Permanent
 - **Requirements:** Proof of regular retirement income of at least \~US$1,500 per month (plus amounts for dependents), passport, police clearance, health certificate, proof of financial means.
 - **Description:** Residency for retirees who can financially support themselves from abroad and wish to live long-term in Honduras.
 
-## **5. Name: Investor Visa (Residency via Investment)**
+#### 5. Investor Visa (Residency via Investment)
 
 - **Duration:** 2 Years
 - **Requirements:** Proof of qualifying investment (often a minimum of \~US$50,000 in a Honduran business or development), evidence of additional funds to support self/family, valid passport, police record, health certificate, other INM documentation
@@ -6429,19 +6479,19 @@ Single person (1): $666.7
 
   - economic contribution in exchange for long-term residency rights.
 
-- **Source:** <u>https://www.ivisa.com/honduras</u>
+- **Source:** [Ivisa](https://www.ivisa.com/honduras)
 
-<u>https://grokipedia.com/page/Visa\_policy\_of\_Honduras</u>
+[Grokipedia](https://grokipedia.com/page/Visa_policy_of_Honduras)
 
-<u>https://internationalliving.com/countries/honduras/visa/</u>
+[International Living](https://internationalliving.com/countries/honduras/visa/)
 
-<u>https://inm.gob.hn/</u>
+[Inm Gob Hn](https://inm.gob.hn/)
 
 - **Visa Easiness Category:** Easy
 
 **Description:** Honduras has residency categories that may accommodate eligible pensioners or people with qualifying stable income. Applicants must meet the relevant financial thresholds and submit the required supporting documentation.
 
-## **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** Spanish
 - **Demographic: -** Spanish: 94.4%
@@ -6452,17 +6502,17 @@ Single person (1): $666.7
   - Arabic: 0.4%
 
 - **a. Description:**
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Honduras</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Honduras)
 
-<u>https://www.worlddata.info/america/honduras/index.php</u>
+[Worlddata Info](https://www.worlddata.info/america/honduras/index.php)
 
-## **12. ENGLISH PROFICIENCY:** 544
+### 12. ENGLISH PROFICIENCY: 544
 
 - Category: Moderate
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $388.52
@@ -6473,9 +6523,9 @@ Single person (1): $666.7
   - Max Buy Price: $1,306.81
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Honduras</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Honduras)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 22
 
@@ -6486,20 +6536,20 @@ Single person (1): $666.7
   - Category: Warning
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.transparency.org/en/cpi/2024/index/vnm</u>
+- **d. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024/index/vnm)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 95.68%
+### 15. RELIGION: -** Christianity: 95.68%
 
 - Islam: 0.15%
 - Spiritism: 0.84%
 - Baha’is: 0.48%
 - Non-Religious: 2.01%
 - **a. Description:**
-- **b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=105c\&u=23r\&rem=1</u>
+- **b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=105c&u=23r&rem=1)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - Personal Income Tax: 0% - 25%
 - Property Tax: 10%
@@ -6507,164 +6557,168 @@ Single person (1): $666.7
 - VAT: 15%
 - Capital Gain Tax: 10%
 - **c. Description** :
-- **d. Source(s):** <u>https://taxsummaries.pwc.com/honduras</u>
+- **d. Source(s):** [PwC Tax Summaries](https://taxsummaries.pwc.com/honduras)
 
-<u>https://tinyurl.com/2hwnvah2</u>
+[Source Reference](https://tinyurl.com/2hwnvah2)
 
-<u>https://tinyurl.com/5e28rkfw</u>
+[Source Reference](https://tinyurl.com/5e28rkfw)
 
-## **CHAPTER 32: Croatia (DATA FIELDS AND VALUES)**
+## Chapter 32: Croatia (Data Fields and Values)
 
-**1. COUNTRY:** Croatia
-
-**a. Description:**
-
-**b. Source(s):** <u>https://internationalliving.com/countries/croatia/</u> **2. CONTINENT:** Europe **c. Description:**
-
-**d. Source(s):** <u>https://en.wikipedia.org/wiki/Croatia</u>
-
-**3. POPULATION:** 3,861,967
+### 1. COUNTRY: Croatia
 
 **a. Description:**
 
-**b. Source(s):** <u>https://en.wikipedia.org/wiki/Croatia</u>
+**b. Source(s):** [International Living](https://internationalliving.com/countries/croatia/)
 
-## **4. EXPAT COMMUNITY SIZE:**
+### 2. CONTINENT: Europe
+
+**c. Description:**
+
+**d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Croatia)
+
+### 3. POPULATION: 3,861,967
+
+**a. Description:**
+
+**b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Croatia)
+
+### 4. EXPAT COMMUNITY SIZE
 
 - **Size:** 422,277
 - **Category:**
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/bdft5bvr</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/bdft5bvr)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Continental
 - **Average Temperature:** 13.82°C
 - **Max Temperature (Hottest Temp):** 13°C
 - **Min Temperature (Coolest Temp):** -4°C
 - **a. Description:**
-- **b. Source(s):** <u>https://www.timeanddate.com/weather/croatia</u>
+- **b. Source(s):** [Time and Date](https://www.timeanddate.com/weather/croatia)
 
-<u>https://tradingeconomics.com/croatia/temperature https://en.wikipedia.org/wiki/Croatia#Climate</u>
+[Trading Economics](https://tradingeconomics.com/croatia/temperature) [Wikipedia](https://en.wikipedia.org/wiki/Croatia#Climate)
 
-**6. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY
 
 - **Index** : 65.1
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 - **Average Life Expectancy at 65:** 17.58
 - **c. Description:**
-- **d. Source(s):** <u>https://en.wikipedia.org/wiki/List\_of\_countries\_by\_life\_expectancy</u>
+- **d. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_life_expectancy)
 - **Health Expenditure Per Capita ($):** $1,384.1
 - **c. Description:**
-- **d. Source(s):** <u>https://canscreen5.iarc.fr/?page=countryfactsheet\&q=HRV</u>
+- **d. Source(s):** [CanScreen5 / IARC](https://canscreen5.iarc.fr/?page=countryfactsheet&q=HRV)
 
-**7. COST OF LIVING:**
+### 7. COST OF LIVING
 
 - **index:** 52.4
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 - **Amount Per Month:** Family of four (4): $3,160.5
 
 Single person (1): $889
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Croatia</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Croatia)
 
   - **Groceries Index:** 48.9
 
 - **a. Description:**
-- **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 55.3
 
 - **a. Description:**
 
-\- \*\*b. Source(s):\*\* <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+\- **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-**8. SAFETY INDEX:** 75.7
+### 8. SAFETY INDEX: 75.7
 
-&#x20; - \*\*a. Description:\*\*
+- **a. Description:**
 
-      - \*\*b. Source(s):\*\* <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**9. CRIME INDEX:** 24.3
+### 9. CRIME INDEX: 24.3
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-## **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-## **1. Name: Schengen Short-Stay Visa (Type C)**
+#### 1. Schengen Short-Stay Visa (Type C)
 
 - **Duration:** 6 months
 - **Requirements:** Valid passport, completed visa application form, recent passport photo, travel medical insurance (minimum €30,000 coverage), proof of accommodation, proof of sufficient funds, return/onward ticket, visa fee
 - **Description:** This visa allows short-term entry into Croatia and other Schengen Area countries for tourism, business, family visits, or short professional activities.
 
-## **2. Name:** Long-Stay Visa (Type D)
+#### 2. Long-Stay Visa (Type D)
 
 - **Duration** : 6 months
 - **Requirements:** Valid passport, visa application form, photo, travel health insurance, proof of approved temporary residence or purpose of stay (work, study, family reunification), visa fee
 - **Description:** A national visa issued to foreigners who intend to stay in Croatia longer than 90 days and who have already been approved for temporary residence or need to enter Croatia to complete residence procedures.
 
-## **3. Name: Temporary Residence Permit (Privremeni Boravak)**
+#### 3. Temporary Residence Permit (Privremeni Boravak)
 
 - **Duration:** 1 Year
 - **Requirements:** Valid passport, proof of purpose of stay (work, study, family reunification, digital nomad, research, humanitarian reasons), proof of financial means, health insurance, criminal record clearance (for first application)
 - **Description:** Allows foreign nationals to legally reside in Croatia for a specific purpose and limited period. It is the most common residence status for long-term stay.
 
-## **4. Name: Residence and Work Permit (Dozvola za Boravak i Rad)**
+#### 4. Residence and Work Permit (Dozvola za Boravak i Rad)
 
  **Duration:** 1 Year
 
 - **Requirements:** Valid passport, employment contract or job offer from a Croatian employer, proof of accommodation, health insurance, proof of qualifications (if required), compliance with labor regulations
 - **Description:** A combined permit that allows foreign nationals to both live and work in Croatia legally. It replaces the need for separate residence and work permits.
 
-## **5. Name: Permanent Residence Permit (Stalni Boravak)**
+#### 5. Permanent Residence Permit (Stalni Boravak)
 
 - **Duration:** Permanent
 - **Requirements:** At least 5 years of continuous legal temporary residence in Croatia, valid passport, proof of stable income, health insurance, integration requirements (such as language knowledge), no criminal record
 - **Description:** Grants permanent right to live in Croatia with nearly the same rights as Croatian citizens, excluding voting and certain public offices.
 
-  - **a. Source(s):** <u>https://mvep.gov.hr/consular-information/visas/86726</u>
+  - **a. Source(s):** [Mvep](https://mvep.gov.hr/consular-information/visas/86726)
 
-<u>https://mup.gov.hr/aliens-281621/stay-and-work/281622</u>
+[Mup](https://mup.gov.hr/aliens-281621/stay-and-work/281622)
 
-<u>https://investcroatia.gov.hr/en/stay-and-work-permits-and-visas/</u>
+[Investcroatia](https://investcroatia.gov.hr/en/stay-and-work-permits-and-visas/)
 
 - **Visa Easiness Category:** Difficult
 
   - **a. Description:** Croatia does not provide a standard permanent retirement visa comparable to dedicated pensioner programmes in some countries. Applicants must identify an available temporary residence basis and comply with its specific conditions and renewal rules.
 
-**11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
-&#x20; - \*\*Official Language:\*\* Croatian
+- **Official Language:** Croatian
 
-      - \*\*Demographic: -\*\* Croatian: 95.25%
+  - **Demographic: -** Croatian: 95.25%
 
-         - English: 49%
+    - English: 49%
 
-         - Germany: 34%
+    - Germany: 34%
 
-         - Italian: 14%
+    - Italian: 14%
 
-         - French: 10%
+    - French: 10%
 
-         - Russian: 4%
+    - Russian: 4%
 
-         - Spanish: 2%
+    - Spanish: 2%
 
 **a. Description:**
 
-- **b. Source(s):** <u>https://en.wikipedia.org/wiki/Croatia#Languages</u>
+- **b. Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Croatia#Languages)
 
-## **12. ENGLISH PROFICIENCY:** 603
+### 12. ENGLISH PROFICIENCY: 603
 
 - Category: Very High
 - **a. Description:**
-- **b. Source(s):** <u>https://tinyurl.com/4y3cm639</u>
+- **b. Source(s):** [Source Reference](https://tinyurl.com/4y3cm639)
 
-## **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: $589.71
@@ -6673,9 +6727,9 @@ Single person (1): $889
 - Min Buy Price: $3,539.45
 - Max Buy Price: $4,802.87
 - **e. Description:**
-- **f. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Croatia</u>
+- **f. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Croatia)
 
-## **14. CULTURAL AND POLITICAL STABILITY:**
+### 14. CULTURAL AND POLITICAL STABILITY
 
 - **Corruption Perception Index (CPI):** 47
 
@@ -6686,21 +6740,21 @@ Single person (1): $889
   - Category: Stable
 
 - **c. Description:**
-- **d. Source(s):** <u>https://www.transparency.org/en/cpi/2024/index/vnm</u>
+- **d. Source(s):** [Transparency International](https://www.transparency.org/en/cpi/2024/index/vnm)
 
-<u>https://fragilestatesindex.org/global-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/global-data/)
 
-**15. RELIGION: -** Christianity: 93.77%
+### 15. RELIGION: -** Christianity: 93.77%
 
-&#x20; - Islam: 1.89%
+- Islam: 1.89%
 
-      - Jews: 0.02%
+  - Jews: 0.02%
 
-      - Non-Religious: 4.32%
+  - Non-Religious: 4.32%
 
-- **a. Description: b. Source(s):** <u>https://www.thearda.com/world-religion/national-profiles?u=62c\&u=23r\&rem=1</u>
+- **a. Description: b. Source(s):** [ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=62c&u=23r&rem=1)
 
-## **16. TAX RATES:**
+### 16. TAX RATES
 
 - Personal Income Tax: 10% - 36%
 - Property Transfer Tax: 3%
@@ -6708,35 +6762,27 @@ Single person (1): $889
 - VAT: 25%
 - Capital Gain: 12%
 - **c. Description** :
-- **d. Source(s):** <u>https://taxsummaries.pwc.com/croatia</u>
+- **d. Source(s):** [PwC Tax Summaries](https://taxsummaries.pwc.com/croatia)
 
-<u>https://www.globalpropertyguide.com/europe/croatia/taxes-and-costs</u>
+[Globalpropertyguide](https://www.globalpropertyguide.com/europe/croatia/taxes-and-costs)
 
-**CHAPTER 33: England (UK-wide proxies where England-only data are unavailable) (DATA FIELDS AND VALUES)**
+## Chapter 33: England (UK-wide proxies where England-only data are unavailable) (Data Fields and Values)
 
-### **1. COUNTRY**
+### 1. COUNTRY: Data:** England (UK-wide proxies where England-only data are unavailable) **Description:** Identifies the destination profiled. **Source(s):** [UK Office for National Statistics](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates)
 
-**Data:** England (UK-wide proxies where England-only data are unavailable) **Description:** Identifies the destination profiled. **Source(s):** <u>https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates</u>
+### 2. CONTINENT: Data:** Europe **Description:** Specifies the geographical region. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/England#History)
 
-### **2. CONTINENT**
+### 3. POPULATION: Data:** 56 million
 
-**Data:** Europe **Description:** Specifies the geographical region. **Source(s):** <u>https://en.wikipedia.org/wiki/England#History</u>
+**Description:** Represents the resident population; reference year and whether the value is a census count or estimate should be retained. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/England#Population)
 
-### **3. POPULATION**
-
-**Data:** 56 million
-
-**Description:** Represents the resident population; reference year and whether the value is a census count or estimate should be retained. **Source(s):** <u>https://en.wikipedia.org/wiki/England#Population</u>
-
-### **4. EXPAT COMMUNITY SIZE**
-
-**Data:** 1,047,700
+### 4. EXPAT COMMUNITY SIZE: Data:** 1,047,700
 
 **Description:** Uses international migrant stock as a comparable proxy where a consistent expat count is unavailable. It is not necessarily the retiree population.
 
-**Source(s):** <u>https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/ bulletins/annualmidyearpopulationestimates/mid2023</u>
+**Source(s):** [UK Office for National Statistics](https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2023)
 
-**5. CLIMATE AND ENVIRONMENT:**
+### 5. CLIMATE AND ENVIRONMENT
 
 - **Type:** Oceanic
 - **Average Temperature:** 11°C
@@ -6745,65 +6791,58 @@ Single person (1): $889
 
 **a. Description:** England has a temperate maritime climate characterized by mild to cool winters, moderately warm summers, and rainfall throughout the year. Temperatures vary by region, with southern England generally warmer than northern England. Summers are typically warmest in July and August, while winter temperatures are usually coolest between December and February. The country also experiences cloudy conditions, variable sunshine, and occasional heatwaves or cold spells.
 
-**b. Source(s):** <u>https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages https://www.currentresults.com/Weather/United-Kingdom/average-annual-temperatures.php https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/health-wellbeing/hot-weather-and-its-impacts</u>
+**b. Source(s):** [Metoffice Uk](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages) [Currentresults](https://www.currentresults.com/Weather/United-Kingdom/average-annual-temperatures.php) [Weather Metoffice Uk](https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/health-wellbeing/hot-weather-and-its-impacts)
 
-### **6. HEALTHCARE QUALITY**
-
-### **17. HEALTHCARE QUALITY:**
+### 6. HEALTHCARE QUALITY: ### **17. HEALTHCARE QUALITY
 
 - **Index** : 72.4
 - **e. Description:** The healthcare index reflects public perceptions of healthcare quality, availability, equipment, staff, and related services. Since Numbeo does not provide a separate England score, the UK-wide figure is used as a proxy.
-- **f. Source(s):** <u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+- **f. Source(s):** [Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
   - **Average Life Expectancy at 65:** 20
 
 - **e. Description:** The average number of additional years a person aged 65 is expected to live, combining male and female life expectancy estimates.
-- **f. Source(s):** <u>https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/ lifeexpectancies/bulletins/nationallifetablesunitedkingdom/2022to2024</u>
+- **f. Source(s):** [UK Office for National Statistics](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/) lifeexpectancies/bulletins/nationallifetablesunitedkingdom/2022to2024
 
   - **Health Expenditure Per Capita ($):** $5,860.24
 
 - **e. Description:** This represents annual current health expenditure per person, including healthcare goods and services consumed during the year. England-specific comparable data are not provided in this country-level indicator, so the UK figure is used as a proxy.
-- **f. Source(s):** <u>https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=GB</u>
+- **f. Source(s):** [World Bank](https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=GB)
 
-### **7. COST OF LIVING**
+### 7. COST OF LIVING: - **index:** 68.2
 
-- **index:** 68.2
 - **a. Description:** The cost of living Index compares consumer prices, excluding rent, against New York City, which has a reference index of 100. The UK-wide score is used as a proxy because a directly comparable Englandonly national index is not provided in this ranking. The score indicates that consumer prices in the UK are approximately 31.8% below the New York reference level.
 
-  - **b. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+  - **b. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
   - **Amount Per Month:** Family of four (4): £2,889
 
 Single person (1): £833
 
 - **c. Description:** These are estimated monthly living expenses for the UK, excluding rent. Actual costs vary by location, household size and lifestyle. England-only figures are not used here because the estimates are UK-wide; housing should be budgeted separately, particularly in London and other high-cost areas.
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=United+Kingdom https://www.profee.com/articles/cost-of-living-in-the-uk-2026</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=United+Kingdom) [Profee](https://www.profee.com/articles/cost-of-living-in-the-uk-2026)
 - **e.**
 
   - **Groceries Index:** 64.8
 
 - **c. Description:** The Groceries Index compares grocery prices against New York City, which has a reference index of 100. The UK-wide score is used as a proxy for England. Grocery costs vary depending on the region, supermarket and household shopping habits.
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
   - **Restaurant Index:** 72.4
 
 - **c. Description:** The Restaurant Price Index compares restaurant and dining-out prices against New York City. The UK-wide score is used as a proxy for England. Actual dining costs vary by location and restaurant type, with prices generally differing between London, other major cities and smaller towns.
-- **d. Source(s):** <u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+- **d. Source(s):** [Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-### **8. SAFETY INDEX**
+### 8. SAFETY INDEX: Data:** 51.8
 
-**Data:** 51.8
+**Description:** Numbeo perception index; higher values indicate stronger perceived safety, not an official crime rate. **Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**Description:** Numbeo perception index; higher values indicate stronger perceived safety, not an official crime rate. **Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+### 9. CRIME INDEX: Data:** 48.2
 
-### **9. CRIME INDEX**
+**Description:** Numbeo perception index; interpret alongside official police statistics and location-specific risk. **Source(s):** [Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-**Data:** 48.2
+### 10. VISA AND RESIDENCY
 
-**Description:** Numbeo perception index; interpret alongside official police statistics and location-specific risk. **Source(s):** <u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
-
-### **10. VISA AND RESIDENCY**
-
-### **1. Name: Standard Visitor Visa**
+#### 1. # **1. Name: Standard Visitor Visa
 
  **Duration:** Up to 6 months per visit.
 
@@ -6830,13 +6869,13 @@ Single person (1): £833
 
 ### **Source(s):**
 
-<u>https://www.gov.uk/standard-visitor</u>
+[Uk](https://www.gov.uk/standard-visitor)
 
-<u>https://www.gov.uk/standard-visitor/apply-standard-visitor-visa</u>
+[Uk](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa)
 
-<u>https://www.gov.uk/uk-family-visa/partner-spouse</u>
+[Uk](https://www.gov.uk/uk-family-visa/partner-spouse)
 
-<u>https://www.gov.uk/ancestry-visa/overview</u>
+[Uk](https://www.gov.uk/ancestry-visa/overview)
 
 - **Visa Easiness Category:** Very Difficult
 
@@ -6844,7 +6883,7 @@ Single person (1): £833
 
 significantly restrict access to long-term residence.
 
-### **11. LANGUAGE AND INTEGRATION:**
+### 11. LANGUAGE AND INTEGRATION
 
 - **Official Language:** English
 - **Demographic: -** English: 92.02%
@@ -6855,7 +6894,7 @@ significantly restrict access to long-term residence.
   - French: 0.28%
   - Portuguese: 0.26%
 
-### **12. ENGLISH PROFICIENCY: Null**
+### 12. ENGLISH PROFICIENCY: Null
 
 - Category: -
 
@@ -6863,7 +6902,7 @@ significantly restrict access to long-term residence.
 
 **Source(s):** Null
 
-### **13. PROPERTY PRICES:**
+### 13. PROPERTY PRICES
 
 - **Rent:**
 - Min Rent Price: £600.00 per month
@@ -6872,20 +6911,18 @@ significantly restrict access to long-term residence.
 - Min purchase price: £1,961.11 per m²
 - Max purchase price: £15,520.00 per m²
 
-Source: https://www.numbeo.com/property-investment/country\_result.jsp?country=United+Kingdom
+Source: [Numbeo](https://www.numbeo.com/property-investment/country_result.jsp?country=United+Kingdom)
 
-### **14. CULTURAL AND POLITICAL STABILITY**
+### 14. CULTURAL AND POLITICAL STABILITY: - **Corruption Perception Index (CPI):** 70
 
-- **Corruption Perception Index (CPI):** 70
 - **Category:** Low
 - **Fragile States Index (FSI):** 40.8
 - **Category:** Stable
 
-**Sources:** <u>https://www.transparency.org/en/cpi/2025 https://fragilestatesindex.org/country-data/</u>
+**Sources:** [Transparency International](https://www.transparency.org/en/cpi/2025) [Fragile States Index](https://fragilestatesindex.org/country-data/)
 
-### **15. RELIGION**
+### 15. RELIGION: - Christianity: 46.3%
 
-- Christianity: 46.3%
 - Islam: 6.7%
 - Hinduism: 1.8%
 - Sikhism: 0.9% - Buddhism: 0.5%
@@ -6895,54 +6932,46 @@ Source: https://www.numbeo.com/property-investment/country\_result.jsp?country=U
 
 ### **b. Source(s):**
 
-<u>https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/ religionenglandandwales/census2021</u>
+[UK Office for National Statistics](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/) religionenglandandwales/census2021
 
-<u>https://www.ons.gov.uk/datasets/TS031/editions/2021/versions/4</u>
+[UK Office for National Statistics](https://www.ons.gov.uk/datasets/TS031/editions/2021/versions/4)
 
-### **16. TAX RATES**
+### 16. TAX RATES: - **Personal Income Tax:** 0% – 45%
 
-- **Personal Income Tax:** 0% – 45%
 - **Property Tax:** 0% – 3%
 - **Property Transfer Tax:** 0% – 12%
 - **VAT:** 0% – 20%
 - **Capital Gains Tax:** 18% – 24% for most individual gains, including residential property gains
 
   - **a. Description:** England follows the UK tax system. Personal income tax rates range from 0% to 45%, depending on taxable income and applicable allowances. Property owners may pay Council Tax based on their property's valuation band and local council rates. Buyers may pay Stamp Duty Land Tax (SDLT), with rates determined by the purchase price and factors such as whether the property is an additional home or the buyer is non-UK resident. VAT is charged at standard, reduced, or zero rates depending on the goods or services. Capital Gains Tax generally applies at 18% or 24% to taxable gains, depending on income and the type of asset.
-  - **b. Source(s):** <u>https://www.gov.uk/income-tax-rates</u>
+  - **b. Source(s):** [Uk](https://www.gov.uk/income-tax-rates)
 
-<u>https://www.gov.uk/council-tax https://www.gov.uk/stamp-duty-land-tax https://www.gov.uk/tax-on-shopping/vat-duties https://www.gov.uk/capital-gains-tax/rates</u>
+[Uk](https://www.gov.uk/council-tax) [Uk](https://www.gov.uk/stamp-duty-land-tax) [Uk](https://www.gov.uk/tax-on-shopping/vat-duties) [Uk](https://www.gov.uk/capital-gains-tax/rates)
 
-## **CHAPTER 34: Albania (DATA FIELDS AND VALUES)**
+## Chapter 34: Albania (Data Fields and Values)
 
-### **1. COUNTRY**
+### 1. COUNTRY: Data:** Albania **Description:** Identifies the destination profiled. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Albania)
 
-**Data:** Albania **Description:** Identifies the destination profiled. **Source(s):** <u>https://en.wikipedia.org/wiki/Albania</u>
+### 2. CONTINENT: Data:** Europe **Description:** Specifies the geographical region. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Albania)
 
-### **2. CONTINENT**
-
-**Data:** Europe **Description:** Specifies the geographical region. **Source(s):** <u>https://en.wikipedia.org/wiki/Albania</u>
-
-### **3. POPULATION**
-
-**Data:** 2,745,889
+### 3. POPULATION: Data:** 2,745,889
 
 **Description:** Represents the resident population; reference year and whether the value is a census count or estimate should be retained.
 
-**Source(s):** <u>www.worldometers.info/world-population/albania-population/</u>
+**Source(s):** [Worldometers](https://www.worldometers.info/world-population/albania-population/)
 
-**4. EXPAT COMMUNITY SIZE:** 21,940
+### 4. EXPAT COMMUNITY SIZE: 21,940
 
 **a. Description:** Albania recorded 21,940 foreign nationals holding residence permits at the end of 2024, an increase of 2.2% from 2023. This figure represents foreign residents with residence permits, not the complete expat population, as it does not necessarily include short-term visitors or all other foreign nationals.
 
 ### **b. Source(s):**
 
-<u>https://www.instat.gov.al/en/themes/demography-and-social-indicators/migration-and-migrant-integration/publications/ 2025/foreigners-in-albania-year-2024/</u>
+[Instat](https://www.instat.gov.al/en/themes/demography-and-social-indicators/migration-and-migrant-integration/publications/) 2025/foreigners-in-albania-year-2024/
 
-<u>https://www.un.org/development/desa/pd/content/international-migrant-stock</u>
+[Un](https://www.un.org/development/desa/pd/content/international-migrant-stock)
 
-### **5. CLIMATE AND ENVIRONMENT**
+### 5. CLIMATE AND ENVIRONMENT: - Type: Mediterranean
 
-- Type: Mediterranean
 - Average Temperature: 16°C
 - Max Temperature: 29.5°C
 - Min Temperature: 0.8°C
@@ -6951,13 +6980,12 @@ Source: https://www.numbeo.com/property-investment/country\_result.jsp?country=U
 
 ### **b. Source(s):**
 
-<u>https://www.timeanddate.com/weather/albania/tirana/climate</u>
+[Time and Date](https://www.timeanddate.com/weather/albania/tirana/climate)
 
-<u>https://climateaverages.com/albania/tirane/tirana</u>
+[Climateaverages](https://climateaverages.com/albania/tirane/tirana)
 
-### **6. HEALTHCARE QUALITY**
+### 6. HEALTHCARE QUALITY: - **Healthcare Quality Index:** 47.89
 
-- **Healthcare Quality Index:** 47.89
 - **Life Expectancy at Age 65:** 19.1
 - **Health Expenditure Per Capita:** $590.63 annually (2023)
 - **Number of Hospitals:** 65, comprising 41 public and 24 private hospitals
@@ -6966,19 +6994,18 @@ Source: https://www.numbeo.com/property-investment/country\_result.jsp?country=U
 
 Bank's WHO-sourced data recorded current health expenditure of $590.63 per person in 2023. Healthcare access, specialist availability and private insurance costs are additional considerations for retirement planning.
 
-**b. Source(s):** <u>https://apiardata.com/statistics/al-life-expectancy-at-65/</u>
+**b. Source(s):** [Apiardata](https://apiardata.com/statistics/al-life-expectancy-at-65/)
 
-<u>https://www.numbeo.com/quality-of-life/country\_result.jsp?country=Albania</u>
+[Numbeo](https://www.numbeo.com/quality-of-life/country_result.jsp?country=Albania)
 
-<u>https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=AL</u>
+[World Bank](https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=AL)
 
-<u>https://www.instat.gov.al/en/themes/social-condition/health/publications/2025/public-health-indicators-2024/</u>
+[Instat](https://www.instat.gov.al/en/themes/social-condition/health/publications/2025/public-health-indicators-2024/)
 
-<u>https://gateway.euro.who.int/en/indicators/hfa\_55-1050-life-expectancy-at-age-65-years/</u>
+[WHO](https://gateway.euro.who.int/en/indicators/hfa_55-1050-life-expectancy-at-age-65-years/)
 
-### **7. COST OF LIVING**
+### 7. COST OF LIVING: - Index: 44.7
 
-- Index: 44.7
 - Amount Per Month:
 
   - Family of four (4): $2,100
@@ -6991,37 +7018,33 @@ Bank's WHO-sourced data recorded current health expenditure of $590.63 per perso
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Albania</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Albania)
 
-### **8. SAFETY INDEX**
-
-- Safety Index: 55.67
+### 8. SAFETY INDEX: - Safety Index: 55.67
 
 **a. Description:** Numbeo's Safety Index reflects users' reported perceptions of safety. Albania's score suggests a moderate perceived level of safety. Actual conditions vary by location, time of day and type of crime, so this score should be considered alongside official travel advice.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Albania</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Albania)
 
-<u>https://www.gov.uk/guidance/living-in-albania</u>
+[Uk](https://www.gov.uk/guidance/living-in-albania)
 
-### **9. CRIME INDEX**
-
-- Crime Index: 44.33
+### 9. CRIME INDEX: - Crime Index: 44.33
 
 **a. Description:** The Crime Index is a perception-based measure of reported concerns about crime, not a count of offences recorded by police. Albania's score should be considered alongside official crime statistics and local safety information.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Albania</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Albania)
 
-<u>https://www.instat.gov.al/en/themes/social-condition/crime-and-criminal-justice/</u>
+[Instat](https://www.instat.gov.al/en/themes/social-condition/crime-and-criminal-justice/)
 
-### **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-### **1. Retirement Residence Permit**
+#### 1. # **1. Retirement Residence Permit
 
 - Duration: Up to 1 year initially; renewable annually
 - Requirements: Valid travel document, proof of qualifying foreign pension, accommodation and other supporting documents required by the authorities
@@ -7043,19 +7066,18 @@ Bank's WHO-sourced data recorded current health expenditure of $590.63 per perso
 
 ### **b. Source(s):**
 
-<u>https://mb.gov.al/en/procedura-dhe-dokumentacioni-per-pajisjen-me-leje-qendrimi-dhe-leje-unike-residence-uniquepermit-al-en/</u>
+[Mb](https://mb.gov.al/en/procedura-dhe-dokumentacioni-per-pajisjen-me-leje-qendrimi-dhe-leje-unike-residence-uniquepermit-al-en/)
 
-<u>https://arkiva.punetejashtme.gov.al/en/aplikim-per-vize/</u>
+[Arkiva Punetejashtme](https://arkiva.punetejashtme.gov.al/en/aplikim-per-vize/)
 
-<u>https://www.gov.uk/guidance/living-in-albania</u>
+[Uk](https://www.gov.uk/guidance/living-in-albania)
 
 - **Visa Easiness Category:** Super Easy
 
 **Description:** Albania has residence options that may be suitable for certain retirees and foreign nationals with sufficient independent means. The exact route, eligibility criteria, and supporting-document requirements must be checked against current immigration rules.
 
-### **11. LANGUAGE AND INTEGRATION**
+### 11. LANGUAGE AND INTEGRATION: - **Official Language:** Albanian
 
-- **Official Language:** Albanian
 - **Demographic: -** Albanian: 91.07%  Greek: 0.63%  Macedonian: 0.18%  Romani: 0.17%
 
 **a. Description:** Albanian is Albania's official language and was reported as the language usually spoken at home by approximately 91.07% of the population in the 2023 census. Greek, Macedonian, Romani, Aromanian and other
@@ -7064,13 +7086,12 @@ languages are spoken by smaller communities. The percentages for individual mino
 
 ### **b. Source(s):**
 
-<u>https://www.instat.gov.al/media/13787/cens-2023.pdf https://www.instat.gov.al/en/themes/censuses/census-of-population-and-housing/</u>
+[Instat](https://www.instat.gov.al/media/13787/cens-2023.pdf) [Instat](https://www.instat.gov.al/en/themes/censuses/census-of-population-and-housing/)
 
-<u>https://en.wikipedia.org/wiki/Languages\_of\_Albania</u>
+[Wikipedia](https://en.wikipedia.org/wiki/Languages_of_Albania)
 
-### **12. ENGLISH PROFICIENCY**
+### 12. ENGLISH PROFICIENCY: - English Proficiency Score: 532
 
-- English Proficiency Score: 532
 - Category: Moderate
 
 ### **a. Description:**
@@ -7079,16 +7100,14 @@ Albania scored 532 in the 2025 EF English Proficiency Index, placing it in the M
 
 ### **b. Source(s):**
 
-<u>https://www.ef.com/wwen/epi/regions/europe/albania/</u>
+[EF English Proficiency Index](https://www.ef.com/wwen/epi/regions/europe/albania/)
 
-<u>https://www.ef.com/wwen/epi/</u>
+[EF English Proficiency Index](https://www.ef.com/wwen/epi/)
 
-### **13. PROPERTY PRICES**
+### 13. PROPERTY PRICES: - **Rent
 
-- **Rent:**
-
-  - Min Rent Price: Approximately $211/month
-  - Max Rent Price: Approximately $1,810/month
+- Min Rent Price: Approximately $211/month
+- Max Rent Price: Approximately $1,810/month
 
 - **Purchase:**
 
@@ -7099,15 +7118,13 @@ Albania scored 532 in the 2025 EF English Proficiency Index, placing it in the M
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/property-investment/country\_result.jsp?country=Albania</u>
+[Numbeo](https://www.numbeo.com/property-investment/country_result.jsp?country=Albania)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Albania</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Albania)
 
-### **14. CULTURAL AND POLITICAL STABILITY**
+### 14. CULTURAL AND POLITICAL STABILITY: - **Corruption Perception Index (CPI):** 39
 
-- **Corruption Perception Index (CPI):** 39
-
-  - Category: Low
+- Category: Low
 
 - **Fragile States Index (FSI):** 55.9
 
@@ -7117,15 +7134,14 @@ Albania scored 532 in the 2025 EF English Proficiency Index, placing it in the M
 
 ### **b. Source(s):**
 
-<u>https://www.transparency.org/en/countries/albania</u>
+[Transparency International](https://www.transparency.org/en/countries/albania)
 
-<u>https://fragilestatesindex.org/wp-content/uploads/2025/02/FSI-2024-Report-A-World-Adrift-2.pdf</u>
+[Fragile States Index](https://fragilestatesindex.org/wp-content/uploads/2025/02/FSI-2024-Report-A-World-Adrift-2.pdf)
 
-<u>https://fragilestatesindex.org/frequently-asked-questions/what-do-the-colors-and-categories-in-the-index-and-on-themap-signify/</u>
+[Fragile States Index](https://fragilestatesindex.org/frequently-asked-questions/what-do-the-colors-and-categories-in-the-index-and-on-themap-signify/)
 
-### **15. RELIGION**
+### 15. RELIGION: - Islam: 50.67%
 
-- Islam: 50.67%
 - Christianity: 16.02%
 - Atheists: 3.55%
 
@@ -7135,13 +7151,12 @@ Albania is religiously diverse and has no official state religion. The 2023 cens
 
 ### **b. Source(s):**
 
-<u>https://www.instat.gov.al/en/themes/censuses/census-of-population-and-housing/</u>
+[Instat](https://www.instat.gov.al/en/themes/censuses/census-of-population-and-housing/)
 
-<u>https://www.instat.gov.al/en/themes/censuses/census-of-population-and-housing/</u>
+[Instat](https://www.instat.gov.al/en/themes/censuses/census-of-population-and-housing/)
 
-### **16. TAX RATES**
+### 16. TAX RATES: - Personal Income Tax: 13%–23%
 
-- Personal Income Tax: 13%–23%
 - Property Tax: 0.05%
 - Property Transfer Tax: Nill
 - VAT: 20%
@@ -7153,39 +7168,32 @@ Albania applies progressive personal income tax rates to employment income, with
 
 ### **b. Source(s):**
 
-<u>https://taxsummaries.pwc.com/albania/individual/taxes-on-personal-income https://taxsummaries.pwc.com/albania/individual/other-taxes https://taxsummaries.pwc.com/albania/individual/income-determination https://www.tatime.gov.al/eng</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/albania/individual/taxes-on-personal-income) [PwC Tax Summaries](https://taxsummaries.pwc.com/albania/individual/other-taxes) [PwC Tax Summaries](https://taxsummaries.pwc.com/albania/individual/income-determination) [Tatime](https://www.tatime.gov.al/eng)
 
-## **CHAPTER 35: Philippines (DATA FIELDS AND VALUES)**
+## Chapter 35: Philippines (Data Fields and Values)
 
-### **1. COUNTRY**
+### 1. COUNTRY: Data:** Philippines **Description:** Identifies the destination profiled. **Source(s):** [World Bank](https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PH)
 
-**Data:** Philippines **Description:** Identifies the destination profiled. **Source(s):** <u>https://data.worldbank.org/indicator/SP.POP.TOTL?locations=PH</u>
+### 2. CONTINENT: Data:** Asia **Description:** Specifies the geographical region. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Philippines)
 
-### **2. CONTINENT**
-
-**Data:** Asia **Description:** Specifies the geographical region. **Source(s):** <u>https://en.wikipedia.org/wiki/Philippines</u>
-
-### **3. POPULATION**
-
-**Data:** \~116.8 million (World Bank 2025, rounded)
+### 3. POPULATION: Data:** \~116.8 million (World Bank 2025, rounded)
 
 **Description:** Represents the resident population; reference year and whether the value is a census count or estimate should be retained.
 
-**Source(s):** <u>https://data.worldbank.org/indicator/SP.POP.TOTL</u>
+**Source(s):** [World Bank](https://data.worldbank.org/indicator/SP.POP.TOTL)
 
-### **4. EXPAT COMMUNITY SIZE:** 78,396
+### 4. EXPAT COMMUNITY SIZE: 78,396
 
 **a. Description:** The Philippine Statistics Authority recorded 78,396 foreign citizens in the country’s 2020 Census of Population and Housing. This is a census count of foreign citizens, not a complete measure of the expat community: it excludes Filipino citizens living abroad who may later return and does not necessarily represent the current number of foreign residents. For an international comparison, the UN International Migrant Stock dataset provides a separate estimate of international migrants by destination country.
 
 ### **b. Source(s):**
 
-<u>https://psa.gov.ph/statistics/population-and-housing/released/2020</u>
+[Psa](https://psa.gov.ph/statistics/population-and-housing/released/2020)
 
-<u>https://www.un.org/development/desa/pd/content/international-migrant-stock</u>
+[Un](https://www.un.org/development/desa/pd/content/international-migrant-stock)
 
-### **5. CLIMATE AND ENVIRONMENT**
+### 5. CLIMATE AND ENVIRONMENT: - **Type: Tropical
 
-- **Type: Tropical**
 - **Average Temperature: 26.6°C**
 - **Max Temperature: 28.3°C**
 - **Min Temperature: 25.5°C**
@@ -7194,13 +7202,11 @@ Albania applies progressive personal income tax rates to employment income, with
 
 ### **b. Source(s):**
 
-<u>https://www.pagasa.dost.gov.ph/information/climate-philippines</u>
+[Pagasa Dost](https://www.pagasa.dost.gov.ph/information/climate-philippines)
 
-<u>https://www.pagasa.dost.gov.ph/climate/climate-data</u>
+[Pagasa Dost](https://www.pagasa.dost.gov.ph/climate/climate-data)
 
-### **6. HEALTHCARE QUALITY**
-
- **Healthcare Quality Index:** 66.97
+### 6. HEALTHCARE QUALITY:  **Healthcare Quality Index:** 66.97
 
 - **Life Expectancy at Age 65:** 14.2
 - **Health Expenditure Per Capita:** $194.05
@@ -7211,17 +7217,16 @@ Albania applies progressive personal income tax rates to employment income, with
 
 **a. Description:** The Philippines has a mixed public and private healthcare system. Numbeo’s Healthcare Index is based on contributors’ perceptions of healthcare quality and access; it is not a clinical performance measure. Philippine Statistics Authority data show 1,312 regulated hospitals in 2024, including 456 government hospitals and 856 private hospitals. Access to specialist treatment, healthcare costs and service availability differ between major cities and more remote islands. The life expectancy and expenditure fields should be populated only after selecting and verifying a consistent reference year.
 
-**b. Source(s):** <u>https://measuredworld.com/countries/philippines/mortality/life-expectancy-progression https://www.macrotrends.net/global-metrics/countries/phl/philippines/healthcare-spending</u>
+**b. Source(s):** [Measured World](https://measuredworld.com/countries/philippines/mortality/life-expectancy-progression) [Macrotrends](https://www.macrotrends.net/global-metrics/countries/phl/philippines/healthcare-spending)
 
-<u>https://www.numbeo.com/health-care/country\_result.jsp?country=Philippines</u>
+[Numbeo](https://www.numbeo.com/health-care/country_result.jsp?country=Philippines)
 
-<u>https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB\_\_3E\_\_CH\_\_HN/0203E2BNRH0.px/table/tableViewLayout2/ https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=PH</u>
+[Openstat Psa](https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__3E__CH__HN/0203E2BNRH0.px/table/tableViewLayout2/) [World Bank](https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=PH)
 
-<u>https://gateway.euro.who.int/en/indicators/hfa\_55-1050-life-expectancy-at-age-65-years/</u>
+[WHO](https://gateway.euro.who.int/en/indicators/hfa_55-1050-life-expectancy-at-age-65-years/)
 
-### **7. COST OF LIVING**
+### 7. COST OF LIVING: - **Index:** 29.1
 
-- **Index:** 29.1
 - **Amount Per Month:**
 
   - **Family of four (4):** ₱112,478.8
@@ -7234,37 +7239,33 @@ Albania applies progressive personal income tax rates to employment income, with
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Philippines</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Philippines)
 
-### **8. SAFETY INDEX**
-
-- **Safety Index: 56.61**
+### 8. SAFETY INDEX: - **Safety Index: 56.61
 
 **a. Description:** Numbeo’s Safety Index measures perceived safety based on user-contributed responses. The Philippines’ score of 56.61 indicates a moderate perceived level of safety within Numbeo’s classification. Actual safety conditions vary considerably by city, neighbourhood and island. For retirement planning, this index should be considered alongside official travel advisories and local information, especially concerning crime, road safety, natural hazards and access to emergency services.
 
 **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Philippines</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Philippines)
 
-<u>https://www.gov.uk/foreign-travel-advice/philippines</u>
+[Uk](https://www.gov.uk/foreign-travel-advice/philippines)
 
-### **9. CRIME INDEX**
-
-- **Crime Index:** 43.39
+### 9. CRIME INDEX: - **Crime Index:** 43.39
 
 **a. Description:** Numbeo’s Crime Index reflects respondents’ perceptions of crime and safety rather than the number of offences recorded by law-enforcement agencies. The figure above corresponds to the complementary value of the cited Safety Index and should be checked against the current Crime Index page before final database entry. Official travel advice and police statistics provide additional context because crime risks differ across locations.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Philippines</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Philippines)
 
-<u>https://psa.gov.ph/statistics</u>
+[Psa](https://psa.gov.ph/statistics)
 
-### **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-### **1. Special Resident Retiree’s Visa (SRRV)**
+#### 1. # **1. Special Resident Retiree’s Visa (SRRV)
 
 - **Duration:** Long-term residence under the Philippine Retirement Authority programme, subject to continued eligibility and compliance
 - **Requirements:** Eligible applicants generally must be at least 40 years old. Deposit requirements depend on the SRRV option, age, pension status and other eligibility conditions.
@@ -7286,19 +7287,18 @@ Albania applies progressive personal income tax rates to employment income, with
 
 **b. Source(s):**
 
-<u>https://www.pra.gov.ph/srrvisa</u>
+[Pra](https://www.pra.gov.ph/srrvisa)
 
-<u>https://immigration.gov.ph/visas/</u>
+[Immigration](https://immigration.gov.ph/visas/)
 
-<u>https://immigration.gov.ph/visas/immigrant-visa/</u>
+[Immigration](https://immigration.gov.ph/visas/immigrant-visa/)
 
 - **Visa Easiness Category:** Super Easy
 
 **Description:** The Philippines offers the Special Resident Retiree’s Visa (SRRV) to eligible applicants who meet the programme’s age, deposit or pension, and documentation requirements. The specific financial conditions depend on the applicant’s circumstances and current programme rules.
 
-### **11. LANGUAGE AND INTEGRATION**
+### 11. LANGUAGE AND INTEGRATION: - **Official Languages:** Filipino and English
 
-- **Official Languages:** Filipino and English
 - **Demographic:**
 
   - Tagalog: 39.9%
@@ -7318,29 +7318,26 @@ Filipino and English are the country’s official languages. The Philippines is 
 
 ### **b. Source(s):**
 
-<u>https://psa.gov.ph/content/tagalog-most-widely-spoken-language-home-2020-census-population-and-housing?vcode=34</u>
+[Psa](https://psa.gov.ph/content/tagalog-most-widely-spoken-language-home-2020-census-population-and-housing?vcode=34)
 
-<u>https://psa.gov.ph/system/files/phcd/02%20Press%20Release%20on%20Language\_Dialect%20Generally%20Spoken%20at%20Home\_030323\_PMMJ\_CRD.pdf</u>
+[Psa](https://psa.gov.ph/system/files/phcd/02%20Press%20Release%20on%20Language_Dialect%20Generally%20Spoken%20at%20Home_030323_PMMJ_CRD.pdf)
 
-<u>https://officialgazette.gov.ph/constitutions/1987-constitution/</u>
+[Officialgazette](https://officialgazette.gov.ph/constitutions/1987-constitution/)
 
-### **12. ENGLISH PROFICIENCY**
+### 12. ENGLISH PROFICIENCY: - English Proficiency Score: 569
 
-- English Proficiency Score: 569
 - Category: High
 
 **a. Description:** The Philippines received an EF English Proficiency Index score of 569 in the 2025 edition, placing it in the High proficiency category. The index assesses English skills among adults who take EF’s tests; it does not measure the percentage of the entire population who speak English. The Philippines’ widespread use of English in education, business and public life can be beneficial for foreign retirees, although the availability of English-speaking services varies by location.
 
 ### **b. Source(s):**
 
-<u>https://www.ef.com/wwen/epi/regions/asia/philippines/ https://www.ef.com/wwen/epi/</u>
+[EF English Proficiency Index](https://www.ef.com/wwen/epi/regions/asia/philippines/) [EF English Proficiency Index](https://www.ef.com/wwen/epi/)
 
-### **13. PROPERTY PRICES**
+### 13. PROPERTY PRICES: - **Rent
 
-- **Rent:**
-
-  - **Min Rent Price:** $86/month
-  - **Max Rent Price:** $2,063/month
+- **Min Rent Price:** $86/month
+- **Max Rent Price:** $2,063/month
 
 - **Purchase:**
 
@@ -7351,15 +7348,13 @@ Filipino and English are the country’s official languages. The Philippines is 
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/property-investment/country\_result.jsp?country=Philippines</u>
+[Numbeo](https://www.numbeo.com/property-investment/country_result.jsp?country=Philippines)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Philippines</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Philippines)
 
-### **14. CULTURAL AND POLITICAL STABILITY**
+### 14. CULTURAL AND POLITICAL STABILITY: - Corruption Perception Index (CPI): 32
 
-- Corruption Perception Index (CPI): 32
-
-  - Category: Low
+- Category: Low
 
 - Fragile States Index (FSI): 91.7
 
@@ -7369,17 +7364,16 @@ Filipino and English are the country’s official languages. The Philippines is 
 
 ### **b. Source(s):**
 
-<u>https://www.transparency.org/en/countries/philippines https://www.transparency.org/en/cpi/2025</u>
+[Transparency International](https://www.transparency.org/en/countries/philippines) [Transparency International](https://www.transparency.org/en/cpi/2025)
 
-<u>https://fragilestatesindex.org/country-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/country-data/)
 
-<u>https://fragilestatesindex.org/frequently-asked-questions/what-do-the-colors-and-categories-in-the-index-and-on-the-</u>
+[Fragile States Index](https://fragilestatesindex.org/frequently-asked-questions/what-do-the-colors-and-categories-in-the-index-and-on-the-)
 
-<u>map-signify/</u>
+map-signify/
 
-### **15. RELIGION**
+### 15. RELIGION: - **Christianity:** 89.89%
 
-- **Christianity:** 89.89%
 - **Islam:** 6.27%
 - **Buddhists:** 0.11%
 - **Atheists:** 0.20%
@@ -7391,11 +7385,10 @@ The Philippines is predominantly Christian with 89.89% of the household populati
 
 ### **b. Source(s):**
 
-<u>https://www.thearda.com/world-religion/national-profiles?u=178c\&u=23r\&rem=1</u>
+[ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=178c&u=23r&rem=1)
 
-### **16. TAX RATES**
+### 16. TAX RATES: - **Personal Income Tax:** 0%–35%
 
-- **Personal Income Tax:** 0%–35%
 - **VAT:** 12%
 - **Capital Gains Tax:** 6%
 
@@ -7403,35 +7396,29 @@ The Philippines is predominantly Christian with 89.89% of the household populati
 
 ### **b. Source(s):**
 
-<u>https://taxsummaries.pwc.com/philippines/individual/taxes-on-personal-income</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/philippines/individual/taxes-on-personal-income)
 
-<u>https://taxsummaries.pwc.com/philippines/individual/other-taxes https://taxsummaries.pwc.com/philippines/individual/income-determination https://www.bir.gov.ph/</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/philippines/individual/other-taxes) [PwC Tax Summaries](https://taxsummaries.pwc.com/philippines/individual/income-determination) [Bir](https://www.bir.gov.ph/)
 
-<u>https://www.dilg.gov.ph/</u>
+[Dilg](https://www.dilg.gov.ph/)
 
-## **CHAPTER 36: Uruguay (DATA FIELDS AND VALUES)**
+## Chapter 36: Uruguay (Data Fields and Values)
 
-### **1. COUNTRY**
+### 1. COUNTRY: Data:** Uruguay **Description:** Identifies the destination profiled. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Uruguay)
 
-**Data:** Uruguay **Description:** Identifies the destination profiled. **Source(s):** <u>https://en.wikipedia.org/wiki/Uruguay</u>
+### 2. CONTINENT: Data:** South America **Description:** Specifies the geographical region. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Uruguay)
 
-### **2. CONTINENT**
-
-**Data:** South America **Description:** Specifies the geographical region. **Source(s):** <u>https://en.wikipedia.org/wiki/Uruguay</u>
-
-### **3. POPULATION**
-
-**Data:** \~3.38 million (World Bank 2025, rounded)
+### 3. POPULATION: Data:** \~3.38 million (World Bank 2025, rounded)
 
 **Description:** Represents the resident population; reference year and whether the value is a census count or estimate should be retained.
 
 **Source(s):**
 
-<u>https://www.gub.uy/instituto-nacional-estadistica/censos2023pvh</u>
+[Gub](https://www.gub.uy/instituto-nacional-estadistica/censos2023pvh)
 
-<u>https://www.gub.uy/instituto-nacional-estadistica/</u>
+[Gub](https://www.gub.uy/instituto-nacional-estadistica/)
 
-### **4. EXPAT COMMUNITY SIZE:** 62,000
+### 4. EXPAT COMMUNITY SIZE: 62,000
 
 ### **a. Description:**
 
@@ -7439,11 +7426,10 @@ Uruguay has immigrant communities from neighboring Argentina and Brazil, as well
 
 ### **b. Source(s):**
 
-<u>https://www.expat.com/en/guide/south-america/uruguay/</u>
+[Expat](https://www.expat.com/en/guide/south-america/uruguay/)
 
-### **5. CLIMATE AND ENVIRONMENT**
+### 5. CLIMATE AND ENVIRONMENT: - Type: temperate
 
-- Type: temperate
 - Average Temperature: 17°C
 - Max Temperature: 28°C
 - Min Temperature: 7°C
@@ -7452,13 +7438,12 @@ Uruguay has immigrant communities from neighboring Argentina and Brazil, as well
 
 ### **b. Source(s):**
 
-<u>https://www.inumet.gub.uy/</u>
+[Inumet Gub](https://www.inumet.gub.uy/)
 
-<u>https://www.timeanddate.com/weather/uruguay/montevideo/climate</u>
+[Time and Date](https://www.timeanddate.com/weather/uruguay/montevideo/climate)
 
-### **6. HEALTHCARE QUALITY**
+### 6. HEALTHCARE QUALITY: - Healthcare Quality Index: 68.79
 
-- Healthcare Quality Index: 68.79
 - Life Expectancy at Age 65: 19
 - Health Expenditure Per Capita: $2,076.09
 - Number of Hospitals: 105
@@ -7467,11 +7452,12 @@ Uruguay has immigrant communities from neighboring Argentina and Brazil, as well
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/health-care/country\_result.jsp?country=Uruguay https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=UY</u>
+[Numbeo](https://www.numbeo.com/health-care/country_result.jsp?country=Uruguay) [World Bank](https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=UY)
 
-<u>https://measuredworld.com/countries/uruguay/mortality https://www.borgenmagazine.com/top-10-facts-about-living-conditions-in-uruguay/</u> **7. COST OF LIVING**
+[Measured World](https://measuredworld.com/countries/uruguay/mortality) [Borgen Magazine](https://www.borgenmagazine.com/top-10-facts-about-living-conditions-in-uruguay/)
 
-- Index: 54.0
+### 7. COST OF LIVING: - Index: 54.0
+
 - Amount Per Month:
 
   - Family of four (4): Ur$131,833.7
@@ -7484,37 +7470,33 @@ Uruguay has immigrant communities from neighboring Argentina and Brazil, as well
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Uruguay</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Uruguay)
 
-### **8. SAFETY INDEX**
-
-- Safety Index: 47.27
+### 8. SAFETY INDEX: - Safety Index: 47.27
 
 **a. Description:** Numbeo’s Safety Index reflects user-reported perceptions of safety. Uruguay’s score of 47.27 indicates a moderate perceived level of safety under Numbeo’s classification. Conditions vary by city and neighbourhood, so the index should be considered alongside official travel guidance and local crime information.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Uruguay</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Uruguay)
 
-<u>https://www.gov.uk/foreign-travel-advice/uruguay</u>
+[Uk](https://www.gov.uk/foreign-travel-advice/uruguay)
 
-### **9. CRIME INDEX**
-
-- Crime Index: 52.74
+### 9. CRIME INDEX: - Crime Index: 52.74
 
 **a. Description:** Numbeo’s Crime Index measures perceived concerns about crime rather than police-recorded offences. Uruguay’s score is 52.74, while its corresponding Safety Index is 47.26 on the same Numbeo page. The figures are perception-based and should be supplemented with official information about crime patterns and location-specific risks.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Uruguay</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Uruguay)
 
-<u>https://www.gub.uy/ministerio-interior/</u>
+[Gub](https://www.gub.uy/ministerio-interior/)
 
-### **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-### **1. Permanent Residence**
+#### 1. # **1. Permanent Residence
 
 - **Duration:** Permanent, subject to the applicable immigration rules
 - **Requirements:** Valid identity document, police clearance certificates, relevant civil documents, proof of means of support and other documents required for the applicant’s category
@@ -7534,21 +7516,20 @@ Uruguay has immigrant communities from neighboring Argentina and Brazil, as well
 
 ### **b. Source(s):**
 
-<u>https://www.gub.uy/tramites/residencia-legal</u>
+[Gub](https://www.gub.uy/tramites/residencia-legal)
 
-<u>https://www.gub.uy/tramites/residencia-legal-permanente</u>
+[Gub](https://www.gub.uy/tramites/residencia-legal-permanente)
 
-<u>https://www.gub.uy/tramites/residencia-legal-temporaria</u>
+[Gub](https://www.gub.uy/tramites/residencia-legal-temporaria)
 
-<u>https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/publicaciones/tipos-de-residencia</u>
+[Gub](https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/publicaciones/tipos-de-residencia)
 
 - **Visa Easiness Category:** Easy
 
 **Description:** Uruguay offers residency pathways for foreign nationals who can establish a genuine basis for residence and demonstrate the means to support themselves. Applicants must complete the relevant identity, background-check, and other documentation procedures.
 
-### **11. LANGUAGE AND INTEGRATION**
+### 11. LANGUAGE AND INTEGRATION: - Official Language: Spanish
 
-- Official Language: Spanish
 - Demographic:
 
   - Spanish: 98.97%
@@ -7563,27 +7544,24 @@ A reliable national percentage breakdown of languages spoken at home was not ver
 
 ### **b. Source(s):**
 
-<u>https://worldpopulationreview.com/countries/uruguay/language https://www.ef.com/wwen/epi/regions/latin-america/uruguay/</u>
+[Worldpopulationreview](https://worldpopulationreview.com/countries/uruguay/language) [EF English Proficiency Index](https://www.ef.com/wwen/epi/regions/latin-america/uruguay/)
 
-### **12. ENGLISH PROFICIENCY**
+### 12. ENGLISH PROFICIENCY: - English Proficiency Score: 542
 
-- English Proficiency Score: 542
 - Category: Moderate
 
 **a. Description:** Uruguay received an EF English Proficiency Index score of 542 in the 2025 edition, placing it in the Moderate category. The index assesses English skills among adults who took EF’s tests; it does not represent the percentage of the whole population that speaks English. English-speaking services may be easier to find in Montevideo and tourist destinations than in smaller towns.
 
 b. Source(s):
 
-<u>https://www.ef.com/wwen/epi/regions/latin-america/uruguay/</u>
+[EF English Proficiency Index](https://www.ef.com/wwen/epi/regions/latin-america/uruguay/)
 
-<u>https://www.ef.com/wwen/epi/</u>
+[EF English Proficiency Index](https://www.ef.com/wwen/epi/)
 
-### **13. PROPERTY PRICES**
+### 13. PROPERTY PRICES: - Rent
 
-- Rent:
-
-  - Min Rent Price: $375/month
-  - Max Rent Price: $2,000/month
+- Min Rent Price: $375/month
+- Max Rent Price: $2,000/month
 
 - Purchase:
 
@@ -7594,15 +7572,13 @@ b. Source(s):
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/property-investment/country\_result.jsp?country=Uruguay</u>
+[Numbeo](https://www.numbeo.com/property-investment/country_result.jsp?country=Uruguay)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Uruguay</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Uruguay)
 
-### **14. CULTURAL AND POLITICAL STABILITY**
+### 14. CULTURAL AND POLITICAL STABILITY: - Corruption Perception Index (CPI): 73
 
-- Corruption Perception Index (CPI): 73
-
-  - Category: High
+- Category: High
 
 - Fragile States Index (FSI): 33.7
 
@@ -7612,15 +7588,14 @@ b. Source(s):
 
 ### **b. Source(s):**
 
-<u>https://www.transparency.org/en/countries/uruguay</u>
+[Transparency International](https://www.transparency.org/en/countries/uruguay)
 
-<u>https://www.transparency.org/en/cpi/2025</u>
+[Transparency International](https://www.transparency.org/en/cpi/2025)
 
-<u>https://fragilestatesindex.org/country-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/country-data/)
 
-### **15. RELIGION**
+### 15. RELIGION: - Christianity: 47.3%
 
-- Christianity: 47.3%
 - Islam: 0.02%
 - Jews: 0.58%
 - Agnostic: 27.79%
@@ -7630,13 +7605,12 @@ b. Source(s):
 
 ### **b. Source(s):**
 
-<u>https://www.latinobarometro.org/latinobarometro-2023</u>
+[Latinobarometro](https://www.latinobarometro.org/latinobarometro-2023)
 
-<u>https://www.thearda.com/world-religion/national-profiles?u=235c\&u=23r\&rem=1</u>
+[ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=235c&u=23r&rem=1)
 
-### **16. TAX RATES**
+### 16. TAX RATES: - Personal Income Tax: 0%–36%
 
-- Personal Income Tax: 0%–36%
 - Property Transfer Tax: 2%
 - VAT: 22% standard rate; 10% reduced rate applies to certain goods and services
 - Capital Gains Tax: 12%
@@ -7647,47 +7621,40 @@ subject to the Property Transfer Tax (ITP), generally calculated at 2% of the ca
 
 b. Source(s):
 
-<u>https://taxsummaries.pwc.com/uruguay/individual/taxes-on-personal-income</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/uruguay/individual/taxes-on-personal-income)
 
-<u>https://taxsummaries.pwc.com/uruguay/individual/income-determination</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/uruguay/individual/income-determination)
 
-<u>https://taxsummaries.pwc.com/uruguay/individual/other-taxes</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/uruguay/individual/other-taxes)
 
-<u>https://taxsummaries.pwc.com/uruguay/corporate/other-taxes</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/uruguay/corporate/other-taxes)
 
-<u>https://www.gub.uy/direccion-general-impositiva/impuesto-primaria/sobre-impuesto/porcentaje-se-aplica-base-calculodel-impuesto</u>
+[Gub](https://www.gub.uy/direccion-general-impositiva/impuesto-primaria/sobre-impuesto/porcentaje-se-aplica-base-calculodel-impuesto)
 
-## **CHAPTER 37: Argentina (DATA FIELDS AND VALUES)**
+## Chapter 37: Argentina (Data Fields and Values)
 
-### **1. COUNTRY**
+### 1. COUNTRY: Data:** Argentina **Description:** Identifies the destination profiled. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Argentina)
 
-**Data:** Argentina **Description:** Identifies the destination profiled. **Source(s):** <u>https://en.wikipedia.org/wiki/Argentina</u>
+### 2. CONTINENT: Data:** South America **Description:** Specifies the geographical region. **Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Argentina)
 
-### **2. CONTINENT**
-
-**Data:** South America **Description:** Specifies the geographical region. **Source(s):** <u>https://en.wikipedia.org/wiki/Argentina</u>
-
-### **3. POPULATION**
-
-**Data:** 46,735,004
+### 3. POPULATION: Data:** 46,735,004
 
 **Description:** Represents the resident population; reference year and whether the value is a census count or estimate should be retained.
 
-**Source(s):** <u>https://en.wikipedia.org/wiki/Argentina</u>
+**Source(s):** [Wikipedia](https://en.wikipedia.org/wiki/Argentina)
 
-**4. EXPAT COMMUNITY SIZE:** 1,958,000
+### 4. EXPAT COMMUNITY SIZE: 1,958,000
 
 **a. Description:** Argentina has a long history of immigration, with established communities originating from neighbouring South American countries and Europe. Buenos Aires and other large cities offer international communities and services that may help newcomers integrate. The international migrant stock measures migrants living in Argentina; it does not represent only foreign retirees or English-speaking expatriates.
 
 ### **b. Source(s):**
 
-<u>https://www.un.org/development/desa/pd/content/international-migrant-stock</u>
+[Un](https://www.un.org/development/desa/pd/content/international-migrant-stock)
 
-<u>https://data.worldbank.org/indicator/SM.POP.TOTL</u>
+[World Bank](https://data.worldbank.org/indicator/SM.POP.TOTL)
 
-### **5. CLIMATE AND ENVIRONMENT**
+### 5. CLIMATE AND ENVIRONMENT: - **Climate Type:** Temperate
 
-- **Climate Type:** Temperate
 - **Average Temperature:** 14.85°C
 - **Maximum Temperature:** 15.95°C
 - **Minimum Temperature:** 13.96°C
@@ -7696,13 +7663,12 @@ b. Source(s):
 
 ### **b. Source(s):**
 
-<u>https://www.smn.gob.ar/</u>
+[Smn Gob](https://www.smn.gob.ar/)
 
-<u>https://www.timeanddate.com/weather/argentina/buenos-aires/climate</u>
+[Time and Date](https://www.timeanddate.com/weather/argentina/buenos-aires/climate)
 
-### **6. HEALTHCARE QUALITY**
+### 6. HEALTHCARE QUALITY: - **Healthcare Index: 67.83
 
-- **Healthcare Index: 67.83**
 - **Life Expectancy at Age 65:** 18.4
 - **Health Expenditure per Capita:** $3,089.31
 - **Number of Hospitals:** 5,012
@@ -7713,9 +7679,10 @@ Argentina has public healthcare, social-security health coverage and private hea
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/health-care/country\_result.jsp?country=Argentina https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=AR https://en.wikipedia.org/wiki/Health\_care\_in\_Argentina https://measuredworld.com/countries/argentina/mortality</u> **7. COST OF LIVING**
+[Numbeo](https://www.numbeo.com/health-care/country_result.jsp?country=Argentina) [World Bank](https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=AR) [Wikipedia](https://en.wikipedia.org/wiki/Health_care_in_Argentina) [Measured World](https://measuredworld.com/countries/argentina/mortality)
 
-- Index **:** 44.78
+### 7. COST OF LIVING: - Index **:** 44.78
+
 - Amount Per Month:
 
   - Family of four (4): $2,773.3
@@ -7728,13 +7695,11 @@ Argentina has public healthcare, social-security health coverage and private hea
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Argentina</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Argentina)
 
-### **8. SAFETY INDEX**
-
-**Safety Index:** 37.01
+### 8. SAFETY INDEX: Safety Index:** 37.01
 
 ### **a. Description:**
 
@@ -7742,25 +7707,23 @@ Safety conditions vary between cities and neighbourhoods. Numbeo's index reflect
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Argentina</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Argentina)
 
-<u>https://www.gov.uk/foreign-travel-advice/argentina</u>
+[Uk](https://www.gov.uk/foreign-travel-advice/argentina)
 
-### **9. CRIME INDEX**
-
-**Crime Index:** 62.99
+### 9. CRIME INDEX: Crime Index:** 62.99
 
 **a. Description:** The Crime Index reflects perceived crime levels, including concerns about theft and robbery. It is not equivalent to an official national crime rate. Conditions differ across cities and neighbourhoods, making it important to investigate the intended residential area and consider building security, public transportation and local safety advice.
 
 **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Argentina</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Argentina)
 
-<u>https://www.argentina.gob.ar/seguridad</u>
+[Argentina Government Portal](https://www.argentina.gob.ar/seguridad)
 
-### **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-### **1. Temporary Residence — Pensionado**
+#### 1. # **1. Temporary Residence — Pensionado
 
 - **Duration:** One year, renewable under the applicable rules.
 - **Requirements:** Evidence of a regular and permanent pension from a government, international organisation or qualifying private employer. The official threshold is at least five times Argentina's minimum living wage.
@@ -7780,19 +7743,18 @@ Safety conditions vary between cities and neighbourhoods. Numbeo's index reflect
 
 ### **b. Source(s):**
 
-<u>https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-pensionado</u>
+[Argentina Government Portal](https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-pensionado)
 
-<u>https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-rentista</u>
+[Argentina Government Portal](https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-rentista)
 
-<u>https://www.argentina.gob.ar/tema/extranjeros</u>
+[Argentina Government Portal](https://www.argentina.gob.ar/tema/extranjeros)
 
 ### **-Visa Easiness Category:** Easy
 
 **Description:** Argentina provides temporary residence categories that may suit qualifying pensioners receiving regular foreign pension income. Applicants must meet the relevant income and documentation requirements and follow the residence application process.
 
-### **11. LANGUAGE AND INTEGRATION**
+### 11. LANGUAGE AND INTEGRATION: - **Official Language:** Spanish
 
-- **Official Language:** Spanish
 - **Demographic:**
 
   - Spanish: 98.1%
@@ -7807,29 +7769,26 @@ Safety conditions vary between cities and neighbourhoods. Numbeo's index reflect
 
 ### **b. Source(s):**
 
-<u>https://worldpopulationreview.com/countries/argentina/language</u>
+[Worldpopulationreview](https://worldpopulationreview.com/countries/argentina/language)
 
-<u>https://www.indec.gob.ar/</u>
+[Indec Gob](https://www.indec.gob.ar/)
 
-### **12. ENGLISH PROFICIENCY**
+### 12. ENGLISH PROFICIENCY: - EF English Proficiency Index Score: 575
 
-- EF English Proficiency Index Score: 575
 - Proficiency Category: High
 
 **a. Description:** Argentina ranked strongly in the EF English Proficiency Index 2025. The score is based on the results of people who took EF's English tests; it does not mean that 575 represents a percentage of English speakers. English may be more accessible in international business, tourism and some urban communities, but Spanish remains important for everyday integration and public services.
 
 ### **b. Source(s):**
 
-<u>https://www.ef.com/wwen/epi/regions/latin-america/argentina/</u>
+[EF English Proficiency Index](https://www.ef.com/wwen/epi/regions/latin-america/argentina/)
 
-<u>https://www.ef.com/wwen/epi/</u>
+[EF English Proficiency Index](https://www.ef.com/wwen/epi/)
 
-### **13. PROPERTY PRICES**
+### 13. PROPERTY PRICES: - **Rent
 
-- **Rent**
-
-  - Minimum Rent Price: US$233.33/month
-  - Maximum Rent Price: US$2,000/month
+- Minimum Rent Price: US$233.33/month
+- Maximum Rent Price: US$2,000/month
 
 - **Purchase**
 
@@ -7840,15 +7799,13 @@ Safety conditions vary between cities and neighbourhoods. Numbeo's index reflect
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/property-investment/country\_result.jsp?country=Argentina</u>
+[Numbeo](https://www.numbeo.com/property-investment/country_result.jsp?country=Argentina)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Argentina</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Argentina)
 
-### **14. CULTURAL AND POLITICAL STABILITY**
+### 14. CULTURAL AND POLITICAL STABILITY: - Corruption Perceptions Index (CPI): 36
 
-- Corruption Perceptions Index (CPI): 36
-
-  - Category: Low
+- Category: Low
 
 - Fragile States Index (FSI): 44.2
 
@@ -7858,17 +7815,16 @@ Safety conditions vary between cities and neighbourhoods. Numbeo's index reflect
 
 ### **b. Source(s):**
 
-<u>https://www.transparency.org/en/countries/argentina</u>
+[Transparency International](https://www.transparency.org/en/countries/argentina)
 
-<u>https://www.transparency.org/en/cpi</u>
+[Transparency International](https://www.transparency.org/en/cpi)
 
-<u>https://fragilestatesindex.org/country-data/</u>
+[Fragile States Index](https://fragilestatesindex.org/country-data/)
 
-<u>https://countryeconomy.com/government/fragile-states-index/argentina</u>
+[Countryeconomy](https://countryeconomy.com/government/fragile-states-index/argentina)
 
-### **15. RELIGION**
+### 15. RELIGION: - Christianity: 88.59%
 
-- Christianity: 88.59%
 - Islam: 2.14%
 - Jews: 0.40%
 - Buddhist: 0.24%
@@ -7879,13 +7835,12 @@ Safety conditions vary between cities and neighbourhoods. Numbeo's index reflect
 
 ### **b. Source(s):**
 
-<u>https://www.statista.com/statistics/1066875/religious-affiliation-argentina/</u>
+[Statista](https://www.statista.com/statistics/1066875/religious-affiliation-argentina/)
 
-<u>https://www.thearda.com/world-religion/national-profiles?u=11c\&u=23r\&rem=1</u>
+[ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=11c&u=23r&rem=1)
 
-### **16. TAX RATES**
+### 16. TAX RATES: - Personal Income Tax: 5%–35
 
-- Personal Income Tax: 5%–35
 - Value Added Tax (VAT): 21%;
 - Capital Gains Tax: 15%
 
@@ -7893,59 +7848,50 @@ Safety conditions vary between cities and neighbourhoods. Numbeo's index reflect
 
 ### **b. Source(s):**
 
-<u>https://taxsummaries.pwc.com/argentina/individual/taxes-on-personal-income</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/argentina/individual/taxes-on-personal-income)
 
-<u>https://taxsummaries.pwc.com/argentina/individual/income-determination https://taxsummaries.pwc.com/argentina/individual/other-taxes https://taxsummaries.pwc.com/argentina/corporate/other-taxes https://www.argentina.gob.ar/economia/ingresospublicos</u>
+[PwC Tax Summaries](https://taxsummaries.pwc.com/argentina/individual/income-determination) [PwC Tax Summaries](https://taxsummaries.pwc.com/argentina/individual/other-taxes) [PwC Tax Summaries](https://taxsummaries.pwc.com/argentina/corporate/other-taxes) [Argentina Government Portal](https://www.argentina.gob.ar/economia/ingresospublicos)
 
-## **CHAPTER 38: Ireland (DATA FIELDS AND VALUES)**
+## Chapter 38: Ireland (Data Fields and Values)
 
-### **1. COUNTRY**
-
-### **Data: Ireland**
+### 1. COUNTRY: ### **Data: Ireland
 
 **Description:** Identifies the destination profiled. This profile covers the Republic of Ireland, not the whole island of Ireland, which also includes Northern Ireland.
 
 ### **Source(s):**
 
-<u>https://www.cso.ie/</u>
+[Cso](https://www.cso.ie/)
 
-### **2. CONTINENT**
-
-**Data:** Europe
+### 2. CONTINENT: Data:** Europe
 
 **Description:** Specifies the geographical region in which Ireland is located.
 
 ### **Source(s):**
 
-<u>https://www.britannica.com/place/Ireland</u>
+[Britannica](https://www.britannica.com/place/Ireland)
 
-### **3. POPULATION**
-
-**Data:** 5,525,600
+### 3. POPULATION: Data:** 5,525,600
 
 **Description:** Represents Ireland's estimated resident population. This is a population estimate, not a census count. Ireland's 2022 Census recorded 5,149,139 people.
 
 ### **Source(s):**
 
-<u>https://www.cso.ie/en/releasesandpublications/er/pme/</u>
+[Cso](https://www.cso.ie/en/releasesandpublications/er/pme/)
 
-<u>https://www.cso.ie/en/releasesandpublications/ep/p-cpsr/censusofpopulation2022-summaryresults/</u>
+[Cso](https://www.cso.ie/en/releasesandpublications/ep/p-cpsr/censusofpopulation2022-summaryresults/)
 
-### **4. EXPAT COMMUNITY SIZE**
-
-### **Data: 631,785**
+### 4. EXPAT COMMUNITY SIZE: ### **Data: 631,785
 
 **Description:** Uses the number of non-Irish citizens as a comparable proxy for the international community because a current, directly comparable count of expatriates and foreign retirees was not verified. Citizenship is not the same as country of birth: this figure excludes foreign-born Irish citizens and includes non-Irish citizens who may not consider themselves expatriates.
 
 ### **Source(s):**
 
-<u>https://www.cso.ie/en/releasesandpublications/ep/p-cpsr/censusofpopulation2022-summaryresults/</u>
+[Cso](https://www.cso.ie/en/releasesandpublications/ep/p-cpsr/censusofpopulation2022-summaryresults/)
 
-<u>https://www.un.org/development/desa/pd/content/international-migrant-stock</u>
+[Un](https://www.un.org/development/desa/pd/content/international-migrant-stock)
 
-### **5. CLIMATE AND ENVIRONMENT**
+### 5. CLIMATE AND ENVIRONMENT: - Type: temperate
 
-- Type: temperate
 - Average Temperature:10°C
 - Max Temperature:120°C
 - Min Temperature: 4°C
@@ -7956,15 +7902,14 @@ while eastern areas tend to be somewhat drier. Temperatures vary by region and s
 
 ### **b. Source(s):**
 
-<u>https://www.met.ie/</u>
+[Met](https://www.met.ie/)
 
-<u>https://www.met.ie/climate/climate-of-ireland</u>
+[Met](https://www.met.ie/climate/climate-of-ireland)
 
-<u>https://www.met.ie/annual-climate-statement-for-2025</u>
+[Met](https://www.met.ie/annual-climate-statement-for-2025)
 
-### **6. HEALTHCARE QUALITY**
+### 6. HEALTHCARE QUALITY: - **Healthcare Quality Index:** 51.25
 
-- **Healthcare Quality Index:** 51.25
 - **Life Expectancy at Age 65:** 19.8
 - **Health Expenditure Per Capita:** US$7,394.85
 
@@ -7972,17 +7917,15 @@ while eastern areas tend to be somewhat drier. Temperatures vary by region and s
 
 ### **Source(s):**
 
-<u>https://www.gov.ie/en/department-of-health/collections/national-healthcare-statistics-2025/ https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=IE https://w3.unece.org/CountriesInFigures/en/Home/Index?countryCode=372 https://www.numbeo.com/health-care/country\_result.jsp?country=Ireland</u>
+[gov.ie](https://www.gov.ie/en/department-of-health/collections/national-healthcare-statistics-2025/) [World Bank](https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=IE) [W3 Unece](https://w3.unece.org/CountriesInFigures/en/Home/Index?countryCode=372) [Numbeo](https://www.numbeo.com/health-care/country_result.jsp?country=Ireland)
 
-### **7. COST OF LIVING**
-
-### **- Index:** 70.8
+### 7. COST OF LIVING: ### **- Index:** 70.8
 
 **a. Description:** Ireland has a relatively high cost of living compared with many other countries. The cost of living Index compares consumer prices, excluding rent, and uses New York City as the reference point (index = 100). A score of 70.8 indicates that Ireland's consumer prices are approximately 29.2% lower than the reference city's, according to Numbeo's comparative index.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
 ### **Amount Per Month**
 
@@ -7993,9 +7936,9 @@ while eastern areas tend to be somewhat drier. Temperatures vary by region and s
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Ireland</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Ireland)
 
-<u>https://selectra.ie/energy/guides/billing/cost-of-living</u>
+[Selectra](https://selectra.ie/energy/guides/billing/cost-of-living)
 
 ### **Groceries Index**
 
@@ -8005,7 +7948,7 @@ while eastern areas tend to be somewhat drier. Temperatures vary by region and s
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
 ### **Restaurant Index**
 
@@ -8015,31 +7958,27 @@ while eastern areas tend to be somewhat drier. Temperatures vary by region and s
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-### **8. SAFETY INDEX**
-
-### **Data: 50.87**
+### 8. SAFETY INDEX: ### **Data: 50.87
 
 **Description:** Numbeo's perception index measures reported views about safety; higher values indicate stronger perceived safety. It is not an official crime rate. Conditions can vary by neighbourhood and city, so this score should be considered alongside official police statistics and location-specific risk.
 
 ### **Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Ireland</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Ireland)
 
-### **9. CRIME INDEX**
-
-### **Data: 49.13**
+### 9. CRIME INDEX: ### **Data: 49.13
 
 **Description:** Numbeo's index reflects public perceptions of crime, including concerns about theft, robbery, drug-related problems and violence. It should not be interpreted as the percentage of people affected by crime. Official crime statistics and local conditions should be reviewed when comparing specific places to live.
 
 ### **Source(s):**
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Ireland</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Ireland)
 
-### **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-### **1. Name: Short-Stay 'C' Visit Visa**
+#### 1. # **1. Name: Short-Stay 'C' Visit Visa
 
 - **Duration:** Up to 90 days.
 - **Requirements:** A valid passport, completed visa application where required, evidence of the purpose of the visit, sufficient funds, accommodation and travel plans, and evidence that the applicant will leave Ireland before permission expires.
@@ -8059,21 +7998,20 @@ while eastern areas tend to be somewhat drier. Temperatures vary by region and s
 
 ### **Source(s):**
 
-<u>https://www.irishimmigration.ie/coming-to-live-in-ireland/</u>
+[Irishimmigration](https://www.irishimmigration.ie/coming-to-live-in-ireland/)
 
-<u>https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-retire-to-ireland/</u>
+[Irishimmigration](https://www.irishimmigration.ie/coming-to-live-in-ireland/i-want-to-retire-to-ireland/)
 
-<u>https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigrationpermission-stamps/</u>
+[Irishimmigration](https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigrationpermission-stamps/)
 
-<u>https://www.irishimmigration.ie/coming-to-join-family-in-ireland/</u>
+[Irishimmigration](https://www.irishimmigration.ie/coming-to-join-family-in-ireland/)
 
 **-Visa Easiness Category:** Difficult
 
 - **a. Description:** Ireland does not have a universal retirement visa. Non-EEA retirees seeking permission to reside independently generally need to meet demanding financial self-sufficiency and private medical insurance requirements under the applicable immigration permission.
 
-### **11. LANGUAGE AND INTEGRATION**
+### 11. LANGUAGE AND INTEGRATION: - Official Languages: Irish and English
 
-- Official Languages: Irish and English
 - Demographic:
 
   - Polish: 2.41%
@@ -8091,15 +8029,13 @@ Gaeltacht areas. The 2022 Census recorded 751,507 people who spoke a language ot
 
 ### **Source(s):**
 
-<u>https://www.cso.ie/en/releasesandpublications/ep/p-cpsr/censusofpopulation2022-summaryresults/ migrationanddiversity/</u>
+[Cso](https://www.cso.ie/en/releasesandpublications/ep/p-cpsr/censusofpopulation2022-summaryresults/) migrationanddiversity/
 
-<u>https://data.cso.ie/table/F5004</u>
+[Data Cso](https://data.cso.ie/table/F5004)
 
-<u>https://www.gov.ie/en/department-of-rural-and-community-development-and-the-gaeltacht/</u>
+[gov.ie](https://www.gov.ie/en/department-of-rural-and-community-development-and-the-gaeltacht/)
 
-### **12. ENGLISH PROFICIENCY**
-
-**Data:** Nill
+### 12. ENGLISH PROFICIENCY: Data:** Nill
 
 - **Category: Nill**
 - **Score: N/A**
@@ -8108,12 +8044,10 @@ Gaeltacht areas. The 2022 Census recorded 751,507 people who spoke a language ot
 
 **Source(s):** Nill
 
-### **13. PROPERTY PRICES**
+### 13. PROPERTY PRICES: - Rent
 
-- Rent:
-
-  - Min Rent Price: €900 per month
-  - Max Rent Price: €4,000 per month
+- Min Rent Price: €900 per month
+- Max Rent Price: €4,000 per month
 
 - Purchase:
 
@@ -8124,15 +8058,13 @@ Gaeltacht areas. The 2022 Census recorded 751,507 people who spoke a language ot
 
 ### **Source(s):**
 
-<u>https://www.numbeo.com/property-investment/country\_result.jsp?country=Ireland</u>
+[Numbeo](https://www.numbeo.com/property-investment/country_result.jsp?country=Ireland)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Ireland</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Ireland)
 
-### **14. CULTURAL AND POLITICAL STABILITY**
+### 14. CULTURAL AND POLITICAL STABILITY: - **Corruption Perceptions Index (CPI):** 76
 
-- **Corruption Perceptions Index (CPI):** 76
-
-  - **Category:** Low
+- **Category:** Low
 
 - **Fragile States Index (FSI):** 18.60
 
@@ -8142,15 +8074,14 @@ Gaeltacht areas. The 2022 Census recorded 751,507 people who spoke a language ot
 
 ### **Source(s):**
 
-<u>https://www.transparency.org/en/cpi/2025</u>
+[Transparency International](https://www.transparency.org/en/cpi/2025)
 
-<u>https://www.transparency.org/en/countries/ireland</u>
+[Transparency International](https://www.transparency.org/en/countries/ireland)
 
-<u>https://www.theglobaleconomy.com/Ireland/fragile\_state\_index/</u>
+[The Global Economy](https://www.theglobaleconomy.com/Ireland/fragile_state_index/)
 
-### **15. RELIGION**
+### 15. RELIGION: - Christianity: 92.16%
 
-- Christianity: 92.16%
 - Islam: 1.20%
 - Hinduism: 0.11%
 - Jews: 0.04%
@@ -8161,11 +8092,10 @@ Gaeltacht areas. The 2022 Census recorded 751,507 people who spoke a language ot
 
 ### **b. Source(s):**
 
-<u>https://www.thearda.com/world-religion/national-profiles?u=112c\&u=23r\&rem=1</u>
+[ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=112c&u=23r&rem=1)
 
-### **16. TAX RATES**
+### 16. TAX RATES: - **Personal Income Tax:** 20%–40%
 
-- **Personal Income Tax:** 20%–40%
 - **Property Transfer Tax:** 1% - 6%
 - **VAT:** 23%
 - **Capital Gains Tax:** 33%
@@ -8174,61 +8104,56 @@ Gaeltacht areas. The 2022 Census recorded 751,507 people who spoke a language ot
 
 ### **b. Source(s):**
 
-<u>https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx</u>
+[Irish Revenue](https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx)
 
-<u>https://www.revenue.ie/en/property/local-property-tax/index.aspx</u>
+[Irish Revenue](https://www.revenue.ie/en/property/local-property-tax/index.aspx)
 
-<u>https://www.revenue.ie/en/property/stamp-duty/property/stamp-duty-property/rates.aspx</u>
+[Irish Revenue](https://www.revenue.ie/en/property/stamp-duty/property/stamp-duty-property/rates.aspx)
 
-<u>https://www.revenue.ie/en/vat/vat-rates/index.aspx</u>
+[Irish Revenue](https://www.revenue.ie/en/vat/vat-rates/index.aspx)
 
-<u>https://www.revenue.ie/en/gains-gifts-and-inheritance/cgt/index.aspx</u>
+[Irish Revenue](https://www.revenue.ie/en/gains-gifts-and-inheritance/cgt/index.aspx)
 
-## **CHAPTER 39: Malta (DATA FIELDS AND VALUES)**
+## Chapter 39: Malta (Data Fields and Values)
 
-### **1. COUNTRY:** Malta
+### 1. COUNTRY: Malta
 
 **Description:** Identifies the destination profiled. Malta is an island country in the central Mediterranean Sea and a member of the European Union.
 
 ### **Source(s):**
 
-<u>https://nso.gov.mt/</u>
+[Nso Mt](https://nso.gov.mt/)
 
-### **2. CONTINENT:** Europe
+### 2. CONTINENT: Europe
 
 **Description:** Specifies the geographical region in which Malta is located. It is situated in the central Mediterranean, south of Sicily.
 
 ### **Source(s):**
 
-<u>https://www.britannica.com/place/Malta</u>
+[Britannica](https://www.britannica.com/place/Malta)
 
-### **3. POPULATION**
-
-Data: 588,254
+### 3. POPULATION: Data: 588,254
 
 **Description:** Represents Malta's estimated resident population, including Malta and Gozo, at the end of 2025. This is an official population estimate, not a census count.
 
 ### **Source(s):**
 
-<u>https://nso.gov.mt/world-population-day-11-july-2026/</u>
+[Nso Mt](https://nso.gov.mt/world-population-day-11-july-2026/)
 
-<u>https://nso.gov.mt/</u>
+[Nso Mt](https://nso.gov.mt/)
 
-### **4. EXPAT COMMUNITY SIZE**
-
-Data: 199,466
+### 4. EXPAT COMMUNITY SIZE: Data: 199,466
 
 **Description:** Uses the UN/World Bank international migrant stock as a comparable proxy for Malta's international community. It is not necessarily a count of retirees or expatriates specifically, and it may include people with different immigration and residency circumstances.
 
 ### **Source(s):**
 
-<u>https://data.worldbank.org/indicator/SM.POP.TOTL?locations=MT</u>
+[World Bank](https://data.worldbank.org/indicator/SM.POP.TOTL?locations=MT)
 
-<u>https://www.un.org/development/desa/pd/content/international-migrant-stock</u>
+[Un](https://www.un.org/development/desa/pd/content/international-migrant-stock)
 
-### **5. CLIMATE AND ENVIRONMENT**
+### 5. CLIMATE AND ENVIRONMENT: - Type: Mediterranean
 
-- Type: Mediterranean
 - Average Temperature: 19°C
 - Max Temperature: 31°C
 - Min Temperature: 9°C
@@ -8237,15 +8162,14 @@ Data: 199,466
 
 ### **b. Source(s):**
 
-<u>https://www.maltairport.com/weather/</u>
+[Maltairport](https://www.maltairport.com/weather/)
 
-<u>https://weather.metoffice.gov.uk/travel/holiday-weather/europe/malta</u>
+[Weather Metoffice Uk](https://weather.metoffice.gov.uk/travel/holiday-weather/europe/malta)
 
-<u>https://climateknowledgeportal.worldbank.org/country/malta</u>
+[World Bank](https://climateknowledgeportal.worldbank.org/country/malta)
 
-### **6. HEALTHCARE QUALITY**
+### 6. HEALTHCARE QUALITY: - Healthcare Quality Index: 53.3 (Numbeo, 2026).
 
-- Healthcare Quality Index: 53.3 (Numbeo, 2026).
 - Life Expectancy at Age 65: 20.8
 - Health Expenditure per Capita: US$3,623 (2023).
 
@@ -8253,11 +8177,10 @@ a. Description: Malta has a publicly funded healthcare system alongside private 
 
 b. Source(s):
 
-<u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/1274.pdf https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=MT https://iris.who.int/bitstream/handle/10665/381444/9789289059985-eng.pdf?isAllowed=y\&sequence=1</u>
+[Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp) [Europa Eu](https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/1274.pdf) [World Bank](https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD?locations=MT) [WHO](https://iris.who.int/bitstream/handle/10665/381444/9789289059985-eng.pdf?isAllowed=y&sequence=1)
 
-### **7. COST OF LIVING**
+### 7. COST OF LIVING: - Index: 56.9
 
-- Index: 56.9
 - Amount Per Month:
 
   - Family of four (4): €2,889
@@ -8270,37 +8193,37 @@ b. Source(s):
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Malta</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Malta)
 
-<u>https://noneumalta.com/cost-of-living-in-malta-2026-real-monthly-budget/</u>
+[Noneumalta](https://noneumalta.com/cost-of-living-in-malta-2026-real-monthly-budget/)
 
-### **8. SAFETY INDEX:** 56.98
+### 8. SAFETY INDEX: 56.98
 
 **a. Description:** Numbeo's perception-based index measures how safe people feel in Malta. Higher values indicate stronger perceived safety; the score is not an official crime rate. It should be considered alongside official police statistics and location-specific risks.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Malta</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Malta)
 
-### **9. CRIME INDEX:** 43.02
+### 9. CRIME INDEX: 43.02
 
 **a. Description:** Numbeo's Crime Index reflects respondents' perceptions of crime, including theft, property crime, drugrelated problems and violence. The score does not represent the percentage of residents affected by crime. Retirees should review local conditions and official statistics when comparing residential areas.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=Malta</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=Malta)
 
-<u>https://pulizija.gov.mt/</u>
+[Pulizija Mt](https://pulizija.gov.mt/)
 
-### **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-### **1. Name: Short-Stay Schengen Visa**
+#### 1. # **1. Name: Short-Stay Schengen Visa
 
 - Duration: Up to 90 days in any 180-day period.
 - Requirements: Valid passport, visa application where required, evidence of the purpose of the visit, sufficient funds, accommodation and travel plans, travel medical insurance, and evidence of intention to leave the Schengen Area before the authorised stay expires.
@@ -8326,17 +8249,16 @@ b. Source(s):
 
 Source(s):
 
-<u>https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy\_en https://mtca.gov.mt/personal-tax/individual/special-schemes/malta-retirement-programme https://mtca.gov.mt/personal-tax/individual/special-schemes/global-residence-programme-rules</u>
+[Home-affairs Europa Eu](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en) [Mtca Mt](https://mtca.gov.mt/personal-tax/individual/special-schemes/malta-retirement-programme) [Mtca Mt](https://mtca.gov.mt/personal-tax/individual/special-schemes/global-residence-programme-rules)
 
-<u>https://residencymalta.gov.mt/</u>
+[Residencymalta Mt](https://residencymalta.gov.mt/)
 
 - **Visa Easiness Category:** Difficult
 
 **Description:** Malta has residence programmes that may appeal to retirees, but applicants must meet programme-specific income, property or rental, insurance, and other financial conditions. Eligibility and tax treatment depend on the selected route.
 
-### **11. LANGUAGE AND INTEGRATION**
+### 11. LANGUAGE AND INTEGRATION: - Official Languages: Maltese and English
 
-- Official Languages: Maltese and English
 - Demographic — Language Estimates:
 
   - Maltese: 90.1%
@@ -8348,13 +8270,11 @@ Source(s):
 
 b. Source(s):
 
-<u>https://www.cia.gov/the-world-factbook/about/archives/2021/countries/malta/</u>
+[Cia](https://www.cia.gov/the-world-factbook/about/archives/2021/countries/malta/)
 
-<u>https://nso.gov.mt/mt/themes\_publications/census-of-population-2021-final-report-health-education-employment-andother-characteristics-2/</u>
+[Nso Mt](https://nso.gov.mt/mt/themes_publications/census-of-population-2021-final-report-health-education-employment-andother-characteristics-2/)
 
-### **12. ENGLISH PROFICIENCY**
-
-Data: Nill
+### 12. ENGLISH PROFICIENCY: Data: Nill
 
 - Category: Nill
 - Score: Nill
@@ -8363,12 +8283,10 @@ Description:
 
 Source(s): Nill
 
-### **13. PROPERTY PRICES**
+### 13. PROPERTY PRICES: - Rent
 
-- Rent:
-
-  - Min Rent Price: €700 per month
-  - Max Rent Price: €2,900 per month
+- Min Rent Price: €700 per month
+- Max Rent Price: €2,900 per month
 
 - Purchase:
 
@@ -8381,15 +8299,13 @@ These broad ranges are from Numbeo's Malta property page, updated in June 2026. 
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/property-investment/country\_result.jsp?country=Malta</u>
+[Numbeo](https://www.numbeo.com/property-investment/country_result.jsp?country=Malta)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=Malta</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=Malta)
 
-### **14. CULTURAL AND POLITICAL STABILITY**
+### 14. CULTURAL AND POLITICAL STABILITY: - Corruption Perceptions Index (CPI): 49
 
-- Corruption Perceptions Index (CPI): 49
-
-  - Category: Moderate
+- Category: Moderate
 
 - Fragile States Index (FSI): 31.1
 
@@ -8399,13 +8315,12 @@ These broad ranges are from Numbeo's Malta property page, updated in June 2026. 
 
 b. Source(s):
 
-<u>https://www.transparency.org/en/countries/malta https://www.transparency.org/en/cpi/2025 https://fragilestatesindex.org/country-data/</u>
+[Transparency International](https://www.transparency.org/en/countries/malta) [Transparency International](https://www.transparency.org/en/cpi/2025) [Fragile States Index](https://fragilestatesindex.org/country-data/)
 
-<u>https://countryeconomy.com/government/fragile-states-index/malta</u>
+[Countryeconomy](https://countryeconomy.com/government/fragile-states-index/malta)
 
-### **15. RELIGION**
+### 15. RELIGION: - Christianity: 93.63%
 
-- Christianity: 93.63%
 - Islam: 2.27%
 - Hinduism: 0.01%
 - Baha’is: 0.06%
@@ -8416,13 +8331,12 @@ b. Source(s):
 
 ### b. Source(s):
 
-<u>https://www.thearda.com/world-religion/national-profiles?u=142c\&u=23r\&rem=1</u>
+[ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=142c&u=23r&rem=1)
 
-<u>https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/malta/</u>
+[U.S. Department of State](https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/malta/)
 
-### **16. TAX RATES**
+### 16. TAX RATES: - Personal Income Tax: 0%–35%.
 
-- Personal Income Tax: 0%–35%.
 - Property Transfer Tax: 5%
 - VAT: 0% - 18%
 - Capital Gains / Property Transfer Tax: 8%
@@ -8431,57 +8345,54 @@ b. Source(s):
 
 ### **b. Source(s):**
 
-<u>https://mtca.gov.mt/personal-tax/tax-rates/tax-ratesindividuals/2025</u>
+[Mtca Mt](https://mtca.gov.mt/personal-tax/tax-rates/tax-ratesindividuals/2025)
 
-<u>https://mtca.gov.mt/business-tax/vat1/vat-compliance/vat-rates</u>
+[Mtca Mt](https://mtca.gov.mt/business-tax/vat1/vat-compliance/vat-rates)
 
-<u>https://mtca.gov.mt/personal-tax/property-taxes/faqs/new-property-tax-system---faq</u>
+[Mtca Mt](https://mtca.gov.mt/personal-tax/property-taxes/faqs/new-property-tax-system---faq)
 
-<u>https://mtca.gov.mt/personal-tax/individual/special-schemes/malta-retirement-programme</u>
+[Mtca Mt](https://mtca.gov.mt/personal-tax/individual/special-schemes/malta-retirement-programme)
 
-## **CHAPTER 40: New Zealand (DATA FIELDS AND VALUES)**
+## Chapter 40: New Zealand (Data Fields and Values)
 
-### **1. COUNTRY:** New Zealand
+### 1. COUNTRY: New Zealand
 
 **a. Description:** Identifies the destination profiled. New Zealand is an island country in the southwestern Pacific Ocean, comprising the North Island, the South Island and numerous smaller islands.
 
 ### **b. Source(s):**
 
-<u>https://www.stats.govt.nz/</u>
+[Stats Govt](https://www.stats.govt.nz/)
 
-### **2. CONTINENT:** Oceania
+### 2. CONTINENT: Oceania
 
 **a. Description:** Specifies the geographical region in which New Zealand is located.
 
 ### **b. Source(s):**
 
-<u>https://www.britannica.com/place/New-Zealand</u>
+[Britannica](https://www.britannica.com/place/New-Zealand)
 
-### **3. POPULATION:** 5,357,300
+### 3. POPULATION: 5,357,300
 
 **a. Description:** Represents New Zealand's estimated resident population as at June 2026. This is a provisional population estimate rather than a census count. The 2023 Census recorded 4,993,923 usually resident people.
 
 ### **b. Source(s):**
 
-<u>https://www.rbnz.govt.nz/statistics/series/economic-indicators/population-and-migration</u>
+[Rbnz Govt](https://www.rbnz.govt.nz/statistics/series/economic-indicators/population-and-migration)
 
-<u>https://www.stats.govt.nz/information-releases/2023-census-population-dwelling-and-housing-highlights/</u>
+[Stats Govt](https://www.stats.govt.nz/information-releases/2023-census-population-dwelling-and-housing-highlights/)
 
-### **4. EXPAT COMMUNITY SIZE**
-
-Data: 1,467,989
+### 4. EXPAT COMMUNITY SIZE: Data: 1,467,989
 
 **a. Description:** Uses the international migrant stock as a comparable measure of New Zealand's migrant community. It is not necessarily the number of expatriate retirees. The measure may include people with different immigration statuses and does not indicate whether they intend to remain permanently.
 
 ### **b. Source(s):**
 
-<u>https://data.worldbank.org/indicator/SM.POP.TOTL?locations=NZ</u>
+[World Bank](https://data.worldbank.org/indicator/SM.POP.TOTL?locations=NZ)
 
-<u>https://www.un.org/development/desa/pd/content/international-migrant-stock</u>
+[Un](https://www.un.org/development/desa/pd/content/international-migrant-stock)
 
-### **5. CLIMATE AND ENVIRONMENT**
+### 5. CLIMATE AND ENVIRONMENT: - Type: Temperate maritime
 
-- Type: Temperate maritime
 - Average Temperature:13.5°C
 - Max Temperature: 25°C
 - Min Temperature: 8°C
@@ -8492,15 +8403,14 @@ sunshine vary considerably by location. The national average temperature listed 
 
 ### **b. Source(s):**
 
-<u>https://niwa.co.nz/climate-and-weather/annual/annual-climate-summary-2025</u>
+[Niwa](https://niwa.co.nz/climate-and-weather/annual/annual-climate-summary-2025)
 
-<u>https://niwa.co.nz/climate</u>
+[Niwa](https://niwa.co.nz/climate)
 
-<u>https://www.metservice.com/</u>
+[Metservice](https://www.metservice.com/)
 
-### **6. HEALTHCARE QUALITY**
+### 6. HEALTHCARE QUALITY: - Healthcare Quality Index: 68.1
 
-- Healthcare Quality Index: 68.1
 - Life Expectancy at Age 65: 20.9
 - Health Expenditure per Capita: 5,022.03
 
@@ -8510,13 +8420,12 @@ New Zealand has a publicly funded healthcare system supported by private healthc
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/health-care/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/health-care/rankings_by_country.jsp)
 
-<u>https://www.health.govt.nz/publications/health-and-independence-report-2025-online-version https://www.theglobaleconomy.com/New-Zealand/life\_expectancy/ https://georank.org/life-expectancy/new-zealand</u>
+[Health Govt](https://www.health.govt.nz/publications/health-and-independence-report-2025-online-version) [The Global Economy](https://www.theglobaleconomy.com/New-Zealand/life_expectancy/) [Georank](https://georank.org/life-expectancy/new-zealand)
 
-### **7. COST OF LIVING**
+### 7. COST OF LIVING: - Index: 60.2
 
-- Index: 60.2
 - Amount Per Month:
 
   - Family of four (4): NZ$6,100
@@ -8529,35 +8438,33 @@ New Zealand has a publicly funded healthcare system supported by private healthc
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/cost-of-living/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=New+Zealand</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=New+Zealand)
 
-### **8. SAFETY INDEX**
-
-Data: 51.2
+### 8. SAFETY INDEX: Data: 51.2
 
 **a. Description:** Numbeo's perception-based index measures how safe people feel in New Zealand. Higher values indicate stronger perceived safety, but the index is not an official crime rate. Safety can vary by neighbourhood and city, so this score should be considered alongside official police statistics and local risk assessments.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/rankings\_by\_country.jsp https://www.numbeo.com/crime/country\_result.jsp?country=New+Zealand https://www.police.govt.nz/</u>
+[Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp) [Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=New+Zealand) [Police Govt](https://www.police.govt.nz/)
 
-### **9. CRIME INDEX:** 48.8
+### 9. CRIME INDEX: 48.8
 
 **a. Description:** Numbeo's Crime Index reflects public perceptions of crime, including theft, robbery, property crime and violence. It does not represent the percentage of residents affected by crime. Retirees should review local conditions, residential security and official crime statistics when comparing potential places to live.
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/crime/rankings\_by\_country.jsp</u>
+[Numbeo](https://www.numbeo.com/crime/rankings_by_country.jsp)
 
-<u>https://www.numbeo.com/crime/country\_result.jsp?country=New+Zealand</u>
+[Numbeo](https://www.numbeo.com/crime/country_result.jsp?country=New+Zealand)
 
-<u>https://www.police.govt.nz/about-us/publication</u>
+[Police Govt](https://www.police.govt.nz/about-us/publication)
 
-### **10. VISA AND RESIDENCY**
+### 10. VISA AND RESIDENCY
 
-### **1. Name: Visitor Visa**
+#### 1. # **1. Name: Visitor Visa
 
 - Duration: Generally up to 6 or 9 months, depending on nationality and the conditions of the visa granted.
 - Requirements: Valid passport, evidence of sufficient funds, travel plans, accommodation arrangements where applicable, and evidence of a genuine intention to visit and leave before the visa expires.
@@ -8583,15 +8490,14 @@ Data: 51.2
 
 Source(s):
 
-<u>https://www.immigration.govt.nz/visas/visitor-visa/ https://www.immigration.govt.nz/visas/temporary-retirement-visitor-visa/ https://www.immigration.govt.nz/visas/parent-retirement-resident-visa/ https://www.immigration.govt.nz/visas/parent-resident-visa/</u>
+[Immigration New Zealand](https://www.immigration.govt.nz/visas/visitor-visa/) [Immigration New Zealand](https://www.immigration.govt.nz/visas/temporary-retirement-visitor-visa/) [Immigration New Zealand](https://www.immigration.govt.nz/visas/parent-retirement-resident-visa/) [Immigration New Zealand](https://www.immigration.govt.nz/visas/parent-resident-visa/)
 
 **-Visa Easiness Category:** Difficult
 
 - a. **Description:** New Zealand offers retirement-related visa options, but eligibility may depend on age, investment funds, acceptable income, and other financial conditions. Some routes require substantial assets or investments, limiting accessibility for many applicants.
 
-### **11. LANGUAGE AND INTEGRATION**
+### 11. LANGUAGE AND INTEGRATION: - Official Languages: Te reo Māori
 
-- Official Languages: Te reo Māori
 - Demographic:
 
   - English: 95.12%
@@ -8611,17 +8517,15 @@ Source(s):
 
 ### **b. Source(s):**
 
-<u>https://tools.summaries.stats.govt.nz/ethnic-group/other-ethnicity</u>
+[Tools Summaries Stats Govt](https://tools.summaries.stats.govt.nz/ethnic-group/other-ethnicity)
 
-<u>https://figure.nz/chart/yYLyq5llJTCKpYlV</u>
+[Figure](https://figure.nz/chart/yYLyq5llJTCKpYlV)
 
-<u>https://www.govt.nz/browse/history-culture-and-heritage/maori-language-culture-and-heritage/revitalising-te-reo-maori/</u>
+[Govt](https://www.govt.nz/browse/history-culture-and-heritage/maori-language-culture-and-heritage/revitalising-te-reo-maori/)
 
-<u>https://www.legislation.govt.nz/act/public/2006/0018/latest/DLM372761.html</u>
+[Legislation Govt](https://www.legislation.govt.nz/act/public/2006/0018/latest/DLM372761.html)
 
-### **12. ENGLISH PROFICIENCY**
-
-Data: Nill
+### 12. ENGLISH PROFICIENCY: Data: Nill
 
 - Category: Nill
 - Score: N/A
@@ -8630,12 +8534,10 @@ Description:
 
 Source(s): Nill
 
-### **13. PROPERTY PRICES**
+### 13. PROPERTY PRICES: - Rent
 
-- Rent:
-
-  - Min Rent Price: NZ$920 per month
-  - Max Rent Price: NZ$4,400 per month
+- Min Rent Price: NZ$920 per month
+- Max Rent Price: NZ$4,400 per month
 
 - Purchase:
 
@@ -8646,15 +8548,13 @@ Source(s): Nill
 
 ### **b. Source(s):**
 
-<u>https://www.numbeo.com/property-investment/country\_result.jsp?country=New+Zealand</u>
+[Numbeo](https://www.numbeo.com/property-investment/country_result.jsp?country=New+Zealand)
 
-<u>https://www.numbeo.com/cost-of-living/country\_result.jsp?country=New+Zealand</u>
+[Numbeo](https://www.numbeo.com/cost-of-living/country_result.jsp?country=New+Zealand)
 
-### **14. CULTURAL AND POLITICAL STABILITY**
+### 14. CULTURAL AND POLITICAL STABILITY: - Corruption Perceptions Index (CPI): 81
 
-- Corruption Perceptions Index (CPI): 81
-
-  - Category: Low
+- Category: Low
 
 - Fragile States Index (FSI): 15.9
 
@@ -8664,13 +8564,12 @@ Source(s): Nill
 
 ### **b. Source(s):**
 
-<u>https://www.transparency.org/en/cpi/2025 https://www.transparency.org/en/countries/new-zealand https://fragilestatesindex.org/country-data/</u>
+[Transparency International](https://www.transparency.org/en/cpi/2025) [Transparency International](https://www.transparency.org/en/countries/new-zealand) [Fragile States Index](https://fragilestatesindex.org/country-data/)
 
-<u>https://countryeconomy.com/government/fragile-states-index/new-zealand</u>
+[Countryeconomy](https://countryeconomy.com/government/fragile-states-index/new-zealand)
 
-### **15. RELIGION**
+### 15. RELIGION: - Christianity: 50.94%
 
-- Christianity: 50.94%
 - Hinduism: 1.97%
 - Islam: 1.51%
 - Sikhism: 0.37%
@@ -8683,11 +8582,10 @@ Source(s): Nill
 
 b. Source(s):
 
-<u>https://www.thearda.com/world-religion/national-profiles?u=163c\&u=23r\&rem=1</u>
+[ARDA (Association of Religion Data Archives)](https://www.thearda.com/world-religion/national-profiles?u=163c&u=23r&rem=1)
 
-### **16. TAX RATES**
+### 16. TAX RATES: - Personal Income Tax: 10.5%–39%
 
-- Personal Income Tax: 10.5%–39%
 - Goods and Services Tax (GST): 15%
 
 ### **a. Description:**
@@ -8696,6 +8594,6 @@ New Zealand's tax system includes progressive personal income tax, GST and local
 
 ### **b. Source(s):**
 
-<u>https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-forindividuals</u>
+[Ird Govt](https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-forindividuals)
 
-<u>https://www.ird.govt.nz/gst/what-gst-is https://www.ird.govt.nz/property/buying-and-selling https://www.ird.govt.nz/property/buying-and-selling/brightline-property-rule https://www.govt.nz/browse/housing-and-property/rates-and-property-related-taxes/</u>
+[Ird Govt](https://www.ird.govt.nz/gst/what-gst-is) [Ird Govt](https://www.ird.govt.nz/property/buying-and-selling) [Ird Govt](https://www.ird.govt.nz/property/buying-and-selling/brightline-property-rule) [Govt](https://www.govt.nz/browse/housing-and-property/rates-and-property-related-taxes/)
