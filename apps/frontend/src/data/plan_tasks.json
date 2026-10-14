@@ -1652,5 +1652,401 @@
         "description": "Learn foundational conversational phrases for shopping, ordering food, and greeting locals, and understand customary residential registration (t\u1ea1m tr\u00fa) procedures."
       }
     ]
+  },
+  {
+    "country": {
+      "id": "61edb4f1-119e-5fff-8279-72f248bb0b7e",
+      "slug": "bolivia",
+      "name": "Bolivia"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Specific Purpose Visa / Rentista Residency",
+        "description": "Validate foreign pension or passive income proof, secure consular apostilles, and submit to Direcci\u00f3n General de Migraci\u00f3n (DIGEMIG)."
+      },
+      {
+        "title": "Assess altitude and regional climate zones",
+        "description": "Compare high-altitude living in La Paz or Cochabamba with tropical lowland hubs like Santa Cruz de la Sierra."
+      },
+      {
+        "title": "Select private healthcare coverage",
+        "description": "Enroll in private clinic hospital plans (Clinica Foianini or Clinica Alemana) to avoid public system waiting lists."
+      },
+      {
+        "title": "Review territorial taxation rules",
+        "description": "Verify Bolivia's territorial tax system with a local asesor tributario to ensure foreign-source pensions remain exempt."
+      },
+      {
+        "title": "Open a local bank account and manage currency rules",
+        "description": "Establish a multi-currency account with Banco Mercantil Santa Cruz for monthly living funds."
+      },
+      {
+        "title": "Plan an extended lifestyle scouting trip",
+        "description": "Spend 4 weeks touring neighborhoods (Equipetrol in Santa Cruz, Sopocachi in La Paz) to evaluate rentals and amenities."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "c06a6db5-c396-5096-acc1-1f10ac4cc08e",
+      "slug": "peru",
+      "name": "Peru"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Rentista (Retiree) Visa",
+        "description": "Prepare notarized and apostilled proof of a permanent monthly pension of at least ,000 USD to qualify for indefinite residency with Migraciones."
+      },
+      {
+        "title": "Shortlist Peruvian expat havens",
+        "description": "Compare Miraflores and San Isidro in coastal Lima with the spring-like climates of Arequipa and Cusco's Sacred Valley."
+      },
+      {
+        "title": "Enroll in private EPS health insurance",
+        "description": "Contract private healthcare insurance (Rimac or Pacifico) for access to world-class private clinics like Clinica Anglo Americana."
+      },
+      {
+        "title": "Consult on SUNAT tax residency obligations",
+        "description": "Confirm tax residency triggers (183+ days) and review Peru's double tax treaties regarding overseas pension disbursements."
+      },
+      {
+        "title": "Register for the Carn\u00e9 de Extranjer\u00eda",
+        "description": "Complete biometric enrollment at Migraciones in Lima to obtain national foreign ID and sign residential leases."
+      },
+      {
+        "title": "Explore long-term rentals and domestic logistics",
+        "description": "Evaluate furnished apartment leases in Miraflores and arrange personal transport or transit routes."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "b60c39ac-e1ca-5013-b66c-ce8f049dce33",
+      "slug": "south-africa",
+      "name": "South Africa"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Section 27(g) Retired Person Permit",
+        "description": "Submit certified proof of a permanent net monthly pension of at least ZAR 37,000 to the Department of Home Affairs or VFS Global."
+      },
+      {
+        "title": "Scout Western Cape and Garden Route towns",
+        "description": "Compare lifestyle, safety, and infrastructure in Cape Town suburbs (Constantia, Camps Bay), Hermanus, Knysna, and George."
+      },
+      {
+        "title": "Subscribe to a comprehensive Medical Aid scheme",
+        "description": "Contract top-tier private medical aid through Discovery Health or Momentum, securing access to premier private hospitals."
+      },
+      {
+        "title": "Engage a SARS-registered tax practitioner",
+        "description": "Navigate South African Revenue Service residency tests, capital gains rules, and international tax treaties."
+      },
+      {
+        "title": "Set up a non-resident bank account",
+        "description": "Open a compliant ZAR/USD account with Standard Bank, FNB, or Investec for living transfers."
+      },
+      {
+        "title": "Implement neighborhood security and residential checks",
+        "description": "Select gated estate or monitored community housing and install localized security responses."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "0bdf3f6e-a8bb-56ff-92a8-65bc6566cda7",
+      "slug": "cuba",
+      "name": "Cuba"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the D-2 Visa and Inhabitant Residency",
+        "description": "Coordinate with the Cuban consulate and Inmigraci\u00f3n y Extranjer\u00eda to establish long-term temporary residency."
+      },
+      {
+        "title": "Understand dual-currency and banking logistics",
+        "description": "Set up MLC (Moneda Libremente Convertible) accounts with Banco Metropolitano for foreign electronic transactions."
+      },
+      {
+        "title": "Secure ASISTUR international health coverage",
+        "description": "Purchase compliant medical insurance through state agency ASISTUR, granting access to the Cira Garc\u00eda Central Clinic in Havana."
+      },
+      {
+        "title": "Navigate housing regulations for foreign residents",
+        "description": "Review lease contracts for real estate permitted to foreigners in residential areas like Miramar and Vedado."
+      },
+      {
+        "title": "Plan supply chain and essential goods management",
+        "description": "Identify import channels, international supermarkets, and reliable local food and utility suppliers."
+      },
+      {
+        "title": "Conduct an extended exploratory stay in Havana",
+        "description": "Spend several weeks experiencing local municipal services, transport, and community integration."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "5d627338-a908-5b2d-a36b-196bbb0d1532",
+      "slug": "el-salvador",
+      "name": "El Salvador"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Pensionado (Retiree) Residency",
+        "description": "Prepare documentation proving a lifetime pension of at least ,095 USD per month for submittal to Migraci\u00f3n y Extranjer\u00eda."
+      },
+      {
+        "title": "Select secure residential communities",
+        "description": "Explore modern gated developments in Santa Elena, Escal\u00f3n, Antiguo Cuscatl\u00e1n, or coastal enclaves like El Tunco."
+      },
+      {
+        "title": "Contract private health insurance",
+        "description": "Secure private coverage (Pan-American Life or Seguros del Pac\u00edfico) with access to top facilities like Hospital de Diagn\u00f3stico."
+      },
+      {
+        "title": "Familiarize with the dollarized economy and payment infrastructure",
+        "description": "Open a local USD account with Banco Agr\u00edcola or Banco Cuscatl\u00e1n and integrate payment systems."
+      },
+      {
+        "title": "Review tax incentives for retirees",
+        "description": "Take advantage of El Salvador's duty-free household goods imports and foreign income tax exemptions."
+      },
+      {
+        "title": "Organize a targeted familiarization tour",
+        "description": "Spend 3 to 4 weeks exploring beaches, volcanic valleys, and commercial centers to assess everyday living."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "3caee504-37c3-52ff-af9b-b49a0ef6c5d8",
+      "slug": "aruba",
+      "name": "Aruba"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Permit for Persons of Independent Means",
+        "description": "Submit proof of foreign annual income of at least AWG 50,000 to DIMAS (Departamento di Integracion, Maneho y Admision di Stranhero)."
+      },
+      {
+        "title": "Explore island residential areas",
+        "description": "Compare Oranjestad, Noord, Malmok, and Palm Beach for accessibility, tranquility, and proximity to medical facilities."
+      },
+      {
+        "title": "Arrange comprehensive private health cover",
+        "description": "Obtain private medical insurance satisfying DIMAS requirements and coordinating with Dr. Horacio E. Oduber Hospital."
+      },
+      {
+        "title": "Consult an Aruban tax advisor",
+        "description": "Review Aruba's personal income tax rates, special pensioner tax rules, and local property taxes (Grondbelasting)."
+      },
+      {
+        "title": "Open an Aruban guilder/USD bank account",
+        "description": "Set up banking with Aruba Bank or Caribbean Mercantile Bank (CMB) for local bills and utility debits."
+      },
+      {
+        "title": "Review long-term rental or purchase options",
+        "description": "Evaluate residential long leases, notary transfer fees (6%), and homeowner association rules."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "a1738381-80f7-515c-aa5c-97c5c87a5341",
+      "slug": "brazil",
+      "name": "Brazil"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the VIPER / RN 40 Retirement Visa",
+        "description": "Provide apostilled evidence of a permanent net monthly transfer of at least R$ 7,500 to the Brazilian consulate."
+      },
+      {
+        "title": "Obtain a CPF (Cadastro de Pessoas F\u00edsicas)",
+        "description": "Register for your national taxpayer identification number, which is required for all contracts, banking, and SIM cards in Brazil."
+      },
+      {
+        "title": "Choose an expat destination",
+        "description": "Compare southern hubs (Florian\u00f3polis, Curitiba) with northeastern coastal spots (Natal, Fortaleza) and Rio state coast."
+      },
+      {
+        "title": "Contract private health insurance (Plano de Sa\u00fade)",
+        "description": "Enroll in comprehensive private health plans (Bradesco Sa\u00fade, Amil, or SulAm\u00e9rica) to access top hospitals."
+      },
+      {
+        "title": "Consult a Receita Federal tax specialist",
+        "description": "Review tax residency rules that trigger after 183 days of physical presence and plan for worldwide income declarations."
+      },
+      {
+        "title": "Open a Brazilian bank account (Conta Corrente)",
+        "description": "Establish banking with Ita\u00fa, Bradesco, or Santander upon receipt of your RNM foreign resident card."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "42da86ac-02e2-536d-94a8-e76f48938126",
+      "slug": "cambodia",
+      "name": "Cambodia"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Type-E Visa with ER (Retirement) Extension",
+        "description": "Enter Cambodia on a Type-E business visa and extend to an ER retirement visa for 12 months (age 55+, proof of funds)."
+      },
+      {
+        "title": "Shortlist Cambodian cities and lifestyle hubs",
+        "description": "Compare bustling urban living in Phnom Penh with the relaxed riverside pace of Kampot, coastal Kep, or Siem Reap."
+      },
+      {
+        "title": "Secure international health and evacuation insurance",
+        "description": "Arrange health cover including emergency medical evacuation to Bangkok, while using local clinics like Royal Phnom Penh Hospital."
+      },
+      {
+        "title": "Open an ABA Bank account",
+        "description": "Set up an ABA Bank USD account for seamless QR and electronic payments across all businesses in Cambodia."
+      },
+      {
+        "title": "Inspect residential leases and apartments",
+        "description": "Tour modern condominiums with generator backups and 24/7 security in neighborhoods like BKK1 or Tonle Bassac."
+      },
+      {
+        "title": "Familiarize with the dual USD/KHR currency system",
+        "description": "Learn daily cash and digital payment routines where USD is universally accepted alongside Cambodian Riel."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "9edb03bd-e546-542c-ad51-f018e8b711fc",
+      "slug": "nicaragua",
+      "name": "Nicaragua"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Law 694 Pensionado Visa",
+        "description": "Submit authenticated documentation proving a permanent monthly pension of at least ,000 USD to DGME."
+      },
+      {
+        "title": "Explore colonial cities and Pacific beach communities",
+        "description": "Compare historic Granada and Le\u00f3n with the surf and expat community of San Juan del Sur or the Tola coastline."
+      },
+      {
+        "title": "Enroll in private healthcare or hospital programs",
+        "description": "Subscribe to the premier expat health club plan at Hospital Metropolitano Vivian Pellas in Managua."
+      },
+      {
+        "title": "Leverage Law 694 tax and import exemptions",
+        "description": "Utilize duty-free importation of household goods (0,000 exemption) and vehicle import duty waivers."
+      },
+      {
+        "title": "Set up accounts with a national bank",
+        "description": "Open a checking/savings account with BAC Credomatic or Banco Lafise for local utility and lease payments."
+      },
+      {
+        "title": "Conduct an exploratory safety and lifestyle tour",
+        "description": "Spend a month assessing everyday security, power grid reliability, and grocery options in chosen towns."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "62a6a8fa-6943-5b08-9893-945f23972eb6",
+      "slug": "honduras",
+      "name": "Honduras"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Pensionado (Retiree) Permit",
+        "description": "Assemble apostilled proof of a permanent monthly pension of at least ,500 USD for submittal to the Instituto Nacional de Migraci\u00f3n."
+      },
+      {
+        "title": "Evaluate the Bay Islands vs mainland living",
+        "description": "Contrast the Caribbean island lifestyle, English-speaking culture, and diving of Roat\u00e1n and Utila with mainland mountain regions."
+      },
+      {
+        "title": "Arrange private health coverage",
+        "description": "Contract international health coverage or island health plans with access to Roat\u00e1n's CEMESA Hospital."
+      },
+      {
+        "title": "Apply for tax exonerations through the SAR",
+        "description": "Register with the Servicio de Administraci\u00f3n de Rentas to claim retiree duty exemptions on foreign income and vehicles."
+      },
+      {
+        "title": "Open a local bank account",
+        "description": "Establish accounts with Banco Atl\u00e1ntida or BAC Credomatic in Roat\u00e1n or Tegucigalpa for residential transactions."
+      },
+      {
+        "title": "Assess island housing and hurricane preparedness",
+        "description": "Review oceanfront leases, hurricane-resistant construction standards, and backup solar/generator setups."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "61d01682-1ff0-5d12-95d4-8cb3bd402104",
+      "slug": "albania",
+      "name": "Albania"
+    },
+    "tasks": [
+      {
+        "title": "Apply for the Unique Permit for Foreign Retirees",
+        "description": "Submit certified proof of a foreign pension and an Albanian bank account to the Department of Border and Migration (Law 79/2021)."
+      },
+      {
+        "title": "Compare coastal Riviera vs Tirana living",
+        "description": "Evaluate cosmopolitan life in Tirana alongside relaxed Mediterranean coastal living in Sarand\u00eb, Vlor\u00eb, and Durr\u00ebs."
+      },
+      {
+        "title": "Obtain mandatory private health insurance",
+        "description": "Purchase compliant private health insurance covering inpatient and emergency treatment across private hospitals (American Hospital Tirana)."
+      },
+      {
+        "title": "Obtain an Albanian Tax Identification Number (NIPT)",
+        "description": "Register with the General Directorate of Taxes to ensure compliance with Albanian tax residency regulations."
+      },
+      {
+        "title": "Secure a verified residential lease contract",
+        "description": "Rent through a licensed real estate agent and notarize the lease agreement required for your residence permit."
+      },
+      {
+        "title": "Plan an extended Mediterranean scouting trip",
+        "description": "Spend a month experiencing low living costs, warm climate, and emerging expat communities along the Ionian Sea."
+      }
+    ]
+  },
+  {
+    "country": {
+      "id": "de4c714b-f65b-54d2-a27f-a411eac6113a",
+      "slug": "argentina",
+      "name": "Argentina"
+    },
+    "tasks": [
+      {
+        "title": "Apply for Temporary Residence (Rentista or Pensionado)",
+        "description": "File your residency dossier through the Radex system at Migraciones, showing verified passive income or pension."
+      },
+      {
+        "title": "Select your ideal Argentine region",
+        "description": "Compare cultural living in Buenos Aires (Palermo, Recoleta) with the wine country of Mendoza, Bariloche, or Salta."
+      },
+      {
+        "title": "Contract private prepaga health coverage",
+        "description": "Enroll in premier private medical schemes such as OSDE 310/410, Swiss Medical, or Hospital Alem\u00e1n for comprehensive nationwide care."
+      },
+      {
+        "title": "Navigate FX and banking strategies",
+        "description": "Work with a financial advisor on foreign wire transfers (MEP / CCL dollar conversions) and open a local Argentine bank account."
+      },
+      {
+        "title": "Consult an AFIP-registered tax professional",
+        "description": "Review Argentine tax residency triggers (90 days of presence) and potential wealth/personal asset taxes (Bienes Personales)."
+      },
+      {
+        "title": "Test neighborhoods with short-term apartment rentals",
+        "description": "Rent furnished apartments in candidate neighborhoods to assess walking scores, dining, and safety."
+      }
+    ]
   }
 ]

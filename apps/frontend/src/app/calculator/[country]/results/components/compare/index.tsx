@@ -4,7 +4,6 @@ import type { CountryT } from "#/types/country";
 type Props = {
   targetTotalCost: number;
   homeTotalCost: number;
-  similarCosts: Array<{ country: CountryT; cost: number }>;
   sourceCountryName: string;
   targetCountryName: string;
 };
@@ -12,26 +11,17 @@ type Props = {
 export function Compare({
   targetTotalCost,
   homeTotalCost,
-  similarCosts,
   sourceCountryName,
   targetCountryName,
 }: Props) {
   const savings = homeTotalCost - targetTotalCost;
   const isSaving = savings > 0;
 
-  const allLabels = [
-    sourceCountryName,
-    targetCountryName,
-    ...similarCosts.map((item) => item.country.name),
-  ];
+  const allLabels = [sourceCountryName, targetCountryName];
 
-  const allData = [
-    homeTotalCost,
-    targetTotalCost,
-    ...similarCosts.map((s) => s.cost),
-  ];
+  const allData = [homeTotalCost, targetTotalCost];
 
-  const bgColors = ["#1e293b", "#10b981", ...similarCosts.map(() => "#94a3b8")];
+  const bgColors = ["#1e293b", "#10b981"];
 
   const desktopData = {
     labels: allLabels,
@@ -80,7 +70,7 @@ export function Compare({
 
       <p className="mt-1 mb-6 text-sm text-neutral-700">
         Find out the cost difference retiring in {targetCountryName} vs{" "}
-        {sourceCountryName}, and see how it compares to similar destinations.
+        {sourceCountryName}.
       </p>
 
       {/* Desktop Chart (Vertical Bars) */}

@@ -45,16 +45,6 @@ export function CalculatorResults() {
     responses.sourceCountry,
   );
 
-  const similarCosts = responses.targetCountry.similarCountries.map((id) => {
-    const similar = COUNTRIES.find((item) => item.slug === id);
-    assert.isDefined(similar, "similar country not found");
-
-    return {
-      country: similar,
-      cost: calculateCountryRetirementCost(responses, similar),
-    };
-  });
-
   ChartJS.register(
     ArcElement,
     CategoryScale,
@@ -183,7 +173,6 @@ export function CalculatorResults() {
             <Compare
               targetTotalCost={total}
               homeTotalCost={homeTotalCost}
-              similarCosts={similarCosts}
               sourceCountryName={responses.sourceCountry.name}
               targetCountryName={responses.targetCountry.name}
             />

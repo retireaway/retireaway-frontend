@@ -5,6 +5,7 @@
     "countries": [
       "ec",
       "pa",
+      "sv",
       "us"
     ],
     "name": "US Dollar",
@@ -165,7 +166,7 @@
     "countries": [
       "cr"
     ],
-    "name": "Costa Rican Colón",
+    "name": "Costa Rican Col\u00f3n",
     "rate": {
       "conversion": 515.0,
       "timestamp": 1741564800000
@@ -432,6 +433,138 @@
     "name": "Vietnamese Dong",
     "rate": {
       "conversion": 25400.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "BOB",
+    "country": "bo",
+    "countries": [
+      "bo"
+    ],
+    "name": "Bolivian Boliviano",
+    "rate": {
+      "conversion": 6.91,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "PEN",
+    "country": "pe",
+    "countries": [
+      "pe"
+    ],
+    "name": "Peruvian Sol",
+    "rate": {
+      "conversion": 3.76,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "ZAR",
+    "country": "za",
+    "countries": [
+      "za"
+    ],
+    "name": "South African Rand",
+    "rate": {
+      "conversion": 18.25,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "CUP",
+    "country": "cu",
+    "countries": [
+      "cu"
+    ],
+    "name": "Cuban Peso",
+    "rate": {
+      "conversion": 24.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "AWG",
+    "country": "aw",
+    "countries": [
+      "aw"
+    ],
+    "name": "Aruban Florin",
+    "rate": {
+      "conversion": 1.79,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "BRL",
+    "country": "br",
+    "countries": [
+      "br"
+    ],
+    "name": "Brazilian Real",
+    "rate": {
+      "conversion": 5.48,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "KHR",
+    "country": "kh",
+    "countries": [
+      "kh"
+    ],
+    "name": "Cambodian Riel",
+    "rate": {
+      "conversion": 4080.0,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "NIO",
+    "country": "ni",
+    "countries": [
+      "ni"
+    ],
+    "name": "Nicaraguan C\u00f3rdoba",
+    "rate": {
+      "conversion": 36.8,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "HNL",
+    "country": "hn",
+    "countries": [
+      "hn"
+    ],
+    "name": "Honduran Lempira",
+    "rate": {
+      "conversion": 24.9,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "ALL",
+    "country": "al",
+    "countries": [
+      "al"
+    ],
+    "name": "Albanian Lek",
+    "rate": {
+      "conversion": 91.5,
+      "timestamp": 1741564800000
+    }
+  },
+  {
+    "code": "ARS",
+    "country": "ar",
+    "countries": [
+      "ar"
+    ],
+    "name": "Argentine Peso",
+    "rate": {
+      "conversion": 980.0,
       "timestamp": 1741564800000
     }
   }
