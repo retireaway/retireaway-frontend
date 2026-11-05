@@ -15,27 +15,22 @@
         --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
           Roboto, sans-serif;
         --font-mono: "JetBrains Mono", monospace;
-        --bg-light: #ffffff;
-        --bg-dots-surface: #f8fafc;
-        --bg-dark: #0f172a;
-        --bg-darker: #020617;
-        --border-dark: #0f1729;
-        --border-subtle: #e1e7ef;
-        --accent-indigo: #5048e5;
-        --accent-cyan: #59c8da;
-        --accent-cyan-bright: #67e8f9;
-        --btn-dark: #1d283a;
-        --text-primary: #0f172a;
-        --text-body: #1e293b;
-        --text-secondary: #334155;
-        --text-muted: #64748b;
-        --text-faint: #8794aa;
-        --dash-fill: #1d293a;
-        --dash-header: #0f1629;
-        --dash-border: #3c485e;
-        --dash-divider: #2e3b4f;
+        --color-brand-surface: #f8f5ef;
+        --color-brand-surface-light: #fffdf9;
+        --color-brand-base: #14120f;
+        --color-brand-primary: #1c3b30;
+        --color-brand-primary-dark: #132a21;
+        --color-brand-primary-light: #9cc4aa;
+        --color-brand-text: #221e18;
+        --color-brand-text-muted: #5e574e;
+        --color-brand-text-light: #7c7267;
+        --color-brand-text-lighter: #8a8177;
+        --color-brand-accent: #b4442e;
+        --color-brand-border: #cbc4b6;
+        --color-brand-border-soft: #e6e0d5;
+        --color-brand-border-strong: #b3ab9c;
+        --color-brand-tint: #f3efe6;
       }
-
       * {
         box-sizing: border-box;
         margin: 0;
@@ -44,8 +39,8 @@
 
       body {
         font-family: var(--font-sans);
-        background-color: var(--bg-light);
-        color: var(--text-primary);
+        background-color: var(--color-brand-surface-light);
+        color: var(--color-brand-text);
         height: 100vh;
         overflow: hidden;
         display: flex;
@@ -63,7 +58,7 @@
       input:focus-visible,
       a:focus-visible,
       .focusable-row:focus-visible {
-        outline: 2px solid var(--accent-indigo);
+        outline: 2px solid var(--color-brand-accent);
         outline-offset: 2px;
       }
 
@@ -77,8 +72,8 @@
 
       /* COLUMN 1: PLANS SIDEBAR */
       .sidebar {
-        background-color: var(--bg-light);
-        border-right: 1px dashed #94a3b8;
+        background-color: var(--color-brand-surface-light);
+        border-right: 1px dashed var(--color-brand-border-strong);
         display: flex;
         flex-direction: column;
         overflow-y: auto;
@@ -88,7 +83,7 @@
       .sidebar-brand {
         margin: 0 -16px 20px;
         padding: 4px 22px 16px;
-        border-bottom: 1px dashed #94a3b8;
+        border-bottom: 1px dashed var(--color-brand-border-strong);
       }
 
       .brand-logo {
@@ -96,7 +91,7 @@
         font-weight: 600;
         letter-spacing: -0.02em;
         line-height: 1;
-        color: var(--text-primary);
+        color: var(--color-brand-text);
         display: flex;
         align-items: center;
         gap: 0;
@@ -105,7 +100,7 @@
       .brand-logo-icon {
         width: 22px;
         height: 22px;
-        color: var(--accent-indigo);
+        color: var(--color-brand-primary);
         flex-shrink: 0;
       }
 
@@ -115,7 +110,7 @@
         font-weight: 500;
         text-transform: uppercase;
         letter-spacing: 0.08em;
-        color: var(--text-muted);
+        color: var(--color-brand-text-light);
         margin-bottom: 12px;
         padding: 0 4px;
       }
@@ -141,11 +136,11 @@
       }
 
       .plan-btn:hover {
-        background-color: var(--bg-dots-surface);
+        background-color: var(--color-brand-surface);
       }
 
       .plan-btn.active {
-        background-color: #f1f5f9;
+        background-color: var(--color-brand-tint);
       }
 
       .plan-flag {
@@ -153,8 +148,8 @@
         height: 28px;
         border-radius: 50%;
         object-fit: cover;
-        border: 1px solid var(--border-dark);
-        background-color: var(--bg-dots-surface);
+        border: 1px solid var(--color-brand-border);
+        background-color: var(--color-brand-surface);
         flex-shrink: 0;
       }
 
@@ -167,12 +162,12 @@
         font-size: 13.5px;
         font-weight: 600;
         letter-spacing: -0.01em;
-        color: var(--text-primary);
+        color: var(--color-brand-text);
       }
 
       .plan-country {
         font-size: 11px;
-        color: var(--text-muted);
+        color: var(--color-brand-text-light);
         margin-top: 1px;
       }
 
@@ -184,8 +179,8 @@
         gap: 8px;
         font-family: var(--font-mono);
         font-size: 11px;
-        color: var(--text-muted);
-        margin-bottom: 14px;
+        color: var(--color-brand-text-light);
+        margin-bottom: 20px;
       }
 
       .crumb {
@@ -193,17 +188,17 @@
         border: none;
         padding: 0;
         font: inherit;
-        color: var(--text-muted);
+        color: var(--color-brand-text-light);
         cursor: pointer;
       }
 
       .crumb:hover {
-        color: var(--text-primary);
+        color: var(--color-brand-text);
         text-decoration: underline;
       }
 
       .crumb.current {
-        color: var(--text-primary);
+        color: var(--color-brand-text);
         cursor: default;
       }
 
@@ -212,7 +207,7 @@
       }
 
       .crumb-sep {
-        color: var(--text-faint);
+        color: var(--color-brand-text-lighter);
       }
 
       /* COLUMN 2: CENTER WORKSPACE */
@@ -220,7 +215,7 @@
         display: flex;
         flex-direction: column;
         overflow: hidden;
-        background-color: var(--bg-light);
+        background-color: var(--color-brand-surface-light);
       }
 
       .workspace-topnav {
@@ -244,13 +239,44 @@
         font-weight: 400;
         letter-spacing: -0.025em;
         line-height: 1.1;
-        color: var(--text-primary);
+        color: var(--color-brand-text);
       }
 
       .active-stage-banner p {
+        font-family: var(--font-mono);
         font-size: 13px;
-        color: var(--text-secondary);
-        margin-top: 4px;
+        color: var(--color-brand-text-muted);
+        margin-top: 16px;
+      }
+
+      .task-page-meta {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .dot-sep {
+        color: var(--color-brand-text-lighter);
+      }
+
+      .vendor-count-text {
+        font-size: 12px;
+        color: var(--color-brand-text-muted);
+      }
+
+      .task-header-desc {
+        display: none;
+        margin-top: 32px;
+        font-size: 14px;
+        line-height: 1.65;
+        color: var(--color-brand-text-muted);
+        max-width: 640px;
+      }
+
+      .task-header-actions {
+        display: none;
+        justify-content: flex-start;
+        margin-top: 32px;
       }
 
       /* WORKSPACE CONTENT SCROLL AREA */
@@ -258,7 +284,7 @@
         flex: 1;
         overflow-y: auto;
         padding: 18px 112px 26px;
-        background-color: var(--bg-light);
+        background-color: var(--color-brand-surface-light);
       }
 
       /* CHECKLIST VIEW */
@@ -286,13 +312,13 @@
         font-weight: 500;
         text-transform: uppercase;
         letter-spacing: 0.06em;
-        color: var(--text-primary);
+        color: var(--color-brand-text);
       }
 
       .stage-group-meta {
         font-family: var(--font-mono);
         font-size: 10px;
-        color: var(--text-muted);
+        color: var(--color-brand-text-light);
       }
 
       .task-card {
@@ -302,7 +328,7 @@
         padding: 20px 16px;
         background-color: transparent;
         border: none;
-        border-bottom: 1px solid #a3a3a3;
+        border-bottom: 1px solid var(--color-brand-border);
         border-radius: 0;
         cursor: pointer;
       }
@@ -318,9 +344,9 @@
         -webkit-appearance: none;
         width: 16px;
         height: 16px;
-        border: 1.5px solid var(--border-dark);
+        border: 1.5px solid var(--color-brand-border-strong);
         border-radius: 50%;
-        background-color: var(--bg-light);
+        background-color: var(--color-brand-surface-light);
         cursor: pointer;
         position: relative;
         margin: 0;
@@ -328,15 +354,15 @@
       }
 
       .task-checkbox:checked {
-        background-color: var(--accent-indigo);
-        border-color: var(--accent-indigo);
+        background-color: var(--color-brand-accent);
+        border-color: var(--color-brand-accent);
       }
 
       .task-card-title {
         font-size: 14.5px;
         font-weight: 500;
         letter-spacing: -0.01em;
-        color: var(--text-primary);
+        color: var(--color-brand-text);
       }
 
       .task-arrow {
@@ -344,7 +370,7 @@
         flex-shrink: 0;
         width: 16px;
         height: 16px;
-        color: var(--text-faint);
+        color: var(--color-brand-text-lighter);
       }
 
       .task-priority-chip {
@@ -355,37 +381,49 @@
         font-weight: 500;
         padding: 3px 8px;
         border-radius: 9999px;
-        border: 1px solid #a3a3a3;
-        color: #525252;
+        border: 1px solid var(--color-brand-border);
+        color: var(--color-brand-text-muted);
         background-color: transparent;
       }
 
       .task-priority-chip.prio-active {
-        border-color: var(--accent-indigo);
-        color: var(--accent-indigo);
-        background-color: rgba(80, 72, 229, 0.07);
+        border-color: var(--color-brand-primary);
+        color: var(--color-brand-primary);
+        background-color: rgba(28, 59, 48, 0.07);
+      }
+
+      .task-priority-chip.prio-low {
+        border-color: var(--color-brand-border-strong);
+        color: var(--color-brand-text-muted);
+        background-color: transparent;
+      }
+
+      .task-priority-chip.prio-moderate {
+        border-color: var(--color-brand-border-strong);
+        color: var(--color-brand-text-muted);
+        background-color: var(--color-brand-tint);
+      }
+
+      .task-priority-chip.prio-high {
+        border-color: var(--color-brand-accent);
+        color: var(--color-brand-accent);
+        background-color: rgba(180, 68, 46, 0.08);
       }
 
       .task-priority-chip.prio-done {
-        border-color: var(--bg-dark);
-        background-color: var(--bg-dark);
-        color: #ffffff;
+        border-color: var(--color-brand-primary-light);
+        background-color: var(--color-brand-primary-light);
+        color: var(--color-brand-primary-dark);
       }
 
       .task-card.completed .task-card-title {
         text-decoration: line-through;
-        color: var(--text-muted);
+        color: var(--color-brand-text-light);
       }
 
       /* TASK PAGE */
       .task-page {
         max-width: 720px;
-      }
-
-      .task-page-actions {
-        display: flex;
-        justify-content: flex-end;
-        margin-bottom: 6px;
       }
 
       .drawer-stage-tag {
@@ -394,15 +432,15 @@
         font-weight: 500;
         text-transform: uppercase;
         letter-spacing: 0.08em;
-        color: var(--text-muted);
+        color: var(--color-brand-text-light);
       }
 
       .btn-toggle-complete {
         height: 32px;
         padding: 0 14px;
         border-radius: 9999px;
-        background-color: var(--btn-dark);
-        border: 1px solid var(--btn-dark);
+        background-color: var(--color-brand-primary);
+        border: 1px solid var(--color-brand-primary);
         color: #ffffff;
         font-size: 12px;
         font-weight: 500;
@@ -417,9 +455,9 @@
       }
 
       .btn-toggle-complete.is-completed {
-        background-color: var(--bg-light);
-        border: 1px solid var(--border-subtle);
-        color: var(--text-primary);
+        background-color: var(--color-brand-surface-light);
+        border: 1px solid var(--color-brand-border-soft);
+        color: var(--color-brand-text);
       }
 
       .drawer-section-heading {
@@ -428,20 +466,10 @@
         font-weight: 500;
         text-transform: uppercase;
         letter-spacing: 0.08em;
-        color: var(--text-muted);
+        color: var(--color-brand-text-light);
         margin: 16px 0 8px;
         padding-top: 12px;
-        border-top: 1px solid var(--border-dark);
-      }
-
-      .drawer-description {
-        font-size: 12.5px;
-        color: var(--text-body);
-        line-height: 1.6;
-        background-color: var(--bg-dots-surface);
-        border: 1px solid var(--border-dark);
-        border-radius: 0;
-        padding: 12px 14px;
+        border-top: 1px solid var(--color-brand-border);
       }
 
       .vendors-list {
@@ -451,8 +479,8 @@
       }
 
       .vendor-card {
-        background-color: var(--bg-light);
-        border: 1px solid var(--border-dark);
+        background-color: var(--color-brand-surface-light);
+        border: 1px solid var(--color-brand-border);
         border-radius: 0;
         padding: 12px 14px;
         display: flex;
@@ -471,12 +499,12 @@
         font-size: 13.5px;
         font-weight: 600;
         letter-spacing: -0.01em;
-        color: var(--text-primary);
+        color: var(--color-brand-text);
       }
 
       .vendor-tag {
         display: inline-block;
-        background-color: var(--bg-darker);
+        background-color: var(--color-brand-primary-dark);
         color: #ffffff;
         font-size: 10px;
         font-weight: 500;
@@ -487,7 +515,7 @@
 
       .vendor-desc {
         font-size: 12px;
-        color: var(--text-secondary);
+        color: var(--color-brand-text-muted);
         line-height: 1.55;
       }
     </style>
@@ -535,6 +563,8 @@
             <div class="active-stage-banner">
               <h1 id="workspacePlanTitle">My Bangkok Years</h1>
               <p id="workspacePlanDesc">Thailand</p>
+              <div class="task-header-desc" id="workspaceTaskDesc"></div>
+              <div class="task-header-actions" id="workspaceTaskActions"></div>
             </div>
           </div>
         </div>
@@ -587,7 +617,8 @@
             "description": "A structured online workbook that turns your retirement goals into a clear personal profile."
           }
         ],
-        "priority": "done"
+        "status": "done",
+        "priority": "moderate"
       },
 {
         "id": "task-102",
@@ -602,7 +633,8 @@
             "description": "Destination guides that summarise climate, cost of living, healthcare quality, and expat community size for popular retirement locations."
           }
         ],
-        "priority": "active"
+        "status": "active",
+        "priority": "moderate"
       },
 {
         "id": "task-103",
@@ -617,7 +649,8 @@
             "description": "A comparison tool that benchmarks rent, groceries, transport, and healthcare costs across cities worldwide."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-104",
@@ -632,7 +665,8 @@
             "description": "A coaching service that reviews your shortlist and checks each destination against your personal priorities."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-201",
@@ -647,7 +681,8 @@
             "description": "A comparison tool that benchmarks rent, groceries, transport, and healthcare costs across cities worldwide."
           }
         ],
-        "priority": "active"
+        "status": "active",
+        "priority": "moderate"
       },
 {
         "id": "task-202",
@@ -662,7 +697,8 @@
             "description": "An advisory desk that explains visa categories, financial thresholds, and application timelines for retirement destinations."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "high"
       },
 {
         "id": "task-203",
@@ -677,7 +713,8 @@
             "description": "A tax service that reviews cross-border pension taxation and double tax treaties for retiring expats."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-204",
@@ -692,7 +729,8 @@
             "description": "A property portal with verified rental and purchase listings, price heatmaps, and neighbourhood guides."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-205",
@@ -707,7 +745,8 @@
             "description": "A planning tool that builds savings targets and milestone dates from your expected retirement budget."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-206",
@@ -722,7 +761,8 @@
             "description": "A banking comparison service that rates international accounts, transfer fees, and ATM access for retirees."
           }
         ],
-        "priority": "done"
+        "status": "done",
+        "priority": "moderate"
       },
 {
         "id": "task-207",
@@ -737,7 +777,8 @@
             "description": "A travel desk that arranges longer-stay preview trips, including apartments and neighbourhood tours."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-301",
@@ -752,7 +793,8 @@
             "description": "An advisory desk that explains visa categories, financial thresholds, and application timelines for retirement destinations."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "high"
       },
 {
         "id": "task-302",
@@ -767,7 +809,8 @@
             "description": "A document service that handles notarisation, apostilles, and certified translations for visa applications."
           }
         ],
-        "priority": "active"
+        "status": "active",
+        "priority": "high"
       },
 {
         "id": "task-303",
@@ -782,7 +825,8 @@
             "description": "A service that manages cross-border pension payments, withholding rates, and direct deposit setup."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-304",
@@ -797,7 +841,8 @@
             "description": "An insurance broker that compares international health plans, hospital networks, and evacuation cover."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "high"
       },
 {
         "id": "task-305",
@@ -812,7 +857,8 @@
             "description": "A booking service for furnished short-stay apartments with utilities and internet included."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-306",
@@ -827,7 +873,8 @@
             "description": "A booking desk that finds direct routes, flexible dates, and extra baggage options for relocation travel."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-307",
@@ -842,7 +889,8 @@
             "description": "A moving company that quotes door-to-door shipping, storage, and transit insurance for household goods."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-308",
@@ -857,7 +905,8 @@
             "description": "A pet relocation service that manages health certificates, import permits, and crate bookings."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-309",
@@ -872,7 +921,8 @@
             "description": "A concierge that closes, transfers, or downgrades utility and subscription accounts on your behalf."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-310",
@@ -887,7 +937,8 @@
             "description": "A service that files address changes and travel notices with banks, insurers, and government offices."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-311",
@@ -902,7 +953,8 @@
             "description": "A service that digitises your medical records and checks medication availability in your destination country."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-312",
@@ -917,7 +969,8 @@
             "description": "A secure vault that stores encrypted copies of your documents and shares them with trusted contacts."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-313",
@@ -932,7 +985,8 @@
             "description": "A currency desk that sets up multi-currency accounts and scheduled transfers at fixed exchange rates."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-314",
@@ -947,7 +1001,8 @@
             "description": "A logistics service that arranges airport pickup, first-night accommodation, and transport to your new home."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-401",
@@ -962,7 +1017,8 @@
             "description": "A concierge that files address registrations and residence permits with local authorities."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "high"
       },
 {
         "id": "task-402",
@@ -977,7 +1033,8 @@
             "description": "A bank with expat accounts that offers same-week activation, debit cards, and English-speaking support."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-403",
@@ -992,7 +1049,8 @@
             "description": "A setup service that activates mobile plans, fibre internet, and utility accounts in one visit."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-404",
@@ -1007,7 +1065,8 @@
             "description": "A clinic network with English-speaking doctors that registers new residents and accepts international insurance."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       },
 {
         "id": "task-405",
@@ -1022,7 +1081,8 @@
             "description": "A service that converts foreign driving licences and arranges local driving tests."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-406",
@@ -1037,7 +1097,8 @@
             "description": "Guided walking tours that show new residents the shops, transport, and services in their area."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-407",
@@ -1052,7 +1113,8 @@
             "description": "A directory of clubs, hobby groups, and expat meetups with details on how to join each one."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-408",
@@ -1067,7 +1129,8 @@
             "description": "A budgeting app that imports bank transactions and compares actual spending with your retirement plan."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "low"
       },
 {
         "id": "task-409",
@@ -1082,7 +1145,8 @@
             "description": "An annual review service that checks your insurance, pensions, and budget and flags expiring cover."
           }
         ],
-        "priority": "todo"
+        "status": "todo",
+        "priority": "moderate"
       }
       ];
 
@@ -1277,19 +1341,53 @@
 
         const titleEl = document.getElementById("workspacePlanTitle");
         const descEl = document.getElementById("workspacePlanDesc");
+        const taskDescEl = document.getElementById("workspaceTaskDesc");
+        const taskActionsEl = document.getElementById("workspaceTaskActions");
 
         if (state.view === "task") {
           const plan = getActivePlan();
           const task =
             plan.tasks.find((t) => t.id === state.selectedTaskId) ||
             plan.tasks[0];
-          const stage = getStageObject(task.stage);
+          const vendorLabel =
+            task.vendors.length === 0
+              ? ""
+              : task.vendors.length === 1
+                ? "1 Vendor"
+                : `${task.vendors.length} Vendors`;
           titleEl.textContent = task.name;
-          descEl.innerHTML = `<span class="drawer-stage-tag">${escapeHtml(stage.name)}</span>`;
+          descEl.innerHTML = `
+            <span class="task-page-meta">
+              <span class="task-priority-chip prio-${escapeHtml(task.status)}">${escapeHtml(task.status)}</span>
+              <span class="dot-sep">·</span>
+              <span class="task-priority-chip prio-${escapeHtml(task.priority)}">${escapeHtml(task.priority)}</span>
+              ${vendorLabel ? `<span class="dot-sep">·</span><span class="vendor-count-text">${vendorLabel}</span>` : ""}
+            </span>
+          `;
+          taskDescEl.textContent = task.description;
+          taskDescEl.style.display = "block";
+          taskActionsEl.innerHTML = `
+            <button
+              type="button"
+              class="btn-toggle-complete ${task.completed ? "is-completed" : ""}"
+              id="taskToggleBtn"
+            >
+              ${task.completed ? "✓ Completed" : "Mark as Complete"}
+            </button>
+          `;
+          taskActionsEl.style.display = "flex";
+          const toggleBtn = document.getElementById("taskToggleBtn");
+          if (toggleBtn) {
+            toggleBtn.addEventListener("click", () => {
+              toggleTaskCompletion(task.id);
+            });
+          }
         } else {
           const plan = getActivePlan();
           titleEl.textContent = plan.name;
           descEl.textContent = plan.country;
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
         }
       }
 
@@ -1325,7 +1423,7 @@
             />
           </div>
           <div class="task-card-title">${escapeHtml(task.name)}</div>
-          <span class="task-priority-chip prio-${escapeHtml(task.priority)}">${escapeHtml(task.priority)}</span>
+          <span class="task-priority-chip prio-${escapeHtml(task.status)}">${escapeHtml(task.status)}</span>
           <svg
             class="task-arrow"
             xmlns="http://www.w3.org/2000/svg"
@@ -1401,21 +1499,6 @@
 
         container.innerHTML = `
         <div class="task-page">
-          <div class="task-page-actions">
-            <button
-              type="button"
-              class="btn-toggle-complete ${task.completed ? "is-completed" : ""}"
-              id="taskToggleBtn"
-            >
-              ${task.completed ? "✓ Completed" : "Mark as Complete"}
-            </button>
-          </div>
-
-          <div class="drawer-section-heading">Description</div>
-          <div class="drawer-description">
-            ${escapeHtml(task.description)}
-          </div>
-
           <div class="drawer-section-heading">
             Vendors (${task.vendors.length})
           </div>
@@ -1424,13 +1507,6 @@
           </div>
         </div>
       `;
-
-        const toggleBtn = document.getElementById("taskToggleBtn");
-        if (toggleBtn) {
-          toggleBtn.addEventListener("click", () => {
-            toggleTaskCompletion(task.id);
-          });
-        }
       }
 
       function attachWorkspaceRowListeners(container) {
@@ -1468,7 +1544,7 @@
         const target = getActivePlan().tasks.find((t) => t.id === taskId);
         if (!target) return;
         target.completed = !target.completed;
-        target.priority = target.completed ? "done" : "todo";
+        target.status = target.completed ? "done" : "todo";
         saveCompletionState();
         renderAll();
       }
