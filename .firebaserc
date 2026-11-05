@@ -8,6 +8,9 @@
       "hosting": {
         "frontend": [
           "retireaway-dev-frontend"
+        ],
+        "workspace": [
+          "retireaway-dev-workspace"
         ]
       }
     }
