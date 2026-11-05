@@ -66,8 +66,13 @@
       .app-body {
         display: grid;
         grid-template-columns: 300px 1fr;
+        grid-template-rows: 62px 1fr;
         flex: 1;
         overflow: hidden;
+      }
+
+      .sidebar {
+        grid-row: 1 / span 2;
       }
 
       /* COLUMN 1: PLANS SIDEBAR */
@@ -230,6 +235,8 @@
 
       /* COLUMN 2: CENTER WORKSPACE */
       .workspace {
+        grid-column: 2;
+        grid-row: 2;
         display: flex;
         flex-direction: column;
         overflow: hidden;
@@ -237,11 +244,12 @@
       }
 
       .workspace-topnav {
-        height: 62px;
-        flex-shrink: 0;
+        grid-column: 2;
+        grid-row: 1;
         display: flex;
         align-items: center;
-        padding: 0 144px;
+        padding: 0 160px;
+        background-color: var(--color-brand-surface-light);
       }
 
       .workspace-toolbar {
@@ -249,7 +257,7 @@
       }
 
       .toolbar-row-top {
-        padding: 76px 144px 32px;
+        padding: 76px 160px 32px;
       }
 
       .active-stage-banner h1 {
@@ -271,7 +279,7 @@
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         max-width: 400px;
-        margin-top: 16px;
+        margin-top: 24px;
         border: 1px dashed var(--color-brand-border-strong);
       }
 
@@ -341,6 +349,53 @@
         max-width: 640px;
       }
 
+      .active-stage-banner.with-row-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 24px;
+      }
+
+      .active-stage-banner.with-row-actions .task-header-actions {
+        margin-top: 0;
+      }
+
+      .banner-main {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .task-sub-actions {
+        display: none;
+        align-items: center;
+        gap: 12px;
+        margin-top: 12px;
+        font-family: var(--font-mono);
+        font-size: 13px;
+      }
+
+      .sub-action {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        background: none;
+        border: none;
+        padding: 0;
+        font: inherit;
+        color: var(--color-brand-text-muted);
+        cursor: pointer;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .sub-action:hover {
+        color: var(--color-brand-text);
+      }
+
+      .sub-action.delete:hover {
+        color: var(--color-brand-accent);
+      }
+
       .task-header-actions {
         display: none;
         justify-content: flex-start;
@@ -348,30 +403,11 @@
         margin-top: 32px;
       }
 
-      .btn-edit {
-        height: 32px;
-        padding: 0 14px;
-        border-radius: 9999px;
-        background-color: var(--color-brand-surface-light);
-        border: 1px solid var(--color-brand-border-soft);
-        color: var(--color-brand-text-muted);
-        font-size: 12px;
-        font-weight: 500;
-        letter-spacing: -0.01em;
-        cursor: pointer;
-        transition: border-color 0.15s ease, color 0.15s ease;
-      }
-
-      .btn-edit:hover {
-        border-color: var(--color-brand-border-strong);
-        color: var(--color-brand-text);
-      }
-
       /* WORKSPACE CONTENT SCROLL AREA */
       .workspace-content {
         flex: 1;
         overflow-y: auto;
-        padding: 18px 144px 26px;
+        padding: 18px 160px 26px;
         background-color: var(--color-brand-surface-light);
       }
 
@@ -565,17 +601,20 @@
       }
 
       .btn-toggle-complete {
-        height: 32px;
+        height: 34px;
         padding: 0 14px;
         border-radius: 9999px;
         background-color: var(--color-brand-primary);
         border: 1px solid var(--color-brand-primary);
         color: #ffffff;
-        font-size: 12px;
+        font-size: 11px;
         font-weight: 500;
         letter-spacing: -0.01em;
         cursor: pointer;
         flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
         transition: opacity 0.15s ease;
       }
 
@@ -583,10 +622,16 @@
         opacity: 0.9;
       }
 
-      .btn-toggle-complete.is-completed {
-        background-color: var(--color-brand-surface);
-        border: 1px solid var(--color-brand-border-soft);
+      .btn-mark-complete {
+        background-color: var(--color-brand-surface-light);
+        border: 1px dashed var(--color-brand-border-strong);
         color: var(--color-brand-text-muted);
+      }
+
+      .btn-toggle-complete.is-completed {
+        background-color: rgba(156, 196, 170, 0.35);
+        border: 1px solid var(--color-brand-primary-light);
+        color: var(--color-brand-primary-dark);
       }
 
       .btn-start-task {
@@ -826,16 +871,20 @@
         <div class="plan-list" id="planSidebar"></div>
       </aside>
 
+      <nav class="workspace-topnav" aria-label="Workspace navigation"></nav>
+
       <!-- CENTER WORKSPACE: CHECKLIST -->
       <main class="workspace">
-        <nav class="workspace-topnav" aria-label="Workspace navigation"></nav>
         <div class="workspace-toolbar">
           <div class="toolbar-row-top">
             <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb"></nav>
-            <div class="active-stage-banner">
-              <h1 id="workspacePlanTitle">My Bangkok Years</h1>
-              <div id="workspacePlanDesc" class="plan-meta-line">Thailand</div>
-              <div class="task-header-desc" id="workspaceTaskDesc"></div>
+            <div class="active-stage-banner" id="activeStageBanner">
+              <div class="banner-main">
+                <h1 id="workspacePlanTitle">My Bangkok Years</h1>
+                <div class="task-sub-actions" id="taskSubActions"></div>
+                <div id="workspacePlanDesc" class="plan-meta-line">Thailand</div>
+                <div class="task-header-desc" id="workspaceTaskDesc"></div>
+              </div>
               <div class="task-header-actions" id="workspaceTaskActions"></div>
             </div>
           </div>
@@ -878,6 +927,7 @@
       const INITIAL_TASKS = [
 {
         "id": "2afd6076-f14d-4efe-8040-90ce18cbc487",
+        "createdAt": "2025-02-01T09:00:00.000Z",
         "stage": "stage-01",
         "name": "Complete Retirement Profile",
         "description": "Build a single profile of your goals, budget, health needs, and lifestyle preferences. Use this profile to guide every decision in the later phases. Revisit it whenever a task changes your plans. A clear profile keeps later trade-offs simple.",
@@ -894,6 +944,7 @@
       },
 {
         "id": "dfdbc026-d08e-4749-ae5e-9d819b934dcd",
+        "createdAt": "2025-02-02T09:00:00.000Z",
         "stage": "stage-01",
         "name": "Identify Preferred Destinations",
         "description": "List the regions and lifestyles that appeal to you. Score each one against your climate, budget, and lifestyle preferences. Think about how you want a typical day to look. Include at least one destination you have not visited before.",
@@ -910,6 +961,7 @@
       },
 {
         "id": "709fdde3-9a31-4491-badd-c3b6dcbabfa2",
+        "createdAt": "2025-02-03T09:00:00.000Z",
         "stage": "stage-01",
         "name": "Research and Compare Destinations",
         "description": "Compare your candidate destinations side by side. Record costs, healthcare quality, safety, and lifestyle fit for each one. Note the trade-offs you are willing to accept. Rank the list before you move on to shortlisting.",
@@ -926,6 +978,7 @@
       },
 {
         "id": "450805ac-1a44-42db-b0ed-b4e26a82a8e6",
+        "createdAt": "2025-02-04T09:00:00.000Z",
         "stage": "stage-01",
         "name": "Shortlist Destinations",
         "description": "Cut the full list down to two or three strong candidates. Mark each one for a preview trip in the next phase. Drop any destination that fails a must-have test. Keep the shortlist small so the next phase stays focused.",
@@ -942,6 +995,7 @@
       },
 {
         "id": "d0ca641b-4530-4730-8ac8-73cc9f78ce71",
+        "createdAt": "2025-02-05T09:00:00.000Z",
         "stage": "stage-02",
         "name": "Estimate Monthly Living Costs",
         "description": "Build a monthly budget for each shortlisted destination. Include housing, food, transport, healthcare, and leisure. Add a buffer for irregular costs such as insurance renewals and flights. Compare the total against your expected income.",
@@ -958,6 +1012,7 @@
       },
 {
         "id": "4b08501b-8fde-4c9f-bcd3-7c603a8271b9",
+        "createdAt": "2025-02-06T09:00:00.000Z",
         "stage": "stage-02",
         "name": "Research Residency and Visa Requirements",
         "description": "Find the visa and residency rules for each destination. Record the age, income, and savings thresholds that apply to you. Check how long each permit lasts and what renewal requires. Mark any rule you cannot meet today.",
@@ -974,6 +1029,7 @@
       },
 {
         "id": "e9fcedf7-748c-49ec-8f14-728da7ab4a03",
+        "createdAt": "2025-02-07T09:00:00.000Z",
         "stage": "stage-02",
         "name": "Review Tax Implications",
         "description": "Check how your pensions and savings are taxed at home and abroad. Confirm whether a double tax treaty protects you. Ask about filing duties in both countries after you move. Keep a copy of every written answer.",
@@ -990,6 +1046,7 @@
       },
 {
         "id": "bc017eb6-8ace-4eb5-ae26-2d4ec7e99f44",
+        "createdAt": "2025-02-08T09:00:00.000Z",
         "stage": "stage-02",
         "name": "Research Housing Options",
         "description": "Compare rental and purchase options in each destination. Note typical lease terms, deposits, and utility costs. Check what furnished and unfurnished units include. Save examples of what your budget buys.",
@@ -1006,6 +1063,7 @@
       },
 {
         "id": "27b9c8b1-f1f8-4744-98e4-af955ef0d8b6",
+        "createdAt": "2025-02-09T09:00:00.000Z",
         "stage": "stage-02",
         "name": "Set Retirement Amount Target and Timeline",
         "description": "Set the savings total and the date you want to reach before you move. Review the target against your projected costs. Add a safety margin for currency moves and inflation. Write the number somewhere you will see it.",
@@ -1022,6 +1080,7 @@
       },
 {
         "id": "b79a5f7d-b6c4-49df-8a0a-f05160dd99c9",
+        "createdAt": "2025-02-10T09:00:00.000Z",
         "stage": "stage-02",
         "name": "Research Banking Options",
         "description": "Compare banks in your destination and at home. Check fees, currency transfer costs, and account access from abroad. Confirm how you will move money between the two countries. Keep a backup provider in mind.",
@@ -1038,6 +1097,7 @@
       },
 {
         "id": "881a922a-9d3a-4d3e-94d7-dac6aaaf8f6b",
+        "createdAt": "2025-02-11T09:00:00.000Z",
         "stage": "stage-02",
         "name": "Plan an Exploratory Trip",
         "description": "Book a preview trip to your top destination. Stay long enough to test daily life, not just the tourist sights. Use the trip to check neighbourhoods, transport, and grocery costs. Take notes on what surprised you.",
@@ -1054,6 +1114,7 @@
       },
 {
         "id": "9faedacb-ea16-4fca-8aa7-d73a9e5746f8",
+        "createdAt": "2025-02-12T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Apply for the Appropriate Visa or Residency Permit",
         "description": "Submit your visa or residency application. Track each required form, fee, and deadline until you receive approval. Keep copies of everything you send. Build in extra weeks for requests that come back with questions.",
@@ -1070,6 +1131,7 @@
       },
 {
         "id": "aef9e2ad-8645-46ae-a4ef-c47f160e052e",
+        "createdAt": "2025-02-13T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Gather and Legalise Required Documents",
         "description": "Collect every document the visa process requires. Get each one notarised, legalised, or apostilled where needed. Order certified translations early. Store digital copies in more than one place.",
@@ -1086,6 +1148,7 @@
       },
 {
         "id": "6a729240-de15-40ea-8926-8bae9300bc26",
+        "createdAt": "2025-02-14T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Finalise Pension and Retirement Income Arrangements",
         "description": "Confirm how each pension and income source pays out from abroad. Set up the payment schedule and tax withholding. Check that your banks accept overseas accounts. Test one small payment before you rely on the setup.",
@@ -1102,6 +1165,7 @@
       },
 {
         "id": "cd536925-f049-463d-a01b-8471ae505f88",
+        "createdAt": "2025-02-15T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Arrange Suitable Health Insurance Coverage",
         "description": "Choose a health plan that covers you in your destination. Confirm the hospital network, evacuation cover, and premium costs. Check waiting periods for existing conditions. Keep the policy documents with your travel file.",
@@ -1118,6 +1182,7 @@
       },
 {
         "id": "fe34b9a2-a972-4a90-8382-f7b6025ba4a7",
+        "createdAt": "2025-02-16T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Secure Temporary or Long-Term Accommodation",
         "description": "Book temporary housing for your arrival and shortlist long-term rentals. Sign leases only after you inspect in person. Check water pressure, air conditioning, and internet before you commit. Agree the deposit terms in writing.",
@@ -1134,6 +1199,7 @@
       },
 {
         "id": "b52992c5-6086-4319-9eee-b21549b32b26",
+        "createdAt": "2025-02-17T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Book Flights and Transportation",
         "description": "Book your one-way flight and any internal transport. Confirm baggage allowances for your personal items. Choose flexible fares where the date may move. Arrange transport from the airport to your first address.",
@@ -1150,6 +1216,7 @@
       },
 {
         "id": "4afd90fd-4ba2-427e-a318-4aeb1f31c28c",
+        "createdAt": "2025-02-18T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Organise Shipping, Storage, or Sale of Belongings",
         "description": "Decide what to ship, store, or sell. Book the mover and transit insurance before you pack. Photograph valuable items and note their condition. Allow extra time for customs at the destination.",
@@ -1166,6 +1233,7 @@
       },
 {
         "id": "7f414e32-91cf-46f7-8a5e-39343c6b048b",
+        "createdAt": "2025-02-19T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Make Arrangements for Pets, if Applicable",
         "description": "Check the import rules for your pets. Book the vaccinations, certificates, and transport crate in time. Ask your vet about sedatives for long flights. Keep the paperwork in your carry-on bag.",
@@ -1182,6 +1250,7 @@
       },
 {
         "id": "0340ede4-4c08-4bc4-8485-eac6a2950477",
+        "createdAt": "2025-02-20T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Close, Transfer, or Update Utilities and Subscriptions",
         "description": "Close or transfer your home utilities and subscriptions. Cancel the services you no longer need and keep the rest. Take final meter readings on moving day. Update billing addresses before you leave.",
@@ -1198,6 +1267,7 @@
       },
 {
         "id": "c0df6dbb-9e2d-4f11-9afe-2618c1e73692",
+        "createdAt": "2025-02-21T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Notify Relevant Banks, Authorities, and Service Providers",
         "description": "Tell your banks, pension providers, and government offices about your move. Update your address and travel notices. Confirm that cards and accounts will work abroad. Record whom you contacted and when.",
@@ -1214,6 +1284,7 @@
       },
 {
         "id": "dec49500-efeb-4b75-9431-9aee8077ef40",
+        "createdAt": "2025-02-22T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Arrange Access to Prescriptions and Medical Records",
         "description": "Get copies of your medical records and prescriptions. Confirm your medications are available at your destination. Ask your doctor for a supply that covers the first months. Note the local brand names.",
@@ -1230,6 +1301,7 @@
       },
 {
         "id": "2add5111-7df1-4f6b-afef-49e9a40b555b",
+        "createdAt": "2025-02-23T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Prepare Essential Documents and Emergency Contacts",
         "description": "Assemble a folder of passport, visa, insurance, and medical documents. Add emergency contacts for home and your destination. Share a copy with someone you trust. Keep a printed set separate from your devices.",
@@ -1246,6 +1318,7 @@
       },
 {
         "id": "c0e79fb0-f5a1-4210-a2b5-e31a7da84687",
+        "createdAt": "2025-02-24T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Set Up International Payment and Currency Arrangements",
         "description": "Set up a payment account that handles your home and destination currencies. Schedule transfers and watch exchange rates. Keep enough local currency for the first month. Note the fees you actually pay.",
@@ -1262,6 +1335,7 @@
       },
 {
         "id": "c0db2055-9ec0-46d4-b905-73b2223e8ea0",
+        "createdAt": "2025-02-25T09:00:00.000Z",
         "stage": "stage-03",
         "name": "Complete Departure and Arrival Logistics",
         "description": "Close out your home on departure day and plan your first days after arrival. Confirm airport pickup and initial transport. Pack your documents, medications, and chargers in hand luggage. Write your first-night address down on paper.",
@@ -1278,6 +1352,7 @@
       },
 {
         "id": "6846eb01-ae21-4818-b024-fbd692c1d773",
+        "createdAt": "2025-02-26T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Complete Local Residency Registration Requirements",
         "description": "Register your address and residence with the local authorities. Complete every step before the legal deadline. Keep the receipt and any certificate in your document folder. Ask what renewal requires.",
@@ -1294,6 +1369,7 @@
       },
 {
         "id": "c25889b8-3eda-41c4-9bdb-fc6cf106adbc",
+        "createdAt": "2025-02-27T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Open and Activate Local Banking Services",
         "description": "Open a local bank account and activate online banking. Order a debit card and set up local bill payments. Test a transfer from your home account. Learn the daily withdrawal limits.",
@@ -1310,6 +1386,7 @@
       },
 {
         "id": "f0f59586-fc38-4653-9531-bde1fe1bab42",
+        "createdAt": "2025-02-28T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Set Up Mobile, Internet, and Household Utilities",
         "description": "Connect your phone, internet, water, and power. Register each utility under your name and new address. Save the customer service numbers. Set reminders for the first bills.",
@@ -1326,6 +1403,7 @@
       },
 {
         "id": "cf59ba4a-6bf1-487a-af7b-e70cfe1f3975",
+        "createdAt": "2025-03-01T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Register with Local Healthcare Providers",
         "description": "Register with a local clinic and hospital. Transfer your records and confirm your insurance is accepted. Book a first check-up to meet your doctor. Keep the emergency number in your phone.",
@@ -1342,6 +1420,7 @@
       },
 {
         "id": "35cbe306-911d-4891-964b-6882b769e092",
+        "createdAt": "2025-03-02T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Arrange Local Transport or Driving Requirements",
         "description": "Sort out your daily transport. Convert your driving licence or get a local one, and learn the public transport routes. Check the rules for carrying a licence. Keep a card with your address for taxi rides.",
@@ -1358,6 +1437,7 @@
       },
 {
         "id": "26fcb0f2-9881-4d4d-9c6e-0214cca869a0",
+        "createdAt": "2025-03-03T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Familiarise Yourself with the Neighbourhood",
         "description": "Walk your new area to find the shops, transport stops, and services you need. Meet your building staff and neighbours. Note the quiet hours and the busiest streets. Build a short list of go-to places.",
@@ -1374,6 +1454,7 @@
       },
 {
         "id": "6801c1ac-ad00-4c3a-a876-522996d4abcc",
+        "createdAt": "2025-03-04T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Join Clubs, Communities, and Social Groups",
         "description": "Join the local clubs and expat groups that match your interests. Build a social routine in your first months. Attend a few events before you commit to one group. Stay in touch with people you meet.",
@@ -1390,6 +1471,7 @@
       },
 {
         "id": "e610b1aa-18c2-4a3b-93c5-27df980f5ff2",
+        "createdAt": "2025-03-05T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Track Actual Expenses Against Your Retirement Budget",
         "description": "Record your monthly spending and compare it with your planned budget. Adjust the plan where reality differs. Watch for one-off costs that repeat. Review the numbers at the same time each month.",
@@ -1406,6 +1488,7 @@
       },
 {
         "id": "16a18fee-ef90-4b09-84be-b5f653f883b6",
+        "createdAt": "2025-03-06T09:00:00.000Z",
         "stage": "stage-04",
         "name": "Review Healthcare, Insurance, and Financial Arrangements",
         "description": "Review your health cover, insurance, and finances after the first months. Renew or adjust plans before their deadlines. Check exchange rates and transfer fees again. Make one change at a time.",
@@ -1428,6 +1511,7 @@
       const PLANS = [
         {
           id: "835df265-5041-4e29-bf62-51948ef04183",
+          createdAt: "2025-01-01T09:00:00.000Z",
           name: "My Bangkok Years",
           country: "Thailand",
           flagCode: "th",
@@ -1435,6 +1519,7 @@
         },
         {
           id: "effbc34e-691d-48d8-8ef6-28930d895207",
+          createdAt: "2025-01-05T09:00:00.000Z",
           name: "Panama Adventure",
           country: "Panama",
           flagCode: "pa",
@@ -1442,6 +1527,7 @@
         },
         {
           id: "5d5ada09-1a52-4079-adbf-e20f01f33179",
+          createdAt: "2025-01-10T09:00:00.000Z",
           name: "The Algarve Plan",
           country: "Portugal",
           flagCode: "pt",
@@ -1449,6 +1535,7 @@
         },
         {
           id: "370f6889-661f-423e-9c3e-00c7682212f2",
+          createdAt: "2025-01-15T09:00:00.000Z",
           name: "Our Spanish Life",
           country: "Spain",
           flagCode: "es",
@@ -1466,7 +1553,7 @@
         activePlanId: PLANS[0].id,
         selectedTaskId: PLANS[0].tasks[0].id,
         stageId: null,
-        view: "plan", // "plans" | "plan" | "stage" | "task"
+        view: "plans", // "plans" | "plan" | "stage" | "task" | "edit" | "create"
       };
 
       function loadSavedState() {
@@ -1533,12 +1620,32 @@
         );
       }
 
+      function byNewest(a, b) {
+        return String(b.createdAt || "").localeCompare(
+          String(a.createdAt || ""),
+        );
+      }
+
       function escapeHtml(str) {
         return String(str)
           .replace(/&/g, "&amp;")
           .replace(/</g, "&lt;")
           .replace(/>/g, "&gt;")
           .replace(/"/g, "&quot;");
+      }
+
+      function uid() {
+        if (window.crypto && typeof window.crypto.randomUUID === "function") {
+          return window.crypto.randomUUID();
+        }
+        return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(
+          /[xy]/g,
+          (c) => {
+            const r = (Math.random() * 16) | 0;
+            const v = c === "x" ? r : (r & 0x3) | 0x8;
+            return v.toString(16);
+          },
+        );
       }
 
       /*************************************************************************
@@ -1548,6 +1655,8 @@
         const container = document.getElementById("planSidebar");
 
         container.innerHTML = state.plans
+          .slice()
+          .sort(byNewest)
           .map(
             (plan) => `
           <button
@@ -1590,7 +1699,7 @@
             plan.tasks.find((t) => t.id === state.selectedTaskId) ||
             plan.tasks[0];
           if (task) stage = getStageObject(task.stage);
-        } else if (state.view === "stage") {
+        } else if (state.view === "stage" || state.view === "create") {
           stage = getStageObject(state.stageId);
         }
 
@@ -1598,14 +1707,27 @@
 
         if (state.view === "plans") {
           html = `<span class="crumb current">Plans</span>`;
-        } else if (state.view === "stage") {
+        } else if (state.view === "stage" || state.view === "create") {
           html = `
         <button type="button" class="crumb" data-nav="plans">Plans</button>
         <span class="crumb-sep">›</span>
         <button type="button" class="crumb" data-nav="plan">${escapeHtml(plan.name)}</button>
+      `;
+          if (state.view === "create") {
+            html += `
+        <span class="crumb-sep">›</span>
+        <button type="button" class="crumb" data-nav="stage" data-stage-id="${stage.id}">${escapeHtml(stage.name)}</button>
+        <span class="crumb-sep">›</span>
+        <span class="crumb">Task</span>
+        <span class="crumb-sep">›</span>
+        <span class="crumb current">Create</span>
+      `;
+          } else {
+            html += `
         <span class="crumb-sep">›</span>
         <span class="crumb current">${escapeHtml(stage.name)}</span>
       `;
+          }
         } else {
           html = `
         <button type="button" class="crumb" data-nav="plans">Plans</button>
@@ -1666,37 +1788,144 @@
       function renderWorkspaceBannerAndControls() {
         renderBreadcrumb();
 
+        const bannerEl = document.getElementById("activeStageBanner");
         const titleEl = document.getElementById("workspacePlanTitle");
         const descEl = document.getElementById("workspacePlanDesc");
+        const subActionsEl = document.getElementById("taskSubActions");
         const taskDescEl = document.getElementById("workspaceTaskDesc");
         const taskActionsEl = document.getElementById("workspaceTaskActions");
 
         if (state.view === "plans") {
+          bannerEl.className = "active-stage-banner";
           titleEl.textContent = "My Plans";
           descEl.className = "plan-meta-line";
           descEl.textContent = "";
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        } else if (state.view === "create") {
+          bannerEl.className = "active-stage-banner";
+          const stage = getStageObject(state.stageId);
+          titleEl.textContent = "Create Task";
+          descEl.className = "plan-meta-line";
+          descEl.textContent = `Add a new task to ${stage.name}.`;
+          subActionsEl.style.display = "none";
           taskDescEl.style.display = "none";
           taskActionsEl.style.display = "none";
         } else if (state.view === "edit") {
+          bannerEl.className = "active-stage-banner";
           titleEl.textContent = "Edit Task";
           descEl.className = "plan-meta-line";
           descEl.textContent = "Update the details of this task.";
+          subActionsEl.style.display = "none";
           taskDescEl.style.display = "none";
           taskActionsEl.style.display = "none";
         } else if (state.view === "stage") {
+          bannerEl.className = "active-stage-banner with-row-actions";
           const stage = getStageObject(state.stageId);
           titleEl.textContent = stage.name;
           descEl.className = "plan-meta-line";
           descEl.textContent = stage.description;
+          subActionsEl.style.display = "none";
           taskDescEl.style.display = "none";
-          taskActionsEl.style.display = "none";
+          taskActionsEl.innerHTML = `
+            <button type="button" class="btn-toggle-complete" id="stageNewTaskBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+              New Task
+            </button>
+          `;
+          taskActionsEl.style.display = "flex";
+          const newTaskBtn = document.getElementById("stageNewTaskBtn");
+          if (newTaskBtn) {
+            newTaskBtn.addEventListener("click", () => {
+              state.view = "create";
+              renderAll();
+            });
+          }
         } else if (state.view === "task") {
+          bannerEl.className = "active-stage-banner";
           const plan = getActivePlan();
           const task =
             plan.tasks.find((t) => t.id === state.selectedTaskId) ||
             plan.tasks[0];
           const stageObj = getStageObject(task.stage);
           titleEl.textContent = task.name;
+          subActionsEl.innerHTML = `
+            <button type="button" class="sub-action" id="subEditBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34" />
+                <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+                <path d="M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z" />
+              </svg>
+              Edit
+            </button>
+            <span class="header-dot">·</span>
+            <button type="button" class="sub-action delete" id="subDeleteBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M10 11v6" />
+                <path d="M14 11v6" />
+                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+                <path d="M3 6h18" />
+                <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+              </svg>
+              Delete
+            </button>
+          `;
+          subActionsEl.style.display = "flex";
+          const subEditBtn = document.getElementById("subEditBtn");
+          if (subEditBtn) {
+            subEditBtn.addEventListener("click", () => {
+              state.view = "edit";
+              renderAll();
+            });
+          }
+          const subDeleteBtn = document.getElementById("subDeleteBtn");
+          if (subDeleteBtn) {
+            subDeleteBtn.addEventListener("click", () => {
+              const plan = getActivePlan();
+              const idx = plan.tasks.findIndex((t) => t.id === task.id);
+              if (idx !== -1) plan.tasks.splice(idx, 1);
+              saveCompletionState();
+              state.view = "stage";
+              renderAll();
+            });
+          }
           descEl.className = "";
           descEl.innerHTML = `
             <div class="task-meta-grid">
@@ -1713,21 +1942,70 @@
 
           let btnLabel = "Start task";
           let btnDisabled = false;
+          let iconSvg = `
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+            </svg>
+          `;
           if (task.status === "active") {
             btnLabel = "Mark as Complete";
+            iconSvg = `
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="18" height="18" x="3" y="3" rx="2" />
+            </svg>
+          `;
           } else if (task.status === "done") {
             btnLabel = "Completed";
             btnDisabled = true;
+            iconSvg = `
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344" />
+              <path d="m9 11 3 3L22 4" />
+            </svg>
+          `;
           }
 
           taskActionsEl.innerHTML = `
-            <button type="button" class="btn-edit" id="taskEditBtn">Edit</button>
             <button
               type="button"
-              class="btn-toggle-complete ${task.status === "done" ? "is-completed" : ""} ${task.status === "todo" ? "btn-start-task" : ""}"
+              class="btn-toggle-complete ${task.status === "done" ? "is-completed" : ""} ${task.status === "todo" ? "btn-start-task" : ""} ${task.status === "active" ? "btn-mark-complete" : ""}"
               id="taskToggleBtn"
               ${btnDisabled ? "disabled" : ""}
             >
+              ${iconSvg}
               ${btnLabel}
             </button>
           `;
@@ -1736,13 +2014,6 @@
           if (toggleBtn && !btnDisabled) {
             toggleBtn.addEventListener("click", () => {
               handleTaskAction(task.id);
-            });
-          }
-          const editBtn = document.getElementById("taskEditBtn");
-          if (editBtn) {
-            editBtn.addEventListener("click", () => {
-              state.view = "edit";
-              renderAll();
             });
           }
         } else {
@@ -1770,6 +2041,11 @@
 
         if (state.view === "edit") {
           renderEditPage(container);
+          return;
+        }
+
+        if (state.view === "create") {
+          renderCreatePage(container);
           return;
         }
 
@@ -1854,9 +2130,9 @@
       }
 
       function renderStagePage(container) {
-        const stageTasks = getActivePlan().tasks.filter(
-          (t) => t.stage === state.stageId,
-        );
+        const stageTasks = getActivePlan()
+          .tasks.filter((t) => t.stage === state.stageId)
+          .sort(byNewest);
         container.innerHTML = `
         <div class="task-list">
           ${stageTasks.map(buildTaskCardHtml).join("")}
@@ -1869,6 +2145,8 @@
         container.innerHTML = `
         <div class="task-list">
           ${state.plans
+            .slice()
+            .sort(byNewest)
             .map((plan) => {
               const done = plan.tasks.filter((t) => t.completed).length;
               const left = plan.tasks.length - done;
@@ -1972,7 +2250,9 @@
         let html = "";
 
         STAGES.forEach((stage) => {
-          const groupTasks = tasks.filter((t) => t.stage === stage.id);
+          const groupTasks = tasks
+            .filter((t) => t.stage === stage.id)
+            .sort(byNewest);
           if (groupTasks.length === 0) return;
           const doneCount = groupTasks.filter((t) => t.completed).length;
           const preview = groupTasks.slice(0, 3);
@@ -2001,6 +2281,82 @@
           });
         });
         attachWorkspaceRowListeners(container);
+      }
+
+      function renderCreatePage(container) {
+        container.innerHTML = `
+        <form class="task-edit-form" id="taskCreateForm">
+          <label class="edit-label" for="createName">Name</label>
+          <input
+            type="text"
+            class="edit-input"
+            id="createName"
+          />
+
+          <label class="edit-label" for="createDesc">Description</label>
+          <textarea class="edit-input edit-textarea" id="createDesc" rows="6"></textarea>
+
+          <fieldset class="edit-fieldset">
+            <legend class="edit-label">Priority</legend>
+            <div class="radio-group">
+              <label class="radio-row">
+                <input type="radio" name="priority" value="low" checked />
+                <span>Low</span>
+              </label>
+              <label class="radio-row">
+                <input type="radio" name="priority" value="moderate" />
+                <span>Moderate</span>
+              </label>
+              <label class="radio-row">
+                <input type="radio" name="priority" value="high" />
+                <span>High</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="edit-actions">
+            <button type="button" class="btn-edit-cancel" id="createCancelBtn">Cancel</button>
+            <button type="submit" class="btn-toggle-complete">Save</button>
+          </div>
+        </form>
+      `;
+
+        const cancelBtn = document.getElementById("createCancelBtn");
+        if (cancelBtn) {
+          cancelBtn.addEventListener("click", () => {
+            state.view = "stage";
+            renderAll();
+          });
+        }
+
+        const form = document.getElementById("taskCreateForm");
+        if (form) {
+          form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("createName").value.trim();
+            const desc = document.getElementById("createDesc").value.trim();
+            const priority = form.querySelector(
+              'input[name="priority"]:checked',
+            );
+            if (!name) return;
+            const task = {
+              id: uid(),
+              createdAt: new Date().toISOString(),
+              stage: state.stageId,
+              name,
+              description: desc,
+              completed: false,
+              status: "todo",
+              priority: priority ? priority.value : "low",
+              vendors: [],
+            };
+            getActivePlan().tasks.push(task);
+            state.selectedTaskId = task.id;
+            saveCompletionState();
+            state.view = "task";
+            renderAll();
+          });
+        }
       }
 
       function renderTaskPage(container) {
