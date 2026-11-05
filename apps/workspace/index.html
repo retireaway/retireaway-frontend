@@ -3,7 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>RetireAway — Bangkok Retirement Planner (MVP)</title>
+    <title>RetireAway — Your Retirement Workspace (MVP)</title>
+    <meta property="og:title" content="RetireAway — Your Retirement Workspace" />
+    <meta
+      property="og:description"
+      content="Plan your retirement relocation from first research to settling in."
+    />
+    <meta property="og:type" content="website" />
     <link
       rel="icon"
       type="image/svg+xml"
@@ -450,6 +456,43 @@
         color: var(--color-brand-text-muted);
       }
 
+      .feature-row {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        padding: 20px 0;
+        border-bottom: 1px solid var(--color-brand-border);
+      }
+
+      .feature-row:last-child {
+        border-bottom: none;
+      }
+
+      .feature-name {
+        font-size: 14.5px;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        color: var(--color-brand-text);
+      }
+
+      .feature-desc {
+        font-size: 12px;
+        color: var(--color-brand-text-muted);
+        line-height: 1.5;
+      }
+
+      .chip-coming-soon {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 500;
+        padding: 3px 8px;
+        border-radius: 9999px;
+        border: 1px solid var(--color-brand-accent);
+        color: var(--color-brand-accent);
+        background-color: rgba(180, 68, 46, 0.1);
+        text-transform: capitalize;
+      }
+
       .task-header-actions {
         display: none;
         justify-content: flex-start;
@@ -542,7 +585,7 @@
         display: flex;
         align-items: center;
         gap: 20px;
-        padding: 20px 16px;
+        padding: 20px 0;
         background-color: transparent;
         border: none;
         border-bottom: 1px solid var(--color-brand-border);
@@ -1815,7 +1858,7 @@
             plan.tasks[0];
           if (task) stage = getStageObject(task.stage);
         } else if (state.view === "stage" || state.view === "create") {
-          stage = getStageObject(state.stageId);
+          stage = getStageObject(state.stageId) || STAGES[0];
         }
 
         let html = "";
@@ -1927,7 +1970,7 @@
           bannerEl.className = "active-stage-banner";
           titleEl.textContent = "My Account";
           descEl.className = "plan-meta-line";
-          descEl.textContent = "";
+          descEl.innerHTML = `<span class="chip-coming-soon">Coming soon</span>`;
           subActionsEl.style.display = "none";
           taskDescEl.style.display = "none";
           taskActionsEl.style.display = "none";
@@ -1936,7 +1979,11 @@
           bannerEl.className = "active-stage-banner";
           titleEl.textContent = labels[state.view];
           descEl.className = "plan-meta-line";
-          descEl.textContent = "";
+          if (state.view === "explore" || state.view === "profile" || state.view === "persona") {
+            descEl.innerHTML = `<span class="chip-coming-soon">Coming soon</span>`;
+          } else {
+            descEl.textContent = "";
+          }
           subActionsEl.style.display = "none";
           taskDescEl.style.display = "none";
           taskActionsEl.style.display = "none";
@@ -1958,7 +2005,7 @@
           taskActionsEl.style.display = "none";
         } else if (state.view === "create") {
           bannerEl.className = "active-stage-banner";
-          const stage = getStageObject(state.stageId);
+          const stage = getStageObject(state.stageId) || STAGES[0];
           titleEl.textContent = "Create Task";
           descEl.className = "plan-meta-line";
           descEl.textContent = `Add a new task to ${stage.name}.`;
@@ -1975,7 +2022,7 @@
           taskActionsEl.style.display = "none";
         } else if (state.view === "stage") {
           bannerEl.className = "active-stage-banner with-row-actions";
-          const stage = getStageObject(state.stageId);
+          const stage = getStageObject(state.stageId) || STAGES[0];
           titleEl.textContent = stage.name;
           descEl.className = "plan-meta-line";
           descEl.textContent = stage.description;
@@ -2252,12 +2299,22 @@
         const container = document.getElementById("workspaceContent");
 
         if (state.view === "account") {
-          renderPlaceholderPage(container, "account");
+          renderAccountPage(container);
           return;
         }
 
-        if (state.view === "explore" || state.view === "persona" || state.view === "profile") {
-          renderPlaceholderPage(container, state.view);
+        if (state.view === "explore") {
+          renderExplorePage(container);
+          return;
+        }
+
+        if (state.view === "profile") {
+          renderProfilePage(container);
+          return;
+        }
+
+        if (state.view === "persona") {
+          renderPersonaPage(container);
           return;
         }
 
@@ -2378,9 +2435,181 @@
         attachWorkspaceRowListeners(container);
       }
 
+      function renderAccountPage(container) {
+        const features = [
+          {
+            name: "Edit email",
+            desc: "Update the email on the account.",
+          },
+          {
+            name: "Edit full name",
+            desc: "Update the name on the account.",
+          },
+          {
+            name: "Edit date of birth",
+            desc: "Update the date of birth.",
+          },
+          {
+            name: "Edit gender",
+            desc: "Update the gender.",
+          },
+          {
+            name: "Save changes",
+            desc: "Persist the edits and show confirmation.",
+          },
+        ];
+
+        container.innerHTML = `
+        <div class="task-list">
+          ${features
+            .map(
+              (f) => `
+          <div class="feature-row">
+            <div class="feature-name">${escapeHtml(f.name)}</div>
+            <div class="feature-desc">${escapeHtml(f.desc)}</div>
+          </div>
+        `,
+            )
+            .join("")}
+        </div>
+      `;
+      }
+
       function renderPlaceholderPage(container, label) {
         container.innerHTML = `
         <div class="explore-placeholder">${label}</div>
+      `;
+      }
+
+      function renderPersonaPage(container) {
+        const features = [
+          {
+            name: "Persona intro",
+            desc: "What the persona is and how the platform uses it.",
+          },
+          {
+            name: "Create persona",
+            desc: "Questionnaire with a title, description, answers, and answer descriptions.",
+          },
+          {
+            name: "Question navigation",
+            desc: "Next, skip, and previous buttons, one question per screen.",
+          },
+          {
+            name: "Persona statements",
+            desc: "One statement per answer, grouped by category.",
+          },
+          {
+            name: "Edit statement",
+            desc: "Reopen the matching question and update the statement.",
+          },
+          {
+            name: "Use persona",
+            desc: "Feed the persona into destination suggestions.",
+          },
+        ];
+
+        container.innerHTML = `
+        <div class="task-list">
+          ${features
+            .map(
+              (f) => `
+          <div class="feature-row">
+            <div class="feature-name">${escapeHtml(f.name)}</div>
+            <div class="feature-desc">${escapeHtml(f.desc)}</div>
+          </div>
+        `,
+            )
+            .join("")}
+        </div>
+      `;
+      }
+
+      function renderProfilePage(container) {
+        const features = [
+          {
+            name: "Create and edit profile",
+            desc: "Capture the profile during the get started flow. View and update every field from the dashboard.",
+          },
+          {
+            name: "Personal details",
+            desc: "Country of residence.",
+          },
+          {
+            name: "Preferred currency",
+            desc: "Set the display currency for money values.",
+          },
+          {
+            name: "Passports and visas",
+            desc: "Record the travel documents the user holds.",
+          },
+          {
+            name: "Retirement target",
+            desc: "Target retirement age or year range.",
+          },
+          {
+            name: "Financial picture",
+            desc: "Current income, monthly retirement savings, current savings.",
+          },
+        ];
+
+        container.innerHTML = `
+        <div class="task-list">
+          ${features
+            .map(
+              (f) => `
+          <div class="feature-row">
+            <div class="feature-name">${escapeHtml(f.name)}</div>
+            <div class="feature-desc">${escapeHtml(f.desc)}</div>
+          </div>
+        `,
+            )
+            .join("")}
+        </div>
+      `;
+      }
+
+      function renderExplorePage(container) {
+        const features = [
+          {
+            name: "Browse destinations",
+            desc: "Curated destination profiles in a preview list.",
+          },
+          {
+            name: "Search destinations",
+            desc: "Search bar with a dedicated results page.",
+          },
+          {
+            name: "Save destinations",
+            desc: "Save a destination and view saved destinations.",
+          },
+          {
+            name: "Compare destinations",
+            desc: "Compare cart plus a side-by-side comparison page.",
+          },
+          {
+            name: "Start a plan",
+            desc: "Primary call to action on each destination preview.",
+          },
+          {
+            name: "Persona prompt",
+            desc: "Alert that asks the user to complete the retirement persona.",
+          },
+        ];
+
+        container.innerHTML = `
+        <div class="task-list">
+          ${features
+            .map(
+              (f) => `
+          <div class="feature-row">
+            <div class="feature-name">${escapeHtml(f.name)}</div>
+            <div class="feature-desc">${escapeHtml(f.desc)}</div>
+          </div>
+        `,
+            )
+            .join("")}
+        </div>
       `;
       }
 
