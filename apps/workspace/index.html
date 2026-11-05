@@ -273,6 +273,18 @@
         font-size: 13px;
         color: var(--color-brand-text-muted);
         margin-top: 16px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .plan-banner-flag {
+        width: 18px;
+        height: 12px;
+        object-fit: cover;
+        border: 1px solid var(--color-brand-border-strong);
+        border-radius: 1px;
+        flex-shrink: 0;
       }
 
       .task-meta-grid {
@@ -396,6 +408,18 @@
         color: var(--color-brand-accent);
       }
 
+      .plan-sub-actions-left {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .plan-sub-actions-left .sub-action,
+      .plan-sub-actions-left .sub-action:hover {
+        cursor: default;
+        color: var(--color-brand-text-muted);
+      }
+
       .task-header-actions {
         display: none;
         justify-content: flex-start;
@@ -456,16 +480,23 @@
       }
 
       .see-all-tasks-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
         background: none;
         border: none;
         padding: 0;
         font-family: var(--font-sans);
         font-size: 12px;
+        line-height: 1;
         font-weight: 500;
         color: var(--color-brand-text-muted);
         cursor: pointer;
-        text-decoration: underline;
-        text-underline-offset: 3px;
+      }
+
+      .see-all-tasks-link svg {
+        display: block;
       }
 
       .see-all-tasks-link:hover {
@@ -1553,7 +1584,7 @@
         activePlanId: PLANS[0].id,
         selectedTaskId: PLANS[0].tasks[0].id,
         stageId: null,
-        view: "plans", // "plans" | "plan" | "stage" | "task" | "edit" | "create"
+        view: "plans", // "plans" | "plan" | "stage" | "task" | "edit" | "create" | "edit-plan"
       };
 
       function loadSavedState() {
@@ -1707,6 +1738,14 @@
 
         if (state.view === "plans") {
           html = `<span class="crumb current">Plans</span>`;
+        } else if (state.view === "edit-plan") {
+          html = `
+        <button type="button" class="crumb" data-nav="plans">Plans</button>
+        <span class="crumb-sep">›</span>
+        <button type="button" class="crumb" data-nav="plan">${escapeHtml(plan.name)}</button>
+        <span class="crumb-sep">›</span>
+        <span class="crumb current">Edit</span>
+      `;
         } else if (state.view === "stage" || state.view === "create") {
           html = `
         <button type="button" class="crumb" data-nav="plans">Plans</button>
@@ -1800,6 +1839,14 @@
           titleEl.textContent = "My Plans";
           descEl.className = "plan-meta-line";
           descEl.textContent = "";
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        } else if (state.view === "edit-plan") {
+          bannerEl.className = "active-stage-banner";
+          titleEl.textContent = "Edit Plan";
+          descEl.className = "plan-meta-line";
+          descEl.textContent = "Update the name of this plan.";
           subActionsEl.style.display = "none";
           taskDescEl.style.display = "none";
           taskActionsEl.style.display = "none";
@@ -2020,7 +2067,76 @@
           const plan = getActivePlan();
           titleEl.textContent = plan.name;
           descEl.className = "plan-meta-line";
-          descEl.textContent = plan.country;
+          descEl.textContent = "";
+          subActionsEl.innerHTML = `
+            <span class="plan-sub-actions-left">
+              <img
+                class="plan-banner-flag"
+                src="https://flagcdn.com/${plan.flagCode}.svg"
+                alt="Flag of ${escapeHtml(plan.country)}"
+              />
+              <span class="sub-action">${escapeHtml(plan.country)}</span>
+            </span>
+            <span class="header-dot">·</span>
+            <button type="button" class="sub-action" id="planEditBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34" />
+                <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+                <path d="M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z" />
+              </svg>
+              Edit
+            </button>
+            <span class="header-dot">·</span>
+            <button type="button" class="sub-action delete" id="planDeleteBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M10 11v6" />
+                <path d="M14 11v6" />
+                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+                <path d="M3 6h18" />
+                <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+              </svg>
+              Delete
+            </button>
+          `;
+          subActionsEl.style.display = "flex";
+          const planEditBtn = document.getElementById("planEditBtn");
+          if (planEditBtn) {
+            planEditBtn.addEventListener("click", () => {
+              state.view = "edit-plan";
+              renderAll();
+            });
+          }
+          const planDeleteBtn = document.getElementById("planDeleteBtn");
+          if (planDeleteBtn) {
+            planDeleteBtn.addEventListener("click", () => {
+              state.plans = state.plans.filter((p) => p.id !== plan.id);
+              state.activePlanId = state.plans.length ? state.plans[0].id : null;
+              state.view = "plans";
+              renderAll();
+            });
+          }
           taskDescEl.style.display = "none";
           taskActionsEl.style.display = "none";
         }
@@ -2041,6 +2157,11 @@
 
         if (state.view === "edit") {
           renderEditPage(container);
+          return;
+        }
+
+        if (state.view === "edit-plan") {
+          renderEditPlanPage(container);
           return;
         }
 
@@ -2254,16 +2375,54 @@
             .filter((t) => t.stage === stage.id)
             .sort(byNewest);
           if (groupTasks.length === 0) return;
-          const doneCount = groupTasks.filter((t) => t.completed).length;
           const preview = groupTasks.slice(0, 3);
           const hasMore = groupTasks.length > 3;
           html += `
           <div class="stage-group-header">
             <span class="stage-group-title">${escapeHtml(stage.name)}</span>
             <div class="stage-group-right">
-              <span class="stage-group-meta">${doneCount} of ${groupTasks.length} Completed</span>
+              <button type="button" class="see-all-tasks-link" data-action="create" data-stage-id="${stage.id}">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="11"
+                  height="11"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="M12 5v14" />
+                </svg>
+                Add task
+              </button>
               <span class="header-dot">·</span>
-              ${hasMore ? `<button type="button" class="see-all-tasks-link" data-stage-id="${stage.id}">See all tasks</button>` : ""}
+              ${hasMore ? `<button type="button" class="see-all-tasks-link" data-action="stage" data-stage-id="${stage.id}">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="11"
+                  height="11"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m15 15 6 6" />
+                  <path d="m15 9 6-6" />
+                  <path d="M21 16v5h-5" />
+                  <path d="M21 8V3h-5" />
+                  <path d="M3 16v5h5" />
+                  <path d="m3 21 6-6" />
+                  <path d="M3 8V3h5" />
+                  <path d="M9 9 3 3" />
+                </svg>
+                All tasks</button>` : ""}
             </div>
           </div>
           <div class="task-list">
@@ -2273,14 +2432,58 @@
         });
 
         container.innerHTML = html;
-        container.querySelectorAll(".see-all-tasks-link").forEach((btn) => {
+        container.querySelectorAll("[data-action]").forEach((btn) => {
           btn.addEventListener("click", () => {
-            state.view = "stage";
             state.stageId = btn.getAttribute("data-stage-id");
+            state.view =
+              btn.getAttribute("data-action") === "create"
+                ? "create"
+                : "stage";
             renderAll();
           });
         });
         attachWorkspaceRowListeners(container);
+      }
+
+      function renderEditPlanPage(container) {
+        const plan = getActivePlan();
+        if (!plan) return;
+
+        container.innerHTML = `
+        <form class="task-edit-form" id="planEditForm">
+          <label class="edit-label" for="planEditName">Name</label>
+          <input
+            type="text"
+            class="edit-input"
+            id="planEditName"
+            value="${escapeHtml(plan.name)}"
+          />
+
+          <div class="edit-actions">
+            <button type="button" class="btn-edit-cancel" id="planEditCancelBtn">Cancel</button>
+            <button type="submit" class="btn-toggle-complete">Save</button>
+          </div>
+        </form>
+      `;
+
+        const cancelBtn = document.getElementById("planEditCancelBtn");
+        if (cancelBtn) {
+          cancelBtn.addEventListener("click", () => {
+            state.view = "plan";
+            renderAll();
+          });
+        }
+
+        const form = document.getElementById("planEditForm");
+        if (form) {
+          form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("planEditName").value.trim();
+            if (name) plan.name = name;
+            state.view = "plan";
+            renderAll();
+          });
+        }
       }
 
       function renderCreatePage(container) {
