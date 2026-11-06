@@ -51,12 +51,6 @@
       body {
         font-family: var(--font-sans);
         background-color: var(--color-brand-surface-light);
-        background-image: radial-gradient(
-          rgba(20, 18, 15, 0.07) 1px,
-          transparent 1px
-        );
-        background-size: 20px 20px;
-        background-attachment: fixed;
         color: var(--color-brand-text);
         height: 100vh;
         overflow: hidden;
@@ -80,7 +74,16 @@
       }
 
       /* MAIN WORKSPACE: ENGINEERING FRAME */
+      .dot-field {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+      }
+
       .app-body {
+        position: relative;
+        z-index: 1;
         display: grid;
         grid-template-rows: 32px 60px 1fr 32px;
         grid-template-columns: 32px 1fr 32px;
@@ -932,6 +935,7 @@
     </style>
   </head>
   <body>
+    <canvas class="dot-field" id="dotField" aria-hidden="true"></canvas>
     <!-- MAIN WORKSPACE -->
     <div class="app-body">
       <div class="cell-gutter top-left"></div>
@@ -3006,6 +3010,132 @@
 
       // Boot Application
       loadSavedState();
+
+      // Dot field: a subtle grid of dots that moves away from the cursor.
+      // Moving the mouse sends a color wave through the dots: they flash to
+      // a lighter primary green and fade back slowly.
+      (function initDotField() {
+        const canvas = document.getElementById("dotField");
+        if (!canvas || !canvas.getContext) return;
+        const ctx = canvas.getContext("2d");
+        const spacing = 20;
+        const radius = 90;
+        const push = 20;
+        const decay = 0.88;
+        const waveSpeed = 800; // px per second
+        const waveBand = 30; // px
+        let dots = [];
+        let waves = [];
+        let w = 0;
+        let h = 0;
+        let last = 0;
+        const mouse = { x: -9999, y: -9999 };
+
+        function build() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = window.innerWidth;
+          h = window.innerHeight;
+          canvas.width = w * dpr;
+          canvas.height = h * dpr;
+          canvas.style.width = w + "px";
+          canvas.style.height = h + "px";
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          dots = [];
+          for (let y = spacing / 2; y < h; y += spacing) {
+            for (let x = spacing / 2; x < w; x += spacing) {
+              dots.push({ x, y, ox: 0, oy: 0, heat: 0 });
+            }
+          }
+        }
+
+        function tick(ts) {
+          const now = ts || 0;
+          const dt = Math.min(0.05, last ? (now - last) / 1000 : 0.016);
+          last = now;
+
+          ctx.clearRect(0, 0, w, h);
+
+          // Advance wavefronts; heat rises as the front approaches and
+          // falls as it passes, so fade-in and fade-out match.
+          waves = waves.filter((wave) => wave.age < 1.5);
+          for (const wave of waves) wave.age += dt;
+          for (const d of dots) {
+            let heat = 0;
+            let att = 0;
+            for (const wave of waves) {
+              const dist = Math.hypot(d.x - wave.x, d.y - wave.y);
+              const front = wave.age * waveSpeed;
+              const t = Math.abs(dist - front) / waveBand;
+              if (t < 1) {
+                heat = Math.max(heat, 1 - t);
+                att = Math.max(0, 1 - dist / 600);
+              }
+            }
+            d.heat = heat * att;
+          }
+
+          // Base dots
+          ctx.fillStyle = "rgba(20, 18, 15, 0.16)";
+          for (const d of dots) {
+            const dx = d.x + d.ox - mouse.x;
+            const dy = d.y + d.oy - mouse.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < radius && dist > 0.001) {
+              const f = (radius - dist) / radius;
+              const strength = push * f * f * 0.12;
+              d.ox += (dx / dist) * strength;
+              d.oy += (dy / dist) * strength;
+            }
+            d.ox *= decay;
+            d.oy *= decay;
+
+            const px = d.x + d.ox;
+            const py = d.y + d.oy;
+            if (d.heat > 0.02) {
+              // Wave dots: blend toward the accent color at the peak
+              const t = Math.min(1, d.heat);
+              const r = Math.round(20 + (217 - 20) * t);
+              const g = Math.round(18 + (91 - 18) * t);
+              const b = Math.round(15 + (64 - 15) * t);
+              const a = 0.16 + 0.55 * t;
+              const size = 1 + t;
+              ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${a})`;
+              ctx.fillRect(px - size / 2, py - size / 2, size, size);
+            } else if (d.ox !== 0 || d.oy !== 0) {
+              // Pushed dots: tint and darkness scale with displacement
+              const disp = Math.hypot(d.ox, d.oy);
+              const f = Math.min(1, disp / 8);
+              const r = Math.round(20 + (156 - 20) * f);
+              const g = Math.round(18 + (196 - 18) * f);
+              const b = Math.round(15 + (170 - 15) * f);
+              const a = 0.16 + 0.74 * f;
+              const size = 1 + f;
+              ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${a})`;
+              ctx.fillRect(px - size / 2, py - size / 2, size, size);
+            } else {
+              ctx.fillRect(px - 0.5, py - 0.5, 1, 1);
+            }
+          }
+
+          requestAnimationFrame(tick);
+        }
+
+        window.addEventListener("mousemove", (e) => {
+          mouse.x = e.clientX;
+          mouse.y = e.clientY;
+        });
+        window.addEventListener("click", (e) => {
+          mouse.x = e.clientX;
+          mouse.y = e.clientY;
+          // One wave at a time: a new click replaces the running front
+          waves = [{ x: e.clientX, y: e.clientY, age: 0 }];
+        });
+        window.addEventListener("resize", build);
+
+        build();
+        requestAnimationFrame(tick);
+      })();
+
       const seeAllPlansBtn = document.getElementById("seeAllPlansBtn");
       if (seeAllPlansBtn) {
         seeAllPlansBtn.addEventListener("click", () => {
