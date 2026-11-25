@@ -51,7 +51,7 @@ function Card({
         <span className="text-xs font-semibold tracking-wider text-brand-primary uppercase">
           {title}
         </span>
-        {highlight && (
+        {highlight !== null && highlight !== "" && (
           <span className="rounded-full bg-brand-accent/10 px-2 py-0.5 text-[10px] font-semibold text-brand-accent uppercase">
             {highlight}
           </span>

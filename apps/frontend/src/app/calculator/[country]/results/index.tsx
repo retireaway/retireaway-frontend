@@ -1,4 +1,3 @@
-import { assert } from "chai";
 import * as Lucide from "lucide-react";
 import {
   Chart as ChartJS,
@@ -14,7 +13,6 @@ import { Breakdown } from "./components/breakdown";
 import { RequiredSavingsCard } from "./components/required-savings";
 import { Compare } from "./components/compare";
 import { Page } from "#/components/page";
-import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import {
   useParametersCalculatorResponses,
   useParametersCountry,

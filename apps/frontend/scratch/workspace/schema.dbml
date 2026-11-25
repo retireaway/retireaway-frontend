@@ -1,0 +1,66 @@
+// RetireAway — Domain Model Schema
+
+Project retireaway {
+  database_type: 'SQLite'
+  Note: 'Retirement workspace domain model'
+}
+
+Enum task_status {
+  todo
+  active
+  done
+}
+
+Enum task_priority {
+  low
+  moderate
+  high
+}
+
+Enum task_stage {
+  define
+  prepare
+  move
+  settle
+}
+
+Table country {
+  id text [primary key, unique, not null]
+  name text [not null]
+}
+
+Table plan {
+  id text [primary key, unique, not null]
+  country_id text [not null, ref: > country.id]
+  slug text [not null]
+  name text [not null]
+  created_at text [not null]
+  updated_at text [not null]
+}
+
+Table task {
+  id text [primary key, unique, not null]
+  plan_id text [not null, ref: > plan.id]
+  name text [not null]
+  description text [not null]
+  stage task_stage [not null]
+  status task_status [not null, default: 'todo']
+  priority task_priority [not null, default: 'low']
+  created_at text [not null]
+  updated_at text [not null]
+}
+
+Table vendor {
+  id text [primary key, unique, not null]
+  name text [not null]
+  tag text [not null]
+  description text [not null]
+  created_at text [not null]
+  updated_at text [not null]
+}
+
+Table task_vendors {
+  id text [primary key, unique, not null]
+  task_id text [not null, ref: > task.id]
+  vendor_id text [not null, ref: > vendor.id]
+}

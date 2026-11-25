@@ -15,13 +15,14 @@ export function Workflow({ country, tasks }: WorkflowProps) {
   );
 
   function toggleTask(index: number) {
-    setCompleted((prev) => {
-      const next = new Set(prev);
+    setCompleted((previous) => {
+      const next = new Set(previous);
       if (next.has(index)) {
         next.delete(index);
       } else {
         next.add(index);
       }
+
       return next;
     });
   }
@@ -30,27 +31,40 @@ export function Workflow({ country, tasks }: WorkflowProps) {
     event: React.KeyboardEvent<HTMLButtonElement>,
     index: number,
   ) {
-    if (event.key === " " || event.key === "Enter") {
-      event.preventDefault();
-      toggleTask(index);
+    if (!(event.key === " " || event.key === "Enter")) {
+      return;
     }
+
+    event.preventDefault();
+    toggleTask(index);
   }
 
   // Concise milestone tags per task position
   function getMilestoneCategory(index: number) {
     switch (index) {
-      case 0:
+      case 0: {
         return "Visa & Residency Route";
-      case 1:
+      }
+
+      case 1: {
         return "Regions & Lifestyle";
-      case 2:
+      }
+
+      case 2: {
         return "Scouting & Housing";
-      case 3:
+      }
+
+      case 3: {
         return "Healthcare & Insurance";
-      case 4:
+      }
+
+      case 4: {
         return "Tax & Financials";
-      default:
+      }
+
+      default: {
         return "Civil Documents & Records";
+      }
     }
   }
 
@@ -137,7 +151,7 @@ export function Workflow({ country, tasks }: WorkflowProps) {
                 </div>
 
                 <h3
-                  className={`text-base font-semibold leading-snug tracking-tight transition-colors sm:text-lg ${
+                  className={`text-base leading-snug font-semibold tracking-tight transition-colors sm:text-lg ${
                     isDone
                       ? "text-brand-text-muted line-through"
                       : "text-brand-text"
@@ -157,8 +171,12 @@ export function Workflow({ country, tasks }: WorkflowProps) {
                   type="button"
                   role="checkbox"
                   aria-checked={isDone}
-                  onClick={() => toggleTask(index)}
-                  onKeyDown={(e) => handleKeyDown(e, index)}
+                  onClick={() => {
+                    toggleTask(index);
+                  }}
+                  onKeyDown={(event) => {
+                    handleKeyDown(event, index);
+                  }}
                   className={`inline-flex w-full cursor-pointer items-center justify-between rounded-lg px-3.5 py-2 text-xs font-medium transition-colors ${
                     isDone
                       ? "border border-brand-primary/20 bg-brand-primary/10 text-brand-primary hover:bg-brand-primary/15"
@@ -173,9 +191,7 @@ export function Workflow({ country, tasks }: WorkflowProps) {
                           : "border border-brand-base/30 bg-white"
                       }`}
                     >
-                      {isDone && (
-                        <Lucide.Check className="size-3 stroke-[3]" />
-                      )}
+                      {isDone && <Lucide.Check className="size-3 stroke-3" />}
                     </span>
                     <span>{isDone ? "Completed" : "Mark as done"}</span>
                   </span>
@@ -203,8 +219,8 @@ export function Workflow({ country, tasks }: WorkflowProps) {
             Get notified when the {country.name} roadmap launches
           </h3>
           <p className="text-sm leading-relaxed text-brand-surface/75 lg:text-base">
-            Join the waitlist to receive priority access, dated milestone schedules,
-            and vetted specialist introductions the day we launch.
+            Join the waitlist to receive priority access, dated milestone
+            schedules, and vetted specialist introductions the day we launch.
           </p>
         </div>
 

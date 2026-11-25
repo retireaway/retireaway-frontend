@@ -199,7 +199,7 @@ function Initial({
           name="country"
           className="flex flex-col"
           render={
-            <Select.Root
+            <Select.Root<CountryT>
               modal={false}
               items={COUNTRIES.map((c) => ({
                 label: <div>{c.name}</div>,

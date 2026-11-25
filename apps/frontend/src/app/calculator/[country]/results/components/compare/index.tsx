@@ -1,5 +1,4 @@
 import { Bar } from "react-chartjs-2";
-import type { CountryT } from "#/types/country";
 
 type Props = {
   targetTotalCost: number;

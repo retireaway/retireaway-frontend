@@ -14,18 +14,18 @@ export function Hero({ country, tasks }: HeroProps) {
   const [notifyStatus, setNotifyStatus] = React.useState<
     "idle" | "loading" | "success" | "error"
   >("idle");
-  const [errorMsg, setErrorMsg] = React.useState("");
+  const [errorMessage, setErrorMessage] = React.useState("");
 
-  function handleNotify(event: React.FormEvent<HTMLFormElement>) {
+  function handleNotify(event: React.ChangeEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!isValidEmail(email)) {
       setNotifyStatus("error");
-      setErrorMsg("Please enter a valid email address");
+      setErrorMessage("Please enter a valid email address");
       return;
     }
 
     setNotifyStatus("loading");
-    setErrorMsg("");
+    setErrorMessage("");
 
     setTimeout(() => {
       setNotifyStatus("success");
@@ -67,7 +67,7 @@ export function Hero({ country, tasks }: HeroProps) {
           </p>
 
           {/* Main Action: Notify Feature as Primary CTA */}
-          <div className="w-full max-w-[480px]">
+          <div className="w-full max-w-120">
             {notifyStatus === "success" ? (
               <div className="flex items-center gap-3 rounded-2xl border border-brand-primary/20 bg-brand-primary/10 p-4 text-sm font-medium text-brand-primary">
                 <div className="flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-primary text-brand-surface">
@@ -78,13 +78,14 @@ export function Hero({ country, tasks }: HeroProps) {
                     You're on the priority list!
                   </div>
                   <div className="text-xs text-brand-text-muted">
-                    We'll notify you at <strong>{email}</strong> the moment the complete {country.name} roadmap and visa guides go live.
+                    We'll notify you at <strong>{email}</strong> the moment the
+                    complete {country.name} roadmap and visa guides go live.
                   </div>
                 </div>
               </div>
             ) : (
               <form onSubmit={handleNotify} className="flex flex-col gap-2">
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-1.5 rounded-2xl sm:rounded-full border border-brand-base/20 bg-brand-surface-light p-1 shadow-xs transition-colors focus-within:border-brand-primary focus-within:ring-2 focus-within:ring-brand-primary/10">
+                <div className="flex flex-col items-stretch gap-1.5 rounded-2xl border border-brand-base/20 bg-brand-surface-light p-1 shadow-xs transition-colors focus-within:border-brand-primary focus-within:ring-2 focus-within:ring-brand-primary/10 sm:flex-row sm:items-center sm:rounded-full">
                   <div className="flex flex-1 items-center pl-3">
                     <Lucide.Mail className="size-4 shrink-0 text-brand-text-lighter" />
                     <label htmlFor="country-email-input" className="sr-only">
@@ -94,8 +95,8 @@ export function Hero({ country, tasks }: HeroProps) {
                       id="country-email-input"
                       type="email"
                       value={email}
-                      onChange={(e) => {
-                        setEmail(e.target.value);
+                      onChange={(event) => {
+                        setEmail(event.target.value);
                         if (notifyStatus === "error") setNotifyStatus("idle");
                       }}
                       placeholder={`Enter your email for ${country.name} launch`}
@@ -119,7 +120,7 @@ export function Hero({ country, tasks }: HeroProps) {
                 </div>
                 {notifyStatus === "error" && (
                   <span className="px-3 text-xs text-brand-accent">
-                    {errorMsg}
+                    {errorMessage}
                   </span>
                 )}
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1 px-3 pt-0.5 text-xs text-brand-text-muted">
@@ -157,9 +158,9 @@ export function Hero({ country, tasks }: HeroProps) {
             <img
               className="size-full object-cover object-center opacity-95"
               src={`/images/countries/${country.slug}/${country.slug}.webp`}
-              onError={(e) => {
+              onError={(event) => {
                 // Fallback to general couple photography if country image is absent
-                const target = e.currentTarget;
+                const target = event.currentTarget;
                 if (!target.src.includes("couple.jpg")) {
                   target.src = "/images/couple.jpg";
                 }
@@ -200,7 +201,6 @@ export function Hero({ country, tasks }: HeroProps) {
             <div className="flex flex-col gap-3">
               {sampleTasks.map((task, index) => {
                 const isCompleted = index === 0;
-                const isCurrent = index === 1;
 
                 if (isCompleted) {
                   return (
@@ -214,6 +214,8 @@ export function Hero({ country, tasks }: HeroProps) {
                     </div>
                   );
                 }
+
+                const isCurrent = index === 1;
 
                 if (isCurrent) {
                   return (

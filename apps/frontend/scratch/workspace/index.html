@@ -1,0 +1,3280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RetireAway — Your Retirement Workspace (MVP)</title>
+    <meta
+      property="og:title"
+      content="RetireAway — Your Retirement Workspace"
+    />
+    <meta
+      property="og:description"
+      content="Plan your retirement relocation from first research to settling in."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%231c3b30' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 18v4'/%3E%3Cpath d='m17 18 1.956-11.468'/%3E%3Cpath d='m3 8 7.82-5.615a2 2 0 0 1 2.36 0L21 8'/%3E%3Cpath d='M4 18h16'/%3E%3Cpath d='M7 18 5.044 6.532'/%3E%3Ccircle cx='12' cy='10' r='2'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --font-sans:
+          "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          sans-serif;
+        --font-mono: "JetBrains Mono", monospace;
+        --color-brand-surface: #f8f5ef;
+        --color-brand-surface-light: #fffdf9;
+        --color-brand-base: #14120f;
+        --color-brand-primary: #1c3b30;
+        --color-brand-primary-dark: #132a21;
+        --color-brand-primary-light: #9cc4aa;
+        --color-brand-text: #221e18;
+        --color-brand-text-muted: #5e574e;
+        --color-brand-text-light: #7c7267;
+        --color-brand-text-lighter: #8a8177;
+        --color-brand-accent: #b4442e;
+        --color-brand-border: #cbc4b6;
+        --color-brand-border-soft: #e6e0d5;
+        --color-brand-border-strong: #b3ab9c;
+        --color-brand-tint: #f3efe6;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: var(--font-sans);
+        background-color: var(--color-brand-surface-light);
+        color: var(--color-brand-text);
+        height: 100vh;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        min-width: 1280px;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      button,
+      input {
+        font-family: var(--font-sans);
+      }
+
+      button:focus-visible,
+      input:focus-visible,
+      a:focus-visible,
+      .focusable-row:focus-visible {
+        outline: 2px solid var(--color-brand-accent);
+        outline-offset: 2px;
+      }
+
+      /* MAIN WORKSPACE: ENGINEERING FRAME */
+      .dot-field {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+      }
+
+      .app-body {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-rows: 32px 60px 1fr 32px;
+        grid-template-columns: 32px 1fr 32px;
+        flex: 1;
+        overflow: hidden;
+        background-color: transparent;
+      }
+
+      .cell-gutter.top-left {
+        grid-column: 1;
+        grid-row: 1;
+        border-right: 1px dashed var(--color-brand-border-strong);
+        border-bottom: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .cell-gutter.top-mid {
+        grid-column: 2;
+        grid-row: 1;
+        border-bottom: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .cell-gutter.top-right {
+        grid-column: 3;
+        grid-row: 1;
+        border-left: 1px dashed var(--color-brand-border-strong);
+        border-bottom: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .cell-gutter.bottom-left {
+        grid-column: 1;
+        grid-row: 4;
+        border-right: 1px dashed var(--color-brand-border-strong);
+        border-top: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .cell-gutter.bottom-mid {
+        grid-column: 2;
+        grid-row: 4;
+        border-top: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .cell-gutter.bottom-right {
+        grid-column: 3;
+        grid-row: 4;
+        border-left: 1px dashed var(--color-brand-border-strong);
+        border-top: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .app-topbar {
+        grid-column: 2;
+        grid-row: 2;
+        display: flex;
+        align-items: stretch;
+        border-bottom: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .gutter-col.left {
+        grid-column: 1;
+        grid-row: 2 / 5;
+        border-right: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .gutter-col.right {
+        grid-column: 3;
+        grid-row: 2 / 5;
+        border-left: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .topbar-logo {
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+        border-right: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .topbar-spacer {
+        flex: 1;
+        border-right: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .topbar-nav-item,
+      .topbar-user {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 0 16px;
+        background: none;
+        border: none;
+        font-family: var(--font-mono);
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--color-brand-text-muted);
+        cursor: pointer;
+      }
+
+      .topbar-nav-item + .topbar-nav-item,
+      .topbar-user {
+        border-left: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .brand-logo {
+        font-size: 17px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        line-height: 1;
+        color: var(--color-brand-text);
+        display: flex;
+        align-items: center;
+        gap: 0;
+      }
+
+      .brand-logo-icon {
+        width: 22px;
+        height: 22px;
+        color: var(--color-brand-primary);
+        flex-shrink: 0;
+      }
+
+      .sidebar-explore-btn,
+      .sidebar-heading-btn {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 16px 0;
+        margin: 0;
+        font-family: var(--font-mono);
+        font-size: 14px;
+        font-weight: 500;
+        text-transform: capitalize;
+        letter-spacing: 0.08em;
+        color: var(--color-brand-text-muted);
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .sidebar-explore-btn:hover,
+      .sidebar-heading-btn:hover {
+        color: var(--color-brand-text);
+      }
+
+      /* BREADCRUMB */
+      .breadcrumb {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--color-brand-text-light);
+        margin-bottom: 20px;
+      }
+
+      .crumb {
+        background: none;
+        border: none;
+        padding: 0;
+        font: inherit;
+        color: var(--color-brand-text-light);
+        cursor: pointer;
+      }
+
+      .crumb:hover {
+        color: var(--color-brand-text);
+        text-decoration: underline;
+      }
+
+      .crumb.current {
+        color: var(--color-brand-text);
+        cursor: default;
+      }
+
+      .crumb.current:hover {
+        text-decoration: none;
+      }
+
+      .crumb-sep {
+        color: var(--color-brand-text-lighter);
+      }
+
+      /* COLUMN 2: CENTER WORKSPACE */
+      .workspace {
+        grid-column: 2;
+        grid-row: 3;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        max-width: 960px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        background-color: transparent;
+      }
+
+      .workspace-gap {
+        height: 32px;
+        flex-shrink: 0;
+      }
+
+      .toolbar-row-top {
+        padding: 76px 0 0;
+      }
+
+      .active-stage-banner h1 {
+        font-size: 28px;
+        font-weight: 400;
+        letter-spacing: -0.025em;
+        line-height: 1.1;
+        color: var(--color-brand-text);
+      }
+
+      .active-stage-banner .plan-meta-line {
+        font-family: var(--font-mono);
+        font-size: 13px;
+        color: var(--color-brand-text-muted);
+        margin-top: 16px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .plan-banner-flag {
+        width: 18px;
+        height: 12px;
+        object-fit: cover;
+        border: 1px solid var(--color-brand-border-strong);
+        border-radius: 1px;
+        flex-shrink: 0;
+      }
+
+      .plan-flag {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 1px solid var(--color-brand-border);
+        background-color: var(--color-brand-surface);
+        flex-shrink: 0;
+      }
+
+      .task-meta-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 400px;
+        margin-top: 24px;
+        border: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .meta-cell {
+        padding: 8px 12px;
+        border-right: 1px dashed var(--color-brand-border-strong);
+        border-bottom: 1px dashed var(--color-brand-border-strong);
+        display: flex;
+        align-items: center;
+      }
+
+      .meta-cell:nth-child(3n) {
+        border-right: none;
+      }
+
+      .meta-cell:nth-child(n + 4) {
+        border-bottom: none;
+      }
+
+      .meta-head {
+        font-family: var(--font-mono);
+        font-size: 9px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--color-brand-text-light);
+      }
+
+      .meta-value {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 500;
+        color: var(--color-brand-text-muted);
+        text-transform: capitalize;
+      }
+
+      .meta-status-todo {
+        color: var(--color-brand-text-muted);
+      }
+
+      .meta-status-active {
+        color: var(--color-brand-primary);
+      }
+
+      .meta-status-done {
+        color: var(--color-brand-primary-light);
+      }
+
+      .meta-prio-low {
+        color: var(--color-brand-text-muted);
+      }
+
+      .meta-prio-moderate {
+        color: var(--color-brand-text-light);
+      }
+
+      .meta-prio-high {
+        color: var(--color-brand-accent);
+      }
+
+      .task-header-desc {
+        display: none;
+        margin-top: 32px;
+        font-size: 14px;
+        line-height: 1.65;
+        color: var(--color-brand-text-muted);
+        max-width: 640px;
+      }
+
+      .active-stage-banner.with-row-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 24px;
+      }
+
+      .active-stage-banner.with-row-actions .task-header-actions {
+        margin-top: 0;
+      }
+
+      .banner-main {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .task-sub-actions {
+        display: none;
+        align-items: center;
+        gap: 12px;
+        margin-top: 12px;
+        font-family: var(--font-mono);
+        font-size: 13px;
+      }
+
+      .sub-action {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        background: none;
+        border: none;
+        padding: 0;
+        font: inherit;
+        color: var(--color-brand-text-muted);
+        cursor: pointer;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .sub-action:hover {
+        color: var(--color-brand-text);
+      }
+
+      .sub-action.delete:hover {
+        color: var(--color-brand-accent);
+      }
+
+      .plan-sub-actions-left {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .plan-sub-actions-left .sub-action,
+      .plan-sub-actions-left .sub-action:hover {
+        cursor: default;
+        color: var(--color-brand-text-muted);
+      }
+
+      .explore-placeholder {
+        font-family: var(--font-mono);
+        font-size: 14px;
+        color: var(--color-brand-text-muted);
+      }
+
+      .feature-row {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        padding: 20px 0;
+        border-bottom: 1px solid var(--color-brand-border);
+      }
+
+      .feature-row:last-child {
+        border-bottom: none;
+      }
+
+      .feature-name {
+        font-size: 14.5px;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        color: var(--color-brand-text);
+      }
+
+      .feature-desc {
+        font-size: 12px;
+        color: var(--color-brand-text-muted);
+        line-height: 1.5;
+      }
+
+      .chip-coming-soon {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 500;
+        padding: 3px 8px;
+        border-radius: 9999px;
+        border: 1px solid var(--color-brand-accent);
+        color: var(--color-brand-accent);
+        background-color: rgba(180, 68, 46, 0.1);
+        text-transform: capitalize;
+      }
+
+      .task-header-actions {
+        display: none;
+        justify-content: flex-start;
+        gap: 10px;
+        margin-top: 32px;
+      }
+
+      /* WORKSPACE CONTENT SCROLL AREA */
+      .workspace-body {
+        flex: 1;
+        overflow-y: auto;
+        padding-bottom: 26px;
+        background-color: transparent;
+        scrollbar-width: none;
+      }
+
+      .workspace-body::-webkit-scrollbar {
+        display: none;
+      }
+
+      /* CHECKLIST VIEW */
+      .task-list {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .stage-group-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 2px;
+        margin-top: 64px;
+        margin-bottom: 14px;
+      }
+
+      .stage-group-header:first-child {
+        margin-top: 0;
+      }
+
+      .stage-group-title {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--color-brand-text);
+      }
+
+      .stage-group-meta {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        color: var(--color-brand-text-light);
+      }
+
+      .stage-group-right {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .header-dot {
+        color: var(--color-brand-text-lighter);
+      }
+
+      .see-all-tasks-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        background: none;
+        border: none;
+        padding: 0;
+        font-family: var(--font-sans);
+        font-size: 12px;
+        line-height: 1;
+        font-weight: 500;
+        color: var(--color-brand-text-muted);
+        cursor: pointer;
+      }
+
+      .see-all-tasks-link svg {
+        display: block;
+      }
+
+      .see-all-tasks-link:hover {
+        color: var(--color-brand-text);
+      }
+
+      .task-card {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        background-color: transparent;
+        border: none;
+        border-bottom: 1px solid var(--color-brand-border);
+        border-radius: 0;
+        cursor: pointer;
+      }
+
+      .task-checkbox-wrap {
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+      }
+
+      .task-checkbox {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 16px;
+        height: 16px;
+        border: 1.5px solid var(--color-brand-border-strong);
+        border-radius: 50%;
+        background-color: var(--color-brand-surface-light);
+        cursor: default;
+        position: relative;
+        margin: 0;
+        flex-shrink: 0;
+      }
+
+      .task-checkbox:checked {
+        background-color: var(--color-brand-accent);
+        border-color: var(--color-brand-accent);
+      }
+
+      .task-card-title {
+        font-size: 14.5px;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        color: var(--color-brand-text);
+      }
+
+      .task-arrow {
+        margin-left: 12px;
+        flex-shrink: 0;
+        width: 16px;
+        height: 16px;
+        color: var(--color-brand-text-lighter);
+      }
+
+      .plan-row-counts {
+        margin-left: auto;
+        flex-shrink: 0;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--color-brand-text-muted);
+      }
+
+      .count-dot {
+        color: var(--color-brand-text-lighter);
+        margin: 0 6px;
+      }
+
+      .task-priority-chip {
+        margin-left: auto;
+        flex-shrink: 0;
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 500;
+        padding: 3px 8px;
+        border-radius: 9999px;
+        border: 1px solid var(--color-brand-border);
+        color: var(--color-brand-text-muted);
+        background-color: transparent;
+        text-transform: capitalize;
+      }
+
+      .task-priority-chip.prio-active {
+        border-color: var(--color-brand-primary);
+        color: var(--color-brand-primary);
+        background-color: rgba(28, 59, 48, 0.07);
+      }
+
+      .task-priority-chip.prio-low {
+        border-color: var(--color-brand-border-strong);
+        color: var(--color-brand-text-muted);
+        background-color: transparent;
+      }
+
+      .task-priority-chip.prio-moderate {
+        border-color: var(--color-brand-border-strong);
+        color: var(--color-brand-text-muted);
+        background-color: var(--color-brand-tint);
+      }
+
+      .task-priority-chip.prio-high {
+        border-color: var(--color-brand-accent);
+        color: var(--color-brand-accent);
+        background-color: rgba(180, 68, 46, 0.08);
+      }
+
+      .task-priority-chip.prio-done {
+        border-color: var(--color-brand-primary-light);
+        background-color: var(--color-brand-primary-light);
+        color: var(--color-brand-primary-dark);
+      }
+
+      .task-card.completed .task-card-title {
+        text-decoration: line-through;
+        color: var(--color-brand-text-light);
+      }
+
+      /* TASK PAGE */
+      .task-page {
+        max-width: 720px;
+      }
+
+      .drawer-stage-tag {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--color-brand-text-light);
+      }
+
+      .btn-toggle-complete {
+        height: 34px;
+        padding: 0 14px;
+        border-radius: 9999px;
+        background-color: var(--color-brand-primary);
+        border: 1px solid var(--color-brand-primary);
+        color: #ffffff;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        cursor: pointer;
+        flex-shrink: 0;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        transition: opacity 0.15s ease;
+      }
+
+      .btn-toggle-complete:hover {
+        opacity: 0.9;
+      }
+
+      .btn-mark-complete {
+        background-color: var(--color-brand-surface-light);
+        border: 1px dashed var(--color-brand-border-strong);
+        color: var(--color-brand-text-muted);
+      }
+
+      .btn-toggle-complete.is-completed {
+        background-color: rgba(156, 196, 170, 0.35);
+        border: 1px solid var(--color-brand-primary-light);
+        color: var(--color-brand-primary-dark);
+      }
+
+      .btn-start-task {
+        background-color: var(--color-brand-accent);
+        border-color: var(--color-brand-accent);
+      }
+
+      .btn-toggle-complete:disabled {
+        cursor: default;
+        opacity: 1;
+      }
+
+      .drawer-section-heading {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--color-brand-text-light);
+        margin: 16px 0 8px;
+        padding-top: 36px;
+        border-top: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .vendors-list {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .vendor-card {
+        background-color: transparent;
+        border: none;
+        border-bottom: 1px solid var(--color-brand-border);
+        border-radius: 0;
+        padding: 16px 2px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .vendor-card:last-child {
+        border-bottom: none;
+      }
+
+      .vendor-card-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .vendor-name {
+        font-size: 13.5px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--color-brand-text);
+      }
+
+      .vendor-tag {
+        display: inline-block;
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 500;
+        padding: 3px 8px;
+        border-radius: 9999px;
+        border: 1px solid var(--color-brand-border);
+        color: var(--color-brand-text-muted);
+        background-color: transparent;
+        white-space: nowrap;
+        text-transform: capitalize;
+      }
+
+      .vendor-desc {
+        font-size: 12px;
+        color: var(--color-brand-text-muted);
+        line-height: 1.55;
+      }
+
+      /* TASK EDIT FORM */
+      .task-edit-form {
+        max-width: 640px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .edit-label {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--color-brand-text-light);
+        margin-top: 28px;
+      }
+
+      .edit-label:first-child {
+        margin-top: 0;
+      }
+
+      .edit-input {
+        width: 100%;
+        margin-top: 12px;
+        padding: 12px;
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: var(--color-brand-text);
+        background-color: var(--color-brand-surface-light);
+        border: 1px dashed var(--color-brand-border-strong);
+        border-radius: 6px;
+      }
+
+      .edit-input:focus {
+        outline: 2px solid var(--color-brand-accent);
+        outline-offset: 1px;
+      }
+
+      .edit-textarea {
+        resize: vertical;
+        min-height: 130px;
+        line-height: 1.55;
+      }
+
+      .edit-fieldset {
+        border: none;
+        padding: 0;
+        margin: 28px 0 0;
+      }
+
+      .radio-group {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        margin-top: 12px;
+      }
+
+      .radio-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        color: var(--color-brand-text);
+        cursor: pointer;
+      }
+
+      .radio-row input {
+        width: 15px;
+        height: 15px;
+        accent-color: var(--color-brand-accent);
+        cursor: pointer;
+      }
+
+      .edit-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-top: 48px;
+        padding-top: 32px;
+        border-top: 1px dashed var(--color-brand-border-strong);
+      }
+
+      .btn-edit-cancel {
+        height: 36px;
+        padding: 0 18px;
+        border-radius: 9999px;
+        background-color: var(--color-brand-surface-light);
+        border: 1px solid var(--color-brand-border-soft);
+        color: var(--color-brand-text-muted);
+        font-size: 12.5px;
+        font-weight: 500;
+        cursor: pointer;
+      }
+
+      .edit-actions .btn-toggle-complete {
+        height: 36px;
+        padding: 0 18px;
+        font-size: 12.5px;
+      }
+
+      .btn-edit-cancel:hover {
+        border-color: var(--color-brand-border-strong);
+        color: var(--color-brand-text);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas class="dot-field" id="dotField" aria-hidden="true"></canvas>
+    <!-- MAIN WORKSPACE -->
+    <div class="app-body">
+      <div class="cell-gutter top-left"></div>
+      <div class="cell-gutter top-mid"></div>
+      <div class="cell-gutter top-right"></div>
+      <header class="app-topbar">
+        <div class="topbar-logo">
+          <div class="brand-logo">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="brand-logo-icon"
+              aria-hidden="true"
+            >
+              <path d="M16 7h.01" />
+              <path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20" />
+              <path d="m20 7 2 .5-2 .5" />
+              <path d="M10 18v3" />
+              <path d="M14 17.75V21" />
+              <path d="M7 18a6 6 0 0 0 3.84-10.61" />
+            </svg>
+            RetireAway
+          </div>
+        </div>
+        <div class="topbar-spacer"></div>
+
+        <button type="button" class="topbar-nav-item" id="seeAllPlansBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M16 4h2a2 2 0 0 1 2 2v2" />
+            <path
+              d="M21.34 15.664a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+            />
+            <path d="M8 22H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+            <rect x="8" y="2" width="8" height="4" rx="1" />
+          </svg>
+          Plans
+        </button>
+        <button type="button" class="topbar-nav-item" id="exploreBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44"
+            />
+            <path d="m13.56 11.747 4.332-.924" />
+            <path d="m16 21-3.105-6.21" />
+            <path
+              d="M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z"
+            />
+            <path d="m6.158 8.633 1.114 4.456" />
+            <path d="m8 21 3.105-6.21" />
+            <circle cx="12" cy="13" r="2" />
+          </svg>
+          Explore
+        </button>
+        <button type="button" class="topbar-nav-item" id="personaBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+            />
+            <path d="M20 2v4" />
+            <path d="M22 4h-4" />
+            <circle cx="4" cy="20" r="2" />
+          </svg>
+          Persona
+        </button>
+        <button type="button" class="topbar-nav-item" id="profileBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="13"
+            height="13"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+            />
+            <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+            <path d="M16 22a4 4 0 0 0-8 0" />
+            <circle cx="12" cy="15" r="3" />
+          </svg>
+          Profile
+        </button>
+        <div class="topbar-user" id="userBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="8" r="5" />
+            <path d="M20 21a8 8 0 0 0-16 0" />
+          </svg>
+          <span>John Doe</span>
+        </div>
+      </header>
+
+      <div class="gutter-col left"></div>
+
+      <!-- CENTER WORKSPACE: CHECKLIST -->
+      <main class="workspace">
+        <div class="toolbar-row-top">
+          <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb"></nav>
+          <div class="active-stage-banner" id="activeStageBanner">
+            <div class="banner-main">
+              <h1 id="workspacePlanTitle">My Bangkok Years</h1>
+              <div class="task-sub-actions" id="taskSubActions"></div>
+              <div id="workspacePlanDesc" class="plan-meta-line">Thailand</div>
+              <div class="task-header-desc" id="workspaceTaskDesc"></div>
+            </div>
+            <div class="task-header-actions" id="workspaceTaskActions"></div>
+          </div>
+        </div>
+
+        <div class="workspace-gap"></div>
+        <div class="workspace-body" id="workspaceContent"></div>
+      </main>
+
+      <div class="gutter-col right"></div>
+      <div class="cell-gutter bottom-left"></div>
+      <div class="cell-gutter bottom-mid"></div>
+      <div class="cell-gutter bottom-right"></div>
+    </div>
+
+    <script>
+      /*************************************************************************
+       * 1. NORMATIVE STAGE DEFINITIONS (Aligned with PLANNER.md)
+       *************************************************************************/
+      const STAGES = [
+        {
+          id: "stage-01",
+          name: "Define",
+          description: "Explore Your Retirement Options",
+        },
+        {
+          id: "stage-02",
+          name: "Prepare",
+          description: "Plan Your Retirement",
+        },
+        {
+          id: "stage-03",
+          name: "Move",
+          description: "Make Your Retirement Happen",
+        },
+        {
+          id: "stage-04",
+          name: "Settle",
+          description: "Build Your New Life",
+        },
+      ];
+
+      /*************************************************************************
+       * 2. SEED DATASET: 34 RETIREMENT TASKS
+       *************************************************************************/
+      const INITIAL_TASKS = [
+        {
+          id: "2afd6076-f14d-4efe-8040-90ce18cbc487",
+          createdAt: "2025-02-01T09:00:00.000Z",
+          stage: "stage-01",
+          name: "Complete Retirement Profile",
+          description:
+            "Build a single profile of your goals, budget, health needs, and lifestyle preferences. Use this profile to guide every decision in the later phases. Revisit it whenever a task changes your plans. A clear profile keeps later trade-offs simple.",
+          completed: false,
+          vendors: [
+            {
+              name: "RetireRight Profile Studio",
+              tag: "Assessment",
+              description:
+                "A structured online workbook that turns your retirement goals into a clear personal profile.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "dfdbc026-d08e-4749-ae5e-9d819b934dcd",
+          createdAt: "2025-02-02T09:00:00.000Z",
+          stage: "stage-01",
+          name: "Identify Preferred Destinations",
+          description:
+            "List the regions and lifestyles that appeal to you. Score each one against your climate, budget, and lifestyle preferences. Think about how you want a typical day to look. Include at least one destination you have not visited before.",
+          completed: false,
+          vendors: [
+            {
+              name: "Wanderly Destination Guides",
+              tag: "Research",
+              description:
+                "Destination guides that summarise climate, cost of living, healthcare quality, and expat community size for popular retirement locations.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "709fdde3-9a31-4491-badd-c3b6dcbabfa2",
+          createdAt: "2025-02-03T09:00:00.000Z",
+          stage: "stage-01",
+          name: "Research and Compare Destinations",
+          description:
+            "Compare your candidate destinations side by side. Record costs, healthcare quality, safety, and lifestyle fit for each one. Note the trade-offs you are willing to accept. Rank the list before you move on to shortlisting.",
+          completed: false,
+          vendors: [
+            {
+              name: "LivingCost Atlas",
+              tag: "Cost Data",
+              description:
+                "A comparison tool that benchmarks rent, groceries, transport, and healthcare costs across cities worldwide.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "450805ac-1a44-42db-b0ed-b4e26a82a8e6",
+          createdAt: "2025-02-04T09:00:00.000Z",
+          stage: "stage-01",
+          name: "Shortlist Destinations",
+          description:
+            "Cut the full list down to two or three strong candidates. Mark each one for a preview trip in the next phase. Drop any destination that fails a must-have test. Keep the shortlist small so the next phase stays focused.",
+          completed: false,
+          vendors: [
+            {
+              name: "Horizon Retirement Coaching",
+              tag: "Advisory",
+              description:
+                "A coaching service that reviews your shortlist and checks each destination against your personal priorities.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "d0ca641b-4530-4730-8ac8-73cc9f78ce71",
+          createdAt: "2025-02-05T09:00:00.000Z",
+          stage: "stage-02",
+          name: "Estimate Monthly Living Costs",
+          description:
+            "Build a monthly budget for each shortlisted destination. Include housing, food, transport, healthcare, and leisure. Add a buffer for irregular costs such as insurance renewals and flights. Compare the total against your expected income.",
+          completed: false,
+          vendors: [
+            {
+              name: "LivingCost Atlas",
+              tag: "Cost Data",
+              description:
+                "A comparison tool that benchmarks rent, groceries, transport, and healthcare costs across cities worldwide.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "4b08501b-8fde-4c9f-bcd3-7c603a8271b9",
+          createdAt: "2025-02-06T09:00:00.000Z",
+          stage: "stage-02",
+          name: "Research Residency and Visa Requirements",
+          description:
+            "Find the visa and residency rules for each destination. Record the age, income, and savings thresholds that apply to you. Check how long each permit lasts and what renewal requires. Mark any rule you cannot meet today.",
+          completed: false,
+          vendors: [
+            {
+              name: "VisaPath Consulting",
+              tag: "Visas",
+              description:
+                "An advisory desk that explains visa categories, financial thresholds, and application timelines for retirement destinations.",
+            },
+          ],
+          status: "todo",
+          priority: "high",
+        },
+        {
+          id: "e9fcedf7-748c-49ec-8f14-728da7ab4a03",
+          createdAt: "2025-02-07T09:00:00.000Z",
+          stage: "stage-02",
+          name: "Review Tax Implications",
+          description:
+            "Check how your pensions and savings are taxed at home and abroad. Confirm whether a double tax treaty protects you. Ask about filing duties in both countries after you move. Keep a copy of every written answer.",
+          completed: false,
+          vendors: [
+            {
+              name: "CrossBorder Tax Desk",
+              tag: "Tax",
+              description:
+                "A tax service that reviews cross-border pension taxation and double tax treaties for retiring expats.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "bc017eb6-8ace-4eb5-ae26-2d4ec7e99f44",
+          createdAt: "2025-02-08T09:00:00.000Z",
+          stage: "stage-02",
+          name: "Research Housing Options",
+          description:
+            "Compare rental and purchase options in each destination. Note typical lease terms, deposits, and utility costs. Check what furnished and unfurnished units include. Save examples of what your budget buys.",
+          completed: false,
+          vendors: [
+            {
+              name: "NestFinder Property Portal",
+              tag: "Property",
+              description:
+                "A property portal with verified rental and purchase listings, price heatmaps, and neighbourhood guides.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "27b9c8b1-f1f8-4744-98e4-af955ef0d8b6",
+          createdAt: "2025-02-09T09:00:00.000Z",
+          stage: "stage-02",
+          name: "Set Retirement Amount Target and Timeline",
+          description:
+            "Set the savings total and the date you want to reach before you move. Review the target against your projected costs. Add a safety margin for currency moves and inflation. Write the number somewhere you will see it.",
+          completed: false,
+          vendors: [
+            {
+              name: "GoalCraft Financial Planner",
+              tag: "Planning",
+              description:
+                "A planning tool that builds savings targets and milestone dates from your expected retirement budget.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "b79a5f7d-b6c4-49df-8a0a-f05160dd99c9",
+          createdAt: "2025-02-10T09:00:00.000Z",
+          stage: "stage-02",
+          name: "Research Banking Options",
+          description:
+            "Compare banks in your destination and at home. Check fees, currency transfer costs, and account access from abroad. Confirm how you will move money between the two countries. Keep a backup provider in mind.",
+          completed: false,
+          vendors: [
+            {
+              name: "GlobalBank Connect",
+              tag: "Banking",
+              description:
+                "A banking comparison service that rates international accounts, transfer fees, and ATM access for retirees.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "881a922a-9d3a-4d3e-94d7-dac6aaaf8f6b",
+          createdAt: "2025-02-11T09:00:00.000Z",
+          stage: "stage-02",
+          name: "Plan an Exploratory Trip",
+          description:
+            "Book a preview trip to your top destination. Stay long enough to test daily life, not just the tourist sights. Use the trip to check neighbourhoods, transport, and grocery costs. Take notes on what surprised you.",
+          completed: false,
+          vendors: [
+            {
+              name: "TripScout Journeys",
+              tag: "Travel",
+              description:
+                "A travel desk that arranges longer-stay preview trips, including apartments and neighbourhood tours.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "9faedacb-ea16-4fca-8aa7-d73a9e5746f8",
+          createdAt: "2025-02-12T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Apply for the Appropriate Visa or Residency Permit",
+          description:
+            "Submit your visa or residency application. Track each required form, fee, and deadline until you receive approval. Keep copies of everything you send. Build in extra weeks for requests that come back with questions.",
+          completed: false,
+          vendors: [
+            {
+              name: "VisaPath Consulting",
+              tag: "Visas",
+              description:
+                "An advisory desk that explains visa categories, financial thresholds, and application timelines for retirement destinations.",
+            },
+          ],
+          status: "todo",
+          priority: "high",
+        },
+        {
+          id: "aef9e2ad-8645-46ae-a4ef-c47f160e052e",
+          createdAt: "2025-02-13T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Gather and Legalise Required Documents",
+          description:
+            "Collect every document the visa process requires. Get each one notarised, legalised, or apostilled where needed. Order certified translations early. Store digital copies in more than one place.",
+          completed: false,
+          vendors: [
+            {
+              name: "DocuLegal Express",
+              tag: "Documents",
+              description:
+                "A document service that handles notarisation, apostilles, and certified translations for visa applications.",
+            },
+          ],
+          status: "todo",
+          priority: "high",
+        },
+        {
+          id: "6a729240-de15-40ea-8926-8bae9300bc26",
+          createdAt: "2025-02-14T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Finalise Pension and Retirement Income Arrangements",
+          description:
+            "Confirm how each pension and income source pays out from abroad. Set up the payment schedule and tax withholding. Check that your banks accept overseas accounts. Test one small payment before you rely on the setup.",
+          completed: false,
+          vendors: [
+            {
+              name: "PensionBridge Services",
+              tag: "Pensions",
+              description:
+                "A service that manages cross-border pension payments, withholding rates, and direct deposit setup.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "cd536925-f049-463d-a01b-8471ae505f88",
+          createdAt: "2025-02-15T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Arrange Suitable Health Insurance Coverage",
+          description:
+            "Choose a health plan that covers you in your destination. Confirm the hospital network, evacuation cover, and premium costs. Check waiting periods for existing conditions. Keep the policy documents with your travel file.",
+          completed: false,
+          vendors: [
+            {
+              name: "MediCover International",
+              tag: "Insurance",
+              description:
+                "An insurance broker that compares international health plans, hospital networks, and evacuation cover.",
+            },
+          ],
+          status: "todo",
+          priority: "high",
+        },
+        {
+          id: "fe34b9a2-a972-4a90-8382-f7b6025ba4a7",
+          createdAt: "2025-02-16T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Secure Temporary or Long-Term Accommodation",
+          description:
+            "Book temporary housing for your arrival and shortlist long-term rentals. Sign leases only after you inspect in person. Check water pressure, air conditioning, and internet before you commit. Agree the deposit terms in writing.",
+          completed: false,
+          vendors: [
+            {
+              name: "StayWell Housing",
+              tag: "Housing",
+              description:
+                "A booking service for furnished short-stay apartments with utilities and internet included.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "b52992c5-6086-4319-9eee-b21549b32b26",
+          createdAt: "2025-02-17T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Book Flights and Transportation",
+          description:
+            "Book your one-way flight and any internal transport. Confirm baggage allowances for your personal items. Choose flexible fares where the date may move. Arrange transport from the airport to your first address.",
+          completed: false,
+          vendors: [
+            {
+              name: "AirVoyage Booking Desk",
+              tag: "Flights",
+              description:
+                "A booking desk that finds direct routes, flexible dates, and extra baggage options for relocation travel.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "4afd90fd-4ba2-427e-a318-4aeb1f31c28c",
+          createdAt: "2025-02-18T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Organise Shipping, Storage, or Sale of Belongings",
+          description:
+            "Decide what to ship, store, or sell. Book the mover and transit insurance before you pack. Photograph valuable items and note their condition. Allow extra time for customs at the destination.",
+          completed: false,
+          vendors: [
+            {
+              name: "ReloBox Shipping",
+              tag: "Moving",
+              description:
+                "A moving company that quotes door-to-door shipping, storage, and transit insurance for household goods.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "7f414e32-91cf-46f7-8a5e-39343c6b048b",
+          createdAt: "2025-02-19T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Make Arrangements for Pets, if Applicable",
+          description:
+            "Check the import rules for your pets. Book the vaccinations, certificates, and transport crate in time. Ask your vet about sedatives for long flights. Keep the paperwork in your carry-on bag.",
+          completed: false,
+          vendors: [
+            {
+              name: "PetJourney Relocation",
+              tag: "Pets",
+              description:
+                "A pet relocation service that manages health certificates, import permits, and crate bookings.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "0340ede4-4c08-4bc4-8485-eac6a2950477",
+          createdAt: "2025-02-20T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Close, Transfer, or Update Utilities and Subscriptions",
+          description:
+            "Close or transfer your home utilities and subscriptions. Cancel the services you no longer need and keep the rest. Take final meter readings on moving day. Update billing addresses before you leave.",
+          completed: false,
+          vendors: [
+            {
+              name: "SubsShift Concierge",
+              tag: "Utilities",
+              description:
+                "A concierge that closes, transfers, or downgrades utility and subscription accounts on your behalf.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "c0df6dbb-9e2d-4f11-9afe-2618c1e73692",
+          createdAt: "2025-02-21T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Notify Relevant Banks, Authorities, and Service Providers",
+          description:
+            "Tell your banks, pension providers, and government offices about your move. Update your address and travel notices. Confirm that cards and accounts will work abroad. Record whom you contacted and when.",
+          completed: false,
+          vendors: [
+            {
+              name: "NotifyAll Service Hub",
+              tag: "Address",
+              description:
+                "A service that files address changes and travel notices with banks, insurers, and government offices.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "dec49500-efeb-4b75-9431-9aee8077ef40",
+          createdAt: "2025-02-22T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Arrange Access to Prescriptions and Medical Records",
+          description:
+            "Get copies of your medical records and prescriptions. Confirm your medications are available at your destination. Ask your doctor for a supply that covers the first months. Note the local brand names.",
+          completed: false,
+          vendors: [
+            {
+              name: "PharmaPass Records",
+              tag: "Medical",
+              description:
+                "A service that digitises your medical records and checks medication availability in your destination country.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "2add5111-7df1-4f6b-afef-49e9a40b555b",
+          createdAt: "2025-02-23T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Prepare Essential Documents and Emergency Contacts",
+          description:
+            "Assemble a folder of passport, visa, insurance, and medical documents. Add emergency contacts for home and your destination. Share a copy with someone you trust. Keep a printed set separate from your devices.",
+          completed: false,
+          vendors: [
+            {
+              name: "SafeDocs Vault",
+              tag: "Storage",
+              description:
+                "A secure vault that stores encrypted copies of your documents and shares them with trusted contacts.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "c0e79fb0-f5a1-4210-a2b5-e31a7da84687",
+          createdAt: "2025-02-24T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Set Up International Payment and Currency Arrangements",
+          description:
+            "Set up a payment account that handles your home and destination currencies. Schedule transfers and watch exchange rates. Keep enough local currency for the first month. Note the fees you actually pay.",
+          completed: false,
+          vendors: [
+            {
+              name: "FXFlow Currency Desk",
+              tag: "Currency",
+              description:
+                "A currency desk that sets up multi-currency accounts and scheduled transfers at fixed exchange rates.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "c0db2055-9ec0-46d4-b905-73b2223e8ea0",
+          createdAt: "2025-02-25T09:00:00.000Z",
+          stage: "stage-03",
+          name: "Complete Departure and Arrival Logistics",
+          description:
+            "Close out your home on departure day and plan your first days after arrival. Confirm airport pickup and initial transport. Pack your documents, medications, and chargers in hand luggage. Write your first-night address down on paper.",
+          completed: false,
+          vendors: [
+            {
+              name: "ArriveEase Logistics",
+              tag: "Arrival",
+              description:
+                "A logistics service that arranges airport pickup, first-night accommodation, and transport to your new home.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "6846eb01-ae21-4818-b024-fbd692c1d773",
+          createdAt: "2025-02-26T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Complete Local Residency Registration Requirements",
+          description:
+            "Register your address and residence with the local authorities. Complete every step before the legal deadline. Keep the receipt and any certificate in your document folder. Ask what renewal requires.",
+          completed: false,
+          vendors: [
+            {
+              name: "RegistrarLocal Concierge",
+              tag: "Registration",
+              description:
+                "A concierge that files address registrations and residence permits with local authorities.",
+            },
+          ],
+          status: "todo",
+          priority: "high",
+        },
+        {
+          id: "c25889b8-3eda-41c4-9bdb-fc6cf106adbc",
+          createdAt: "2025-02-27T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Open and Activate Local Banking Services",
+          description:
+            "Open a local bank account and activate online banking. Order a debit card and set up local bill payments. Test a transfer from your home account. Learn the daily withdrawal limits.",
+          completed: false,
+          vendors: [
+            {
+              name: "MetroBank Global",
+              tag: "Banking",
+              description:
+                "A bank with expat accounts that offers same-week activation, debit cards, and English-speaking support.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "f0f59586-fc38-4653-9531-bde1fe1bab42",
+          createdAt: "2025-02-28T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Set Up Mobile, Internet, and Household Utilities",
+          description:
+            "Connect your phone, internet, water, and power. Register each utility under your name and new address. Save the customer service numbers. Set reminders for the first bills.",
+          completed: false,
+          vendors: [
+            {
+              name: "ConnectHome Telecoms",
+              tag: "Utilities",
+              description:
+                "A setup service that activates mobile plans, fibre internet, and utility accounts in one visit.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "cf59ba4a-6bf1-487a-af7b-e70cfe1f3975",
+          createdAt: "2025-03-01T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Register with Local Healthcare Providers",
+          description:
+            "Register with a local clinic and hospital. Transfer your records and confirm your insurance is accepted. Book a first check-up to meet your doctor. Keep the emergency number in your phone.",
+          completed: false,
+          vendors: [
+            {
+              name: "CarePoint Clinics",
+              tag: "Healthcare",
+              description:
+                "A clinic network with English-speaking doctors that registers new residents and accepts international insurance.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+        {
+          id: "35cbe306-911d-4891-964b-6882b769e092",
+          createdAt: "2025-03-02T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Arrange Local Transport or Driving Requirements",
+          description:
+            "Sort out your daily transport. Convert your driving licence or get a local one, and learn the public transport routes. Check the rules for carrying a licence. Keep a card with your address for taxi rides.",
+          completed: false,
+          vendors: [
+            {
+              name: "DriveLocal Licensing",
+              tag: "Licensing",
+              description:
+                "A service that converts foreign driving licences and arranges local driving tests.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "26fcb0f2-9881-4d4d-9c6e-0214cca869a0",
+          createdAt: "2025-03-03T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Familiarise Yourself with the Neighbourhood",
+          description:
+            "Walk your new area to find the shops, transport stops, and services you need. Meet your building staff and neighbours. Note the quiet hours and the busiest streets. Build a short list of go-to places.",
+          completed: false,
+          vendors: [
+            {
+              name: "WelcomeWalk Guides",
+              tag: "Tours",
+              description:
+                "Guided walking tours that show new residents the shops, transport, and services in their area.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "6801c1ac-ad00-4c3a-a876-522996d4abcc",
+          createdAt: "2025-03-04T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Join Clubs, Communities, and Social Groups",
+          description:
+            "Join the local clubs and expat groups that match your interests. Build a social routine in your first months. Attend a few events before you commit to one group. Stay in touch with people you meet.",
+          completed: false,
+          vendors: [
+            {
+              name: "ClubCircle Communities",
+              tag: "Social",
+              description:
+                "A directory of clubs, hobby groups, and expat meetups with details on how to join each one.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "e610b1aa-18c2-4a3b-93c5-27df980f5ff2",
+          createdAt: "2025-03-05T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Track Actual Expenses Against Your Retirement Budget",
+          description:
+            "Record your monthly spending and compare it with your planned budget. Adjust the plan where reality differs. Watch for one-off costs that repeat. Review the numbers at the same time each month.",
+          completed: false,
+          vendors: [
+            {
+              name: "LedgerLife Budget Tracker",
+              tag: "Budgeting",
+              description:
+                "A budgeting app that imports bank transactions and compares actual spending with your retirement plan.",
+            },
+          ],
+          status: "todo",
+          priority: "low",
+        },
+        {
+          id: "16a18fee-ef90-4b09-84be-b5f653f883b6",
+          createdAt: "2025-03-06T09:00:00.000Z",
+          stage: "stage-04",
+          name: "Review Healthcare, Insurance, and Financial Arrangements",
+          description:
+            "Review your health cover, insurance, and finances after the first months. Renew or adjust plans before their deadlines. Check exchange rates and transfer fees again. Make one change at a time.",
+          completed: false,
+          vendors: [
+            {
+              name: "PlanGuard Annual Review",
+              tag: "Review",
+              description:
+                "An annual review service that checks your insurance, pensions, and budget and flags expiring cover.",
+            },
+          ],
+          status: "todo",
+          priority: "moderate",
+        },
+      ];
+
+      /*************************************************************************
+       * 3. PLAN RECORDS (DEMO)
+       *************************************************************************/
+      const PLANS = [
+        {
+          id: "835df265-5041-4e29-bf62-51948ef04183",
+          createdAt: "2025-01-01T09:00:00.000Z",
+          name: "My Bangkok Years",
+          country: "Thailand",
+          flagCode: "th",
+          tasks: JSON.parse(JSON.stringify(INITIAL_TASKS)),
+        },
+        {
+          id: "effbc34e-691d-48d8-8ef6-28930d895207",
+          createdAt: "2025-01-05T09:00:00.000Z",
+          name: "Panama Adventure",
+          country: "Panama",
+          flagCode: "pa",
+          tasks: JSON.parse(JSON.stringify(INITIAL_TASKS)),
+        },
+        {
+          id: "5d5ada09-1a52-4079-adbf-e20f01f33179",
+          createdAt: "2025-01-10T09:00:00.000Z",
+          name: "The Algarve Plan",
+          country: "Portugal",
+          flagCode: "pt",
+          tasks: JSON.parse(JSON.stringify(INITIAL_TASKS)),
+        },
+        {
+          id: "370f6889-661f-423e-9c3e-00c7682212f2",
+          createdAt: "2025-01-15T09:00:00.000Z",
+          name: "Our Spanish Life",
+          country: "Spain",
+          flagCode: "es",
+          tasks: JSON.parse(JSON.stringify(INITIAL_TASKS)),
+        },
+      ];
+
+      /*************************************************************************
+       * 4. APPLICATION STATE & STORAGE INITIALIZATION
+       *************************************************************************/
+      const STORAGE_KEY = "retireaway_completed_v4";
+
+      const state = {
+        plans: JSON.parse(JSON.stringify(PLANS)),
+        activePlanId: PLANS[0].id,
+        selectedTaskId: PLANS[0].tasks[0].id,
+        stageId: null,
+        view: "plans", // "plans" | "plan" | "stage" | "task" | "edit" | "create" | "edit-plan" | "explore" | "persona" | "profile" | "account"
+      };
+
+      function loadSavedState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            state.plans.forEach((plan) => {
+              const planMap = parsed[plan.id];
+              if (planMap && typeof planMap === "object") {
+                plan.tasks.forEach((task) => {
+                  const stored = planMap[task.id];
+                  if (stored && typeof stored === "object") {
+                    if (typeof stored.completed === "boolean") {
+                      task.completed = stored.completed;
+                    }
+                    if (typeof stored.status === "string") {
+                      task.status = stored.status;
+                    }
+                  } else if (typeof stored === "boolean") {
+                    // Older format: only completion was stored
+                    task.completed = stored;
+                    task.status = stored ? "done" : "todo";
+                  }
+                });
+              }
+            });
+          }
+        } catch (e) {
+          // Fallback silently to default seed state if localStorage is blocked
+        }
+      }
+
+      function saveCompletionState() {
+        try {
+          const map = {};
+          state.plans.forEach((plan) => {
+            const planMap = {};
+            plan.tasks.forEach((task) => {
+              planMap[task.id] = {
+                completed: Boolean(task.completed),
+                status: task.status,
+              };
+            });
+            map[plan.id] = planMap;
+          });
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+        } catch (e) {
+          // Ignore storage write errors in restricted browsing modes
+        }
+      }
+
+      /*************************************************************************
+       * 5. HELPER UTILITIES
+       *************************************************************************/
+      function getStageObject(stageId) {
+        return STAGES.find((s) => s.id === stageId);
+      }
+
+      function getActivePlan() {
+        return (
+          state.plans.find((p) => p.id === state.activePlanId) || state.plans[0]
+        );
+      }
+
+      function byNewest(a, b) {
+        return String(b.createdAt || "").localeCompare(
+          String(a.createdAt || ""),
+        );
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function uid() {
+        if (window.crypto && typeof window.crypto.randomUUID === "function") {
+          return window.crypto.randomUUID();
+        }
+        return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (c) => {
+          const r = (Math.random() * 16) | 0;
+          const v = c === "x" ? r : (r & 0x3) | 0x8;
+          return v.toString(16);
+        });
+      }
+
+      /*************************************************************************
+       * 6. RENDER FUNCTIONS
+       *************************************************************************/
+      function renderBreadcrumb() {
+        const container = document.getElementById("breadcrumb");
+        const plan = getActivePlan();
+        let task = null;
+        let stage = null;
+
+        if (state.view === "task" || state.view === "edit") {
+          task =
+            plan.tasks.find((t) => t.id === state.selectedTaskId) ||
+            plan.tasks[0];
+          if (task) stage = getStageObject(task.stage);
+        } else if (state.view === "stage" || state.view === "create") {
+          stage = getStageObject(state.stageId) || STAGES[0];
+        }
+
+        let html = "";
+
+        if (state.view === "account") {
+          html = `<span class="crumb current">John Doe</span>`;
+        } else if (
+          state.view === "explore" ||
+          state.view === "persona" ||
+          state.view === "profile"
+        ) {
+          const labels = {
+            explore: "Explore",
+            persona: "Persona",
+            profile: "Profile",
+          };
+          html = `<span class="crumb current">${labels[state.view]}</span>`;
+        } else if (state.view === "plans") {
+          html = `<span class="crumb current">Plans</span>`;
+        } else if (state.view === "edit-plan") {
+          html = `
+        <button type="button" class="crumb" data-nav="plans">Plans</button>
+        <span class="crumb-sep">›</span>
+        <button type="button" class="crumb" data-nav="plan">${escapeHtml(plan.name)}</button>
+        <span class="crumb-sep">›</span>
+        <span class="crumb current">Edit</span>
+      `;
+        } else if (state.view === "stage" || state.view === "create") {
+          html = `
+        <button type="button" class="crumb" data-nav="plans">Plans</button>
+        <span class="crumb-sep">›</span>
+        <button type="button" class="crumb" data-nav="plan">${escapeHtml(plan.name)}</button>
+      `;
+          if (state.view === "create") {
+            html += `
+        <span class="crumb-sep">›</span>
+        <button type="button" class="crumb" data-nav="stage" data-stage-id="${stage.id}">${escapeHtml(stage.name)}</button>
+        <span class="crumb-sep">›</span>
+        <span class="crumb">Task</span>
+        <span class="crumb-sep">›</span>
+        <span class="crumb current">Create</span>
+      `;
+          } else {
+            html += `
+        <span class="crumb-sep">›</span>
+        <span class="crumb current">${escapeHtml(stage.name)}</span>
+      `;
+          }
+        } else {
+          html = `
+        <button type="button" class="crumb" data-nav="plans">Plans</button>
+        <span class="crumb-sep">›</span>
+      `;
+          if (state.view === "task" || state.view === "edit") {
+            html += `<button type="button" class="crumb" data-nav="plan">${escapeHtml(plan.name)}</button>`;
+            if (stage) {
+              html += `
+        <span class="crumb-sep">›</span>
+        <button type="button" class="crumb" data-nav="stage" data-stage-id="${stage.id}">${escapeHtml(stage.name)}</button>
+      `;
+            }
+            if (task) {
+              if (state.view === "edit") {
+                html += `
+        <span class="crumb-sep">›</span>
+        <button type="button" class="crumb" data-nav="task">${escapeHtml(task.name)}</button>
+      `;
+              } else {
+                html += `
+        <span class="crumb-sep">›</span>
+        <span class="crumb current">${escapeHtml(task.name)}</span>
+      `;
+              }
+            }
+            if (state.view === "edit") {
+              html += `
+        <span class="crumb-sep">›</span>
+        <span class="crumb current">Edit</span>
+      `;
+            }
+          } else {
+            html += `<span class="crumb current">${escapeHtml(plan.name)}</span>`;
+          }
+        }
+
+        container.innerHTML = html;
+
+        container.querySelectorAll(".crumb[data-nav]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const nav = btn.getAttribute("data-nav");
+            if (nav === "plans") {
+              state.view = "plans";
+            } else if (nav === "plan") {
+              state.view = "plan";
+            } else if (nav === "stage") {
+              state.view = "stage";
+              state.stageId = btn.getAttribute("data-stage-id");
+            } else if (nav === "task") {
+              state.view = "task";
+            }
+            renderAll();
+          });
+        });
+      }
+
+      function renderWorkspaceBannerAndControls() {
+        renderBreadcrumb();
+
+        const bannerEl = document.getElementById("activeStageBanner");
+        const titleEl = document.getElementById("workspacePlanTitle");
+        const descEl = document.getElementById("workspacePlanDesc");
+        const subActionsEl = document.getElementById("taskSubActions");
+        const taskDescEl = document.getElementById("workspaceTaskDesc");
+        const taskActionsEl = document.getElementById("workspaceTaskActions");
+
+        if (state.view === "account") {
+          bannerEl.className = "active-stage-banner";
+          titleEl.textContent = "My Account";
+          descEl.className = "plan-meta-line";
+          descEl.innerHTML = `<span class="chip-coming-soon">Coming soon</span>`;
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        } else if (
+          state.view === "explore" ||
+          state.view === "persona" ||
+          state.view === "profile"
+        ) {
+          const labels = {
+            explore: "Explore Destinations",
+            persona: "My Retirement Persona",
+            profile: "My Retirement Profile",
+          };
+          bannerEl.className = "active-stage-banner";
+          titleEl.textContent = labels[state.view];
+          descEl.className = "plan-meta-line";
+          if (
+            state.view === "explore" ||
+            state.view === "profile" ||
+            state.view === "persona"
+          ) {
+            descEl.innerHTML = `<span class="chip-coming-soon">Coming soon</span>`;
+          } else {
+            descEl.textContent = "";
+          }
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        } else if (state.view === "plans") {
+          bannerEl.className = "active-stage-banner";
+          titleEl.textContent = "My Plans";
+          descEl.className = "plan-meta-line";
+          descEl.textContent = "";
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        } else if (state.view === "edit-plan") {
+          bannerEl.className = "active-stage-banner";
+          titleEl.textContent = "Edit Plan";
+          descEl.className = "plan-meta-line";
+          descEl.textContent = "Update the name of this plan.";
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        } else if (state.view === "create") {
+          bannerEl.className = "active-stage-banner";
+          const stage = getStageObject(state.stageId) || STAGES[0];
+          titleEl.textContent = "Create Task";
+          descEl.className = "plan-meta-line";
+          descEl.textContent = `Add a new task to ${stage.name}.`;
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        } else if (state.view === "edit") {
+          bannerEl.className = "active-stage-banner";
+          titleEl.textContent = "Edit Task";
+          descEl.className = "plan-meta-line";
+          descEl.textContent = "Update the details of this task.";
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        } else if (state.view === "stage") {
+          bannerEl.className = "active-stage-banner with-row-actions";
+          const stage = getStageObject(state.stageId) || STAGES[0];
+          titleEl.textContent = stage.name;
+          descEl.className = "plan-meta-line";
+          descEl.textContent = stage.description;
+          subActionsEl.style.display = "none";
+          taskDescEl.style.display = "none";
+          taskActionsEl.innerHTML = `
+            <button type="button" class="btn-toggle-complete" id="stageNewTaskBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+              New Task
+            </button>
+          `;
+          taskActionsEl.style.display = "flex";
+          const newTaskBtn = document.getElementById("stageNewTaskBtn");
+          if (newTaskBtn) {
+            newTaskBtn.addEventListener("click", () => {
+              state.view = "create";
+              renderAll();
+            });
+          }
+        } else if (state.view === "task") {
+          bannerEl.className = "active-stage-banner";
+          const plan = getActivePlan();
+          const task =
+            plan.tasks.find((t) => t.id === state.selectedTaskId) ||
+            plan.tasks[0];
+          const stageObj = getStageObject(task.stage);
+          titleEl.textContent = task.name;
+          subActionsEl.innerHTML = `
+            <button type="button" class="sub-action" id="subEditBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34" />
+                <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+                <path d="M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z" />
+              </svg>
+              Edit
+            </button>
+            <span class="header-dot">·</span>
+            <button type="button" class="sub-action delete" id="subDeleteBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M10 11v6" />
+                <path d="M14 11v6" />
+                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+                <path d="M3 6h18" />
+                <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+              </svg>
+              Delete
+            </button>
+          `;
+          subActionsEl.style.display = "flex";
+          const subEditBtn = document.getElementById("subEditBtn");
+          if (subEditBtn) {
+            subEditBtn.addEventListener("click", () => {
+              state.view = "edit";
+              renderAll();
+            });
+          }
+          const subDeleteBtn = document.getElementById("subDeleteBtn");
+          if (subDeleteBtn) {
+            subDeleteBtn.addEventListener("click", () => {
+              const plan = getActivePlan();
+              const idx = plan.tasks.findIndex((t) => t.id === task.id);
+              if (idx !== -1) plan.tasks.splice(idx, 1);
+              saveCompletionState();
+              state.view = "stage";
+              renderAll();
+            });
+          }
+          descEl.className = "";
+          descEl.innerHTML = `
+            <div class="task-meta-grid">
+              <div class="meta-cell meta-head">Status</div>
+              <div class="meta-cell meta-head">Priority</div>
+              <div class="meta-cell meta-head">Stage</div>
+              <div class="meta-cell"><span class="meta-value meta-status-${escapeHtml(task.status)}">${escapeHtml(task.status)}</span></div>
+              <div class="meta-cell"><span class="meta-value meta-prio-${escapeHtml(task.priority)}">${escapeHtml(task.priority)}</span></div>
+              <div class="meta-cell"><span class="meta-value">${escapeHtml(stageObj.name)}</span></div>
+            </div>
+          `;
+          taskDescEl.textContent = task.description;
+          taskDescEl.style.display = "block";
+
+          let btnLabel = "Start task";
+          let btnDisabled = false;
+          let iconSvg = `
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+            </svg>
+          `;
+          if (task.status === "active") {
+            btnLabel = "Mark as Complete";
+            iconSvg = `
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="18" height="18" x="3" y="3" rx="2" />
+            </svg>
+          `;
+          } else if (task.status === "done") {
+            btnLabel = "Completed";
+            btnDisabled = true;
+            iconSvg = `
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344" />
+              <path d="m9 11 3 3L22 4" />
+            </svg>
+          `;
+          }
+
+          taskActionsEl.innerHTML = `
+            <button
+              type="button"
+              class="btn-toggle-complete ${task.status === "done" ? "is-completed" : ""} ${task.status === "todo" ? "btn-start-task" : ""} ${task.status === "active" ? "btn-mark-complete" : ""}"
+              id="taskToggleBtn"
+              ${btnDisabled ? "disabled" : ""}
+            >
+              ${iconSvg}
+              ${btnLabel}
+            </button>
+          `;
+          taskActionsEl.style.display = "flex";
+          const toggleBtn = document.getElementById("taskToggleBtn");
+          if (toggleBtn && !btnDisabled) {
+            toggleBtn.addEventListener("click", () => {
+              handleTaskAction(task.id);
+            });
+          }
+        } else {
+          const plan = getActivePlan();
+          titleEl.textContent = plan.name;
+          descEl.className = "plan-meta-line";
+          descEl.textContent = "";
+          subActionsEl.innerHTML = `
+            <span class="plan-sub-actions-left">
+              <img
+                class="plan-banner-flag"
+                src="https://flagcdn.com/${plan.flagCode}.svg"
+                alt="Flag of ${escapeHtml(plan.country)}"
+              />
+              <span class="sub-action">${escapeHtml(plan.country)}</span>
+            </span>
+            <span class="header-dot">·</span>
+            <button type="button" class="sub-action" id="planEditBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v9.34" />
+                <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+                <path d="M10.378 12.622a1 1 0 0 1 3 3.003L8.36 20.637a2 2 0 0 1-.854.506l-2.867.837a.5.5 0 0 1-.62-.62l.836-2.869a2 2 0 0 1 .506-.853z" />
+              </svg>
+              Edit
+            </button>
+            <span class="header-dot">·</span>
+            <button type="button" class="sub-action delete" id="planDeleteBtn">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M10 11v6" />
+                <path d="M14 11v6" />
+                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+                <path d="M3 6h18" />
+                <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+              </svg>
+              Delete
+            </button>
+          `;
+          subActionsEl.style.display = "flex";
+          const planEditBtn = document.getElementById("planEditBtn");
+          if (planEditBtn) {
+            planEditBtn.addEventListener("click", () => {
+              state.view = "edit-plan";
+              renderAll();
+            });
+          }
+          const planDeleteBtn = document.getElementById("planDeleteBtn");
+          if (planDeleteBtn) {
+            planDeleteBtn.addEventListener("click", () => {
+              state.plans = state.plans.filter((p) => p.id !== plan.id);
+              state.activePlanId = state.plans.length
+                ? state.plans[0].id
+                : null;
+              state.view = "plans";
+              renderAll();
+            });
+          }
+          taskDescEl.style.display = "none";
+          taskActionsEl.style.display = "none";
+        }
+      }
+
+      function renderCenterWorkspace() {
+        const container = document.getElementById("workspaceContent");
+
+        if (state.view === "account") {
+          renderAccountPage(container);
+          return;
+        }
+
+        if (state.view === "explore") {
+          renderExplorePage(container);
+          return;
+        }
+
+        if (state.view === "profile") {
+          renderProfilePage(container);
+          return;
+        }
+
+        if (state.view === "persona") {
+          renderPersonaPage(container);
+          return;
+        }
+
+        if (state.view === "plans") {
+          renderPlansPage(container);
+          return;
+        }
+
+        if (state.view === "stage") {
+          renderStagePage(container);
+          return;
+        }
+
+        if (state.view === "edit") {
+          renderEditPage(container);
+          return;
+        }
+
+        if (state.view === "edit-plan") {
+          renderEditPlanPage(container);
+          return;
+        }
+
+        if (state.view === "create") {
+          renderCreatePage(container);
+          return;
+        }
+
+        if (state.view === "task") {
+          renderTaskPage(container);
+          return;
+        }
+
+        renderChecklistView(container, getActivePlan().tasks);
+      }
+
+      function renderEditPage(container) {
+        const plan = getActivePlan();
+        const task =
+          plan.tasks.find((t) => t.id === state.selectedTaskId) ||
+          plan.tasks[0];
+        if (!task) return;
+
+        container.innerHTML = `
+        <form class="task-edit-form" id="taskEditForm">
+          <label class="edit-label" for="editName">Name</label>
+          <input
+            type="text"
+            class="edit-input"
+            id="editName"
+            value="${escapeHtml(task.name)}"
+          />
+
+          <label class="edit-label" for="editDesc">Description</label>
+          <textarea class="edit-input edit-textarea" id="editDesc" rows="6">${escapeHtml(task.description)}</textarea>
+
+          <fieldset class="edit-fieldset">
+            <legend class="edit-label">Priority</legend>
+            <div class="radio-group">
+              <label class="radio-row">
+                <input type="radio" name="priority" value="low" ${task.priority === "low" ? "checked" : ""} />
+                <span>Low</span>
+              </label>
+              <label class="radio-row">
+                <input type="radio" name="priority" value="moderate" ${task.priority === "moderate" ? "checked" : ""} />
+                <span>Moderate</span>
+              </label>
+              <label class="radio-row">
+                <input type="radio" name="priority" value="high" ${task.priority === "high" ? "checked" : ""} />
+                <span>High</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="edit-actions">
+            <button type="button" class="btn-edit-cancel" id="editCancelBtn">Cancel</button>
+            <button type="submit" class="btn-toggle-complete">Save</button>
+          </div>
+        </form>
+      `;
+
+        const cancelBtn = document.getElementById("editCancelBtn");
+        if (cancelBtn) {
+          cancelBtn.addEventListener("click", () => {
+            state.view = "task";
+            renderAll();
+          });
+        }
+
+        const form = document.getElementById("taskEditForm");
+        if (form) {
+          form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("editName").value.trim();
+            const desc = document.getElementById("editDesc").value.trim();
+            const priority = form.querySelector(
+              'input[name="priority"]:checked',
+            );
+            if (name) task.name = name;
+            if (desc) task.description = desc;
+            if (priority) task.priority = priority.value;
+            saveCompletionState();
+            state.view = "task";
+            renderAll();
+          });
+        }
+      }
+
+      function renderStagePage(container) {
+        const stageTasks = getActivePlan()
+          .tasks.filter((t) => t.stage === state.stageId)
+          .sort(byNewest);
+        container.innerHTML = `
+        <div class="task-list">
+          ${stageTasks.map(buildTaskCardHtml).join("")}
+        </div>
+      `;
+        attachWorkspaceRowListeners(container);
+      }
+
+      function renderAccountPage(container) {
+        const features = [
+          {
+            name: "Edit email",
+            desc: "Update the email on the account.",
+          },
+          {
+            name: "Edit full name",
+            desc: "Update the name on the account.",
+          },
+          {
+            name: "Edit date of birth",
+            desc: "Update the date of birth.",
+          },
+          {
+            name: "Edit gender",
+            desc: "Update the gender.",
+          },
+          {
+            name: "Save changes",
+            desc: "Persist the edits and show confirmation.",
+          },
+        ];
+
+        container.innerHTML = `
+        <div class="task-list">
+          ${features
+            .map(
+              (f) => `
+          <div class="feature-row">
+            <div class="feature-name">${escapeHtml(f.name)}</div>
+            <div class="feature-desc">${escapeHtml(f.desc)}</div>
+          </div>
+        `,
+            )
+            .join("")}
+        </div>
+      `;
+      }
+
+      function renderPlaceholderPage(container, label) {
+        container.innerHTML = `
+        <div class="explore-placeholder">${label}</div>
+      `;
+      }
+
+      function renderPersonaPage(container) {
+        const features = [
+          {
+            name: "Persona intro",
+            desc: "What the persona is and how the platform uses it.",
+          },
+          {
+            name: "Create persona",
+            desc: "Questionnaire with a title, description, answers, and answer descriptions.",
+          },
+          {
+            name: "Question navigation",
+            desc: "Next, skip, and previous buttons, one question per screen.",
+          },
+          {
+            name: "Persona statements",
+            desc: "One statement per answer, grouped by category.",
+          },
+          {
+            name: "Edit statement",
+            desc: "Reopen the matching question and update the statement.",
+          },
+          {
+            name: "Use persona",
+            desc: "Feed the persona into destination suggestions.",
+          },
+        ];
+
+        container.innerHTML = `
+        <div class="task-list">
+          ${features
+            .map(
+              (f) => `
+          <div class="feature-row">
+            <div class="feature-name">${escapeHtml(f.name)}</div>
+            <div class="feature-desc">${escapeHtml(f.desc)}</div>
+          </div>
+        `,
+            )
+            .join("")}
+        </div>
+      `;
+      }
+
+      function renderProfilePage(container) {
+        const features = [
+          {
+            name: "Create and edit profile",
+            desc: "Capture the profile during the get started flow. View and update every field from the dashboard.",
+          },
+          {
+            name: "Personal details",
+            desc: "Country of residence.",
+          },
+          {
+            name: "Preferred currency",
+            desc: "Set the display currency for money values.",
+          },
+          {
+            name: "Passports and visas",
+            desc: "Record the travel documents the user holds.",
+          },
+          {
+            name: "Retirement target",
+            desc: "Target retirement age or year range.",
+          },
+          {
+            name: "Financial picture",
+            desc: "Current income, monthly retirement savings, current savings.",
+          },
+        ];
+
+        container.innerHTML = `
+        <div class="task-list">
+          ${features
+            .map(
+              (f) => `
+          <div class="feature-row">
+            <div class="feature-name">${escapeHtml(f.name)}</div>
+            <div class="feature-desc">${escapeHtml(f.desc)}</div>
+          </div>
+        `,
+            )
+            .join("")}
+        </div>
+      `;
+      }
+
+      function renderExplorePage(container) {
+        const features = [
+          {
+            name: "Browse destinations",
+            desc: "Curated destination profiles in a preview list.",
+          },
+          {
+            name: "Search destinations",
+            desc: "Search bar with a dedicated results page.",
+          },
+          {
+            name: "Save destinations",
+            desc: "Save a destination and view saved destinations.",
+          },
+          {
+            name: "Compare destinations",
+            desc: "Compare cart plus a side-by-side comparison page.",
+          },
+          {
+            name: "Start a plan",
+            desc: "Primary call to action on each destination preview.",
+          },
+          {
+            name: "Persona prompt",
+            desc: "Alert that asks the user to complete the retirement persona.",
+          },
+        ];
+
+        container.innerHTML = `
+        <div class="task-list">
+          ${features
+            .map(
+              (f) => `
+          <div class="feature-row">
+            <div class="feature-name">${escapeHtml(f.name)}</div>
+            <div class="feature-desc">${escapeHtml(f.desc)}</div>
+          </div>
+        `,
+            )
+            .join("")}
+        </div>
+      `;
+      }
+
+      function renderPlansPage(container) {
+        container.innerHTML = `
+        <div class="task-list">
+          ${state.plans
+            .slice()
+            .sort(byNewest)
+            .map((plan) => {
+              const done = plan.tasks.filter((t) => t.completed).length;
+              const left = plan.tasks.length - done;
+              return `
+          <div
+            class="task-card focusable-row"
+            data-plan-id="${plan.id}"
+            tabindex="0"
+            role="button"
+            aria-label="Open plan ${escapeHtml(plan.name)}"
+          >
+            <img
+              class="plan-flag"
+              src="https://flagcdn.com/${plan.flagCode}.svg"
+              alt="Flag of ${escapeHtml(plan.country)}"
+              loading="lazy"
+            />
+            <div class="task-card-title">${escapeHtml(plan.name)}</div>
+            <span class="plan-row-counts">${done} done<span class="count-dot">·</span>${left} left</span>
+            <svg
+              class="task-arrow"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </div>
+        `;
+            })
+            .join("")}
+        </div>
+      `;
+
+        container.querySelectorAll("[data-plan-id]").forEach((row) => {
+          const openPlan = () => {
+            state.activePlanId = row.getAttribute("data-plan-id");
+            state.view = "plan";
+            renderAll();
+          };
+          row.addEventListener("click", openPlan);
+          row.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openPlan();
+            }
+          });
+        });
+      }
+
+      function buildTaskCardHtml(task) {
+        const isSelected = task.id === state.selectedTaskId;
+
+        return `
+        <div
+          class="task-card focusable-row ${task.completed ? "completed" : ""} ${isSelected ? "selected" : ""}"
+          data-task-id="${task.id}"
+          tabindex="0"
+          role="button"
+          aria-label="Inspect task ${escapeHtml(task.name)}"
+        >
+          <div class="task-checkbox-wrap">
+            <input
+              type="checkbox"
+              class="task-checkbox"
+              data-check-id="${task.id}"
+              ${task.completed ? "checked" : ""}
+              disabled
+              aria-label="Status of ${escapeHtml(task.name)}"
+            />
+          </div>
+          <div class="task-card-title">${escapeHtml(task.name)}</div>
+          <span class="task-priority-chip prio-${escapeHtml(task.status)}">${escapeHtml(task.status)}</span>
+          <svg
+            class="task-arrow"
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </div>
+      `;
+      }
+
+      function renderChecklistView(container, tasks) {
+        let html = "";
+
+        STAGES.forEach((stage) => {
+          const groupTasks = tasks
+            .filter((t) => t.stage === stage.id)
+            .sort(byNewest);
+          if (groupTasks.length === 0) return;
+          const preview = groupTasks.slice(0, 3);
+          const hasMore = groupTasks.length > 3;
+          html += `
+          <div class="stage-group-header">
+            <span class="stage-group-title">${escapeHtml(stage.name)}</span>
+            <div class="stage-group-right">
+              <button type="button" class="see-all-tasks-link" data-action="create" data-stage-id="${stage.id}">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="11"
+                  height="11"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="M12 5v14" />
+                </svg>
+                Add task
+              </button>
+              <span class="header-dot">·</span>
+              ${
+                hasMore
+                  ? `<button type="button" class="see-all-tasks-link" data-action="stage" data-stage-id="${stage.id}">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="11"
+                  height="11"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m15 15 6 6" />
+                  <path d="m15 9 6-6" />
+                  <path d="M21 16v5h-5" />
+                  <path d="M21 8V3h-5" />
+                  <path d="M3 16v5h5" />
+                  <path d="m3 21 6-6" />
+                  <path d="M3 8V3h5" />
+                  <path d="M9 9 3 3" />
+                </svg>
+                All tasks</button>`
+                  : ""
+              }
+            </div>
+          </div>
+          <div class="task-list">
+            ${preview.map(buildTaskCardHtml).join("")}
+          </div>
+        `;
+        });
+
+        container.innerHTML = html;
+        container.querySelectorAll("[data-action]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.stageId = btn.getAttribute("data-stage-id");
+            state.view =
+              btn.getAttribute("data-action") === "create" ? "create" : "stage";
+            renderAll();
+          });
+        });
+        attachWorkspaceRowListeners(container);
+      }
+
+      function renderEditPlanPage(container) {
+        const plan = getActivePlan();
+        if (!plan) return;
+
+        container.innerHTML = `
+        <form class="task-edit-form" id="planEditForm">
+          <label class="edit-label" for="planEditName">Name</label>
+          <input
+            type="text"
+            class="edit-input"
+            id="planEditName"
+            value="${escapeHtml(plan.name)}"
+          />
+
+          <div class="edit-actions">
+            <button type="button" class="btn-edit-cancel" id="planEditCancelBtn">Cancel</button>
+            <button type="submit" class="btn-toggle-complete">Save</button>
+          </div>
+        </form>
+      `;
+
+        const cancelBtn = document.getElementById("planEditCancelBtn");
+        if (cancelBtn) {
+          cancelBtn.addEventListener("click", () => {
+            state.view = "plan";
+            renderAll();
+          });
+        }
+
+        const form = document.getElementById("planEditForm");
+        if (form) {
+          form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("planEditName").value.trim();
+            if (name) plan.name = name;
+            state.view = "plan";
+            renderAll();
+          });
+        }
+      }
+
+      function renderCreatePage(container) {
+        container.innerHTML = `
+        <form class="task-edit-form" id="taskCreateForm">
+          <label class="edit-label" for="createName">Name</label>
+          <input
+            type="text"
+            class="edit-input"
+            id="createName"
+          />
+
+          <label class="edit-label" for="createDesc">Description</label>
+          <textarea class="edit-input edit-textarea" id="createDesc" rows="6"></textarea>
+
+          <fieldset class="edit-fieldset">
+            <legend class="edit-label">Priority</legend>
+            <div class="radio-group">
+              <label class="radio-row">
+                <input type="radio" name="priority" value="low" checked />
+                <span>Low</span>
+              </label>
+              <label class="radio-row">
+                <input type="radio" name="priority" value="moderate" />
+                <span>Moderate</span>
+              </label>
+              <label class="radio-row">
+                <input type="radio" name="priority" value="high" />
+                <span>High</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="edit-actions">
+            <button type="button" class="btn-edit-cancel" id="createCancelBtn">Cancel</button>
+            <button type="submit" class="btn-toggle-complete">Save</button>
+          </div>
+        </form>
+      `;
+
+        const cancelBtn = document.getElementById("createCancelBtn");
+        if (cancelBtn) {
+          cancelBtn.addEventListener("click", () => {
+            state.view = "stage";
+            renderAll();
+          });
+        }
+
+        const form = document.getElementById("taskCreateForm");
+        if (form) {
+          form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("createName").value.trim();
+            const desc = document.getElementById("createDesc").value.trim();
+            const priority = form.querySelector(
+              'input[name="priority"]:checked',
+            );
+            if (!name) return;
+            const task = {
+              id: uid(),
+              createdAt: new Date().toISOString(),
+              stage: state.stageId,
+              name,
+              description: desc,
+              completed: false,
+              status: "todo",
+              priority: priority ? priority.value : "low",
+              vendors: [],
+            };
+            getActivePlan().tasks.push(task);
+            state.selectedTaskId = task.id;
+            saveCompletionState();
+            state.view = "task";
+            renderAll();
+          });
+        }
+      }
+
+      function renderTaskPage(container) {
+        const plan = getActivePlan();
+        const task =
+          plan.tasks.find((t) => t.id === state.selectedTaskId) ||
+          plan.tasks[0];
+        if (!task) return;
+
+        let vendorsHtml = "";
+        if (task.vendors && task.vendors.length > 0) {
+          vendorsHtml = task.vendors
+            .map(
+              (v) => `
+          <div class="vendor-card">
+            <div class="vendor-card-top">
+              <div class="vendor-name">${escapeHtml(v.name)}</div>
+              <span class="vendor-tag">${escapeHtml(v.tag)}</span>
+            </div>
+            <div class="vendor-desc">${escapeHtml(v.description)}</div>
+          </div>
+        `,
+            )
+            .join("");
+        } else {
+          vendorsHtml = `
+          <div class="vendor-card">
+            <div class="vendor-desc">
+              Self-guided task. You complete this step with your own records. No vendor is required.
+            </div>
+          </div>
+        `;
+        }
+
+        container.innerHTML = `
+        <div class="task-page">
+          <div class="drawer-section-heading">
+            Vendors (${task.vendors.length})
+          </div>
+          <div class="vendors-list">
+            ${vendorsHtml}
+          </div>
+        </div>
+      `;
+      }
+
+      function attachWorkspaceRowListeners(container) {
+        // Row selection (opens the dedicated task page)
+        container.querySelectorAll("[data-task-id]").forEach((row) => {
+          row.addEventListener("click", () => {
+            state.view = "task";
+            state.selectedTaskId = row.getAttribute("data-task-id");
+            renderAll();
+          });
+          row.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              state.view = "task";
+              state.selectedTaskId = row.getAttribute("data-task-id");
+              renderAll();
+            }
+          });
+        });
+      }
+
+      /*************************************************************************
+       * 7. STATE MUTATORS & EVENT BINDINGS
+       *************************************************************************/
+      function handleTaskAction(taskId) {
+        const target = getActivePlan().tasks.find((t) => t.id === taskId);
+        if (!target) return;
+        if (target.status === "todo") {
+          target.status = "active";
+          target.completed = false;
+        } else if (target.status === "active") {
+          target.status = "done";
+          target.completed = true;
+        }
+        saveCompletionState();
+        renderAll();
+      }
+
+      function renderAll() {
+        renderWorkspaceBannerAndControls();
+        renderCenterWorkspace();
+      }
+
+      // Boot Application
+      loadSavedState();
+
+      // Dot field: a subtle grid of dots that moves away from the cursor.
+      // Moving the mouse sends a color wave through the dots: they flash to
+      // a lighter primary green and fade back slowly.
+      (function initDotField() {
+        const canvas = document.getElementById("dotField");
+        if (!canvas || !canvas.getContext) return;
+        const ctx = canvas.getContext("2d");
+        const spacing = 20;
+        const radius = 90;
+        const push = 20;
+        const decay = 0.88;
+        const waveSpeed = 800; // px per second
+        const waveBand = 30; // px
+        let dots = [];
+        let waves = [];
+        let w = 0;
+        let h = 0;
+        let last = 0;
+        const mouse = { x: -9999, y: -9999 };
+
+        function build() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = window.innerWidth;
+          h = window.innerHeight;
+          canvas.width = w * dpr;
+          canvas.height = h * dpr;
+          canvas.style.width = w + "px";
+          canvas.style.height = h + "px";
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          dots = [];
+          for (let y = spacing / 2; y < h; y += spacing) {
+            for (let x = spacing / 2; x < w; x += spacing) {
+              dots.push({ x, y, ox: 0, oy: 0, heat: 0 });
+            }
+          }
+        }
+
+        function tick(ts) {
+          const now = ts || 0;
+          const dt = Math.min(0.05, last ? (now - last) / 1000 : 0.016);
+          last = now;
+
+          ctx.clearRect(0, 0, w, h);
+
+          // Advance wavefronts; heat rises as the front approaches and
+          // falls as it passes, so fade-in and fade-out match.
+          waves = waves.filter((wave) => wave.age < 1.5);
+          for (const wave of waves) wave.age += dt;
+          for (const d of dots) {
+            let heat = 0;
+            let att = 0;
+            for (const wave of waves) {
+              const dist = Math.hypot(d.x - wave.x, d.y - wave.y);
+              const front = wave.age * waveSpeed;
+              const t = Math.abs(dist - front) / waveBand;
+              if (t < 1) {
+                heat = Math.max(heat, 1 - t);
+                att = Math.max(0, 1 - dist / 600);
+              }
+            }
+            d.heat = heat * att;
+          }
+
+          // Base dots
+          ctx.fillStyle = "rgba(20, 18, 15, 0.16)";
+          for (const d of dots) {
+            const dx = d.x + d.ox - mouse.x;
+            const dy = d.y + d.oy - mouse.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < radius && dist > 0.001) {
+              const f = (radius - dist) / radius;
+              const strength = push * f * f * 0.12;
+              d.ox += (dx / dist) * strength;
+              d.oy += (dy / dist) * strength;
+            }
+            d.ox *= decay;
+            d.oy *= decay;
+
+            const px = d.x + d.ox;
+            const py = d.y + d.oy;
+            if (d.heat > 0.02) {
+              // Wave dots: blend toward the accent color at the peak
+              const t = Math.min(1, d.heat);
+              const r = Math.round(20 + (217 - 20) * t);
+              const g = Math.round(18 + (91 - 18) * t);
+              const b = Math.round(15 + (64 - 15) * t);
+              const a = 0.16 + 0.55 * t;
+              const size = 1 + t;
+              ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${a})`;
+              ctx.fillRect(px - size / 2, py - size / 2, size, size);
+            } else if (d.ox !== 0 || d.oy !== 0) {
+              // Pushed dots: tint and darkness scale with displacement
+              const disp = Math.hypot(d.ox, d.oy);
+              const f = Math.min(1, disp / 8);
+              const r = Math.round(20 + (156 - 20) * f);
+              const g = Math.round(18 + (196 - 18) * f);
+              const b = Math.round(15 + (170 - 15) * f);
+              const a = 0.16 + 0.74 * f;
+              const size = 1 + f;
+              ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${a})`;
+              ctx.fillRect(px - size / 2, py - size / 2, size, size);
+            } else {
+              ctx.fillRect(px - 0.5, py - 0.5, 1, 1);
+            }
+          }
+
+          requestAnimationFrame(tick);
+        }
+
+        window.addEventListener("mousemove", (e) => {
+          mouse.x = e.clientX;
+          mouse.y = e.clientY;
+        });
+        window.addEventListener("click", (e) => {
+          mouse.x = e.clientX;
+          mouse.y = e.clientY;
+          // One wave at a time: a new click replaces the running front
+          waves = [{ x: e.clientX, y: e.clientY, age: 0 }];
+        });
+        window.addEventListener("resize", build);
+
+        build();
+        requestAnimationFrame(tick);
+      })();
+
+      const seeAllPlansBtn = document.getElementById("seeAllPlansBtn");
+      if (seeAllPlansBtn) {
+        seeAllPlansBtn.addEventListener("click", () => {
+          state.view = "plans";
+          renderAll();
+        });
+      }
+      const exploreBtn = document.getElementById("exploreBtn");
+      if (exploreBtn) {
+        exploreBtn.addEventListener("click", () => {
+          state.view = "explore";
+          renderAll();
+        });
+      }
+      const personaBtn = document.getElementById("personaBtn");
+      if (personaBtn) {
+        personaBtn.addEventListener("click", () => {
+          state.view = "persona";
+          renderAll();
+        });
+      }
+      const profileBtn = document.getElementById("profileBtn");
+      if (profileBtn) {
+        profileBtn.addEventListener("click", () => {
+          state.view = "profile";
+          renderAll();
+        });
+      }
+      const userBtn = document.getElementById("userBtn");
+      if (userBtn) {
+        userBtn.addEventListener("click", () => {
+          state.view = "account";
+          renderAll();
+        });
+      }
+      renderAll();
+    </script>
+  </body>
+</html>

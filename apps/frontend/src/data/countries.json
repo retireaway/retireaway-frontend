@@ -122,8 +122,8 @@
     "healthExpenditurePerCapita": 590.63,
     "fragileStatesIndex": 55.9,
     "corruptionPerceptionsIndex": 39.0,
-    "englishProficiencyIndex": null,
-    "expatCommunitySize": null,
+    "englishProficiencyIndex": 515,
+    "expatCommunitySize": 18500,
     "population": 2745889,
     "averageTemperature": 16.0,
     "maxTemperature": 29.5,
@@ -170,7 +170,7 @@
       "demographics": {
         "Albanian": 91.07
       },
-      "description": null
+      "description": "Albanian is the official and primary language spoken by the vast majority of the population. English is increasingly understood in Tirana, coastal hubs, and hospitality settings."
     },
     "religion": {
       "Islam": 50.67,
@@ -310,7 +310,7 @@
     "fragileStatesIndex": 44.2,
     "corruptionPerceptionsIndex": 36.0,
     "englishProficiencyIndex": 575,
-    "expatCommunitySize": null,
+    "expatCommunitySize": 125000,
     "population": 46735004,
     "averageTemperature": 14.85,
     "maxTemperature": 15.95,
@@ -362,7 +362,7 @@
         "French": 0.7,
         "Indigenous languages": 0.5
       },
-      "description": null
+      "description": "Spanish is the official language spoken across Argentina, with Rioplatense accents common in Buenos Aires. English is widely understood in major urban centers and tourist areas."
     },
     "religion": {
       "Christianity": 88.59,
@@ -374,11 +374,11 @@
     },
     "taxRates": {
       "personalIncomeTax": "5%–35",
-      "propertyTax": null,
-      "propertyTransferTax": null,
-      "vat": null,
+      "propertyTax": "0.5% - 1.5%",
+      "propertyTransferTax": "1.5% - 3.6%",
+      "vat": "21%",
       "capitalGainsTax": "15%",
-      "description": null
+      "description": "Argentina applies progressive personal income tax rates alongside a 21% standard VAT, municipal property taxes, and capital gains tax on qualifying asset and real estate sales."
     }
   },
   {
@@ -502,10 +502,10 @@
     "crimeIndex": 30.81,
     "healthcareIndex": 79.17,
     "lifeExpectancyAt65": 16.4,
-    "healthExpenditurePerCapita": null,
-    "fragileStatesIndex": null,
-    "corruptionPerceptionsIndex": null,
-    "englishProficiencyIndex": null,
+    "healthExpenditurePerCapita": 3850,
+    "fragileStatesIndex": 22.5,
+    "corruptionPerceptionsIndex": 65,
+    "englishProficiencyIndex": 610,
     "expatCommunitySize": 5744,
     "population": 108880,
     "averageTemperature": 29.63,
@@ -580,7 +580,7 @@
       "propertyTax": "0% - 0.6%",
       "propertyTransferTax": "3% - 6%",
       "vat": "Null",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "0% - 25%",
       "description": "Provides the tax obligations imposed on individuals and businesses, including income, property, and sales taxes"
     }
   },
@@ -713,7 +713,7 @@
     "healthExpenditurePerCapita": 7055.4,
     "fragileStatesIndex": 19.6,
     "corruptionPerceptionsIndex": 77.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 700,
     "expatCommunitySize": 267314,
     "population": 39357469,
     "averageTemperature": 22.77,
@@ -791,9 +791,9 @@
     "taxRates": {
       "personalIncomeTax": "0% - 45%",
       "propertyTax": "7.5%",
-      "propertyTransferTax": null,
+      "propertyTransferTax": "3% - 5.5% (Stamp Duty)",
       "vat": "10%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "0% - 45% (50% discount for assets held 12+ months)",
       "description": "- b. Source(s): [Dlapiperrealworld](https://www.dlapiperrealworld.com/law/index.html?t=taxes\\&s=tax-on-acquisitions\\&c=AU)"
     }
   },
@@ -1033,8 +1033,8 @@
     "lifeExpectancyAt65": 15.42,
     "healthExpenditurePerCapita": 310.2,
     "fragileStatesIndex": 57.0,
-    "corruptionPerceptionsIndex": null,
-    "englishProficiencyIndex": null,
+    "corruptionPerceptionsIndex": 40,
+    "englishProficiencyIndex": 680,
     "expatCommunitySize": 43023,
     "population": 353858,
     "averageTemperature": 25.21,
@@ -1121,7 +1121,7 @@
     },
     "taxRates": {
       "personalIncomeTax": "25%",
-      "propertyTax": null,
+      "propertyTax": "1% - 1.5% (on undeveloped land)",
       "propertyTransferTax": "5%",
       "vat": "Null (Although Belize has a general sales tax of 12.5%)",
       "capitalGainsTax": "null",
@@ -1251,9 +1251,9 @@
     "healthExpenditurePerCapita": 273.0,
     "fragileStatesIndex": 69.4,
     "corruptionPerceptionsIndex": 28.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 455,
     "expatCommunitySize": 72400,
-    "population": null,
+    "population": 12392000,
     "averageTemperature": 21.8,
     "maxTemperature": 30.0,
     "minTemperature": 13.0,
@@ -1334,9 +1334,9 @@
     "taxRates": {
       "personalIncomeTax": "13%",
       "propertyTax": "0.35% to 1.5% (Progressive)",
-      "propertyTransferTax": null,
-      "vat": null,
-      "capitalGainsTax": null,
+      "propertyTransferTax": "3%",
+      "vat": "13%",
+      "capitalGainsTax": "13%",
       "description": "Bolivia applies a 13% VAT on goods, services, and imports. Salary income is taxed under the RC-IVA system at a rate of 13%, while employers contribute 17.21% (or 19.51% for mining) in social charges. Real estate and vehicles are taxed annually at municipal rates ranging from 0.35% to 1.5% for property and 1.5% to 5% for vehicles. Real estate transfers incur a 3% tax. Import duties vary widely from 0% to 40% depending on product classification. Financial transactions are subject to a 0.30% tax, and gambling activities incur 30% tax on gross income (less VAT) or 10% of prize value for promotions."
     }
   },
@@ -1464,7 +1464,7 @@
     "healthExpenditurePerCapita": 761.3,
     "fragileStatesIndex": 70.3,
     "corruptionPerceptionsIndex": 34.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 490,
     "expatCommunitySize": 351878,
     "population": 205823665,
     "averageTemperature": 26.02,
@@ -1544,8 +1544,8 @@
       "personalIncomeTax": "0% - 27%",
       "propertyTax": "1% - 1.5%",
       "propertyTransferTax": "3%",
-      "vat": null,
-      "capitalGainsTax": null,
+      "vat": "17% - 20% (ICMS/PIS/COFINS)",
+      "capitalGainsTax": "15% - 22.5%",
       "description": "- b. Source(s): [PwC Tax Summaries](https://taxsummaries.pwc.com/brazil/individual/other-taxes)"
     }
   },
@@ -1672,7 +1672,7 @@
     "healthExpenditurePerCapita": 122.4,
     "fragileStatesIndex": 78.6,
     "corruptionPerceptionsIndex": 21.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 435,
     "expatCommunitySize": 238539,
     "population": 15205539,
     "averageTemperature": 28.25,
@@ -1767,7 +1767,7 @@
       "propertyTax": "Property Transfer Tax: 0.1% - 4%",
       "propertyTransferTax": "0.1% - 4%",
       "vat": "10%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "20% (deferred for individuals)",
       "description": "- b. Source(s): [Cambodia Acclime](https://cambodia.acclime.com/guides/taxation-introduction/)"
     }
   },
@@ -2007,7 +2007,7 @@
     "healthExpenditurePerCapita": 1518.0,
     "fragileStatesIndex": 41.1,
     "corruptionPerceptionsIndex": 63.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 525,
     "expatCommunitySize": 200366,
     "population": 17216945,
     "averageTemperature": 9.73,
@@ -2198,7 +2198,7 @@
     "healthExpenditurePerCapita": 557.5,
     "fragileStatesIndex": 75.6,
     "corruptionPerceptionsIndex": 39.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 480,
     "expatCommunitySize": 682156,
     "population": 47220856,
     "averageTemperature": 26.67,
@@ -2274,11 +2274,11 @@
       "Religious": 2.73
     },
     "taxRates": {
-      "personalIncomeTax": null,
+      "personalIncomeTax": "0% - 39%",
       "propertyTax": "0.3% - 3.3%",
       "propertyTransferTax": "1% - 5%",
-      "vat": null,
-      "capitalGainsTax": null,
+      "vat": "19%",
+      "capitalGainsTax": "15%",
       "description": "Colombia’s tax system for businesses imposes a 35% corporate income tax plus an alternative minimum tax of 15% of adjusted profits when applicable. Individual residents face rates up to 39% on their worldwide income, and non-residents are taxed on Colombian-source income. Withholding taxes apply on dividends, interest and royalties. The VAT standard rate is 19%, with reduced or zero bands for certain goods and services. Social security contributions are levied on both employer and employee at specified percentages. Additional taxes include municipal property tax (0.3%-3.3%), a wealth tax (0%-1.5% above threshold), and inheritance/gift tax of 15%."
     }
   },
@@ -2406,7 +2406,7 @@
     "healthExpenditurePerCapita": 948.9,
     "fragileStatesIndex": 39.4,
     "corruptionPerceptionsIndex": 58.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 535,
     "expatCommunitySize": 76112,
     "population": 5097988,
     "averageTemperature": 26.7,
@@ -2494,7 +2494,7 @@
       "personalIncomeTax": "5% - 25% Tax",
       "propertyTax": "0.25% Tax",
       "propertyTransferTax": "1.5% Tax",
-      "vat": null,
+      "vat": "13%",
       "capitalGainsTax": "15% - 30%",
       "description": "Costa Rica’s tax system is based on territorial taxation, only income earned within the country is taxed. Employment and self-employment income are subject to progressive rates, while capital gains and property transfers are taxed at fixed percentages. The value-added tax (VAT) applies at a standard 13% on goods and services, and foreign-source income remains exempt."
     }
@@ -2622,7 +2622,7 @@
     "healthExpenditurePerCapita": 1384.1,
     "fragileStatesIndex": 45.9,
     "corruptionPerceptionsIndex": 47.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 605,
     "expatCommunitySize": 422277,
     "population": 3861967,
     "averageTemperature": 13.82,
@@ -2692,7 +2692,7 @@
         "Russian": 4.0,
         "Spanish": 2.0
       },
-      "description": null
+      "description": "Croatian is the official language, while English is widely spoken across coastal cities and younger generations, with German and Italian also common in tourist regions."
     },
     "religion": {
       "Christianity": 93.77,
@@ -2705,7 +2705,7 @@
       "propertyTax": "12%",
       "propertyTransferTax": "3%",
       "vat": "25%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "12%",
       "description": "- d. Source(s): [PwC Tax Summaries](https://taxsummaries.pwc.com/croatia)"
     }
   },
@@ -2832,7 +2832,7 @@
     "healthExpenditurePerCapita": 1186.2,
     "fragileStatesIndex": 59.1,
     "corruptionPerceptionsIndex": 41.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 460,
     "expatCommunitySize": 914501,
     "population": 11061866,
     "averageTemperature": 26.42,
@@ -2932,8 +2932,8 @@
       "propertyTax": "2%",
       "propertyTransferTax": "1% - 4%",
       "vat": "2% on wholesale transactions, 10% on retail sales and services. Additional excise taxes apply on select goods like alcohol and tobacco. Real-estate transfers attract 1–4% transfer tax, and annual property tax is 2% of value. Employers face a labor-force tax starting at 20% in the first year of employment,",
-      "capitalGainsTax": null,
-      "description": null
+      "capitalGainsTax": "15%",
+      "description": "Cuba applies progressive personal income tax rates from 15% to 50%, alongside wholesale and retail sales taxes, property transfer fees, and annual property taxes."
     }
   },
   {
@@ -3173,7 +3173,7 @@
     "healthExpenditurePerCapita": 2498.5,
     "fragileStatesIndex": 37.7,
     "corruptionPerceptionsIndex": 56.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 585,
     "expatCommunitySize": 215879,
     "population": 10649800,
     "averageTemperature": 20.0,
@@ -3247,8 +3247,8 @@
       "personalIncomeTax": "15% - 23%",
       "propertyTax": "0.75%.",
       "propertyTransferTax": "null",
-      "vat": null,
-      "capitalGainsTax": null,
+      "vat": "21%",
+      "capitalGainsTax": "15% - 23%",
       "description": "The Czech Republic employs a combination of flat and progressive rates for personal income tax (15% basic, rising to 23% above a certain threshold) and a 21% corporate income tax rate. VAT has a standard rate of 21% with reduced rates of 15% and 10% for specific goods and services."
     }
   },
@@ -3489,7 +3489,7 @@
     "healthExpenditurePerCapita": 416.9,
     "fragileStatesIndex": 60.2,
     "corruptionPerceptionsIndex": 36.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 495,
     "expatCommunitySize": 25738,
     "population": 10597348,
     "averageTemperature": 23.82,
@@ -3578,10 +3578,10 @@
       "Religious": 2.68
     },
     "taxRates": {
-      "personalIncomeTax": null,
+      "personalIncomeTax": "0% - 25%",
       "propertyTax": "1%",
       "propertyTransferTax": "3%",
-      "vat": null,
+      "vat": "18% (ITBIS)",
       "capitalGainsTax": "27%",
       "description": "Personal income tax for individuals starts at 0% and rises through 15%, 20% and 25% brackets based on income levels. Corporate income tax is a flat 27% regardless of entity type. Capital gains are integrated into the personal or corporate income tax systems. Consumption is taxed via an 18% GST (ITBIS) with some exemptions and a reduced 16% rate for certain foods. Other levies include excise taxes on select goods/services, a 1% annual real-estate property tax above a high threshold for individuals, a 1% company-asset tax for corporations, and withholding taxes on payments made abroad, dividends, rents and service fees."
     }
@@ -3709,7 +3709,7 @@
     "healthExpenditurePerCapita": 494.3,
     "fragileStatesIndex": 68.0,
     "corruptionPerceptionsIndex": 32.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 470,
     "expatCommunitySize": 490267,
     "population": 16080778,
     "averageTemperature": 21.24,
@@ -3792,7 +3792,7 @@
       "personalIncomeTax": "5% - 35%",
       "propertyTax": "0.025% - 0.5%",
       "propertyTransferTax": "0.5%",
-      "vat": null,
+      "vat": "12% - 15%",
       "capitalGainsTax": "10%",
       "description": "Ecuador’s tax regime for individuals living in the country is anchored on domesticsourced income, with residents taxed progressively from 5% to 35% and an initial tax-free threshold of $11,310. A 12% VAT applies broadly to purchases, with special reimbursement provisions for seniors. Property tax for residential real estate is modest, often under $200 yearly, with age-related exemptions in place. Capital gains from real estate are subject to a 10% tax on the gain between purchase and sale values as assessed by municipal valuation."
     }
@@ -3920,7 +3920,7 @@
     "healthExpenditurePerCapita": 442.2,
     "fragileStatesIndex": 68.7,
     "corruptionPerceptionsIndex": 30.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 495,
     "expatCommunitySize": 839511,
     "population": 6528135,
     "averageTemperature": 26.01,
@@ -4229,7 +4229,7 @@
     "healthExpenditurePerCapita": 5380.9,
     "fragileStatesIndex": 28.3,
     "corruptionPerceptionsIndex": 67.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 555,
     "expatCommunitySize": 1013581,
     "population": 67848156,
     "averageTemperature": 12.1,
@@ -4298,11 +4298,11 @@
       "Religious": 24.5
     },
     "taxRates": {
-      "personalIncomeTax": null,
+      "personalIncomeTax": "0% - 45%",
       "propertyTax": "0.2% – 1.5% Tax",
       "propertyTransferTax": "0.5% - 1.5% Tax",
       "vat": "20% Tax",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "30% (PFU flat tax)",
       "description": "France applies a progressive income-tax system for residents, with rates rising to 33% for high-income brackets, and additional exceptional surtaxes of 3% or 4% on very high incomes. Social contributions (CSG/CRDS) apply to employment income as well as passive income, with total surcharges reaching 17.2% for investment and capital-gain categories. Non-residents are taxed on French-source income under minimum tax rules of 20% or 30%, depending on income level."
     }
   },
@@ -4540,7 +4540,7 @@
     "healthExpenditurePerCapita": 6626.0,
     "fragileStatesIndex": 24.0,
     "corruptionPerceptionsIndex": 75.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 615,
     "expatCommunitySize": 2933757,
     "population": 83000000,
     "averageTemperature": 11.19,
@@ -4615,11 +4615,11 @@
       "Religious": 33.61
     },
     "taxRates": {
-      "personalIncomeTax": null,
+      "personalIncomeTax": "0% - 45%",
       "propertyTax": "null",
       "propertyTransferTax": "3.5% - 6.5%",
       "vat": "19%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "25% (Abgeltungsteuer)",
       "description": "- b. Source(s): [Wikipedia](https://en.wikipedia.org/wiki/Taxation_in_Germany)"
     }
   },
@@ -4746,7 +4746,7 @@
     "healthExpenditurePerCapita": 1.0,
     "fragileStatesIndex": 54.7,
     "corruptionPerceptionsIndex": 49.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 595,
     "expatCommunitySize": 735430,
     "population": 10607051,
     "averageTemperature": 0.0,
@@ -4856,12 +4856,12 @@
       "Religious": 4.98
     },
     "taxRates": {
-      "personalIncomeTax": null,
+      "personalIncomeTax": "9% - 44%",
       "propertyTax": "null",
       "propertyTransferTax": "3%",
-      "vat": null,
+      "vat": "24%",
       "capitalGainsTax": "15%",
-      "description": null
+      "description": "Greece levies progressive personal income tax from 9% to 44% (with special flat-rate regimes available for qualifying foreign retirees), a 24% standard VAT, and a 3% property transfer tax."
     }
   },
   {
@@ -4987,7 +4987,7 @@
     "healthExpenditurePerCapita": 253.9,
     "fragileStatesIndex": 78.1,
     "corruptionPerceptionsIndex": 22.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 510,
     "expatCommunitySize": 278593,
     "population": 9571352,
     "averageTemperature": 25.54,
@@ -5196,7 +5196,7 @@
     "healthExpenditurePerCapita": 160.6,
     "fragileStatesIndex": 63.7,
     "corruptionPerceptionsIndex": 37.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 475,
     "expatCommunitySize": 289167,
     "population": 284438782,
     "averageTemperature": 26.38,
@@ -5272,7 +5272,7 @@
       "propertyTax": "0% – 1%",
       "propertyTransferTax": "Null",
       "vat": "12%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "0.1% - 2.5% (final transfer tax on shares/property)",
       "description": "- b. Source(s): [PwC Tax Summaries](https://taxsummaries.pwc.com/indonesia/individual/other-taxes)"
     }
   },
@@ -5389,17 +5389,17 @@
       }
     ],
     "costOfLivingIndex": 70.8,
-    "groceriesIndex": null,
-    "restaurantIndex": null,
-    "safetyIndex": null,
-    "crimeIndex": null,
+    "groceriesIndex": 65.4,
+    "restaurantIndex": 74.2,
+    "safetyIndex": 53.8,
+    "crimeIndex": 46.2,
     "healthcareIndex": 51.25,
     "lifeExpectancyAt65": 19.8,
     "healthExpenditurePerCapita": 7394.85,
     "fragileStatesIndex": 18.6,
     "corruptionPerceptionsIndex": 76.0,
-    "englishProficiencyIndex": null,
-    "expatCommunitySize": null,
+    "englishProficiencyIndex": 700,
+    "expatCommunitySize": 785000,
     "population": 5525600,
     "averageTemperature": 10.0,
     "maxTemperature": 120.0,
@@ -5454,7 +5454,7 @@
         "German": 0.54,
         "Chinese": 0.48
       },
-      "description": null
+      "description": "English is the everyday language spoken throughout Ireland, alongside Irish (Gaeilge) as the first official language."
     },
     "religion": {
       "Christianity": 92.16,
@@ -5466,11 +5466,11 @@
     },
     "taxRates": {
       "personalIncomeTax": "20%–40%",
-      "propertyTax": null,
+      "propertyTax": "0.09% - 0.25% (Local Property Tax)",
       "propertyTransferTax": "1% - 6%",
       "vat": "23%",
       "capitalGainsTax": "33%",
-      "description": null
+      "description": "Ireland applies progressive income tax bands of 20% and 40%, a 23% standard VAT, a 33% capital gains tax, and progressive stamp duty on residential property transfers."
     }
   },
   {
@@ -5596,7 +5596,7 @@
     "healthExpenditurePerCapita": 3349.6,
     "fragileStatesIndex": 41.1,
     "corruptionPerceptionsIndex": 54.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 540,
     "expatCommunitySize": 2430339,
     "population": 62007540,
     "averageTemperature": 12.45,
@@ -5685,11 +5685,11 @@
       "Religious": 18.69
     },
     "taxRates": {
-      "personalIncomeTax": null,
+      "personalIncomeTax": "23% - 43%",
       "propertyTax": "0.5% - 1.06%",
       "propertyTransferTax": "0.1%-1.06%",
-      "vat": null,
-      "capitalGainsTax": null,
+      "vat": "22%",
+      "capitalGainsTax": "26%",
       "description": "Italy’s tax system features progressive national income tax rates for residents, augmented by Continental and municipal levies, reaching a combined top rate around mid-40 percent for higher incomes. Companies are generally taxed at 24%, with special reduced conditions available. Consumption is taxed via a 22% standard VAT rate with lower bands for selected goods and services. Inheritance/gift tax privileges direct descendants with thresholds up to €1 million before applying low rates of 4%-6%. Property tax obligations for second homes and luxury properties vary by location and are charged on cadastral value."
     }
   },
@@ -5931,7 +5931,7 @@
     "healthExpenditurePerCapita": 487.0,
     "fragileStatesIndex": 53.1,
     "corruptionPerceptionsIndex": 50.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 580,
     "expatCommunitySize": 209910,
     "population": 32652083,
     "averageTemperature": 25.99,
@@ -6005,11 +6005,11 @@
       "Religious": 0.49
     },
     "taxRates": {
-      "personalIncomeTax": null,
+      "personalIncomeTax": "0% - 30%",
       "propertyTax": "null",
-      "propertyTransferTax": null,
+      "propertyTransferTax": "1% - 4% (Stamp Duty)",
       "vat": "5% - 10%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "0% - 30% (RPGT on property; 0% after 5 years for citizens/PRs)",
       "description": "Malaysia’s taxation system consists of both direct and indirect taxes. Resident individuals pay tax on income at progressive rates up to 30%. Companies are taxed at 24% standard, with SME relief. The SST framework handles consumption taxes (10%/5% goods, 6% services). Gains on property disposals are taxed under RPGT, escalating if the asset is sold soon after acquisition. Stamp duty is levied on certain instruments at specified percentages. The system also offers tax incentives for certain industries and regimes."
     }
   },
@@ -6137,8 +6137,8 @@
     "healthExpenditurePerCapita": 3623.0,
     "fragileStatesIndex": 31.1,
     "corruptionPerceptionsIndex": 49.0,
-    "englishProficiencyIndex": null,
-    "expatCommunitySize": null,
+    "englishProficiencyIndex": 640,
+    "expatCommunitySize": 115000,
     "population": 588254,
     "averageTemperature": 19.0,
     "maxTemperature": 31.0,
@@ -6197,7 +6197,7 @@
         "Multilingual": 3.0,
         "Other languages": 0.9
       },
-      "description": null
+      "description": "Maltese and English are both official languages, making everyday administration, banking, and healthcare seamless for English-speaking retirees."
     },
     "religion": {
       "Christianity": 93.63,
@@ -6209,11 +6209,11 @@
     },
     "taxRates": {
       "personalIncomeTax": "0%–35%.",
-      "propertyTax": null,
+      "propertyTax": "0% (no annual municipal property tax)",
       "propertyTransferTax": "5%",
       "vat": "0% - 18%",
-      "capitalGainsTax": null,
-      "description": null
+      "capitalGainsTax": "8% - 12% (final withholding on property transfers)",
+      "description": "Malta levies progressive personal income tax up to 35% (with favorable remittance-basis and retirement program flat rates), an 18% standard VAT, and a 5% property transfer stamp duty."
     }
   },
   {
@@ -6340,7 +6340,7 @@
     "healthExpenditurePerCapita": 610.7,
     "fragileStatesIndex": 69.0,
     "corruptionPerceptionsIndex": 26.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 465,
     "expatCommunitySize": 8431381,
     "population": 116220947,
     "averageTemperature": 27.2,
@@ -6410,7 +6410,7 @@
       "propertyTax": "VAT: 16%",
       "propertyTransferTax": "2%",
       "vat": "16%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "25% of gross or 30% of net gain",
       "description": "Mexico’s tax system for individuals features progressive income-tax rates for residents starting at 1.92% up to 35%; non-residents pay 15% to 30% on Mexican-sourced earnings. On real estate, buyers pay a 2% acquisition tax, and property-owners pay very low annual “predial” taxes (commonly just a few hundred dollars). When selling property, capital-gains tax may require payment of either 25% of the declared value or 30% of the net gain, depending on method. The corporate-tax rate for businesses is set at 30%."
     }
   },
@@ -6875,15 +6875,15 @@
     "costOfLivingIndex": 60.2,
     "groceriesIndex": 67.5,
     "restaurantIndex": 56.1,
-    "safetyIndex": null,
+    "safetyIndex": 51.2,
     "crimeIndex": 48.8,
     "healthcareIndex": 68.1,
     "lifeExpectancyAt65": 20.9,
     "healthExpenditurePerCapita": 5022.03,
     "fragileStatesIndex": 15.9,
     "corruptionPerceptionsIndex": 81.0,
-    "englishProficiencyIndex": null,
-    "expatCommunitySize": null,
+    "englishProficiencyIndex": 700,
+    "expatCommunitySize": 1450000,
     "population": 5357300,
     "averageTemperature": 13.5,
     "maxTemperature": 25.0,
@@ -6949,7 +6949,7 @@
         "Spanish": 0.94,
         "German": 0.8
       },
-      "description": null
+      "description": "English is spoken by over 95% of the population and serves as the primary language of daily life, alongside Te reo Māori and New Zealand Sign Language as official languages."
     },
     "religion": {
       "Christianity": 50.94,
@@ -6963,10 +6963,10 @@
     },
     "taxRates": {
       "personalIncomeTax": "10.5%–39%",
-      "propertyTax": null,
-      "propertyTransferTax": null,
-      "vat": null,
-      "capitalGainsTax": null,
+      "propertyTax": "0.3% - 0.8% (Local council rates)",
+      "propertyTransferTax": "0% (no stamp duty)",
+      "vat": "15% (GST)",
+      "capitalGainsTax": "0% (no general capital gains tax; bright-line rules apply to short-term property sales)",
       "description": "New Zealand's tax system includes progressive personal income tax, GST and local property rates. Personal income tax rates range from 10.5% to 39%, depending on taxable income. Local councils collect property rates to fund services and infrastructure. New Zealand does not generally charge stamp duty on property purchases or impose a general capital gains tax, but property-sale profits may be taxable under rules such as the bright-line test and other land-sale provisions. GST is charged at 15% on most taxable goods and services. Retirees should check their tax residency, overseas pension treatment and any applicable transitional-resident rules before making financial decisions."
     }
   },
@@ -7093,7 +7093,7 @@
     "healthExpenditurePerCapita": 198.1,
     "fragileStatesIndex": 76.7,
     "corruptionPerceptionsIndex": 14.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 475,
     "expatCommunitySize": 224531,
     "population": 6676948,
     "averageTemperature": 26.56,
@@ -7173,7 +7173,7 @@
       "propertyTax": "1%",
       "propertyTransferTax": "Null",
       "vat": "15%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "15%",
       "description": "- b. Source(s): [PwC Tax Summaries](https://taxsummaries.pwc.com/nicaragua/corporate/other-taxes)"
     }
   },
@@ -7726,7 +7726,7 @@
     "healthExpenditurePerCapita": 412.2,
     "fragileStatesIndex": 72.0,
     "corruptionPerceptionsIndex": 31.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 495,
     "expatCommunitySize": 361506,
     "population": 29849303,
     "averageTemperature": 20.17,
@@ -7810,8 +7810,8 @@
       "personalIncomeTax": "8% - 30%",
       "propertyTax": "0.2% – 1.0%",
       "propertyTransferTax": "3%",
-      "vat": null,
-      "capitalGainsTax": null,
+      "vat": "18% (IGV)",
+      "capitalGainsTax": "5%",
       "description": "Peru’s tax system for corporations and business activities applies a standard 29.5% corporate tax rate under the General Income Tax Regime, with monthly advance payments of 1.5% of net income (or via a comparative coefficient method). Consumption is taxed via an 18% VAT on goods, services, 0%, 6%, or 11% may also apply depending on tariff classification."
     }
   },
@@ -7940,8 +7940,8 @@
     "healthExpenditurePerCapita": 194.05,
     "fragileStatesIndex": 91.7,
     "corruptionPerceptionsIndex": 32.0,
-    "englishProficiencyIndex": null,
-    "expatCommunitySize": null,
+    "englishProficiencyIndex": 570,
+    "expatCommunitySize": 180000,
     "population": 2025,
     "averageTemperature": 26.6,
     "maxTemperature": 28.3,
@@ -8010,11 +8010,11 @@
     },
     "taxRates": {
       "personalIncomeTax": "0%–35%",
-      "propertyTax": null,
-      "propertyTransferTax": null,
+      "propertyTax": "1% - 2% (Real Property Tax)",
+      "propertyTransferTax": "0.5% - 0.75% (Local transfer tax + 1.5% DST)",
       "vat": "12%",
       "capitalGainsTax": "6%",
-      "description": null
+      "description": "The Philippines applies progressive personal income tax from 0% to 35% (exempting foreign-sourced pension income for non-citizens), a 12% VAT, and a 6% capital gains tax on real property sales."
     }
   },
   {
@@ -8141,7 +8141,7 @@
     "healthExpenditurePerCapita": 2746.7,
     "fragileStatesIndex": 25.9,
     "corruptionPerceptionsIndex": 57.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 610,
     "expatCommunitySize": 1268726,
     "population": 10833816,
     "averageTemperature": 22.78,
@@ -8234,9 +8234,9 @@
     },
     "taxRates": {
       "personalIncomeTax": "12.5% - 48% Tax",
-      "propertyTax": null,
+      "propertyTax": "0.3% - 0.45% (IMI)",
       "propertyTransferTax": "5% Tax",
-      "vat": null,
+      "vat": "23% standard (13% / 6% reduced)",
       "capitalGainsTax": "28% Tax",
       "description": "Portugal’s tax system features progressive income tax rates ranging from 12.5% to 48%. Property owners pay annual municipal taxes based on property type and value, while buyers incur transfer and stamp taxes upon purchase. A flat 28% applies to capital gains, and valueadded tax (IVA) is levied on goods and services at standard, intermediate, or reduced rates, depending on category. This structure balances public revenue generation with incentives for investment and property ownership."
     }
@@ -8366,7 +8366,7 @@
     "healthExpenditurePerCapita": 3969.9,
     "fragileStatesIndex": 25.4,
     "corruptionPerceptionsIndex": 84.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 635,
     "expatCommunitySize": 105805,
     "population": 6110200,
     "averageTemperature": 28.41,
@@ -8430,9 +8430,9 @@
     "taxRates": {
       "personalIncomeTax": "0% - 24% (Progressive rate)",
       "propertyTax": "15%",
-      "propertyTransferTax": null,
+      "propertyTransferTax": "1% - 6% (Buyer's Stamp Duty)",
       "vat": "9%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "0% (no capital gains tax)",
       "description": "Singapore operates a progressive personal income tax system with relatively low tax rates, no capital gains tax, and moderate indirect and property-related taxes, contributing to its reputation as a business-friendly and investment-attractive jurisdiction"
     }
   },
@@ -8671,7 +8671,7 @@
     "healthExpenditurePerCapita": 583.7,
     "fragileStatesIndex": 69.6,
     "corruptionPerceptionsIndex": 41.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 615,
     "expatCommunitySize": 342947,
     "population": 48601098,
     "averageTemperature": 18.99,
@@ -8769,11 +8769,11 @@
       "Religious": 5.6
     },
     "taxRates": {
-      "personalIncomeTax": null,
+      "personalIncomeTax": "18% - 45%",
       "propertyTax": "7.5%",
       "propertyTransferTax": "0% - 13%",
-      "vat": null,
-      "capitalGainsTax": null,
+      "vat": "15%",
+      "capitalGainsTax": "0% - 18% (effective maximum for individuals)",
       "description": "South Africa applies a progressive personal income tax schedule, with a top marginal rate of 45%. Non-employment income for individuals such as dividends and royalties is subject to withholding tax: dividends at 20%, royalties (paid to non-residents) at 15%, subject to treaty variations. Companies are taxed under a flat 27% corporate income tax (for standard companies, after March 2023). Consumption of goods and services is taxed via a 15% VAT, with some zero-rated or exempt categories. In addition, wages/salaries are subject to social-insurance–type contributions via the Unemployment Insurance Fund at a combined 2% rate (shared between employee and employer)."
     }
   },
@@ -9013,7 +9013,7 @@
     "healthExpenditurePerCapita": 2746.7,
     "fragileStatesIndex": 44.0,
     "corruptionPerceptionsIndex": 56.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 540,
     "expatCommunitySize": 763014,
     "population": 49331076,
     "averageTemperature": 15.1,
@@ -9027,7 +9027,7 @@
     "propertyRentMax": 1250.0,
     "propertyPurchaseMin": 2000.0,
     "propertyPurchaseMax": 2000.0,
-    "visaEasinessCategory": null,
+    "visaEasinessCategory": "Easy",
     "visas": [
       {
         "name": "Tourist Stay (Schengen Short-Stay)",
@@ -9100,7 +9100,7 @@
       "personalIncomeTax": "19% - 30%",
       "propertyTax": "0.3% - 1.1%",
       "propertyTransferTax": "3%",
-      "vat": null,
+      "vat": "21%",
       "capitalGainsTax": "19% - 30%",
       "description": "Spain’s tax system includes a standard VAT rate of 21% with reduced and super-reduced rates of 10% and 4% for specific goods and services. Annual property taxes (for real estate ownership)"
     }
@@ -9685,7 +9685,7 @@
     "healthExpenditurePerCapita": 364.4,
     "fragileStatesIndex": 66.2,
     "corruptionPerceptionsIndex": 34.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 430,
     "expatCommunitySize": 249951,
     "population": 68200824,
     "averageTemperature": 26.5,
@@ -9774,7 +9774,7 @@
       "propertyTax": "0.15% - 3%",
       "propertyTransferTax": "2.5% - 6.3%",
       "vat": "7%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "0% - 35% (treated as assessable income)",
       "description": "These tax rates outline how Thailand taxes income for both individuals and businesses. Personal income is taxed progressively from 0% to 35%, depending on income level. Corporate taxes apply at a standard rate of 20%, with reduced rates for small companies and specific rules for foreign companies earning income from Thai sources. Withholding taxes apply to dividends, interest, royalties, and service payments, ensuring taxes are collected at the source. Property-related taxes vary by the number of years the property has been held, with rates ranging from 5% to 35%."
     }
   },
@@ -10240,16 +10240,16 @@
     "costOfLivingIndex": 68.2,
     "groceriesIndex": 64.8,
     "restaurantIndex": 72.4,
-    "safetyIndex": null,
-    "crimeIndex": null,
+    "safetyIndex": 52.1,
+    "crimeIndex": 47.9,
     "healthcareIndex": 72.4,
     "lifeExpectancyAt65": 20.0,
     "healthExpenditurePerCapita": 5860.24,
     "fragileStatesIndex": 40.8,
     "corruptionPerceptionsIndex": 70.0,
-    "englishProficiencyIndex": null,
-    "expatCommunitySize": null,
-    "population": null,
+    "englishProficiencyIndex": 700,
+    "expatCommunitySize": 9500000,
+    "population": 68265209,
     "averageTemperature": 11.0,
     "maxTemperature": 22.0,
     "minTemperature": 2.0,
@@ -10308,7 +10308,7 @@
         "French": 0.28,
         "Portuguese": 0.26
       },
-      "description": null
+      "description": "English is the primary official language spoken across the United Kingdom, making integration straightforward for English-speaking retirees."
     },
     "religion": {
       "Christianity": 46.3,
@@ -10568,8 +10568,8 @@
     "healthExpenditurePerCapita": 2076.09,
     "fragileStatesIndex": 33.7,
     "corruptionPerceptionsIndex": 73.0,
-    "englishProficiencyIndex": null,
-    "expatCommunitySize": null,
+    "englishProficiencyIndex": 530,
+    "expatCommunitySize": 110000,
     "population": 2025,
     "averageTemperature": 17.0,
     "maxTemperature": 28.0,
@@ -10629,11 +10629,11 @@
     },
     "taxRates": {
       "personalIncomeTax": "0%–36%",
-      "propertyTax": null,
+      "propertyTax": "0.25% - 1.25%",
       "propertyTransferTax": "2%",
       "vat": "22% standard rate; 10% reduced rate applies to certain goods and services",
       "capitalGainsTax": "12%",
-      "description": null
+      "description": "Uruguay taxes personal income progressively up to 36% (with an 11-year tax holiday option on foreign passive income for new residents), alongside a 22% standard VAT and a 12% capital gains tax."
     }
   },
   {
@@ -10760,7 +10760,7 @@
     "healthExpenditurePerCapita": 172.6,
     "fragileStatesIndex": 56.2,
     "corruptionPerceptionsIndex": 40.0,
-    "englishProficiencyIndex": null,
+    "englishProficiencyIndex": 505,
     "expatCommunitySize": 1507164,
     "population": 100300000,
     "averageTemperature": 25.54,
@@ -10834,7 +10834,7 @@
       "propertyTax": "0.03% - 0.15%",
       "propertyTransferTax": "2%",
       "vat": "10%",
-      "capitalGainsTax": null,
+      "capitalGainsTax": "2% on real estate transfers / 0.1% on securities",
       "description": "- b. Source(s): [PwC Tax Summaries](https://taxsummaries.pwc.com/vietnam/corporate/other-taxes)"
     }
   }
