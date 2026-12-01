@@ -1,409 +1,536 @@
+import * as React from "react";
 import * as Lucide from "lucide-react";
 import * as Wouter from "wouter";
-import { Select } from "@base-ui/react/select";
-import { Form } from "@base-ui/react/form";
-import { Field } from "@base-ui/react/field";
-import { Input } from "@base-ui/react/input";
-import { RadioGroup } from "@base-ui/react/radio-group";
-import { Radio } from "@base-ui/react/radio";
-import { Fieldset } from "@base-ui/react/fieldset";
-import { Page } from "#/components/page";
-import { ICONS } from "#/config";
-import COUNTRIES from "#/data/countries.json" with { type: "json" };
-import { useParametersCountry } from "#/hooks";
-import { MatchmakerCard } from "#/components/matchmaker-card";
+import { DestinationRail } from "./destination-rail";
+import { AppFrame } from "#/components/app-frame";
+import { useCurrency } from "#/contexts/currency";
 import { useSession } from "#/contexts/session";
+import COUNTRIES from "#/data/countries.json" with { type: "json" };
+import type { CountryT } from "#/types/country";
+import type { CurrencyT } from "#/types/currency";
+import { fromUsd, toUsd } from "#/utils/currency";
 
-export function Calculator() {
-  const session = useSession();
-  const country = useParametersCountry();
-  const [, navigate] = Wouter.useLocation();
+const ALL_COUNTRIES = COUNTRIES as readonly CountryT[];
+const SORTED_COUNTRIES = [...ALL_COUNTRIES].toSorted((countryA, countryB) =>
+  countryA.name.localeCompare(countryB.name),
+);
 
-  if (session.tag === "Loading") {
-    return "loading";
-  }
-
-  const formatter = new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: "USD",
-    notation: "compact",
-    maximumFractionDigits: 2,
-    compactDisplay: "short",
-  });
-
-  const defaultValues =
-    session.tag === "NotAuthenticated" || session.profile === undefined
-      ? {}
-      : {
-          age: session.profile.age,
-        };
-
-  return (
-    <Page>
-      <div className="mx-auto">
-        <div className="mt-6 flex flex-wrap items-center gap-x-1 gap-y-0 px-6">
-          <p className="">
-            <span className="border-b-0 border-neutral-800 text-xs font-medium text-neutral-800">
-              #Retirement calculator
-            </span>
-          </p>
-          <Lucide.ChevronRight className="mt-1 size-3.5" />
-          <p className="">
-            <span className="border-b-0 border-neutral-800 text-xs font-medium text-neutral-800">
-              #Country
-            </span>
-          </p>
-          <Lucide.ChevronRight className="mt-1 size-3.5" />
-          <p className="">
-            <span className="border-b-0 border-neutral-800 text-xs font-medium text-neutral-800">
-              #{country.name}
-            </span>
-          </p>
-        </div>
-
-        <div className="mt-12 grid max-w-280 grid-cols-1 gap-12 lg:grid-cols-[40fr_60fr] lg:gap-0">
-          <div className="px-6 lg:sticky lg:top-32 lg:h-172 lg:border-r lg:border-neutral-200">
-            <div className="rounded-md border border-neutral-300 p-3">
-              <div className="relative h-60 overflow-hidden rounded-md border border-neutral-100 bg-neutral-50">
-                <img
-                  src={`/images/countries/${country.slug}/${country.slug}.webp`}
-                  className="absolute top-0 left-0 size-full object-cover object-center"
-                />
-              </div>
-
-              <div className="h-2" />
-
-              <div className="px-1">
-                <div className="flex flex-row items-center justify-start gap-2">
-                  <header>
-                    <h1 className="text-2xl leading-tight font-bold tracking-tight text-neutral-800 lg:text-2xl">
-                      {country.name}
-                    </h1>
-                  </header>
-
-                  <div className="relative size-7 overflow-hidden rounded-full border border-neutral-400">
-                    <img
-                      src={`https://flagcdn.com/w40/${country.code}.png`}
-                      srcSet={`https://flagcdn.com/w80/${country.code}.png 2x`}
-                      width="40"
-                      alt={country.name}
-                      className="absolute top-0 left-0 size-full object-cover object-center"
-                    />
-                  </div>
-                </div>
-
-                <div className="h-2" />
-
-                <div className="flex flex-col gap-2">
-                  <div className="flex items-center gap-1 lg:gap-2">
-                    <ChipA
-                      icon={ICONS.get(country.climate)}
-                      text={country.climate}
-                    />
-
-                    <Lucide.CircleSmall className="size-1.5 fill-neutral-700 stroke-neutral-400 lg:size-2" />
-
-                    <ChipA icon={Lucide.MapPinned} text={country.subregion} />
-                  </div>
-
-                  <div className="flex items-center gap-1 lg:gap-2">
-                    <ChipA
-                      icon={Lucide.UserRound}
-                      text={`Single ${formatter.format(country.expenditure.single)}/month`}
-                    />
-
-                    <Lucide.CircleSmall className="size-1.5 fill-neutral-700 stroke-neutral-400 lg:size-2" />
-
-                    <ChipA
-                      icon={Lucide.UsersRound}
-                      text={`Couple ${formatter.format(country.expenditure.couple)}/month`}
-                    />
-                  </div>
-                </div>
-
-                <div className="h-6" />
-              </div>
-            </div>
-
-            <div className="h-6" />
-
-            <MatchmakerCard country={country} />
-          </div>
-
-          <div className="px-6 lg:px-12">
-            <Form
-              className="flex flex-col"
-              onFormSubmit={(formData) => {
-                const json = JSON.stringify(formData);
-                const base64 = btoa(json);
-                const parameter = encodeURIComponent(base64);
-
-                navigate(`/calculator/${country.slug}/results?q=${parameter}`);
-              }}
-            >
-              <Field.Root name="targetCountry" className="hidden flex-col">
-                <Field.Label className="text-lg font-semibold tracking-tight text-neutral-800">
-                  Which country would you like to retire?
-                </Field.Label>
-                <div className="h-4" />
-                <Input
-                  required
-                  type="text"
-                  name="targetCountry"
-                  defaultValue={country.id}
-                  className="rounded-md border-2 border-neutral-400 bg-neutral-50 p-3 text-sm text-neutral-800 outline-none placeholder:text-neutral-600 data-focused:border-neutral-800 data-invalid:border-red-700"
-                />
-                <div className="h-2" />
-                <Field.Error className="text-xs text-red-700">
-                  This field is required
-                </Field.Error>
-              </Field.Root>
-
-              <Field.Root name="sourceCountry" className="flex flex-col">
-                <Fieldset.Root render={<RadioGroup required />}>
-                  <Fieldset.Legend className="text-lg font-semibold tracking-tight text-neutral-800">
-                    What country do you currently live in?
-                  </Fieldset.Legend>
-
-                  <div className="h-4" />
-
-                  <div className="flex flex-row flex-wrap gap-2">
-                    {COUNTRIES.slice(0, 50).map((homeCountry) => (
-                      <Field.Item key={homeCountry.id}>
-                        <Field.Label>
-                          <Radio.Root
-                            value={homeCountry.id}
-                            className="flex flex-row items-center justify-center gap-1 rounded-s-full rounded-e-full border border-neutral-500 p-1 pr-2 outline outline-transparent data-checked:border-neutral-800 data-checked:bg-neutral-100 data-checked:outline-neutral-800"
-                          >
-                            <div className="relative size-7 overflow-hidden rounded-full border border-neutral-400">
-                              <img
-                                src={`https://flagcdn.com/w40/${homeCountry.code}.png`}
-                                srcSet={`https://flagcdn.com/w80/${homeCountry.code}.png 2x`}
-                                width="40"
-                                alt={homeCountry.name}
-                                className="absolute top-0 left-0 size-full object-cover object-center"
-                              />
-                            </div>
-                            <span className="text-sm font-normal text-neutral-800">
-                              {homeCountry.name}
-                            </span>
-                          </Radio.Root>
-                        </Field.Label>
-                      </Field.Item>
-                    ))}
-                  </div>
-
-                  <div className="h-2" />
-                  <Field.Error className="text-xs text-red-700">
-                    This field is required
-                  </Field.Error>
-                </Fieldset.Root>
-              </Field.Root>
-
-              <div className="h-10" />
-
-              <Field.Root name="currentAge" className="flex flex-col">
-                <Field.Label className="text-lg font-semibold tracking-tight text-neutral-800">
-                  How old are you right now?
-                </Field.Label>
-                <div className="h-4" />
-                <Input
-                  required
-                  type="number"
-                  name="currentAge"
-                  min={18}
-                  max={100}
-                  className="rounded-md border-2 border-neutral-400 bg-neutral-50 p-3 text-sm text-neutral-800 outline-none placeholder:text-neutral-600 data-focused:border-neutral-800 data-invalid:border-red-700"
-                />
-                <div className="h-2" />
-                <Field.Error className="text-xs text-red-700">
-                  This field is required
-                </Field.Error>
-              </Field.Root>
-
-              <div className="h-10" />
-
-              <Field.Root name="retirementAge" className="flex flex-col">
-                <Field.Label className="text-lg font-semibold tracking-tight text-neutral-800">
-                  What age would you like to retire?
-                </Field.Label>
-                <div className="h-4" />
-                <Input
-                  defaultValue={defaultValues.age}
-                  required
-                  type="number"
-                  name="retirementAge"
-                  min={18}
-                  max={100}
-                  className="rounded-md border-2 border-neutral-400 bg-neutral-50 p-3 text-sm text-neutral-800 outline-none placeholder:text-neutral-600 data-focused:border-neutral-800 data-invalid:border-red-700"
-                />
-                <div className="h-2" />
-                <Field.Error className="text-xs text-red-700">
-                  This field is required
-                </Field.Error>
-              </Field.Root>
-
-              <div className="h-10" />
-
-              <Field.Root
-                name="headCount"
-                className="flex flex-col"
-                render={
-                  <Select.Root
-                    items={[
-                      { label: "Just me", value: "single" },
-                      { label: "My partner and I", value: "couple" },
-                    ]}
-                    name="headCount"
-                  />
-                }
-              >
-                <div>
-                  <Field.Label>
-                    <Select.Label className="text-lg font-semibold tracking-tight text-neutral-800">
-                      Who are you planning this retirment for?
-                    </Select.Label>
-                  </Field.Label>
-
-                  <div className="h-4" />
-
-                  <Select.Trigger className="flex w-full items-center gap-1 rounded-lg border-2 border-neutral-400 bg-neutral-50 px-4 py-3 text-sm outline-none data-invalid:border-red-700 data-popup-open:border-neutral-800">
-                    <Select.Value className="inline-flex grow whitespace-nowrap text-neutral-800 placeholder:text-neutral-600">
-                      {(value: Record<"label", string | undefined>) =>
-                        value?.label ?? ""
-                      }
-                    </Select.Value>
-                    <Select.Icon
-                      render={
-                        <Lucide.ChevronDown className="size-5 stroke-neutral-800" />
-                      }
-                    />
-                  </Select.Trigger>
-
-                  <Select.Portal>
-                    <Select.Positioner align="start" sideOffset={8}>
-                      <Select.Popup className="min-w-(--anchor-width) rounded-md border border-neutral-400 bg-white px-2 py-2 shadow-md">
-                        <Select.List>
-                          {[
-                            { label: "Just me", value: "single" },
-                            { label: "My partner and I", value: "couple" },
-                          ].map((item) => (
-                            <Select.Item
-                              key={item.value}
-                              className="rounded-sm px-4 py-3 text-sm data-highlighted:bg-neutral-200 data-highlighted:text-neutral-800"
-                              value={item}
-                            >
-                              {item.label}
-                            </Select.Item>
-                          ))}
-                        </Select.List>
-                      </Select.Popup>
-                    </Select.Positioner>
-                  </Select.Portal>
-
-                  <div className="h-2" />
-
-                  <Field.Error className="text-xs text-red-700">
-                    This field is required
-                  </Field.Error>
-                </div>
-              </Field.Root>
-
-              <div className="h-10" />
-
-              <Field.Root name="expenditure" className="flex flex-col">
-                <Field.Label className="text-lg font-semibold tracking-tight text-neutral-800">
-                  How much do you spend a month?
-                </Field.Label>
-                <div className="h-4" />
-                <Input
-                  required
-                  type="number"
-                  name="expenditure"
-                  min={0}
-                  className="rounded-md border-2 border-neutral-400 bg-neutral-50 p-3 text-sm text-neutral-800 outline-none placeholder:text-neutral-600 data-focused:border-neutral-800 data-invalid:border-red-700"
-                />
-                <div className="h-2" />
-                <Field.Error className="text-xs text-red-700">
-                  This field is required
-                </Field.Error>
-              </Field.Root>
-
-              <div className="h-10" />
-
-              <Field.Root name="currentSavings" className="flex flex-col">
-                <Field.Label className="text-lg font-semibold tracking-tight text-neutral-800">
-                  How much do you currently have saved for retirement?
-                </Field.Label>
-                <div className="h-4" />
-                <Input
-                  required
-                  type="number"
-                  name="currentSavings"
-                  min={0}
-                  className="rounded-md border-2 border-neutral-400 bg-neutral-50 p-3 text-sm text-neutral-800 outline-none placeholder:text-neutral-600 data-focused:border-neutral-800 data-invalid:border-red-700"
-                />
-                <div className="h-2" />
-                <Field.Error className="text-xs text-red-700">
-                  This field is required
-                </Field.Error>
-              </Field.Root>
-
-              <div className="h-10" />
-
-              <Field.Root name="retirementDuration" className="flex flex-col">
-                <Field.Label className="text-lg font-semibold tracking-tight text-neutral-800">
-                  How many years of retirement should we plan for?
-                </Field.Label>
-                <div className="h-4" />
-                <Input
-                  required
-                  type="number"
-                  name="retirementDuration"
-                  min={1}
-                  max={50}
-                  className="rounded-md border-2 border-neutral-400 bg-neutral-50 p-3 text-sm text-neutral-800 outline-none placeholder:text-neutral-600 data-focused:border-neutral-800 data-invalid:border-red-700"
-                />
-                <div className="h-2" />
-                <Field.Error className="text-xs text-red-700">
-                  This field is required
-                </Field.Error>
-              </Field.Root>
-
-              <div className="h-12" />
-
-              <button
-                type="submit"
-                className="w-min rounded-s-full rounded-e-full border border-neutral-700 bg-amber-300 px-6 py-4 text-base font-semibold whitespace-nowrap text-neutral-900"
-              >
-                Find my costs
-              </button>
-              <div className="h-16" />
-            </Form>
-          </div>
-        </div>
-        <div className="h-16" />
-      </div>
-    </Page>
-  );
+function usdToRoundedDisplay(amountUsd: number, currency: CurrencyT): string {
+  const converted = fromUsd(amountUsd, currency);
+  return String(Math.round(converted));
 }
 
-function ChipA({
-  icon: Icon,
-  text,
-}: {
-  icon?: Lucide.LucideIcon | undefined;
-  text: string;
-}) {
-  return (
-    <div className="flex flex-row items-center justify-start gap-1 lg:gap-1.5">
-      {Icon && <Icon className="size-4 shrink-0 stroke-neutral-800" />}
+type EncodedCalculatorInput = {
+  readonly sourceCountry?: string;
+  readonly currentAge?: string;
+  readonly retirementAge?: string;
+  readonly headCount?: string;
+  readonly expenditure?: string;
+  readonly currentSavings?: string;
+  readonly retirementDuration?: string;
+};
 
-      <div className="flex w-min items-center gap-1 border-b border-neutral-800">
-        <span className="text-sm font-medium whitespace-nowrap text-neutral-800">
-          {text}
+function decodeInitialQuery(
+  rawQuery: string | null,
+): EncodedCalculatorInput | undefined {
+  if (rawQuery === null || rawQuery.length === 0) {
+    return undefined;
+  }
+
+  try {
+    const json = atob(decodeURIComponent(rawQuery));
+    return JSON.parse(json) as EncodedCalculatorInput;
+  } catch {
+    return undefined;
+  }
+}
+
+export function Calculator() {
+  const { country: slug } = Wouter.useParams();
+  const [, setLocation] = Wouter.useLocation();
+
+  const country = React.useMemo(
+    () => ALL_COUNTRIES.find((item) => item.slug === slug),
+    [slug],
+  );
+
+  if (country === undefined) {
+    return (
+      <AppFrame
+        activeSection="Explore"
+        crumbs={[
+          {
+            label: "Explore",
+            onClick() {
+              setLocation("/explore");
+            },
+          },
+          { label: "Calculator" },
+          { label: "Not found" },
+        ]}
+      >
+        <div className="border border-dashed border-brand-base/30 bg-brand-surface/40 px-6 py-14 text-center">
+          <p className="text-base font-medium text-brand-text">
+            Destination not found
+          </p>
+          <p className="mx-auto mt-2 max-w-md text-xs leading-relaxed text-brand-text-muted">
+            Choose a destination from Explore to estimate your retirement costs.
+          </p>
+          <Wouter.Link
+            href="/explore/destinations"
+            className="mt-5 inline-flex h-9 items-center gap-1.5 rounded-full bg-brand-primary px-5 text-xs font-medium text-white transition-opacity hover:opacity-90"
+          >
+            Browse destinations
+          </Wouter.Link>
+        </div>
+      </AppFrame>
+    );
+  }
+
+  return <CalculatorContent key={country.id} country={country} />;
+}
+
+function CalculatorContent({ country }: { readonly country: CountryT }) {
+  const session = useSession();
+  const [currency] = useCurrency();
+  const [parameters] = Wouter.useSearchParams();
+  const [, navigate] = Wouter.useLocation();
+
+  const decoded = React.useMemo(
+    () => decodeInitialQuery(parameters.get("q")),
+    [parameters],
+  );
+
+  const profile =
+    session.tag === "Authenticated" ? session.profile : undefined;
+
+  const [sourceCountryId, setSourceCountryId] = React.useState<string>(() => {
+    if (decoded?.sourceCountry !== undefined) {
+      return decoded.sourceCountry;
+    }
+
+    if (profile !== undefined) {
+      return profile.country;
+    }
+
+    return (
+      ALL_COUNTRIES.find((item) => item.slug === "united-states")?.id ??
+      SORTED_COUNTRIES[0]?.id ??
+      ""
+    );
+  });
+
+  const [currentAge, setCurrentAge] = React.useState<string>(() => {
+    if (decoded?.currentAge !== undefined) {
+      return decoded.currentAge;
+    }
+
+    if (profile !== undefined) {
+      return String(profile.age);
+    }
+
+    return "55";
+  });
+
+  const [retirementAge, setRetirementAge] = React.useState<string>(() => {
+    if (decoded?.retirementAge !== undefined) {
+      return decoded.retirementAge;
+    }
+
+    if (profile !== undefined) {
+      return String(Math.max(profile.age + 5, 65));
+    }
+
+    return "65";
+  });
+
+  const [headCount, setHeadCount] = React.useState<"single" | "couple">(() => {
+    if (decoded?.headCount === "single" || decoded?.headCount === "couple") {
+      return decoded.headCount;
+    }
+
+    if (profile !== undefined) {
+      return profile.married ? "couple" : "single";
+    }
+
+    return "couple";
+  });
+
+  const [expenditure, setExpenditure] = React.useState<string>(() => {
+    if (decoded?.expenditure !== undefined) {
+      return usdToRoundedDisplay(Number(decoded.expenditure), currency);
+    }
+
+    if (profile !== undefined) {
+      return usdToRoundedDisplay(profile.expenditure, currency);
+    }
+
+    return usdToRoundedDisplay(4000, currency);
+  });
+
+  const [currentSavings, setCurrentSavings] = React.useState<string>(() => {
+    if (decoded?.currentSavings !== undefined) {
+      return usdToRoundedDisplay(Number(decoded.currentSavings), currency);
+    }
+
+    if (profile !== undefined) {
+      return usdToRoundedDisplay(profile.savings, currency);
+    }
+
+    return usdToRoundedDisplay(250_000, currency);
+  });
+
+  const [retirementDuration, setRetirementDuration] = React.useState<string>(
+    () => decoded?.retirementDuration ?? "30",
+  );
+
+  const [errorMessage, setErrorMessage] = React.useState<string | undefined>(
+    undefined,
+  );
+
+  const selectedSourceCountry = ALL_COUNTRIES.find(
+    (item) => item.id === sourceCountryId,
+  );
+
+  function handleSubmit(event: React.SyntheticEvent<HTMLFormElement>) {
+    event.preventDefault();
+
+    if (sourceCountryId.length === 0) {
+      setErrorMessage("Select your current country of residence.");
+      return;
+    }
+
+    const parsedCurrentAge = Number(currentAge);
+    if (
+      !Number.isFinite(parsedCurrentAge) ||
+      parsedCurrentAge < 18 ||
+      parsedCurrentAge > 100
+    ) {
+      setErrorMessage("Enter a current age between 18 and 100.");
+      return;
+    }
+
+    const parsedRetirementAge = Number(retirementAge);
+    if (
+      !Number.isFinite(parsedRetirementAge) ||
+      parsedRetirementAge < parsedCurrentAge ||
+      parsedRetirementAge > 105
+    ) {
+      setErrorMessage(
+        "Target retirement age must be greater than or equal to your current age.",
+      );
+      return;
+    }
+
+    const parsedDuration = Number(retirementDuration);
+    if (
+      !Number.isFinite(parsedDuration) ||
+      parsedDuration < 1 ||
+      parsedDuration > 60
+    ) {
+      setErrorMessage("Enter a retirement duration between 1 and 60 years.");
+      return;
+    }
+
+    const parsedExpenditure = Number(expenditure);
+    if (!Number.isFinite(parsedExpenditure) || parsedExpenditure <= 0) {
+      setErrorMessage("Enter a monthly spending amount greater than zero.");
+      return;
+    }
+
+    const parsedSavings = Number(currentSavings);
+    if (!Number.isFinite(parsedSavings) || parsedSavings < 0) {
+      setErrorMessage("Enter a valid current savings amount.");
+      return;
+    }
+
+    setErrorMessage(undefined);
+
+    const payload = {
+      targetCountry: country.id,
+      sourceCountry: sourceCountryId,
+      currentAge: String(parsedCurrentAge),
+      retirementAge: String(parsedRetirementAge),
+      headCount,
+      expenditure: String(Math.round(toUsd(parsedExpenditure, currency))),
+      currentSavings: String(Math.round(toUsd(parsedSavings, currency))),
+      retirementDuration: String(parsedDuration),
+    };
+
+    const parameter = encodeURIComponent(btoa(JSON.stringify(payload)));
+    navigate(`/calculator/${country.slug}/results?q=${parameter}`);
+  }
+
+  return (
+    <AppFrame
+      activeSection="Explore"
+      crumbs={[
+        {
+          label: "Explore",
+          onClick() {
+            navigate("/explore");
+          },
+        },
+        {
+          label: "Destinations",
+          onClick() {
+            navigate("/explore/destinations");
+          },
+        },
+        {
+          label: country.name,
+          onClick() {
+            navigate(`/explore/destinations/${country.slug}`);
+          },
+        },
+        { label: "Cost Calculator" },
+      ]}
+      wide
+    >
+      {/* Header */}
+      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-dashed border-brand-base/30 pb-6">
+        <div>
+          <span className="font-roboto-mono text-[10px] tracking-wider text-brand-text-light uppercase">
+            Retirement Cost Calculator
+          </span>
+          <h1 className="mt-1.5 text-2xl font-normal tracking-tight text-brand-text sm:text-3xl">
+            Estimate retiring in {country.name}
+          </h1>
+          <p className="mt-2 max-w-2xl text-xs leading-relaxed text-brand-text-muted sm:text-sm">
+            Adjust your current monthly spending to {country.name}&apos;s cost
+            of living and model inflation-adjusted retirement costs and savings
+            needs.
+          </p>
+        </div>
+
+        <span className="font-roboto-mono text-xs text-brand-text-muted">
+          Inflation rate: {Number((country.inflationRate * 100).toFixed(1))}% /
+          yr
         </span>
+      </header>
+
+      {/* Main 2-column layout */}
+      <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[320px_1fr]">
+        <aside className="lg:sticky lg:top-8 lg:self-start">
+          <DestinationRail
+            country={country}
+            onSwitchCountry={(nextSlug) => {
+              navigate(`/calculator/${nextSlug}`);
+            }}
+          />
+        </aside>
+
+        <form
+          onSubmit={handleSubmit}
+          className="flex flex-col gap-8 border border-brand-base/20 bg-brand-surface-light p-5 sm:p-8"
+        >
+          {errorMessage !== undefined && (
+            <div className="border border-dashed border-brand-accent/40 bg-brand-accent/5 px-4 py-3 text-xs text-brand-accent">
+              {errorMessage}
+            </div>
+          )}
+
+          {/* Section 1: Location & Household */}
+          <fieldset className="flex flex-col gap-5">
+            <legend className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-text-light uppercase">
+              01 · Current Location & Household
+            </legend>
+
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <label className="flex flex-col gap-1.5">
+                <span className="text-xs font-medium text-brand-text">
+                  Where do you currently live?
+                </span>
+                <div className="flex h-11 items-center gap-2.5 border border-brand-base/25 bg-brand-surface-light px-3 focus-within:border-brand-primary">
+                  {selectedSourceCountry !== undefined && (
+                    <img
+                      src={`https://flagcdn.com/${selectedSourceCountry.code}.svg`}
+                      alt={selectedSourceCountry.name}
+                      className="size-4 shrink-0 rounded-full border border-brand-base/25 object-cover"
+                    />
+                  )}
+                  <select
+                    required
+                    value={sourceCountryId}
+                    onChange={(event) => {
+                      setSourceCountryId(event.target.value);
+                    }}
+                    className="w-0 flex-1 bg-transparent text-sm text-brand-text outline-none"
+                  >
+                    <option value="" disabled>
+                      Select country...
+                    </option>
+                    {SORTED_COUNTRIES.map((item) => (
+                      <option key={item.id} value={item.id}>
+                        {item.name}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </label>
+
+              <div className="flex flex-col gap-1.5">
+                <span className="text-xs font-medium text-brand-text">
+                  Who are you planning for?
+                </span>
+                <div className="grid h-11 grid-cols-2 border border-brand-base/25 bg-brand-surface-light">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setHeadCount("single");
+                    }}
+                    className={`cursor-pointer border-r border-brand-base/20 font-roboto-mono text-xs transition-colors ${
+                      headCount === "single"
+                        ? "bg-brand-primary font-medium text-white"
+                        : "text-brand-text-muted hover:text-brand-text"
+                    }`}
+                  >
+                    Just me
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setHeadCount("couple");
+                    }}
+                    className={`cursor-pointer font-roboto-mono text-xs transition-colors ${
+                      headCount === "couple"
+                        ? "bg-brand-primary font-medium text-white"
+                        : "text-brand-text-muted hover:text-brand-text"
+                    }`}
+                  >
+                    Partner & I
+                  </button>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          {/* Section 2: Timeline */}
+          <fieldset className="flex flex-col gap-5 border-t border-brand-base/15 pt-7">
+            <legend className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-text-light uppercase">
+              02 · Retirement Timeline
+            </legend>
+
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+              <label className="flex flex-col gap-1.5">
+                <span className="text-xs font-medium text-brand-text">
+                  Current age
+                </span>
+                <input
+                  required
+                  type="number"
+                  min={18}
+                  max={100}
+                  value={currentAge}
+                  onChange={(event) => {
+                    setCurrentAge(event.target.value);
+                  }}
+                  className="h-11 border border-brand-base/25 bg-brand-surface-light px-3.5 font-roboto-mono text-sm text-brand-text outline-none focus:border-brand-primary"
+                />
+              </label>
+
+              <label className="flex flex-col gap-1.5">
+                <span className="text-xs font-medium text-brand-text">
+                  Target retirement age
+                </span>
+                <input
+                  required
+                  type="number"
+                  min={18}
+                  max={105}
+                  value={retirementAge}
+                  onChange={(event) => {
+                    setRetirementAge(event.target.value);
+                  }}
+                  className="h-11 border border-brand-base/25 bg-brand-surface-light px-3.5 font-roboto-mono text-sm text-brand-text outline-none focus:border-brand-primary"
+                />
+              </label>
+
+              <label className="flex flex-col gap-1.5">
+                <span className="text-xs font-medium text-brand-text">
+                  Years in retirement
+                </span>
+                <input
+                  required
+                  type="number"
+                  min={1}
+                  max={60}
+                  value={retirementDuration}
+                  onChange={(event) => {
+                    setRetirementDuration(event.target.value);
+                  }}
+                  className="h-11 border border-brand-base/25 bg-brand-surface-light px-3.5 font-roboto-mono text-sm text-brand-text outline-none focus:border-brand-primary"
+                />
+              </label>
+            </div>
+          </fieldset>
+
+          {/* Section 3: Finances */}
+          <fieldset className="flex flex-col gap-5 border-t border-brand-base/15 pt-7">
+            <legend className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-text-light uppercase">
+              03 · Spending & Savings ({currency.code.toUpperCase()})
+            </legend>
+
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <label className="flex flex-col gap-1.5">
+                <span className="text-xs font-medium text-brand-text">
+                  Current monthly spending ({currency.code.toUpperCase()})
+                </span>
+                <input
+                  required
+                  type="number"
+                  min={1}
+                  step="any"
+                  value={expenditure}
+                  onChange={(event) => {
+                    setExpenditure(event.target.value);
+                  }}
+                  className="h-11 border border-brand-base/25 bg-brand-surface-light px-3.5 font-roboto-mono text-sm text-brand-text outline-none focus:border-brand-primary"
+                />
+                <span className="font-roboto-mono text-[10px] text-brand-text-light">
+                  Used to scale your lifestyle to {country.name}
+                </span>
+              </label>
+
+              <label className="flex flex-col gap-1.5">
+                <span className="text-xs font-medium text-brand-text">
+                  Current retirement savings ({currency.code.toUpperCase()})
+                </span>
+                <input
+                  required
+                  type="number"
+                  min={0}
+                  step="any"
+                  value={currentSavings}
+                  onChange={(event) => {
+                    setCurrentSavings(event.target.value);
+                  }}
+                  className="h-11 border border-brand-base/25 bg-brand-surface-light px-3.5 font-roboto-mono text-sm text-brand-text outline-none focus:border-brand-primary"
+                />
+                <span className="font-roboto-mono text-[10px] text-brand-text-light">
+                  Projected at 6% annual return until retirement
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          {/* Submit bar */}
+          <div className="flex flex-wrap items-center justify-between gap-4 border-t border-brand-base/15 pt-6">
+            <p className="font-roboto-mono text-[11px] text-brand-text-light">
+              Switch currency anytime in the topbar.
+            </p>
+
+            <button
+              type="submit"
+              className="inline-flex h-11 cursor-pointer items-center gap-2 rounded-full bg-brand-primary px-6 text-sm font-medium text-white transition-opacity hover:opacity-90"
+            >
+              <Lucide.Calculator className="size-4" />
+              <span>Calculate retirement costs</span>
+              <Lucide.ArrowRight className="size-4" />
+            </button>
+          </div>
+        </form>
       </div>
-    </div>
+    </AppFrame>
   );
 }

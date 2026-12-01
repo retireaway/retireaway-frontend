@@ -1,10 +1,11 @@
+import * as React from "react";
 import { Button } from "@base-ui/react/button";
 import * as Lucide from "lucide-react";
 
 export function QuestionTitle({ children }: React.PropsWithChildren) {
   return (
-    <header className="">
-      <h1 className="text-xl font-medium tracking-tight text-brand-primary sm:text-2xl">
+    <header>
+      <h1 className="text-2xl font-normal tracking-tight text-brand-text sm:text-3xl">
         {children}
       </h1>
     </header>
@@ -13,7 +14,7 @@ export function QuestionTitle({ children }: React.PropsWithChildren) {
 
 export function QuestionDescription({ children }: React.PropsWithChildren) {
   return (
-    <p className="text-sm leading-relaxed text-brand-primary sm:text-base">
+    <p className="max-w-2xl text-sm leading-relaxed text-brand-text-muted">
       {children}
     </p>
   );
@@ -23,20 +24,18 @@ export function ButtonNext({
   isDisabled,
   handleClick,
 }: {
-  isDisabled?: boolean;
-  handleClick?: () => void;
+  readonly isDisabled?: boolean;
+  readonly handleClick?: () => void;
 }) {
   return (
     <Button
       type="button"
       onClick={handleClick}
       disabled={isDisabled}
-      className="data-disabled:opacity-20"
+      className="inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-full bg-brand-primary px-5 text-xs font-medium text-white transition-opacity hover:opacity-90 data-disabled:cursor-not-allowed data-disabled:opacity-35"
     >
-      <div className="flex w-min cursor-pointer items-center gap-1 rounded-s-full rounded-e-full">
-        <p className="text-base font-medium">Next</p>
-        <Lucide.ArrowRight className="size-4 stroke-brand-base" />
-      </div>
+      <span>Next</span>
+      <Lucide.ArrowRight className="size-3.5" />
     </Button>
   );
 }
@@ -45,29 +44,24 @@ export function ButtonBack({
   isDisabled,
   handleClick,
 }: {
-  isDisabled?: boolean;
-  handleClick?: () => void;
+  readonly isDisabled?: boolean;
+  readonly handleClick?: () => void;
 }) {
   return (
     <Button
       disabled={isDisabled}
       type="button"
       onClick={handleClick}
-
-      className="data-disabled:opacity-20"
+      className="inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-full border border-brand-base/25 bg-brand-surface-light px-4 text-xs font-medium text-brand-text-muted transition-colors hover:border-brand-base/45 hover:text-brand-text data-disabled:cursor-not-allowed data-disabled:opacity-30"
     >
-      <div className="flex w-min cursor-pointer items-center gap-1 rounded-s-full rounded-e-full">
-        <Lucide.ArrowLeft className="size-4 stroke-brand-base" />
-        <p className="text-base font-medium">Back</p>
-      </div>
+      <Lucide.ArrowLeft className="size-3.5" />
+      <span>Back</span>
     </Button>
   );
 }
 
 export function OptionList({ children }: React.PropsWithChildren) {
-  return (
-    <ul className="flex flex-col gap-2 divide-brand-base/20">{children}</ul>
-  );
+  return <ul className="flex flex-col gap-2.5">{children}</ul>;
 }
 
 export function OptionListItem({
@@ -79,87 +73,60 @@ export function OptionListItem({
   isMultichoice,
   handleClick,
 }: {
-  slug: string;
-  title: string;
-  subtitle: string;
-  isDisabled?: boolean;
-  isSelected?: boolean;
-  isMultichoice?: boolean;
-  handleClick: (slug: string) => void;
+  readonly slug: string;
+  readonly title: string;
+  readonly subtitle: string;
+  readonly isDisabled?: boolean;
+  readonly isSelected?: boolean;
+  readonly isMultichoice?: boolean;
+  readonly handleClick: (slug: string) => void;
 }) {
-  if (isSelected) {
-    return (
-      <li className="">
-        <Button
-          type="button"
-          className="w-full cursor-pointer rounded-lg border border-brand-primary bg-brand-primary-light/30 px-4 py-4 text-left shadow-lg"
-          onClick={() => {
-            handleClick(slug);
-          }}
-        >
-          {isMultichoice ? (
-            <div className="flex items-center gap-4">
-              <Lucide.SquareCheckBig className="size-5 shrink-0 stroke-brand-primary stroke-2" />
-              <p className="text-base font-medium tracking-tight text-brand-primary">
-                {title}
-              </p>
-            </div>
-          ) : (
-            <div className="flex items-center gap-4">
-              <Lucide.CircleCheckBig className="size-5 shrink-0 stroke-brand-primary stroke-2" />
-              <p className="text-base font-medium tracking-tight text-brand-primary">
-                {title}
-              </p>
-            </div>
-          )}
+  const iconClass = isSelected
+    ? "size-4 shrink-0 stroke-brand-primary"
+    : "size-4 shrink-0 stroke-brand-text-lighter";
 
-          <div className="h-2" />
-
-          <div className="flex items-center gap-4">
-            <Lucide.Check className="size-5 shrink-0 stroke-transparent stroke-2" />
-            <p className="text-sm leading-relaxed font-normal text-brand-primary">
-              {subtitle}
-            </p>
-          </div>
-        </Button>
-      </li>
+  let indicator: React.ReactNode;
+  if (isMultichoice) {
+    indicator = isSelected ? (
+      <Lucide.SquareCheck className={iconClass} />
+    ) : (
+      <Lucide.Square className={iconClass} />
+    );
+  } else {
+    indicator = isSelected ? (
+      <Lucide.CircleCheck className={iconClass} />
+    ) : (
+      <Lucide.Circle className={iconClass} />
     );
   }
 
   return (
-    <li className="">
+    <li>
       <Button
         disabled={isDisabled}
         type="button"
-        className="w-full cursor-pointer rounded-lg border border-transparent px-4 py-4 text-left data-disabled:opacity-20"
         onClick={() => {
           handleClick(slug);
         }}
+        className={`flex w-full cursor-pointer items-start gap-3.5 border px-4 py-3.5 text-left transition-colors data-disabled:cursor-not-allowed data-disabled:opacity-30 ${
+          isSelected
+            ? "border-brand-primary bg-brand-primary/[0.06]"
+            : "border-brand-base/20 bg-brand-surface-light hover:border-brand-base/40 hover:bg-brand-surface/50"
+        }`}
       >
-        {isMultichoice ? (
-          <div className="flex items-center gap-4">
-            <Lucide.Square className="size-5 shrink-0 stroke-brand-primary stroke-2" />
-            <p className="text-base font-medium tracking-tight text-brand-primary">
-              {title}
-            </p>
-          </div>
-        ) : (
-          <div className="flex items-center gap-4">
-            <Lucide.Circle className="size-5 shrink-0 stroke-brand-primary stroke-2" />
-            <p className="text-base font-medium tracking-tight text-brand-primary">
-              {title}
-            </p>
-          </div>
-        )}
-
-        <div className="h-2" />
-
-        <div className="flex items-center gap-4">
-          <Lucide.Check className="size-5 shrink-0 stroke-transparent stroke-3" />
-          <p className="text-sm leading-relaxed font-normal text-brand-primary">
+        <span className="mt-0.5">{indicator}</span>
+        <span className="min-w-0 flex-1">
+          <span
+            className={`block text-sm font-medium tracking-tight ${
+              isSelected ? "text-brand-primary" : "text-brand-text"
+            }`}
+          >
+            {title}
+          </span>
+          <span className="mt-1 block text-xs leading-relaxed text-brand-text-muted">
             {subtitle}
-          </p>
-        </div>
+          </span>
+        </span>
       </Button>
     </li>
   );

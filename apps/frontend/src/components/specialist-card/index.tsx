@@ -52,7 +52,7 @@ export function SpecialistCard({ specialist }: { specialist: SpecialistT }) {
         <div className="grow" />
 
         <Wouter.Link
-          href={`/specialist/${specialist.slug}`}
+          href={`/explore/specialists/${specialist.slug}`}
           className="contents"
         >
           <div className="flex w-min cursor-pointer flex-row items-center justify-center gap-1 rounded-s-full rounded-e-full border border-primary bg-primary px-3 py-2 shadow-md lg:px-4">

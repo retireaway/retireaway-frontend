@@ -1,37 +1,61 @@
+import COUNTRIES from "#/data/countries.json" with { type: "json" };
+import RESOURCES from "#/data/resources.json" with { type: "json" };
+import SPECIALISTS from "#/data/specialists.json" with { type: "json" };
+
+const STATS_ITEMS = [
+  {
+    value: String(COUNTRIES.length),
+    label: "Destination Guides",
+    detail: "Living costs, ratings, visas, taxes & top cities",
+  },
+  {
+    value: String(SPECIALISTS.length),
+    label: "Vetted Specialists",
+    detail: "Immigration lawyers, tax advisers & relocation firms",
+  },
+  {
+    value: String(RESOURCES.length),
+    label: "Research Resources",
+    detail: "Curated videos, expat dispatches & cost datasets",
+  },
+  {
+    value: "4",
+    label: "Planning Stages",
+    detail: "Define, Prepare, Move & Settle checklists",
+  },
+] as const;
+
 export function Stats() {
   return (
-    <section className="mx-auto max-w-310 px-8">
-      <div className="grid grid-cols-1 gap-px overflow-hidden rounded-lg border border-brand-base/10 bg-brand-base/10 sm:grid-cols-2 lg:grid-cols-4">
-        <Card
-          title="ONE WORKSPACE"
-          subtitle="Destinations, tracking and guidance"
-        />
-        <Card
-          title="LOCAL OR GLOBAL"
-          subtitle="Plan retirement locally or abroad"
-        />
-        <Card
-          title="END TO END"
-          subtitle="Research, planning and settlement"
-        />
-        <Card
-          title="GUIDANCE AND SUPPORT"
-          subtitle="Help from experts when you need it"
-        />
-      </div>
-    </section>
-  );
-}
+    <section className="border-b border-dashed border-brand-base/30 bg-brand-surface/40">
+      <dl className="mx-auto grid max-w-6xl grid-cols-2 lg:grid-cols-4">
+        {STATS_ITEMS.map((item, index) => {
+          const isMobileRight = index % 2 === 1;
+          const isDesktopLast = index === STATS_ITEMS.length - 1;
+          const isMobileTop = index < 2;
 
-function Card({ title, subtitle }: { title: string; subtitle: string }) {
-  return (
-    <div className="flex flex-col gap-1.5 bg-brand-surface-light px-6 py-7">
-      <span className="text-xs font-semibold tracking-wider text-brand-primary uppercase">
-        {title}
-      </span>
-      <span className="text-sm font-medium leading-snug text-brand-text">
-        {subtitle}
-      </span>
-    </div>
+          return (
+            <div
+              key={item.label}
+              className={`border-dashed border-brand-base/30 px-5 py-6 sm:px-8 ${
+                isMobileRight ? "" : "border-r"
+              } ${isDesktopLast ? "lg:border-r-0" : "lg:border-r"} ${
+                isMobileTop ? "border-b lg:border-b-0" : ""
+              }`}
+            >
+              <dt className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-primary uppercase">
+                {item.label}
+              </dt>
+              <dd className="mt-1.5 font-roboto-mono text-2xl font-medium tracking-tight text-brand-text sm:text-3xl">
+                {item.value}
+              </dd>
+              <p className="mt-1 text-xs leading-relaxed text-brand-text-muted">
+                {item.detail}
+              </p>
+            </div>
+          );
+        })}
+      </dl>
+    </section>
   );
 }

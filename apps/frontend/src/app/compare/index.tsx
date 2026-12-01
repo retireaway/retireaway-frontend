@@ -1,569 +1,492 @@
-import { assert } from "chai";
-import React from "react";
+import * as React from "react";
 import * as Lucide from "lucide-react";
 import * as Wouter from "wouter";
+import * as Option from "effect/Option";
+import { CountrySelect, EmptySlotCard } from "./country-picker";
+import {
+  CitiesAndNextStepsSection,
+  CostComparisonSection,
+  LifestyleSection,
+  ProsConsSection,
+  QualityRatingsSection,
+  VerdictSection,
+  VisasAndTaxSection,
+} from "./sections";
+import { AppFrame } from "#/components/app-frame";
 import { useCompare } from "#/contexts/compare";
+import { useCurrency } from "#/contexts/currency";
+import { useMatcher } from "#/contexts/matcher";
+import { useSession } from "#/contexts/session";
+import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import type { CountryT } from "#/types/country";
-import { Page } from "#/components/page";
+import { formatFromUsd } from "#/utils/currency";
+import { scoreCountryByCriteria } from "#/utils/matcher";
 
-function calculateTotalRetirementCost(
-  annualCost: number,
-  inflationRate: number,
-  retirementDuration: number,
-): number {
-  if (inflationRate === 0) return annualCost * retirementDuration;
+const ALL_COUNTRIES = COUNTRIES as readonly CountryT[];
+
+const COUNTRY_BY_SLUG = new Map<string, CountryT>(
+  ALL_COUNTRIES.map((country) => [country.slug, country]),
+);
+
+const CURATED_PAIR_SLUGS: ReadonlyArray<readonly [string, string]> = [
+  ["portugal", "spain"],
+  ["thailand", "malaysia"],
+  ["greece", "albania"],
+  ["panama", "costa-rica"],
+];
+
+const DEFAULT_SUGGESTION_SLUGS = [
+  "portugal",
+  "spain",
+  "thailand",
+  "greece",
+  "panama",
+  "malaysia",
+  "costa-rica",
+  "italy",
+] as const;
+
+const JUMP_LINKS = [
+  { href: "#verdict", label: "Overview" },
+  { href: "#costs", label: "Costs" },
+  { href: "#ratings", label: "Ratings" },
+  { href: "#visas-tax", label: "Visas & Tax" },
+  { href: "#lifestyle", label: "Lifestyle" },
+  { href: "#pros-cons", label: "Trade-offs" },
+  { href: "#cities", label: "Cities" },
+] as const;
+
+function buildCuratedPairs(
+  suggestedCountries: readonly CountryT[],
+  isPersonalized: boolean,
+): ReadonlyArray<{
+  readonly label: string;
+  readonly first: CountryT;
+  readonly second: CountryT;
+}> {
+  const pairs: Array<{
+    readonly label: string;
+    readonly first: CountryT;
+    readonly second: CountryT;
+  }> = [];
+
+  const firstSuggested = suggestedCountries[0];
+  const secondSuggested = suggestedCountries[1];
+  if (
+    isPersonalized &&
+    firstSuggested !== undefined &&
+    secondSuggested !== undefined
+  ) {
+    pairs.push({
+      label: "Recommended matchup",
+      first: firstSuggested,
+      second: secondSuggested,
+    });
+  }
+
+  for (const [slugA, slugB] of CURATED_PAIR_SLUGS) {
+    const first = COUNTRY_BY_SLUG.get(slugA);
+    const second = COUNTRY_BY_SLUG.get(slugB);
+    if (first === undefined || second === undefined) {
+      continue;
+    }
+
+    const isDuplicate = pairs.some(
+      (pair) =>
+        (pair.first.id === first.id && pair.second.id === second.id) ||
+        (pair.first.id === second.id && pair.second.id === first.id),
+    );
+    if (!isDuplicate) {
+      pairs.push({
+        label: first.region,
+        first,
+        second,
+      });
+    }
+  }
+
+  return pairs.slice(0, 4);
+}
+
+function buildSuggestedCountries(
+  savedEntries: Readonly<Record<string, { readonly kind: string }>> | undefined,
+  criteria: Parameters<typeof scoreCountryByCriteria>[1],
+  hasCriteria: boolean,
+): readonly CountryT[] {
+  const picked: CountryT[] = [];
+  const seenIds = new Set<string>();
+
+  const addCountry = (country: CountryT | undefined) => {
+    if (country === undefined || seenIds.has(country.id)) {
+      return;
+    }
+
+    seenIds.add(country.id);
+    picked.push(country);
+  };
+
+  if (savedEntries !== undefined) {
+    for (const [id, entry] of Object.entries(savedEntries)) {
+      if (entry.kind === "Country") {
+        addCountry(ALL_COUNTRIES.find((country) => country.id === id));
+      }
+    }
+  }
+
+  if (hasCriteria) {
+    const topRanked = ALL_COUNTRIES.map((country) => ({
+      country,
+      score: scoreCountryByCriteria(country, criteria).score,
+    }))
+      .toSorted((itemA, itemB) => itemB.score - itemA.score)
+      .slice(0, 6);
+
+    for (const item of topRanked) {
+      addCountry(item.country);
+    }
+  }
+
+  for (const slug of DEFAULT_SUGGESTION_SLUGS) {
+    addCountry(COUNTRY_BY_SLUG.get(slug));
+  }
+
+  return picked;
+}
+
+export function Compare() {
+  const compare = useCompare();
+  const [criteria] = useMatcher();
+  const session = useSession();
+
+  const left = compare.selectedCountries[0];
+  const right = compare.selectedCountries[1];
+
+  const hasCriteria = (
+    Object.values(criteria) as Array<Option.Option<unknown>>
+  ).some((value) => Option.isSome(value));
+
+  const savedEntries =
+    session.tag === "Authenticated" ? session.profile?.saved : undefined;
+
+  const suggestedCountries = React.useMemo(
+    () => buildSuggestedCountries(savedEntries, criteria, hasCriteria),
+    [savedEntries, criteria, hasCriteria],
+  );
+
+  const isPersonalized = hasCriteria || savedEntries !== undefined;
+
+  const curatedPairs = React.useMemo(
+    () => buildCuratedPairs(suggestedCountries, isPersonalized),
+    [suggestedCountries, isPersonalized],
+  );
+
+  const leftMatchScore =
+    hasCriteria && left !== undefined
+      ? scoreCountryByCriteria(left, criteria).score
+      : undefined;
+  const rightMatchScore =
+    hasCriteria && right !== undefined
+      ? scoreCountryByCriteria(right, criteria).score
+      : undefined;
+
+  function handlePickPair(first: CountryT, second: CountryT) {
+    compare.setCountryAtSlot(0, first);
+    compare.setCountryAtSlot(1, second);
+  }
+
   return (
-    annualCost *
-    (((1 + inflationRate) ** retirementDuration - 1) / inflationRate)
+    <AppFrame activeSection="Compare" crumbs={[{ label: "Compare" }]} wide>
+      {/* Page Header */}
+      <header className="flex flex-col gap-4 border-b border-dashed border-brand-base/30 pb-6 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <span className="font-roboto-mono text-[10px] tracking-wider text-brand-text-light uppercase">
+            Head-to-Head Editorial Comparison
+          </span>
+          <h1 className="mt-1.5 text-2xl font-normal tracking-tight text-brand-text sm:text-3xl">
+            {left !== undefined && right !== undefined
+              ? `${left.name} vs ${right.name}`
+              : "Compare Destinations"}
+          </h1>
+          <p className="mt-2 max-w-2xl text-xs leading-relaxed text-brand-text-muted sm:text-sm">
+            Compare two retirement destinations topic by topic across living
+            costs, healthcare, visas, taxes, climate, and everyday trade-offs.
+          </p>
+        </div>
+
+        {(left !== undefined || right !== undefined) && (
+          <div className="flex flex-wrap items-center gap-2">
+            {left !== undefined && right !== undefined && (
+              <button
+                type="button"
+                onClick={compare.swapCountries}
+                className="inline-flex h-9 cursor-pointer items-center gap-1.5 border border-brand-base/25 bg-brand-surface-light px-3 font-roboto-mono text-xs text-brand-text transition-colors hover:border-brand-primary hover:text-brand-primary"
+              >
+                <Lucide.ArrowLeftRight className="size-3.5" />
+                Swap
+              </button>
+            )}
+
+            <button
+              type="button"
+              onClick={compare.clearCountries}
+              className="inline-flex h-9 cursor-pointer items-center gap-1.5 border border-brand-base/25 bg-brand-surface-light px-3 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:border-brand-accent hover:text-brand-accent"
+            >
+              <Lucide.X className="size-3.5" />
+              Clear
+            </button>
+          </div>
+        )}
+      </header>
+
+      {/* Two-slot Matchup Stage */}
+      <section className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {left === undefined ? (
+          <EmptySlotCard
+            slotLabel="Destination A"
+            excludedId={right?.id}
+            suggestedCountries={suggestedCountries}
+            onSelect={(country) => {
+              compare.setCountryAtSlot(0, country);
+            }}
+          />
+        ) : (
+          <MatchupCard
+            slotLabel="Destination A"
+            dotClass="bg-brand-primary"
+            country={left}
+            otherId={right?.id}
+            matchScore={leftMatchScore}
+            onChange={(country) => {
+              compare.setCountryAtSlot(0, country);
+            }}
+            onRemove={() => {
+              compare.toggleCountry(left);
+            }}
+          />
+        )}
+
+        {right === undefined ? (
+          <EmptySlotCard
+            slotLabel="Destination B"
+            excludedId={left?.id}
+            suggestedCountries={suggestedCountries}
+            onSelect={(country) => {
+              compare.setCountryAtSlot(1, country);
+            }}
+          />
+        ) : (
+          <MatchupCard
+            slotLabel="Destination B"
+            dotClass="bg-brand-accent"
+            country={right}
+            otherId={left?.id}
+            matchScore={rightMatchScore}
+            onChange={(country) => {
+              compare.setCountryAtSlot(1, country);
+            }}
+            onRemove={() => {
+              compare.toggleCountry(right);
+            }}
+          />
+        )}
+      </section>
+
+      {/* Quick matchups when fewer than 2 countries selected */}
+      {(left === undefined || right === undefined) && (
+        <section className="mt-10 border-t border-brand-base/15 pt-8">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <span className="font-roboto-mono text-[10px] tracking-wider text-brand-text-light uppercase">
+                Quick Start
+              </span>
+              <h2 className="mt-1 text-base font-medium tracking-tight text-brand-text">
+                Popular Head-to-Head Matchups
+              </h2>
+            </div>
+
+            <Wouter.Link
+              href="/explore/destinations"
+              className="inline-flex items-center gap-1 font-roboto-mono text-xs text-brand-primary underline underline-offset-4 hover:text-brand-primary-dark"
+            >
+              Browse all destinations
+              <Lucide.ArrowRight className="size-3.5" />
+            </Wouter.Link>
+          </div>
+
+          <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {curatedPairs.map((pair) => (
+              <li key={`${pair.first.id}-${pair.second.id}`}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    handlePickPair(pair.first, pair.second);
+                  }}
+                  className="group flex w-full cursor-pointer flex-col border border-brand-base/20 bg-brand-surface-light p-4 text-left transition-colors hover:border-brand-primary/60 hover:bg-brand-surface/50"
+                >
+                  <span className="font-roboto-mono text-[10px] tracking-wider text-brand-text-light uppercase">
+                    {pair.label}
+                  </span>
+                  <div className="mt-2.5 flex items-center gap-2 text-sm font-medium text-brand-text">
+                    <img
+                      src={`https://flagcdn.com/${pair.first.code}.svg`}
+                      alt={pair.first.name}
+                      className="size-4 rounded-full border border-brand-base/25 object-cover"
+                    />
+                    <span className="truncate">{pair.first.name}</span>
+                    <span className="font-roboto-mono text-[10px] text-brand-text-lighter">
+                      vs
+                    </span>
+                    <img
+                      src={`https://flagcdn.com/${pair.second.code}.svg`}
+                      alt={pair.second.name}
+                      className="size-4 rounded-full border border-brand-base/25 object-cover"
+                    />
+                    <span className="truncate">{pair.second.name}</span>
+                  </div>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* Full Editorial Topic Comparison when both slots filled */}
+      {left !== undefined && right !== undefined && (
+        <>
+          <nav
+            aria-label="Comparison topics"
+            className="mt-8 flex items-center gap-5 overflow-x-auto border-y border-brand-base/15 py-3"
+          >
+            {JUMP_LINKS.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="shrink-0 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-primary"
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="mt-10 flex flex-col gap-12">
+            <VerdictSection
+              left={left}
+              right={right}
+              leftMatchScore={leftMatchScore}
+              rightMatchScore={rightMatchScore}
+            />
+            <CostComparisonSection left={left} right={right} />
+            <QualityRatingsSection left={left} right={right} />
+            <VisasAndTaxSection left={left} right={right} />
+            <LifestyleSection left={left} right={right} />
+            <ProsConsSection left={left} right={right} />
+            <CitiesAndNextStepsSection left={left} right={right} />
+          </div>
+        </>
+      )}
+    </AppFrame>
   );
 }
 
-const formatters = {
-  monthly: new Intl.NumberFormat("en-US", {
-    minimumFractionDigits: 0,
-    maximumFractionDigits: 0,
-    style: "currency",
-    currency: "USD",
-  }),
-  yearly: new Intl.NumberFormat("en-US", {
-    minimumFractionDigits: 0,
-    maximumFractionDigits: 0,
-    style: "currency",
-    currency: "USD",
-  }),
-  short: new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: "USD",
-    notation: "compact",
-    maximumFractionDigits: 2,
-    compactDisplay: "short",
-  }),
+type MatchupCardProps = {
+  readonly slotLabel: string;
+  readonly dotClass: string;
+  readonly country: CountryT;
+  readonly otherId?: string | undefined;
+  readonly matchScore?: number | undefined;
+  readonly onChange: (country: CountryT) => void;
+  readonly onRemove: () => void;
 };
 
-export function Compare() {
-  const { selectedCountries, toggleCountry } = useCompare();
-  const [activeMobileIndex, setActiveMobileIndex] = React.useState(0);
-  const [isMobile, setIsMobile] = React.useState(false);
-
-  const shouldShowAddPlaceholder = selectedCountries.length < 2;
-
-  const ami = Math.max(
-    0,
-    shouldShowAddPlaceholder
-      ? selectedCountries.length
-      : selectedCountries.length - 1,
-  );
-
-  console.log(activeMobileIndex, ami);
-
-  // Handle responsive layout state
-  React.useEffect(() => {
-    const observer = new ResizeObserver((entries) => {
-      for (const entry of entries) {
-        console.log(entry.target.localName, entry.contentRect.width);
-        setIsMobile(entry.contentRect.width < 768);
-      }
-    });
-
-    const body = document.querySelector("body");
-    assert.isNotNull(body);
-    observer.observe(body);
-
-    return () => {
-      observer.disconnect();
-    };
-  }, []);
-
-  // Ensure activeMobileIndex is within bounds if a country is removed
-  React.useEffect(() => {
-    const maxIndex = shouldShowAddPlaceholder
-      ? selectedCountries.length
-      : selectedCountries.length - 1;
-
-    if (activeMobileIndex > maxIndex && selectedCountries.length > 0) {
-      setActiveMobileIndex(Math.max(0, maxIndex));
-    }
-  }, [selectedCountries.length, activeMobileIndex, shouldShowAddPlaceholder]);
-
-  if (selectedCountries.length === 0) {
-    return (
-      <Page>
-        <div className="flex min-h-svh flex-col bg-white">
-          <main className="flex flex-1 flex-col items-center justify-center gap-6 px-4 py-24">
-            <div className="flex h-24 w-24 items-center justify-center rounded-full bg-neutral-50 text-neutral-300">
-              <Lucide.LayoutGrid className="size-12" />
-            </div>
-            <div className="text-center">
-              <h1 className="text-3xl font-extrabold tracking-tight text-neutral-900">
-                No countries selected
-              </h1>
-              <p className="mt-3 text-lg font-medium text-neutral-500">
-                Select at least two countries to start comparing them.
-              </p>
-            </div>
-            <Wouter.Link href="/explore">
-              <div className="rounded-full bg-primary px-8 py-4 text-sm font-bold text-white transition-all hover:bg-primary/90 hover:shadow-lg active:scale-95">
-                Browse Countries
-              </div>
-            </Wouter.Link>
-          </main>
-        </div>
-      </Page>
-    );
-  }
-
-  const renderGrade = (grade: string) => (
-    <span className="inline-flex items-center gap-1.5 font-bold text-neutral-700">
-      {grade}
-    </span>
-  );
-
-  const comparisonSections = [
-    {
-      title: "Financials",
-      icon: <Lucide.CircleDollarSign className="size-5" />,
-      metrics: [
-        {
-          label: "Retirement Calculator",
-          getValue: (d: CountryT) => (
-            <Wouter.Link
-              href={`/${d.id}/calculator`}
-              className="font-medium text-primary underline transition-colors hover:text-primary/80"
-            >
-              View {d.name} Calculator
-            </Wouter.Link>
-          ),
-        },
-        {
-          label: "Monthly Cost (Single)",
-          getValue: (d: CountryT) =>
-            formatters.monthly.format(d.expenditure.single),
-        },
-        {
-          label: "Monthly Cost (Couple)",
-          getValue: (d: CountryT) =>
-            formatters.monthly.format(d.expenditure.couple),
-        },
-        {
-          label: "Affordability",
-          getValue: (d: CountryT) => renderGrade(d.ratings.affordability.grade),
-        },
-        {
-          label: "Tax Environment",
-          getValue: (d: CountryT) =>
-            renderGrade(d.ratings.taxEnvironment.grade),
-        },
-        {
-          label: "Economy",
-          getValue: (d: CountryT) => renderGrade(d.ratings.economy.grade),
-        },
-        {
-          label: "Inflation Rate",
-          getValue: (d: CountryT) => `${(d.inflationRate * 100).toFixed(1)}%`,
-        },
-      ],
-    },
-    {
-      title: "Quality of Life",
-      icon: <Lucide.HeartPulse className="size-5" />,
-      metrics: [
-        {
-          label: "Healthcare Quality",
-          getValue: (d: CountryT) =>
-            renderGrade(d.ratings.healthcareQuality.grade),
-        },
-        {
-          label: "Healthcare Cost",
-          getValue: (d: CountryT) =>
-            renderGrade(d.ratings.healthcareCost.grade),
-        },
-        {
-          label: "Personal Safety",
-          getValue: (d: CountryT) =>
-            renderGrade(d.ratings.personalSafety.grade),
-        },
-        {
-          label: "Political Stability",
-          getValue: (d: CountryT) =>
-            renderGrade(d.ratings.politicalStability.grade),
-        },
-        {
-          label: "Infrastructure",
-          getValue: (d: CountryT) =>
-            renderGrade(d.ratings.infrastructure.grade),
-        },
-      ],
-    },
-    {
-      title: "Lifestyle & Environment",
-      icon: <Lucide.Palmtree className="size-5" />,
-      metrics: [
-        { label: "Climate", getValue: (d: CountryT) => d.climate },
-        {
-          label: "English Usage",
-          getValue: (d: CountryT) => d.englishUsage,
-        },
-        // { label: "Crowds", getValue: (d: CountryT) => d.crowds },
-        {
-          label: "Retirement Community",
-          getValue: (d: CountryT) => d.retirementCommunity,
-        },
-      ],
-    },
-    {
-      title: "Health & Demographics",
-      icon: <Lucide.Users className="size-5" />,
-      metrics: [
-        {
-          label: "Life Expectancy",
-          getValue: (d: CountryT) => `${d.lifeExpectancy} years`,
-        },
-        {
-          label: "Life Expectancy (65+)",
-          getValue: (d: CountryT) => `${d.lifeExpectancyAfter65} years`,
-        },
-        {
-          label: "Population Density",
-          getValue: (d: CountryT) => d.populationDensity,
-        },
-      ],
-    },
-  ];
+function MatchupCard({
+  slotLabel,
+  dotClass,
+  country,
+  otherId,
+  matchScore,
+  onChange,
+  onRemove,
+}: MatchupCardProps) {
+  const [currency] = useCurrency();
 
   return (
-    <Page>
-      <div className="mx-auto flex min-h-svh max-w-280 flex-col bg-white text-neutral-900">
-        <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-12 md:px-6 lg:px-8 lg:py-24">
-          <header className="mb-12">
-            <h1 className="mb-4 text-3xl font-bold tracking-tight text-neutral-900 md:text-3xl">
-              Compare <span className="text-primary">Countries</span>
-            </h1>
-          </header>
+    <article className="flex flex-col border border-brand-base/20 bg-brand-surface-light">
+      <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-brand-base/15 bg-brand-surface">
+        <Wouter.Link
+          href={`/explore/destinations/${country.slug}`}
+          className="block size-full"
+        >
+          <img
+            src={`/images/countries/${country.slug}/${country.slug}.webp`}
+            alt={country.name}
+            className="size-full object-cover object-center transition-transform duration-300 hover:scale-[1.02]"
+          />
+        </Wouter.Link>
 
-          <section className="mb-12 overflow-hidden rounded-md border border-neutral-200 p-4 shadow-sm md:p-6">
-            <div
-              className="grid items-center gap-x-2 gap-y-4 md:gap-x-6"
-              style={{
-                gridTemplateColumns: `minmax(100px, 1.5fr) repeat(${selectedCountries.length}, 1fr)`,
-              }}
-            >
-              {/* Header Row */}
-              <div className="text-[10px] font-bold tracking-widest text-neutral-400 uppercase">
-                Overview
-              </div>
-              {selectedCountries.map((d) => (
-                <div
-                  key={d.id}
-                  className="truncate text-center text-xs font-black text-neutral-900 uppercase md:text-sm"
-                >
-                  {d.name}
-                </div>
-              ))}
+        <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+          <span className="inline-flex h-7 items-center gap-1.5 rounded-full border border-brand-base/25 bg-brand-surface-light/95 px-2.5 font-roboto-mono text-[10px] font-medium text-brand-text">
+            <span className={`size-2 rounded-full ${dotClass}`} />
+            {slotLabel}
+          </span>
+          {matchScore !== undefined && (
+            <span className="inline-flex h-7 items-center gap-1 rounded-full bg-brand-primary px-2.5 font-roboto-mono text-[10px] font-medium text-white">
+              <Lucide.Sparkles className="size-2.5" />
+              {matchScore}% match
+            </span>
+          )}
+        </div>
 
-              <div className="col-span-full h-px bg-neutral-100" />
+        <button
+          type="button"
+          onClick={onRemove}
+          aria-label={`Remove ${country.name}`}
+          className="absolute top-2.5 right-2.5 flex size-8 cursor-pointer items-center justify-center rounded-full border border-brand-base/30 bg-brand-surface-light/95 text-brand-text-muted transition-colors hover:border-brand-accent hover:text-brand-accent"
+        >
+          <Lucide.X className="size-3.5" />
+        </button>
+      </div>
 
-              {/* Monthly (S/C) Row */}
-              <div className="flex items-center gap-2">
-                <Lucide.Wallet className="size-3 text-neutral-400" />
-                <div className="flex flex-col">
-                  <span className="text-[10px] leading-none font-bold text-neutral-500 uppercase">
-                    Monthly
-                  </span>
-                  <span className="text-[8px] leading-none font-medium text-neutral-400 uppercase">
-                    Single / Couple
-                  </span>
-                </div>
-              </div>
-              {selectedCountries.map((d) => (
-                <div
-                  key={d.id}
-                  className="text-center text-xs font-bold text-neutral-700 md:text-sm"
-                >
-                  {formatters.short.format(d.expenditure.single).toLowerCase()}/{" "}
-                  {formatters.short.format(d.expenditure.couple).toLowerCase()}
-                </div>
-              ))}
-
-              {/* 30yr Est. (S/C) Row */}
-              <div className="flex items-center gap-2">
-                <Lucide.TrendingUp className="size-3 text-primary" />
-                <div className="flex flex-col">
-                  <span className="text-[10px] leading-none font-bold text-primary uppercase">
-                    30yr Est.
-                  </span>
-                  <span className="text-[8px] leading-none font-medium text-primary/60 uppercase">
-                    Single / Couple
-                  </span>
-                </div>
-              </div>
-              {selectedCountries.map((d) => {
-                const s = calculateTotalRetirementCost(
-                  d.expenditure.single * 12,
-                  d.inflationRate,
-                  30,
-                );
-                const c = calculateTotalRetirementCost(
-                  d.expenditure.couple * 12,
-                  d.inflationRate,
-                  30,
-                );
-                return (
-                  <div
-                    key={d.id}
-                    className="text-center text-xs font-extrabold text-primary md:text-sm"
-                  >
-                    {formatters.short.format(s)} / {formatters.short.format(c)}
-                  </div>
-                );
-              })}
-
-              <div className="col-span-full h-px bg-neutral-100" />
-
-              {/* Health Row */}
-              <div className="flex items-center gap-2">
-                <Lucide.HeartPulse className="size-3 text-neutral-400" />
-                <span className="text-[10px] font-bold text-neutral-500 uppercase">
-                  Health
-                </span>
-              </div>
-              {selectedCountries.map((d) => (
-                <div
-                  key={d.id}
-                  className={`text-center text-sm font-bold ${d.ratings.healthcareQuality.grade}`}
-                >
-                  {d.ratings.healthcareQuality.grade}
-                </div>
-              ))}
-
-              {/* Safety Row */}
-              <div className="flex items-center gap-2">
-                <Lucide.ShieldCheck className="size-3 text-neutral-400" />
-                <span className="text-[10px] font-bold text-neutral-500 uppercase">
-                  Safety
-                </span>
-              </div>
-              {selectedCountries.map((d) => (
-                <div
-                  key={d.id}
-                  className={`text-center text-sm font-bold ${d.ratings.personalSafety.grade}`}
-                >
-                  {d.ratings.personalSafety.grade}
-                </div>
-              ))}
-
-              {/* Cost Row */}
-              <div className="flex items-center gap-2">
-                <Lucide.Tag className="size-3 text-neutral-400" />
-                <span className="text-[10px] font-bold text-neutral-500 uppercase">
-                  Cost
-                </span>
-              </div>
-              {selectedCountries.map((d) => (
-                <div
-                  key={d.id}
-                  className={`text-center text-sm font-bold ${d.ratings.affordability.grade}`}
-                >
-                  {d.ratings.affordability.grade}
-                </div>
-              ))}
-
-              {/* Visa Row */}
-              <div className="flex items-center gap-2">
-                <Lucide.FileText className="size-3 text-neutral-400" />
-                <span className="text-[10px] font-bold text-neutral-500 uppercase">
-                  Visa
-                </span>
-              </div>
-              {selectedCountries.map((d) => (
-                <div
-                  key={d.id}
-                  className={`text-center text-sm font-bold ${d.ratings.visaEase.grade}`}
-                >
-                  {d.ratings.visaEase.grade}
-                </div>
-              ))}
-            </div>
-          </section>
-          <div className="overflow-x-auto">
-            <div
-              className="grid min-w-full"
-              style={{
-                gridTemplateColumns: isMobile
-                  ? "1fr 1fr"
-                  : `minmax(200px, 1.2fr) repeat(${selectedCountries.length + (shouldShowAddPlaceholder ? 1 : 0)}, minmax(280px, 1fr))`,
-              }}
-            >
-              {/* Country Headings Row */}
-              <div className="contents">
-                <div className="sticky left-0 z-10 hidden border-b border-neutral-100 bg-white p-6 md:block" />
-                {selectedCountries.map((country, index) => (
-                  <div
-                    key={country.id}
-                    className={`border-b border-neutral-100 bg-white p-2 md:p-2 ${
-                      index === activeMobileIndex ? "block" : "hidden md:block"
-                    } ${isMobile ? "col-span-2" : "col-span-1"}`}
-                  >
-                    <div className="group relative aspect-video overflow-hidden rounded-xl bg-neutral-100">
-                      <img
-                        src={`/images/countries/${country.slug}/${country.slug}.webp`}
-                        alt={country.name}
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-                      />
-                      <div className="absolute inset-0 bg-linear-to-b from-black/0 from-40% to-black/70" />
-
-                      <button
-                        type="button"
-                        onClick={() => {
-                          toggleCountry(country);
-                        }}
-                        className="absolute top-3 right-3 rounded-full border border-neutral-700 bg-white p-2"
-                        aria-label={`Remove ${country.name}`}
-                      >
-                        <Lucide.Trash2 className="size-4 stroke-neutral-800" />
-                      </button>
-
-                      <div className="absolute bottom-0 w-full p-4">
-                        <h3 className="text-xl font-bold text-white">
-                          {country.name}
-                        </h3>
-                        <p className="text-xs font-medium text-white/80">
-                          {country.region}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-
-                {/* Add Country Placeholder */}
-                {shouldShowAddPlaceholder && (
-                  <div
-                    className={`border-b border-neutral-100 bg-white p-4 md:p-6 ${
-                      activeMobileIndex === selectedCountries.length
-                        ? "block"
-                        : "hidden md:block"
-                    } ${isMobile ? "col-span-2" : "col-span-1"}`}
-                  >
-                    <div className="flex aspect-video flex-col items-center justify-center rounded-3xl border-2 border-dashed border-neutral-200 bg-neutral-50/50 p-6 transition-all hover:border-primary/30 hover:bg-neutral-50">
-                      <div className="mb-3 flex size-10 items-center justify-center rounded-full bg-white text-neutral-400 shadow-sm transition-transform group-hover:scale-110">
-                        <Lucide.Plus className="size-5" />
-                      </div>
-                      <h3 className="mb-4 text-sm font-bold text-neutral-900">
-                        Add Country
-                      </h3>
-                      <div className="flex w-full gap-2">
-                        <Wouter.Link
-                          href="/explore"
-                          className="flex-1 items-center justify-center gap-2 rounded-xl border border-neutral-100 bg-white px-2 py-2 text-center text-[10px] font-bold text-neutral-600 shadow-sm transition-all hover:bg-primary hover:text-white"
-                        >
-                          Explore
-                        </Wouter.Link>
-                        <Wouter.Link
-                          href="/matchmaker"
-                          className="flex-1 items-center justify-center gap-2 rounded-xl border border-neutral-100 bg-white px-2 py-2 text-center text-[10px] font-bold text-neutral-600 shadow-sm transition-all hover:bg-primary hover:text-white"
-                        >
-                          Matchmaker
-                        </Wouter.Link>
-                      </div>
-                    </div>
-                  </div>
-                )}
-              </div>
-
-              {/* Comparison Sections */}
-              {comparisonSections.map((section) => (
-                <React.Fragment key={section.title}>
-                  {/* Section Title Row */}
-                  <div
-                    className="sticky left-0 z-10 flex items-center justify-between gap-2 bg-neutral-50/50 px-6 py-4"
-                    style={{
-                      gridColumn: `1 / span ${isMobile ? 2 : selectedCountries.length + 1 + (shouldShowAddPlaceholder ? 1 : 0)}`,
-                    }}
-                  >
-                    <div className="flex items-center gap-2 text-sm font-bold tracking-wider text-neutral-400 uppercase">
-                      {section.icon}
-                      {section.title}
-                    </div>
-                  </div>
-
-                  {/* Metric Rows */}
-                  {section.metrics.map((metric) => (
-                    <div key={metric.label} className="group contents">
-                      <div className="sticky left-0 z-10 flex items-center border-b border-neutral-50 bg-white px-6 py-5 text-sm font-bold text-neutral-500 transition-colors group-hover:bg-neutral-50/50">
-                        {metric.label}
-                      </div>
-                      {selectedCountries.map((country, index) => (
-                        <div
-                          key={`${country.id}-${metric.label}`}
-                          className={`flex items-center border-b border-neutral-50 bg-white px-6 py-5 text-sm font-medium text-neutral-900 transition-colors group-hover:bg-neutral-50/50 ${
-                            index === activeMobileIndex
-                              ? "block"
-                              : "hidden md:block"
-                          }`}
-                        >
-                          {metric.getValue(country)}
-                        </div>
-                      ))}
-                      {shouldShowAddPlaceholder && (
-                        <div
-                          className={`flex items-center border-b border-neutral-50 bg-white px-6 py-5 group-hover:bg-neutral-50/50 ${
-                            activeMobileIndex === selectedCountries.length
-                              ? "block"
-                              : "hidden md:block"
-                          }`}
-                        >
-                          <div className="h-4 w-12 rounded bg-neutral-50" />
-                        </div>
-                      )}
-                    </div>
-                  ))}
-                </React.Fragment>
-              ))}
+      <div className="flex flex-1 flex-col p-4 sm:p-5">
+        <div className="flex items-start justify-between gap-3">
+          <div className="flex min-w-0 items-center gap-2.5">
+            <img
+              src={`https://flagcdn.com/${country.code}.svg`}
+              alt={`Flag of ${country.name}`}
+              className="size-6 shrink-0 rounded-full border border-brand-base/25 object-cover"
+            />
+            <div className="min-w-0">
+              <Wouter.Link
+                href={`/explore/destinations/${country.slug}`}
+                className="block truncate text-lg font-semibold tracking-tight text-brand-text hover:text-brand-primary"
+              >
+                {country.name}
+              </Wouter.Link>
+              <p className="font-roboto-mono text-[10px] text-brand-text-light">
+                {country.subregion} · {country.climate}
+              </p>
             </div>
           </div>
-        </main>
 
-        {/* Mobile Navigation Bar */}
-        {isMobile &&
-          (selectedCountries.length > 1 || shouldShowAddPlaceholder) && (
-            <div className="fixed bottom-8 left-1/2 z-50 w-full max-w-[calc(100%-2rem)] -translate-x-1/2 md:hidden">
-              <div className="flex items-center justify-between gap-1 rounded-full border border-neutral-200 bg-white/90 p-2 shadow-2xl backdrop-blur-md">
-                {selectedCountries.map((country, index) => (
-                  <button
-                    type="button"
-                    key={country.id}
-                    onClick={() => {
-                      setActiveMobileIndex(index);
-                    }}
-                    className={`flex flex-1 flex-col items-center gap-1.5 rounded-full py-3 transition-all ${
-                      index === activeMobileIndex
-                        ? "bg-primary text-white shadow-lg"
-                        : "text-neutral-500 hover:bg-neutral-50"
-                    }`}
-                  >
-                    <span className="px-2 text-[10px] font-bold whitespace-nowrap">
-                      {country.name}
-                    </span>
-                  </button>
-                ))}
-                {shouldShowAddPlaceholder && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setActiveMobileIndex(selectedCountries.length);
-                    }}
-                    className={`flex size-11 items-center justify-center rounded-full transition-all ${
-                      activeMobileIndex === selectedCountries.length
-                        ? "bg-primary text-white shadow-lg"
-                        : "text-neutral-400 hover:bg-neutral-50"
-                    }`}
-                  >
-                    <Lucide.Plus className="size-5" />
-                  </button>
-                )}
-              </div>
-            </div>
-          )}
+          <span className="shrink-0 font-roboto-mono text-xs font-medium text-brand-text">
+            {formatFromUsd(country.expenditure.couple, currency, "Exact")}/mo
+          </span>
+        </div>
+
+        <p className="mt-3 line-clamp-2 text-xs leading-relaxed text-brand-text-muted">
+          {country.description}
+        </p>
+
+        <div className="mt-auto pt-4">
+          <div className="border-t border-brand-base/15 pt-3.5">
+            <CountrySelect
+              label="Change destination"
+              value={country}
+              excludedId={otherId}
+              onSelect={onChange}
+            />
+          </div>
+        </div>
       </div>
-    </Page>
+    </article>
   );
 }

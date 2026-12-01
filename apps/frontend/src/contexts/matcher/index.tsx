@@ -1,6 +1,28 @@
 import * as React from "react";
+import * as Option from "effect/Option";
 import { useSession } from "#/contexts/session";
 import type { MatchCriteria } from "#/types/match-criteria";
+
+const EMPTY_CRITERIA: MatchCriteria = {
+  age: Option.none(),
+  budget: Option.none(),
+  climate: Option.none(),
+  community: Option.none(),
+  continents: Option.none(),
+  disqualifiers: Option.none(),
+  english: Option.none(),
+  household: Option.none(),
+  priorities: Option.none(),
+  priorityHighest: Option.none(),
+  priorityLowest: Option.none(),
+  property: Option.none(),
+  purchase: Option.none(),
+  rent: Option.none(),
+  setting: Option.none(),
+  tax: Option.none(),
+  timeline: Option.none(),
+  visa: Option.none(),
+};
 
 type ContextT = {
   criteria: MatchCriteria;
@@ -22,7 +44,7 @@ export function MatcherContext({ children }: React.PropsWithChildren) {
   const initialCriteria =
     session.tag === "Authenticated" && session.profile !== undefined
       ? session.profile.matchmaker
-      : {};
+      : EMPTY_CRITERIA;
 
   return (
     <Context

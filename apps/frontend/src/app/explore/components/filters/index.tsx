@@ -2,8 +2,9 @@ import { Slider } from "@base-ui/react/slider";
 import * as Lucide from "lucide-react";
 import * as React from "react";
 import * as Wouter from "wouter";
-import { Chip } from "#/components/chip";
 import { useCountryFilters } from "#/hooks";
+import { useCurrency } from "#/contexts/currency";
+import { formatFromUsd } from "#/utils/currency";
 import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import {
   getTags,
@@ -18,105 +19,126 @@ import {
   getInfrastructureRatings,
 } from "#/utils/country";
 
+type ActiveChip = {
+  readonly id: string;
+  readonly label: string;
+  readonly onRemove: () => void;
+};
+
+function buildActiveChips(
+  parameters: URLSearchParams,
+  setParameters: (next: URLSearchParams, options?: { replace?: boolean }) => void,
+  currencyCode: string,
+  formatUsd: (amount: number) => string,
+): readonly ActiveChip[] {
+  const removeKey = (key: string, value?: string) => {
+    const clone = new URLSearchParams(parameters);
+    if (value === undefined) {
+      clone.delete(key);
+    } else {
+      clone.delete(key, value);
+    }
+
+    setParameters(clone, { replace: true });
+  };
+
+  const chips: ActiveChip[] = [];
+
+  const budgetType = parameters.get("budget-type");
+  const budgetAmount = parameters.get("budget-amount");
+  if (budgetType !== null && budgetAmount !== null) {
+    chips.push({
+      id: "budget",
+      label: `${budgetType} ≤ ${formatUsd(Number(budgetAmount))}/mo (${currencyCode})`,
+      onRemove() {
+        const clone = new URLSearchParams(parameters);
+        clone.delete("budget-type");
+        clone.delete("budget-amount");
+        setParameters(clone, { replace: true });
+      },
+    });
+  }
+
+  const singleKeys: ReadonlyArray<{
+    readonly key: string;
+    readonly prefix?: string;
+  }> = [
+    { key: "region" },
+    { key: "climate" },
+    { key: "english", prefix: "English" },
+    { key: "visa", prefix: "Visa" },
+    { key: "tax", prefix: "Tax" },
+    { key: "affordability", prefix: "Affordability" },
+    { key: "healthcare", prefix: "Health" },
+    { key: "safety", prefix: "Safety" },
+    { key: "infrastructure", prefix: "Infra" },
+  ];
+
+  for (const entry of singleKeys) {
+    const value = parameters.get(entry.key);
+    if (value !== null) {
+      chips.push({
+        id: entry.key,
+        label: entry.prefix === undefined ? value : `${entry.prefix}: ${value}`,
+        onRemove() {
+          removeKey(entry.key);
+        },
+      });
+    }
+  }
+
+  for (const tag of parameters.getAll("tag")) {
+    chips.push({
+      id: `tag-${tag}`,
+      label: tag,
+      onRemove() {
+        removeKey("tag", tag);
+      },
+    });
+  }
+
+  return chips;
+}
+
 export function FilterChips() {
-  const [filters, reset] = useCountryFilters();
+  const [, reset] = useCountryFilters();
+  const [parameters, setParameters] = Wouter.useSearchParams();
+  const [currency] = useCurrency();
+
+  const chips = buildActiveChips(
+    parameters,
+    setParameters,
+    currency.code.toUpperCase(),
+    (amount) => formatFromUsd(amount, currency, "Compact"),
+  );
+
+  if (chips.length === 0) return undefined;
 
   return (
-    <ul className="flex w-full snap-x snap-mandatory snap-always scrollbar-none flex-row gap-2 overflow-x-auto lg:flex-wrap">
+    <div className="flex flex-wrap items-center gap-2">
       <button
         type="button"
         onClick={() => {
           reset();
         }}
+        className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-brand-accent/40 bg-brand-accent/10 px-2.5 py-1 font-roboto-mono text-[10px] font-medium text-brand-accent transition-opacity hover:opacity-80"
       >
-        <Chip size="xs" color="red" fill="light">
-          Reset
-          <Lucide.X className="size-3" />
-        </Chip>
+        Reset all
+        <Lucide.X className="size-3" />
       </button>
 
-      {filters.region !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          {filters.region}
-        </Chip>
-      )}
-
-      {filters.climate !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          {filters.climate}
-        </Chip>
-      )}
-
-      {filters.tags.map((tag) => (
-        <Chip key={tag} size="xs" color="primarybg" fill="dark">
-          {tag}
-        </Chip>
+      {chips.map((chip) => (
+        <button
+          key={chip.id}
+          type="button"
+          onClick={chip.onRemove}
+          className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-brand-primary/35 bg-brand-primary/[0.07] px-2.5 py-1 font-roboto-mono text-[10px] font-medium text-brand-primary transition-colors hover:border-brand-primary hover:bg-brand-primary/15"
+        >
+          <span>{chip.label}</span>
+          <Lucide.X className="size-2.5" />
+        </button>
       ))}
-
-      {filters.single !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          {filters.single}
-        </Chip>
-      )}
-
-      {filters.couple !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          {filters.couple}
-        </Chip>
-      )}
-
-      {filters.english !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          English
-          <div className="h-full w-px bg-primary" />
-          {filters.english}
-        </Chip>
-      )}
-
-      {filters.visa !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          {filters.visa} Visa
-        </Chip>
-      )}
-
-      {filters.tax !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          {filters.tax}
-        </Chip>
-      )}
-
-      {filters.affordability !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          Affordability
-          <div className="h-full w-px bg-primary" />
-          {filters.affordability}
-        </Chip>
-      )}
-
-      {filters.healthcare !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          Healthcare
-          <div className="h-full w-px bg-primary" />
-          {filters.healthcare}
-        </Chip>
-      )}
-
-      {filters.safety !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          Safety
-          <div className="h-full w-px bg-primary" />
-          {filters.safety}
-        </Chip>
-      )}
-
-      {filters.infrastructure !== undefined && (
-        <Chip size="xs" color="primarybg" fill="dark">
-          Infrastructure
-          <div className="h-full w-px bg-primary" />
-          {filters.infrastructure}
-        </Chip>
-      )}
-    </ul>
+    </div>
   );
 }
 
@@ -133,282 +155,294 @@ export function Filters() {
       safety: getSafetyRatings(COUNTRIES),
       affordability: getAffordabilityRatings(COUNTRIES),
       infrastructure: getInfrastructureRatings(COUNTRIES),
-      budgetType: ["Single", "Couple"] as const,
     }),
     [],
   );
 
   return (
-    <>
-      <FilterGroup title="budget">
+    <div className="flex flex-col divide-y divide-brand-base/15">
+      <FilterGroup title="Budget" defaultOpen>
+        <BudgetFilter />
+      </FilterGroup>
+
+      <FilterGroup title="Core Factors" defaultOpen>
+        <FilterItem name="Healthcare" param="healthcare" items={dataset.healthcare} />
+        <FilterItem name="Safety" param="safety" items={dataset.safety} />
         <FilterItem
-          name="type"
-          param="budget-type"
-          items={dataset.budgetType}
+          name="Affordability"
+          param="affordability"
+          items={dataset.affordability}
         />
-
-        <BudgetSlider />
-      </FilterGroup>
-
-      <FilterGroup title="core factors">
-        <FilterItem name="healthcare" items={dataset.healthcare} />
-        <FilterItem name="safety" items={dataset.safety} />
-        <FilterItem name="affordability" items={dataset.affordability} />
-        <FilterItem name="infrastructure" items={dataset.infrastructure} />
-      </FilterGroup>
-
-      <FilterGroup title="lifestyle">
-        <FilterItem name="region" items={dataset.regions} />
-        <FilterItem name="climate" items={dataset.climates} />
         <FilterItem
-          name="english usage"
+          name="Infrastructure"
+          param="infrastructure"
+          items={dataset.infrastructure}
+        />
+      </FilterGroup>
+
+      <FilterGroup title="Lifestyle" defaultOpen>
+        <FilterItem name="Region" param="region" items={dataset.regions} />
+        <FilterItem name="Climate" param="climate" items={dataset.climates} />
+        <FilterItem
+          name="English Usage"
           param="english"
           items={dataset.english}
         />
       </FilterGroup>
 
-      <FilterGroup title="practical">
-        <FilterItem name="visa ease" param="visa" items={dataset.visa} />
-        <FilterItem name="tax environment" param="tax" items={dataset.tax} />
+      <FilterGroup title="Practical">
+        <FilterItem name="Visa Ease" param="visa" items={dataset.visa} />
+        <FilterItem name="Tax Environment" param="tax" items={dataset.tax} />
       </FilterGroup>
 
-      <FilterGroup title="preferences">
-        <FilterItem name="tags" param="tag" items={dataset.tags} multiple />
+      <FilterGroup title="Tags">
+        <FilterItem name="Highlights" param="tag" items={dataset.tags} multiple />
       </FilterGroup>
-    </>
+    </div>
   );
 }
 
-function BudgetSlider() {
+function BudgetFilter() {
   const [parameters, setParameters] = Wouter.useSearchParams();
+  const [currency] = useCurrency();
 
-  const budgetType = parameters.get("budget-type") ?? undefined;
-  const budgetAmount = parameters.get("budget-amount") ?? undefined;
+  const activeType = parameters.get("budget-type");
+  const activeAmount = parameters.get("budget-amount");
+  const isActive = activeType !== null && activeAmount !== null;
 
-  const [min, max] = React.useMemo(
-    () =>
-      budgetType === "Single" || budgetType === undefined
-        ? ([1500, 6000] as const)
-        : ([2500, 10_000] as const),
-    [budgetType],
-  );
+  const displayType = activeType === "Couple" ? "Couple" : "Single";
+  const min = displayType === "Single" ? 1000 : 1500;
+  const max = displayType === "Single" ? 6000 : 10_000;
+  const currentAmount =
+    activeAmount === null ? max : Math.min(max, Math.max(min, Number(activeAmount)));
 
-  const [value, setValue] = React.useState<number>(() =>
-    budgetAmount === undefined ? max : Number(budgetAmount),
-  );
+  function applyBudget(nextType: "Single" | "Couple", nextAmount: number) {
+    const clone = new URLSearchParams(parameters);
+    clone.set("budget-type", nextType);
+    clone.set("budget-amount", String(nextAmount));
+    setParameters(clone, { replace: true });
+  }
 
-  React.useEffect(() => {
-    if (budgetType === undefined) {
-      parameters.set("budget-type", "Single");
-    }
-
-    if (budgetAmount === undefined) {
-      parameters.set("budget-amount", max.toString());
-    }
-
-    setParameters(parameters, { replace: true });
-  }, [budgetAmount, budgetType, max, parameters, setParameters]);
-
-  return (
-    <Slider.Root
-      min={min}
-      max={max}
-      step={500}
-      value={value}
-      locale="en-US"
-      thumbAlignment="edge"
-      format={{
-        notation: "compact",
-        compactDisplay: "short",
-        maximumFractionDigits: 1,
-        style: "currency",
-        currency: "USD",
-        currencyDisplay: "symbol",
-      }}
-      onValueChange={(nextValue) => {
-        if (nextValue === undefined) {
-          return;
-        }
-
-        setValue(nextValue);
-
-        parameters.set("budget-amount", nextValue.toString());
-
-        setParameters(parameters, { replace: true });
-      }}
-    >
-      <div className="mb-4 flex flex-row items-center justify-between">
-        <Slider.Label className="text-sm text-neutral-500 capitalize">
-          Amount
-        </Slider.Label>
-
-        <Slider.Value className="text-sm font-bold tracking-wide text-neutral-500 capitalize" />
-      </div>
-
-      <Slider.Control className="px-0">
-        <Slider.Track className="h-1 w-full rounded-s-full rounded-e-full bg-neutral-100">
-          <Slider.Indicator className="bg-accent h-1 rounded-s-full" />
-          <Slider.Thumb className="size-4 rounded-full bg-primary" />
-        </Slider.Track>
-      </Slider.Control>
-    </Slider.Root>
-  );
-}
-
-type FilterGroupProps = React.PropsWithChildren<{ title: string }>;
-export function FilterGroup({ title, children }: FilterGroupProps) {
-  const [collapse, setCollapse] = React.useState(false);
+  function clearBudget() {
+    const clone = new URLSearchParams(parameters);
+    clone.delete("budget-type");
+    clone.delete("budget-amount");
+    setParameters(clone, { replace: true });
+  }
 
   return (
     <div className="flex flex-col gap-4">
+      <div className="flex items-center justify-between gap-2">
+        <div className="inline-flex border border-brand-base/25">
+          {(["Single", "Couple"] as const).map((option) => {
+            const isSelected = displayType === option && isActive;
+            return (
+              <button
+                key={option}
+                type="button"
+                onClick={() => {
+                  const nextMax = option === "Single" ? 6000 : 10_000;
+                  const nextMin = option === "Single" ? 1000 : 1500;
+                  const nextAmount = isActive
+                    ? Math.min(nextMax, Math.max(nextMin, currentAmount))
+                    : nextMax;
+                  applyBudget(option, nextAmount);
+                }}
+                className={`cursor-pointer px-3 py-1 font-roboto-mono text-[11px] font-medium transition-colors ${
+                  isSelected
+                    ? "bg-brand-primary text-white"
+                    : "text-brand-text-muted hover:text-brand-text"
+                }`}
+              >
+                {option}
+              </button>
+            );
+          })}
+        </div>
+
+        {isActive && (
+          <button
+            type="button"
+            onClick={clearBudget}
+            className="cursor-pointer font-roboto-mono text-[10px] text-brand-text-light underline underline-offset-2 hover:text-brand-accent"
+          >
+            Clear
+          </button>
+        )}
+      </div>
+
+      <Slider.Root
+        min={min}
+        max={max}
+        step={250}
+        value={currentAmount}
+        thumbAlignment="edge"
+        onValueChange={(nextValue) => {
+          applyBudget(displayType, nextValue);
+        }}
+      >
+        <div className="mb-2.5 flex items-center justify-between font-roboto-mono text-[11px]">
+          <Slider.Label className="text-brand-text-light">
+            Max monthly
+          </Slider.Label>
+          <span className="font-medium text-brand-text">
+            {isActive
+              ? `${formatFromUsd(currentAmount, currency, "Compact")}/mo`
+              : "Any"}
+          </span>
+        </div>
+
+        <Slider.Control className="flex cursor-pointer items-center py-2">
+          <Slider.Track className="relative h-1 w-full bg-brand-base/15">
+            <Slider.Indicator className="h-1 bg-brand-accent" />
+            <Slider.Thumb className="size-3.5 rounded-full border border-brand-primary-dark bg-brand-primary outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent" />
+          </Slider.Track>
+        </Slider.Control>
+      </Slider.Root>
+    </div>
+  );
+}
+
+type FilterGroupProps = React.PropsWithChildren<{
+  readonly title: string;
+  readonly defaultOpen?: boolean;
+}>;
+
+function FilterGroup({
+  title,
+  defaultOpen = false,
+  children,
+}: FilterGroupProps) {
+  const [open, setOpen] = React.useState(defaultOpen);
+
+  return (
+    <div className="py-4 first:pt-0 last:pb-0">
       <button
         type="button"
         onClick={() => {
-          setCollapse(!collapse);
+          setOpen((previous) => !previous);
         }}
-        className="flex items-center justify-between gap-2"
+        className="flex w-full cursor-pointer items-center justify-between gap-2 text-left"
       >
-        <p className="text-accent text-xs font-medium uppercase">{title}</p>
-        {collapse ? (
-          <Lucide.ChevronDown className="size-4 text-neutral-500" />
+        <span className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-text uppercase">
+          {title}
+        </span>
+        {open ? (
+          <Lucide.ChevronUp className="size-3.5 text-brand-text-light" />
         ) : (
-          <Lucide.ChevronUp className="size-4 text-neutral-500" />
+          <Lucide.ChevronDown className="size-3.5 text-brand-text-light" />
         )}
       </button>
-      {!collapse && children}
+
+      {open && <div className="mt-4 flex flex-col gap-4">{children}</div>}
     </div>
   );
 }
 
 type FilterItemProps = {
-  name: string;
-  items: readonly string[];
-  param?: string;
-  preview?: number;
-  multiple?: boolean;
+  readonly name: string;
+  readonly param: string;
+  readonly items: readonly string[];
+  readonly multiple?: boolean;
 };
 
-export function FilterItem({
-  name,
-  param,
-  items,
-  preview,
-  multiple,
-}: FilterItemProps) {
-  const identifier = param ?? name;
-  const [count, setCount] = React.useState(preview ?? items.length);
+function FilterItem({ name, param, items, multiple = false }: FilterItemProps) {
   const [parameters, setParameters] = Wouter.useSearchParams();
-  const [collapse] = React.useState(false);
 
   return (
     <div className="flex flex-col gap-2">
-      <button type="button" className="flex flex-row justify-between gap-2">
-        <p className="text-sm text-neutral-500 capitalize">{name}</p>
-        {collapse ? (
-          <Lucide.ChevronDown className="hidden size-4 text-neutral-500" />
-        ) : (
-          <Lucide.ChevronUp className="hidden size-4 text-neutral-500" />
-        )}
-      </button>
+      <span className="font-roboto-mono text-[10px] text-brand-text-light">
+        {name}
+      </span>
 
-      {!collapse && (
-        <ul className="flex flex-row flex-wrap gap-2">
-          {items.slice(0, count).map((item) => (
-            <li key={item}>
-              <button
-                type="button"
-                onClick={() => {
-                  if (parameters.has(identifier, item)) {
-                    parameters.delete(identifier, item);
-                    setParameters(parameters, { replace: true });
-                    return;
-                  }
-
-                  if (multiple) {
-                    parameters.append(identifier, item);
-                    setParameters(parameters, { replace: true });
-                    return;
-                  }
-
-                  parameters.delete(identifier);
-                  parameters.append(identifier, item);
-                  setParameters(parameters, { replace: true });
-                }}
-              >
-                <Chip
-                  color="primary"
-                  size="xs"
-                  fill={parameters.has(identifier, item) ? "dark" : "light"}
-                >
-                  {item}
-                </Chip>
-              </button>
-            </li>
-          ))}
-
-          {preview !== undefined && count < items.length && (
+      <div className="flex flex-wrap gap-1.5">
+        {items.map((item) => {
+          const isActive = parameters.has(param, item);
+          return (
             <button
+              key={item}
               type="button"
               onClick={() => {
-                setCount(items.length);
-              }}
-            >
-              <Chip color="primarybg" size="xs" fill="light">
-                <Lucide.Plus className="size-3" />
-                More
-              </Chip>
-            </button>
-          )}
+                const clone = new URLSearchParams(parameters);
+                if (isActive) {
+                  clone.delete(param, item);
+                } else if (multiple) {
+                  clone.append(param, item);
+                } else {
+                  clone.delete(param);
+                  clone.append(param, item);
+                }
 
-          {preview !== undefined && count === items.length && (
-            <button
-              type="button"
-              onClick={() => {
-                setCount(preview);
+                setParameters(clone, { replace: true });
               }}
+              className={`cursor-pointer rounded-full border px-2.5 py-0.5 font-roboto-mono text-[11px] transition-colors ${
+                isActive
+                  ? "border-brand-primary bg-brand-primary text-white"
+                  : "border-brand-base/20 bg-transparent text-brand-text-muted hover:border-brand-base/45 hover:text-brand-text"
+              }`}
             >
-              <Chip color="primarybg" size="xs" fill="light">
-                <Lucide.X className="size-3" />
-                Less
-              </Chip>
+              {item}
             </button>
-          )}
-        </ul>
-      )}
+          );
+        })}
+      </div>
     </div>
   );
 }
 
-export function FilterModal({ handleClose }: { handleClose: () => void }) {
+export function FilterModal({
+  resultsCount,
+  handleClose,
+}: {
+  readonly resultsCount: number;
+  readonly handleClose: () => void;
+}) {
   const [, reset] = useCountryFilters();
 
   return (
-    <div className="fixed z-100 h-svh w-screen overflow-hidden bg-black/10 backdrop-blur-xs">
-      <div className="absolute inset-4 flex flex-col rounded-xl border border-neutral-200 bg-white p-4">
-        <div className="flex grow flex-col gap-8 overflow-y-scroll pb-4">
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-label="Filter destinations"
+      className="fixed inset-0 z-50 flex flex-col bg-brand-base/30 p-3 backdrop-blur-[2px] lg:hidden"
+    >
+      <div className="flex h-full flex-col border border-brand-base/25 bg-brand-surface-light">
+        <div className="flex items-center justify-between border-b border-brand-base/15 px-4 py-3.5">
+          <span className="font-roboto-mono text-xs font-medium tracking-wider text-brand-text uppercase">
+            Filters
+          </span>
+          <button
+            type="button"
+            onClick={handleClose}
+            aria-label="Close filters"
+            className="cursor-pointer p-1 text-brand-text-muted hover:text-brand-text"
+          >
+            <Lucide.X className="size-4" />
+          </button>
+        </div>
+
+        <div className="flex-1 overflow-y-auto px-4 py-5">
           <Filters />
         </div>
 
-        <div className="flex flex-row justify-end gap-1 border-t border-neutral-200 pt-4">
+        <div className="flex items-center justify-between gap-3 border-t border-brand-base/15 px-4 py-3.5">
           <button
             type="button"
             onClick={() => {
               reset();
             }}
+            className="cursor-pointer font-roboto-mono text-xs text-brand-accent underline underline-offset-4"
           >
-            <Chip color="red" fill="light" size="sm">
-              Reset
-            </Chip>
+            Reset all
           </button>
+
           <button
             type="button"
-            onClick={() => {
-              handleClose();
-            }}
+            onClick={handleClose}
+            className="inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-full bg-brand-primary px-5 text-xs font-medium text-white transition-opacity hover:opacity-90"
           >
-            <Chip color="primary" fill="dark" size="sm">
-              Apply
-            </Chip>
+            Show {resultsCount}{" "}
+            {resultsCount === 1 ? "destination" : "destinations"}
           </button>
         </div>
       </div>

@@ -144,7 +144,7 @@ export function CountryRankingCard({
       </header>
 
       <div className="grid grid-cols-1 gap-1 p-2">
-        <Wouter.Link href={`~/country/${country.slug}`}>
+        <Wouter.Link href={`~/explore/destinations/${country.slug}`}>
           <div className="flex items-center justify-center rounded-full bg-black p-3 text-sm font-semibold whitespace-nowrap text-white">
             View Details
           </div>

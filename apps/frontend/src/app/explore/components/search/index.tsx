@@ -1,67 +1,62 @@
 import * as React from "react";
 import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
-import { Chip } from "#/components/chip";
 
 export function Searchbar() {
-  const ref = React.useRef<HTMLInputElement | undefined>(undefined);
+  const inputRef = React.useRef<HTMLInputElement>(null);
   const [parameters, setParameters] = Wouter.useSearchParams();
-  const [search, setSearch] = React.useState(
-    () => parameters.get("search") ?? "",
-  );
+  const value = parameters.get("search") ?? "";
+
+  function updateSearch(nextValue: string) {
+    const clone = new URLSearchParams(parameters);
+    if (nextValue.trim() === "") {
+      clone.delete("search");
+    } else {
+      clone.set("search", nextValue);
+    }
+
+    setParameters(clone, { replace: true });
+  }
 
   return (
     <form
-      onSubmit={(event) => {
+      onSubmit={(event: React.SyntheticEvent<HTMLFormElement>) => {
         event.preventDefault();
-
-        if (search === "") {
-          parameters.delete("search");
-        } else {
-          parameters.set("search", search);
-        }
-
-        setParameters(parameters);
-
-        ref.current?.blur();
+        inputRef.current?.blur();
       }}
-      onReset={(event) => {
+      onReset={(event: React.SyntheticEvent<HTMLFormElement>) => {
         event.preventDefault();
-        setSearch("");
-        parameters.delete("search");
-        setParameters(parameters);
-        ref.current?.blur();
+        updateSearch("");
+        inputRef.current?.focus();
       }}
-      className="flex w-full flex-row items-center gap-2 rounded-s-full rounded-e-full border border-neutral-200 bg-white px-3 py-1.5 has-focus:border-primary"
+      className="flex h-10 w-full items-center gap-2 rounded-md border border-brand-base/25 bg-brand-surface-light px-3 transition-colors focus-within:border-brand-accent focus-within:ring-1 focus-within:ring-brand-accent"
     >
-      <input
-        ref={undefined}
-        name="search"
-        id="search"
-        className="w-0 grow py-2 pl-2 text-base text-neutral-600 outline-none placeholder:text-neutral-400"
-        placeholder="Search..."
-        autoComplete="on"
-        value={search}
-        onChange={(event) => {
-          const { value } = event.target;
-          setSearch(value);
-
-          const clone = new URLSearchParams(parameters);
-          clone.set("search", value);
-          setParameters(clone);
-        }}
+      <Lucide.Search
+        aria-hidden="true"
+        className="size-3.5 shrink-0 text-brand-text-light"
       />
-      {search !== "" && (
-        <button type="reset">
-          <Chip size="xs" color="red" fill="light">
-            clear
-            <Lucide.X className="size-3" />
-          </Chip>
+      <input
+        ref={inputRef}
+        type="search"
+        name="search"
+        aria-label="Search destinations"
+        placeholder="Search destinations..."
+        autoComplete="off"
+        value={value}
+        onChange={(event) => {
+          updateSearch(event.target.value);
+        }}
+        className="w-0 grow bg-transparent font-roboto-mono text-xs text-brand-text outline-none placeholder:text-brand-text-lighter"
+      />
+      {value.length > 0 && (
+        <button
+          type="reset"
+          aria-label="Clear search"
+          className="inline-flex cursor-pointer items-center gap-1 font-roboto-mono text-[10px] text-brand-accent underline underline-offset-2 hover:opacity-80"
+        >
+          Clear
         </button>
       )}
-      <button type="submit">
-        <Lucide.Search className="stroke-primary" />
-      </button>
     </form>
   );
 }

@@ -26,11 +26,13 @@ export function GlobalNavbar() {
         </div>
 
         <nav className="hidden items-center justify-center gap-6 lg:flex">
+          <NavItem label="Plans" href="~/plans" icon={Lucide.ClipboardList} />
+
           <NavItem label="Explore" href="~/explore" icon={Lucide.Telescope} />
 
           <NavItem
             label="Matchmaker"
-            href="~/matcher/rankings"
+            href="~/matchmaker"
             icon={Lucide.Sparkles}
           />
 
@@ -39,6 +41,8 @@ export function GlobalNavbar() {
             href="~/compare"
             icon={Lucide.GitCompareArrows}
           />
+
+          <NavItem label="Saved" href="~/saved" icon={Lucide.Bookmark} />
         </nav>
 
         <div className="flex items-center justify-end gap-2 lg:gap-6">
@@ -94,7 +98,7 @@ export function GlobalNavbar() {
           </Menu.Root>
 
           {session.tag === "Authenticated" ? (
-            <Wouter.Link href="~/user/dashboard">
+            <Wouter.Link href="~/user">
               <div className="hidden size-10 cursor-pointer items-center justify-center gap-2 rounded-full border border-brand-base/20 text-base font-semibold text-brand-primary lg:flex">
                 {session.profile?.name === undefined ? (
                   <Lucide.UserRound className="size-5 stroke-brand-primary" />

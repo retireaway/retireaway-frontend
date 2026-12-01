@@ -28,9 +28,9 @@ export default function SidebarDialog() {
 
             <div className="h-3" />
 
-            <Wouter.Link href="/user/dashboard">
+            <Wouter.Link href="/user">
               <Dialog.Close className="contents">
-                <Item icon={Lucide.UserRoundCog} title={name ?? "Dashboard"} />
+                <Item icon={Lucide.UserRoundCog} title={name ?? "User"} />
               </Dialog.Close>
             </Wouter.Link>
 
@@ -39,9 +39,9 @@ export default function SidebarDialog() {
             <div className="h-3" />
 
             <div className="">
-              <Wouter.Link href="/">
+              <Wouter.Link href="/plans">
                 <Dialog.Close className="contents">
-                  <Item icon={Lucide.Birdhouse} title="Home" />
+                  <Item icon={Lucide.ClipboardList} title="Plans" />
                 </Dialog.Close>
               </Wouter.Link>
 
@@ -51,7 +51,7 @@ export default function SidebarDialog() {
                 </Dialog.Close>
               </Wouter.Link>
 
-              <Wouter.Link href="/matcher">
+              <Wouter.Link href="/matchmaker">
                 <Dialog.Close className="contents">
                   <Item icon={Lucide.Sparkles} title="Matchmaker" />
                 </Dialog.Close>
@@ -60,6 +60,12 @@ export default function SidebarDialog() {
               <Wouter.Link href="/compare">
                 <Dialog.Close className="contents">
                   <Item icon={Lucide.GitCompareArrows} title="Compare" />
+                </Dialog.Close>
+              </Wouter.Link>
+
+              <Wouter.Link href="/saved">
+                <Dialog.Close className="contents">
+                  <Item icon={Lucide.Bookmark} title="Saved" />
                 </Dialog.Close>
               </Wouter.Link>
             </div>

@@ -4,7 +4,7 @@ import type { CountryT } from "#/types/country";
 
 export function MatchmakerCard({ country }: { country: CountryT }) {
   return (
-    <Wouter.Link href={"/matcher"} className="contents">
+    <Wouter.Link href={"/matchmaker/quiz"} className="contents">
       <article className="grid grid-cols-[4fr_6fr] gap-6 overflow-hidden rounded-md bg-primary/10 p-4">
         <div className="relative">
           <img

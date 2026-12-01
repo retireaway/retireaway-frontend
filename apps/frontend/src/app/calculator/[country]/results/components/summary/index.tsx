@@ -1,48 +1,81 @@
+import { useCurrency } from "#/contexts/currency";
+import { formatFromUsd } from "#/utils/currency";
+
+type SummaryCardProps = {
+  readonly total: number;
+  readonly monthlyAdjusted: number;
+  readonly currentMonthly: number;
+  readonly retirementDuration: number;
+  readonly targetCountryName: string;
+  readonly sourceCountryName: string;
+  readonly targetCountryInflationRate: number;
+};
+
 export function SummaryCard({
   total,
-  targetCountryName,
-  targetCountryInflationRate,
+  monthlyAdjusted,
+  currentMonthly,
   retirementDuration,
-}: {
-  total: number;
-  retirementDuration: number;
-  targetCountryName: string;
-  targetCountryInflationRate: number;
-}) {
-  const formatter = new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: "USD",
-    notation: "compact",
-    maximumFractionDigits: 2,
-    compactDisplay: "short",
-  });
+  targetCountryName,
+  sourceCountryName,
+  targetCountryInflationRate,
+}: SummaryCardProps) {
+  const [currency] = useCurrency();
+  const inflationPercent = Number((targetCountryInflationRate * 100).toFixed(1));
 
   return (
-    <div className="relative overflow-hidden rounded-lg border border-neutral-300 bg-white p-6 shadow-none lg:p-10">
-      <div className="relative">
-        <h2 className="text-center text-lg font-medium text-neutral-700">
+    <section className="border border-brand-base/20 bg-brand-surface-light">
+      <div className="p-6 text-center sm:p-8">
+        <span className="font-roboto-mono text-[10px] tracking-wider text-brand-primary uppercase">
+          Estimated Retirement Total · {retirementDuration} Years
+        </span>
+        <p className="mt-2 text-sm text-brand-text-muted">
           To retire in{" "}
-          <span className="font-semibold text-neutral-900">
+          <strong className="font-medium text-brand-text">
             {targetCountryName}
-          </span>{" "}
-          for {retirementDuration} years, you will need approximately
-        </h2>
-
-        <div className="h-6" />
-
-        <p className="text-center font-roboto-mono text-6xl font-black tracking-tighter text-neutral-900 md:text-7xl">
-          {formatter.format(total)}
+          </strong>{" "}
+          at your current standard of living, you will need approximately
         </p>
 
-        <div className="h-6" />
+        <p className="mt-5 font-roboto-mono text-4xl font-medium tracking-tight text-brand-text sm:text-6xl">
+          {formatFromUsd(total, currency, "Compact")}
+        </p>
 
-        <p className="mx-auto max-w-md text-center text-xs text-neutral-700">
-          Based on your current monthly spend, adjusted for the cost of living
-          in {targetCountryName}, and factoring in a continuing{" "}
-          {targetCountryInflationRate * 100}% annual inflation rate over your
-          retirement.
+        <p className="mt-2 font-roboto-mono text-xs text-brand-text-light">
+          {formatFromUsd(total, currency, "Exact")} total across{" "}
+          {retirementDuration} years ({inflationPercent}% annual inflation)
         </p>
       </div>
-    </div>
+
+      {/* Dashed breakdown strip */}
+      <dl className="grid grid-cols-1 divide-y divide-dashed divide-brand-base/25 border-t border-dashed border-brand-base/30 bg-brand-surface/40 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+        <div className="px-4 py-3.5">
+          <dt className="font-roboto-mono text-[9px] tracking-wider text-brand-text-light uppercase">
+            Current spend ({sourceCountryName})
+          </dt>
+          <dd className="mt-1 font-roboto-mono text-sm font-medium text-brand-text">
+            {formatFromUsd(currentMonthly, currency, "Exact")}/mo
+          </dd>
+        </div>
+
+        <div className="px-4 py-3.5">
+          <dt className="font-roboto-mono text-[9px] tracking-wider text-brand-text-light uppercase">
+            Equivalent in {targetCountryName}
+          </dt>
+          <dd className="mt-1 font-roboto-mono text-sm font-medium text-brand-primary">
+            {formatFromUsd(monthlyAdjusted, currency, "Exact")}/mo
+          </dd>
+        </div>
+
+        <div className="px-4 py-3.5">
+          <dt className="font-roboto-mono text-[9px] tracking-wider text-brand-text-light uppercase">
+            Local Inflation
+          </dt>
+          <dd className="mt-1 font-roboto-mono text-sm font-medium text-brand-text">
+            {inflationPercent}% / yr
+          </dd>
+        </div>
+      </dl>
+    </section>
   );
 }

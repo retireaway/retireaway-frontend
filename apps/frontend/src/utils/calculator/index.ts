@@ -35,6 +35,10 @@ function ci(a: number, r: number, t: number): number {
 
 // Future value of an ordinary annuity
 function fva(a: number, r: number, t: number): number {
+  if (r === 0) {
+    return a * t;
+  }
+
   return a * (((1 + r) ** t - 1) / r);
 }
 
@@ -49,10 +53,15 @@ export function calculateCountryRetirementCost(
     target,
   );
 
+  const yearsUntilRetirement = Math.max(
+    0,
+    responses.retirementAge - responses.currentAge,
+  );
+
   const inflatedExpenditure = ci(
     personalizedExpenditure,
     target.inflationRate,
-    responses.retirementAge - responses.currentAge,
+    yearsUntilRetirement,
   );
 
   return fva(

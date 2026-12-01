@@ -18,6 +18,9 @@ export type CountryT = {
   readonly populationDensity: string;
   readonly retirementCommunity: string;
   readonly englishUsage: string;
+  readonly grade?: string;
+  readonly crowds?: string;
+  readonly internationalLiving?: boolean;
   readonly ratings: Readonly<Record<RatingKey, RatingValue>>;
   readonly pros: Readonly<
     Array<{

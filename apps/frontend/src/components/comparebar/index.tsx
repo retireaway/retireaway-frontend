@@ -1,36 +1,33 @@
 import * as Lucide from "lucide-react";
 import * as Wouter from "wouter";
-import { useCompare } from "#/contexts/compare";
+import { MAX_COMPARE_COUNTRIES, useCompare } from "#/contexts/compare";
+
+const EXCLUDED_ROUTES = new Set(["/compare", "/auth/login", "/auth/verify"]);
 
 export function CompareButton() {
   const compare = useCompare();
-  const [wLocation] = Wouter.useLocation();
+  const [location] = Wouter.useLocation();
 
-  const exclude = ["/compare", "/auth/login", "/auth/verify"];
-
-  if (exclude.includes(wLocation) || compare.selectedCountries.length === 0) {
+  if (
+    EXCLUDED_ROUTES.has(location) ||
+    compare.selectedCountries.length === 0
+  ) {
     return undefined;
   }
 
+  const label = compare.selectedCountries.map((country) => country.name).join(" vs ");
+
   return (
-    <Wouter.Link href="/compare">
-      <div className="fixed right-4 bottom-4 z-50 rounded-full bg-white">
-        <div className="relative flex size-12 items-center justify-center rounded-full border border-neutral-800 bg-primary/10 shadow-lg lg:hidden">
-          <Lucide.GitCompareArrows className="size-5 stroke-neutral-800" />
-          <span className="absolute top-0 right-0 flex size-5 translate-x-1/4 -translate-y-1/4 items-center justify-center rounded-full border-0 border-primary bg-amber-300 text-[8px] font-bold text-neutral-800">
-            {compare.selectedCountries.length}
-          </span>
-        </div>
-        <div className="hidden h-9 items-center justify-center gap-1 rounded-s-full rounded-e-full border border-neutral-800 bg-primary/10 px-3 shadow-lg lg:flex">
-          <div className="relative">
-            <Lucide.GitCompareArrows className="size-4 stroke-neutral-800" />
-          </div>
-          <p className="text-xs font-medium text-neutral-800">Compare</p>
-          <span className="absolute top-0 right-0 flex size-5 translate-x-1/4 -translate-y-1/4 items-center justify-center rounded-full border-0 border-primary bg-amber-300 text-[8px] font-bold text-neutral-800">
-            {compare.selectedCountries.length}
-          </span>
-        </div>
-      </div>
+    <Wouter.Link
+      href="/compare"
+      className="fixed right-4 bottom-4 z-50 inline-flex h-10 items-center gap-2 rounded-full border border-brand-primary bg-brand-primary px-4 font-roboto-mono text-xs font-medium text-white transition-opacity hover:opacity-95"
+    >
+      <Lucide.GitCompareArrows className="size-3.5 shrink-0" />
+      <span className="hidden max-w-52 truncate sm:inline">{label}</span>
+      <span className="sm:hidden">Compare</span>
+      <span className="inline-flex items-center justify-center rounded-full bg-white/20 px-1.5 py-0.5 text-[10px]">
+        {compare.selectedCountries.length}/{MAX_COMPARE_COUNTRIES}
+      </span>
     </Wouter.Link>
   );
 }

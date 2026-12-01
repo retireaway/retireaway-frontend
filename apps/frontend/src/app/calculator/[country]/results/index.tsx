@@ -1,48 +1,95 @@
+import * as React from "react";
 import * as Lucide from "lucide-react";
+import * as Wouter from "wouter";
 import {
-  Chart as ChartJS,
   ArcElement,
-  Tooltip,
-  Legend,
-  CategoryScale,
-  LinearScale,
   BarElement,
+  CategoryScale,
+  Chart as ChartJS,
+  Legend,
+  LinearScale,
+  Tooltip,
 } from "chart.js";
-import { SummaryCard } from "./components/summary";
+import { DestinationRail } from "../destination-rail";
 import { Breakdown } from "./components/breakdown";
-import { RequiredSavingsCard } from "./components/required-savings";
 import { Compare } from "./components/compare";
-import { Page } from "#/components/page";
+import { RequiredSavingsCard } from "./components/required-savings";
+import { SummaryCard } from "./components/summary";
+import { AppFrame } from "#/components/app-frame";
+import COUNTRIES from "#/data/countries.json" with { type: "json" };
+import type { CountryT } from "#/types/country";
 import {
-  useParametersCalculatorResponses,
-  useParametersCountry,
-} from "#/hooks";
-import { calculateCountryRetirementCost } from "#/utils/calculator";
-import { ICONS } from "#/config";
-import { MatchmakerCard } from "#/components/matchmaker-card";
+  calculateCountryRetirementCost,
+  getPersonalizedExpenditure,
+} from "#/utils/calculator";
+
+const ALL_COUNTRIES = COUNTRIES as readonly CountryT[];
+
+type ParsedResponses = {
+  readonly expenditure: number;
+  readonly currentAge: number;
+  readonly retirementAge: number;
+  readonly retirementDuration: number;
+  readonly sourceCountry: CountryT;
+  readonly targetCountry: CountryT;
+  readonly headCount: "single" | "couple";
+  readonly currentSavings: number;
+};
+
+function parseCalculatorQuery(
+  rawQuery: string | null,
+  fallbackTarget: CountryT,
+): ParsedResponses | undefined {
+  if (rawQuery === null || rawQuery.length === 0) {
+    return undefined;
+  }
+
+  try {
+    const json = atob(decodeURIComponent(rawQuery));
+    const data = JSON.parse(json) as Record<string, string | undefined>;
+    const sourceCountry = ALL_COUNTRIES.find(
+      (item) => item.id === data["sourceCountry"],
+    );
+    if (sourceCountry === undefined) {
+      return undefined;
+    }
+
+    const expenditure = Number(data["expenditure"]);
+    const currentAge = Number(data["currentAge"]);
+    const retirementAge = Number(data["retirementAge"]);
+    const retirementDuration = Number(data["retirementDuration"]);
+
+    if (
+      !Number.isFinite(expenditure) ||
+      !Number.isFinite(currentAge) ||
+      !Number.isFinite(retirementAge) ||
+      !Number.isFinite(retirementDuration)
+    ) {
+      return undefined;
+    }
+
+    const targetCountry =
+      ALL_COUNTRIES.find((item) => item.id === data["targetCountry"]) ??
+      fallbackTarget;
+    const currentSavings = Number(data["currentSavings"] ?? 0);
+    const headCount = data["headCount"] === "single" ? "single" : "couple";
+
+    return {
+      expenditure,
+      currentAge,
+      retirementAge,
+      retirementDuration,
+      sourceCountry,
+      targetCountry,
+      headCount,
+      currentSavings: Number.isFinite(currentSavings) ? currentSavings : 0,
+    };
+  } catch {
+    return undefined;
+  }
+}
 
 export function CalculatorResults() {
-  const country = useParametersCountry();
-
-  const formatter = new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: "USD",
-    notation: "compact",
-    maximumFractionDigits: 2,
-    compactDisplay: "short",
-  });
-
-  const responses = useParametersCalculatorResponses();
-
-  const total = calculateCountryRetirementCost(
-    responses,
-    responses.targetCountry,
-  );
-  const homeTotalCost = calculateCountryRetirementCost(
-    responses,
-    responses.sourceCountry,
-  );
-
   ChartJS.register(
     ArcElement,
     CategoryScale,
@@ -52,153 +99,227 @@ export function CalculatorResults() {
     Legend,
   );
 
-  return (
-    <Page>
-      <div className="mx-auto">
-        <div className="mt-6 flex flex-wrap items-center gap-x-1 gap-y-0 px-6">
-          <p className="">
-            <span className="border-b-0 border-neutral-800 text-xs font-medium text-neutral-800">
-              #Retirement calculator
-            </span>
-          </p>
-          <Lucide.ChevronRight className="mt-1 size-3.5" />
-          <p className="">
-            <span className="border-b-0 border-neutral-800 text-xs font-medium text-neutral-800">
-              #Country
-            </span>
-          </p>
-          <Lucide.ChevronRight className="mt-1 size-3.5" />
-          <p className="">
-            <span className="border-b-0 border-neutral-800 text-xs font-medium text-neutral-800">
-              #{country.name}
-            </span>
-          </p>
-        </div>
+  const { country: slug } = Wouter.useParams();
+  const [parameters] = Wouter.useSearchParams();
+  const [, setLocation] = Wouter.useLocation();
 
-        <div className="my-12 grid max-w-280 grid-cols-1 gap-12 px-6 lg:grid-cols-[40fr_60fr] lg:gap-6">
-          <div className="border-r-0 border-neutral-200 lg:sticky lg:top-32 lg:h-172">
-            <div className="rounded-md border border-neutral-300 p-3">
-              <div className="relative h-60 overflow-hidden rounded-md border border-neutral-100 bg-neutral-50">
-                <img
-                  src={`/images/countries/${country.slug}/${country.slug}.webp`}
-                  className="absolute top-0 left-0 size-full object-cover object-center"
-                />
-              </div>
-
-              <div className="h-2" />
-
-              <div className="px-1">
-                <div className="flex flex-row items-center justify-start gap-2">
-                  <header>
-                    <h1 className="text-2xl leading-tight font-bold tracking-tight text-neutral-800 lg:text-2xl">
-                      {country.name}
-                    </h1>
-                  </header>
-
-                  <div className="relative size-7 overflow-hidden rounded-full border border-neutral-400">
-                    <img
-                      src={`https://flagcdn.com/w40/${country.code}.png`}
-                      srcSet={`https://flagcdn.com/w80/${country.code}.png 2x`}
-                      width="40"
-                      alt={country.name}
-                      className="absolute top-0 left-0 size-full object-cover object-center"
-                    />
-                  </div>
-                </div>
-
-                <div className="h-2" />
-
-                <div className="flex flex-col gap-2">
-                  <div className="flex items-center gap-1 lg:gap-2">
-                    <ChipA
-                      icon={ICONS.get(country.climate)}
-                      text={country.climate}
-                    />
-
-                    <Lucide.CircleSmall className="size-1.5 fill-neutral-700 stroke-neutral-400 lg:size-2" />
-
-                    <ChipA icon={Lucide.MapPinned} text={country.subregion} />
-                  </div>
-
-                  <div className="flex items-center gap-1 lg:gap-2">
-                    <ChipA
-                      icon={Lucide.UserRound}
-                      text={`Single ${formatter.format(country.expenditure.single)}/month`}
-                    />
-
-                    <Lucide.CircleSmall className="size-1.5 fill-neutral-700 stroke-neutral-400 lg:size-2" />
-
-                    <ChipA
-                      icon={Lucide.UsersRound}
-                      text={`Couple ${formatter.format(country.expenditure.couple)}/month`}
-                    />
-                  </div>
-                </div>
-
-                <div className="h-6" />
-              </div>
-            </div>
-
-            <div className="h-6" />
-
-            <MatchmakerCard country={country} />
-          </div>
-
-          <div className="">
-            <SummaryCard
-              retirementDuration={responses.retirementDuration}
-              targetCountryName={responses.targetCountry.name}
-              targetCountryInflationRate={responses.targetCountry.inflationRate}
-              total={total}
-            />
-
-            <div className="h-6" />
-
-            <Breakdown totalCost={total} />
-
-            <div className="h-6" />
-
-            <RequiredSavingsCard
-              totalCost={total}
-              retirementAge={responses.retirementAge}
-              currentAge={responses.retirementDuration}
-              currentSavings={responses.currentSavings}
-              targetCountryName={responses.targetCountry.name}
-            />
-
-            <div className="h-6" />
-
-            <Compare
-              targetTotalCost={total}
-              homeTotalCost={homeTotalCost}
-              sourceCountryName={responses.sourceCountry.name}
-              targetCountryName={responses.targetCountry.name}
-            />
-
-            <div className="h-10" />
-          </div>
-        </div>
-      </div>
-    </Page>
+  const rawQuery = parameters.get("q");
+  const country = React.useMemo(
+    () => ALL_COUNTRIES.find((item) => item.slug === slug),
+    [slug],
   );
-}
 
-function ChipA({
-  icon: Icon,
-  text,
-}: {
-  icon?: Lucide.LucideIcon | undefined;
-  text: string;
-}) {
+  const responses = React.useMemo(
+    () =>
+      country === undefined
+        ? undefined
+        : parseCalculatorQuery(rawQuery, country),
+    [country, rawQuery],
+  );
+
+  if (country === undefined) {
+    return (
+      <AppFrame
+        activeSection="Explore"
+        crumbs={[
+          {
+            label: "Explore",
+            onClick() {
+              setLocation("/explore");
+            },
+          },
+          { label: "Calculator" },
+          { label: "Not found" },
+        ]}
+      >
+        <div className="border border-dashed border-brand-base/30 bg-brand-surface/40 px-6 py-14 text-center">
+          <p className="text-base font-medium text-brand-text">
+            Destination not found
+          </p>
+          <Wouter.Link
+            href="/explore/destinations"
+            className="mt-5 inline-flex h-9 items-center gap-1.5 rounded-full bg-brand-primary px-5 text-xs font-medium text-white transition-opacity hover:opacity-90"
+          >
+            Browse destinations
+          </Wouter.Link>
+        </div>
+      </AppFrame>
+    );
+  }
+
+  if (responses === undefined) {
+    return <Wouter.Redirect to={`/calculator/${country.slug}`} replace />;
+  }
+
+  const total = calculateCountryRetirementCost(
+    responses,
+    responses.targetCountry,
+  );
+  const homeTotalCost = calculateCountryRetirementCost(
+    responses,
+    responses.sourceCountry,
+  );
+  const monthlyAdjusted = getPersonalizedExpenditure(
+    responses.expenditure,
+    responses.headCount,
+    responses.sourceCountry,
+    responses.targetCountry,
+  );
+
+  const editHref =
+    rawQuery === null
+      ? `/calculator/${country.slug}`
+      : `/calculator/${country.slug}?q=${encodeURIComponent(rawQuery)}`;
+
   return (
-    <div className="flex flex-row items-center justify-start gap-1 lg:gap-1.5">
-      {Icon && <Icon className="size-4 shrink-0 stroke-neutral-800" />}
+    <AppFrame
+      activeSection="Explore"
+      crumbs={[
+        {
+          label: "Explore",
+          onClick() {
+            setLocation("/explore");
+          },
+        },
+        {
+          label: "Destinations",
+          onClick() {
+            setLocation("/explore/destinations");
+          },
+        },
+        {
+          label: country.name,
+          onClick() {
+            setLocation(`/explore/destinations/${country.slug}`);
+          },
+        },
+        {
+          label: "Calculator",
+          onClick() {
+            setLocation(editHref);
+          },
+        },
+        { label: "Results" },
+      ]}
+      wide
+    >
+      {/* Header */}
+      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-dashed border-brand-base/30 pb-6">
+        <div>
+          <span className="font-roboto-mono text-[10px] tracking-wider text-brand-text-light uppercase">
+            Projection Report
+          </span>
+          <h1 className="mt-1.5 text-2xl font-normal tracking-tight text-brand-text sm:text-3xl">
+            Retiring in {responses.targetCountry.name}
+          </h1>
+          <p className="mt-2 font-roboto-mono text-xs text-brand-text-muted">
+            {responses.headCount === "single" ? "Solo" : "Couple"} · Retiring at{" "}
+            {responses.retirementAge} for {responses.retirementDuration} years ·
+            From {responses.sourceCountry.name}
+          </p>
+        </div>
 
-      <div className="flex w-min items-center gap-1 border-b border-neutral-800">
-        <span className="text-sm font-medium whitespace-nowrap text-neutral-800">
-          {text}
-        </span>
+        <Wouter.Link
+          href={editHref}
+          className="inline-flex h-9 items-center gap-1.5 border border-brand-base/25 bg-brand-surface-light px-3.5 font-roboto-mono text-xs text-brand-text transition-colors hover:border-brand-primary hover:text-brand-primary"
+        >
+          <Lucide.SlidersHorizontal className="size-3.5" />
+          <span>Adjust inputs</span>
+        </Wouter.Link>
+      </header>
+
+      {/* Main 2-column split */}
+      <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[320px_1fr]">
+        <aside className="flex flex-col gap-5 lg:sticky lg:top-8 lg:self-start">
+          <DestinationRail
+            country={responses.targetCountry}
+            onSwitchCountry={(nextSlug) => {
+              const nextTarget = ALL_COUNTRIES.find(
+                (item) => item.slug === nextSlug,
+              );
+              if (nextTarget === undefined) {
+                return;
+              }
+
+              const nextPayload = {
+                targetCountry: nextTarget.id,
+                sourceCountry: responses.sourceCountry.id,
+                currentAge: String(responses.currentAge),
+                retirementAge: String(responses.retirementAge),
+                headCount: responses.headCount,
+                expenditure: String(responses.expenditure),
+                currentSavings: String(responses.currentSavings),
+                retirementDuration: String(responses.retirementDuration),
+              };
+              const nextQuery = encodeURIComponent(
+                btoa(JSON.stringify(nextPayload)),
+              );
+              setLocation(`/calculator/${nextTarget.slug}/results?q=${nextQuery}`);
+            }}
+          />
+
+          {/* Compact Assumptions Summary */}
+          <section className="border border-brand-base/20 bg-brand-surface-light">
+            <div className="border-b border-brand-base/15 bg-brand-surface/50 px-4 py-2.5">
+              <h2 className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-text uppercase">
+                Your Assumptions
+              </h2>
+            </div>
+            <dl className="divide-y divide-dashed divide-brand-base/25 px-4 font-roboto-mono text-xs">
+              <div className="flex justify-between py-2">
+                <dt className="text-brand-text-light">Current age</dt>
+                <dd className="text-brand-text">{responses.currentAge}</dd>
+              </div>
+              <div className="flex justify-between py-2">
+                <dt className="text-brand-text-light">Retire at</dt>
+                <dd className="text-brand-text">{responses.retirementAge}</dd>
+              </div>
+              <div className="flex justify-between py-2">
+                <dt className="text-brand-text-light">Duration</dt>
+                <dd className="text-brand-text">
+                  {responses.retirementDuration} yrs
+                </dd>
+              </div>
+              <div className="flex justify-between py-2">
+                <dt className="text-brand-text-light">Household</dt>
+                <dd className="text-brand-text capitalize">
+                  {responses.headCount}
+                </dd>
+              </div>
+            </dl>
+          </section>
+        </aside>
+
+        {/* Results Stack */}
+        <div className="flex min-w-0 flex-col gap-6">
+          <SummaryCard
+            total={total}
+            monthlyAdjusted={monthlyAdjusted}
+            currentMonthly={responses.expenditure}
+            retirementDuration={responses.retirementDuration}
+            targetCountryName={responses.targetCountry.name}
+            sourceCountryName={responses.sourceCountry.name}
+            targetCountryInflationRate={responses.targetCountry.inflationRate}
+          />
+
+          <RequiredSavingsCard
+            totalCost={total}
+            retirementAge={responses.retirementAge}
+            currentAge={responses.currentAge}
+            currentSavings={responses.currentSavings}
+            targetCountryName={responses.targetCountry.name}
+          />
+
+          <Breakdown totalCost={total} />
+
+          <Compare
+            targetTotalCost={total}
+            homeTotalCost={homeTotalCost}
+            sourceCountry={responses.sourceCountry}
+            targetCountry={responses.targetCountry}
+          />
+        </div>
       </div>
-    </div>
+    </AppFrame>
   );
 }

@@ -13,16 +13,16 @@ const FEATURED_COUNTRIES = [
 ] as const;
 
 const PLANNING_LINKS = [
-  { label: "Destination Matcher", href: "/matcher" },
+  { label: "Destination Matcher", href: "/matchmaker" },
   { label: "Compare Places", href: "/compare" },
   { label: "Cost Calculator", href: "/calculator/portugal" },
   { label: "Retirement Checklist", href: "/user/onboard" },
-  { label: "All Destinations", href: "/explore" },
+  { label: "All Destinations", href: "/explore/destinations" },
 ] as const;
 
 const COMPANY_LINKS = [
-  { label: "How It Works", href: "/home" },
-  { label: "Specialist Network", href: "/home/partners" },
+  { label: "How It Works", href: "/" },
+  { label: "Specialist Network", href: "/explore/specialists" },
   { label: "Start Your Plan", href: "/user/onboard" },
   { label: "Sign In", href: "/auth/login" },
 ] as const;
@@ -38,7 +38,7 @@ export function Footer() {
         <div className="grid grid-cols-2 gap-8 pb-12 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-12 lg:gap-8">
           {/* Brand & Mission Column */}
           <div className="col-span-2 flex flex-col gap-4 lg:col-span-4">
-            <Wouter.Link href="/home">
+            <Wouter.Link href="/">
               <div className="inline-flex cursor-pointer items-center gap-1.5 text-brand-surface">
                 <Lucide.Bird className="size-5 stroke-brand-primary-light" />
                 <span className="text-xl font-semibold tracking-tight">
@@ -72,7 +72,7 @@ export function Footer() {
               <ul className="flex flex-col gap-2.5 text-sm text-brand-surface/70">
                 {FEATURED_COUNTRIES.map((country) => (
                   <li key={country.slug}>
-                    <Wouter.Link href={`/country/${country.slug}`}>
+                    <Wouter.Link href={`/explore/destinations/${country.slug}`}>
                       <span className="cursor-pointer transition-colors hover:text-white">
                         {country.name}
                       </span>
@@ -80,7 +80,7 @@ export function Footer() {
                   </li>
                 ))}
                 <li className="pt-1">
-                  <Wouter.Link href="/explore">
+                  <Wouter.Link href="/explore/destinations">
                     <span className="inline-flex cursor-pointer items-center gap-1 text-xs font-semibold text-brand-primary-light hover:underline">
                       View all 50+ countries
                       <Lucide.ChevronRight className="size-3" />

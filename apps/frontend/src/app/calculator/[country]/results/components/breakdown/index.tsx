@@ -1,111 +1,104 @@
 import { Doughnut } from "react-chartjs-2";
+import { useCurrency } from "#/contexts/currency";
+import { formatFromUsd, fromUsd } from "#/utils/currency";
 
-export function Breakdown({ totalCost }: { totalCost: number }) {
+const CATEGORIES = [
+  { label: "Housing & Utilities", share: 0.4, color: "#1c3b30" },
+  { label: "Groceries", share: 0.25, color: "#3b6b59" },
+  { label: "Dining & Leisure", share: 0.15, color: "#7c998b" },
+  { label: "Transportation", share: 0.1, color: "#b4442e" },
+  { label: "Healthcare & Misc", share: 0.1, color: "#c7b6a1" },
+] as const;
+
+export function Breakdown({ totalCost }: { readonly totalCost: number }) {
+  const [currency] = useCurrency();
+
   const data = {
-    labels: [
-      "Housing & Utilities",
-      "Groceries",
-      "Dining & Leisure",
-      "Transportation",
-      "Healthcare & Misc",
-    ],
+    labels: CATEGORIES.map((item) => item.label),
     datasets: [
       {
-        data: [
-          totalCost * 0.4,
-          totalCost * 0.25,
-          totalCost * 0.15,
-          totalCost * 0.1,
-          totalCost * 0.1,
-        ],
-        backgroundColor: [
-          "#0f172a",
-          "#334155",
-          "#64748b",
-          "#94a3b8",
-          "#cbd5e1",
-        ],
+        data: CATEGORIES.map((item) => fromUsd(totalCost * item.share, currency)),
+        backgroundColor: CATEGORIES.map((item) => item.color),
         borderWidth: 0,
       },
     ],
   };
 
-  const formatter = new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: "USD",
-    maximumFractionDigits: 0,
-  });
-
   return (
-    <div className="rounded-lg border border-neutral-300 bg-white p-6 shadow-none">
-      <h3 className="text-lg font-medium text-neutral-800">
-        Total Cost Breakdown
-      </h3>
-      <p className="mt-1 mb-6 text-sm text-neutral-700">
-        Estimated distribution of your{" "}
-        <span className="font-semibold text-neutral-900">
-          {formatter.format(totalCost)}
+    <section className="border border-brand-base/20 bg-brand-surface-light p-6">
+      <span className="font-roboto-mono text-[10px] tracking-wider text-brand-text-light uppercase">
+        Budget Distribution
+      </span>
+      <h2 className="mt-1 text-lg font-medium tracking-tight text-brand-text">
+        Estimated Cost Breakdown
+      </h2>
+      <p className="mt-1 text-xs text-brand-text-muted">
+        Typical allocation across your{" "}
+        <span className="font-roboto-mono font-medium text-brand-text">
+          {formatFromUsd(totalCost, currency, "Compact")}
         </span>{" "}
-        retirement total
+        retirement total.
       </p>
 
-      <div className="flex flex-col items-center gap-8 xl:flex-row">
-        <div className="relative h-48 w-48 shrink-0">
+      <div className="mt-6 flex flex-col items-center gap-8 md:flex-row">
+        <div className="relative size-44 shrink-0">
           <Doughnut
             data={data}
             options={{
-              cutout: "75%",
+              cutout: "74%",
               plugins: {
-                legend: {
-                  display: false,
-                },
+                legend: { display: false },
                 tooltip: {
                   callbacks: {
                     label(context) {
-                      if (context.parsed === null) {
+                      const shareItem = CATEGORIES[context.dataIndex];
+                      if (shareItem === undefined) {
                         return context.label;
                       }
 
-                      return context.label + formatter.format(context.parsed);
+                      return `${shareItem.label}: ${formatFromUsd(totalCost * shareItem.share, currency, "Compact")}`;
                     },
                   },
                 },
               },
             }}
           />
-          <div className="absolute inset-0 flex flex-col items-center justify-center">
-            <span className="text-xs text-neutral-500">Total</span>
-            <span className="text-lg font-bold text-neutral-800">
-              {formatter.format(totalCost)}
+          <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
+            <span className="font-roboto-mono text-[9px] tracking-wider text-brand-text-light uppercase">
+              Total
+            </span>
+            <span className="mt-0.5 font-roboto-mono text-base font-semibold text-brand-text">
+              {formatFromUsd(totalCost, currency, "Compact")}
             </span>
           </div>
         </div>
 
-        <div className="w-full flex-1">
-          <ul className="flex flex-col gap-3">
-            {data.labels.map((label, index) => {
-              const value = data.datasets[0]!.data[index];
-              const color = data.datasets[0]!.backgroundColor[index];
-              return (
-                <li key={label} className="flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <div
-                      className="h-3 w-3 rounded-full"
-                      style={{ backgroundColor: color }}
-                    ></div>
-                    <span className="text-sm font-medium text-neutral-700">
-                      {label}
-                    </span>
-                  </div>
-                  <span className="font-roboto-mono text-sm font-bold text-neutral-900">
-                    {formatter.format(value!)}
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
+        <ul className="w-full flex-1 divide-y divide-dashed divide-brand-base/25 border-y border-dashed border-brand-base/25">
+          {CATEGORIES.map((item) => (
+            <li
+              key={item.label}
+              className="flex items-center justify-between gap-3 py-2.5"
+            >
+              <div className="flex min-w-0 items-center gap-2.5">
+                <span
+                  className="size-2.5 shrink-0 rounded-full"
+                  style={{ backgroundColor: item.color }}
+                />
+                <span className="truncate text-xs font-medium text-brand-text">
+                  {item.label}
+                </span>
+                <span className="font-roboto-mono text-[10px] text-brand-text-light">
+                  {Math.round(item.share * 100)}%
+                </span>
+              </div>
+
+              <span className="shrink-0 font-roboto-mono text-xs font-medium text-brand-text">
+                {formatFromUsd(totalCost * item.share, currency, "Exact")}
+              </span>
+            </li>
+          ))}
+        </ul>
       </div>
-    </div>
+    </section>
   );
 }

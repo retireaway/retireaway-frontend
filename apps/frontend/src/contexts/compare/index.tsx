@@ -1,15 +1,19 @@
 import React from "react";
 import type { CountryT } from "#/types/country";
 
+export const MAX_COMPARE_COUNTRIES = 2;
+
 type ContextT = {
-  hidden: boolean;
-  toggleHidden: () => void;
-  selectedCountries: readonly CountryT[];
-  toggleCountry: (country: CountryT) => void;
-  clearCountries: () => void;
-  isCountrySelected: (id: string) => boolean;
-  isDrawerOpen: boolean;
-  setIsDrawerOpen: (isOpen: boolean) => void;
+  readonly hidden: boolean;
+  readonly toggleHidden: () => void;
+  readonly selectedCountries: readonly CountryT[];
+  readonly toggleCountry: (country: CountryT) => void;
+  readonly setCountryAtSlot: (slot: 0 | 1, country: CountryT) => void;
+  readonly swapCountries: () => void;
+  readonly clearCountries: () => void;
+  readonly isCountrySelected: (id: string) => boolean;
+  readonly isDrawerOpen: boolean;
+  readonly setIsDrawerOpen: (isOpen: boolean) => void;
 };
 
 const Context = React.createContext<ContextT | undefined>(undefined);
@@ -23,18 +27,61 @@ export function CompareContext({ children }: { children: React.ReactNode }) {
 
   const toggleCountry = React.useCallback((country: CountryT) => {
     setSelectedCountries((previous) => {
-      const isSelected = previous.some((d) => d.id === country.id);
+      const isSelected = previous.some((item) => item.id === country.id);
 
       if (isSelected) {
-        return previous.filter((d) => d.id !== country.id);
+        return previous.filter((item) => item.id !== country.id);
       }
 
-      if (previous.length === 3) {
-        const [_, ...rest] = previous;
-        return [...rest, country];
+      if (previous.length >= MAX_COMPARE_COUNTRIES) {
+        return [...previous.slice(-(MAX_COMPARE_COUNTRIES - 1)), country];
       }
 
       return [...previous, country];
+    });
+  }, []);
+
+  const setCountryAtSlot = React.useCallback(
+    (slot: 0 | 1, country: CountryT) => {
+      setSelectedCountries((previous) => {
+        const otherSlot = slot === 0 ? 1 : 0;
+        const other = previous[otherSlot];
+
+        if (other?.id === country.id) {
+          return previous;
+        }
+
+        if (slot === 0) {
+          return other === undefined ? [country] : [country, other];
+        }
+
+        const first = previous[0];
+        if (first === undefined) {
+          return [country];
+        }
+
+        if (first.id === country.id) {
+          return previous;
+        }
+
+        return [first, country];
+      });
+    },
+    [],
+  );
+
+  const swapCountries = React.useCallback(() => {
+    setSelectedCountries((previous) => {
+      if (previous.length !== 2) {
+        return previous;
+      }
+
+      const [first, second] = previous;
+      if (first === undefined || second === undefined) {
+        return previous;
+      }
+
+      return [second, first];
     });
   }, []);
 
@@ -43,7 +90,7 @@ export function CompareContext({ children }: { children: React.ReactNode }) {
   }, []);
 
   const isCountrySelected = React.useCallback(
-    (id: string) => selectedCountries.some((d) => d.id === id),
+    (id: string) => selectedCountries.some((item) => item.id === id),
     [selectedCountries],
   );
 
@@ -57,6 +104,8 @@ export function CompareContext({ children }: { children: React.ReactNode }) {
       toggleHidden,
       selectedCountries,
       toggleCountry,
+      setCountryAtSlot,
+      swapCountries,
       clearCountries,
       isCountrySelected,
       isDrawerOpen,
@@ -67,6 +116,8 @@ export function CompareContext({ children }: { children: React.ReactNode }) {
       toggleHidden,
       selectedCountries,
       toggleCountry,
+      setCountryAtSlot,
+      swapCountries,
       clearCountries,
       isCountrySelected,
       isDrawerOpen,

@@ -1,5 +1,5 @@
 import * as React from "react";
-import { type Session, subscribeSession } from "#/lib/firebase";
+import { type Session, subscribe } from "#/lib/api/session";
 
 const Context = React.createContext<Session>({
   tag: "Loading",
@@ -12,7 +12,7 @@ export function SessionContext({ children }: React.PropsWithChildren) {
 
   React.useEffect(
     () =>
-      subscribeSession((next) => {
+      subscribe((next) => {
         setSession(next);
       }),
     [],

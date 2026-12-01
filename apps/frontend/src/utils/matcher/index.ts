@@ -1,3 +1,4 @@
+import * as Option from "effect/Option";
 import type { CountryT } from "#/types/country";
 import type { MatchCriteria } from "#/types/match-criteria";
 import type { MatchScore } from "#/types/match-score";
@@ -14,14 +15,15 @@ export function scoreCountryByCriteria(
   const fail: Detail[] = [];
 
   // 1. Climate
-  if (criteria.climate !== undefined) {
+  if (Option.isSome(criteria.climate)) {
+    const climate = criteria.climate.value;
     const climateScore = 15;
     maxPossibleScore += climateScore;
-    const messagePass = `Matches your preferred ${criteria.climate} climate`;
-    const messageFail = `Does not match your preferred ${criteria.climate} climate`;
+    const messagePass = `Matches your preferred ${climate} climate`;
+    const messageFail = `Does not match your preferred ${climate} climate`;
 
     const countryClimate = country.climate.toLowerCase();
-    const preferredClimate = criteria.climate.toLowerCase();
+    const preferredClimate = climate.toLowerCase();
 
     if (countryClimate === preferredClimate) {
       earnedScore += climateScore;
@@ -32,13 +34,14 @@ export function scoreCountryByCriteria(
   }
 
   // 2. Continents
-  if (criteria.continents !== undefined && criteria.continents.length > 0) {
+  if (Option.isSome(criteria.continents)) {
+    const continents = criteria.continents.value;
     const continentScore = 20;
     maxPossibleScore += continentScore;
     const messagePass = `Located in your preferred region (${country.region})`;
     const messageFail = `Located in ${country.region}, outside your preferred regions`;
 
-    const doesMatchContinent = criteria.continents.some(
+    const doesMatchContinent = continents.some(
       (slug) => getRegionFromContinentSlug(slug) === country.region,
     );
 
@@ -51,13 +54,13 @@ export function scoreCountryByCriteria(
   }
 
   // 3. Expat Community
-  if (criteria.community !== undefined) {
+  if (Option.isSome(criteria.community)) {
     const communityScore = 10;
     maxPossibleScore += communityScore;
     const messagePass = "Matches your preferred expat community level";
     const messageFail = "Does not match your preferred expat community level";
 
-    const allowedCommunities = getCommunityFromLevel(criteria.community);
+    const allowedCommunities = getCommunityFromLevel(criteria.community.value);
     const doesMatchCommunity = allowedCommunities.includes(
       country.retirementCommunity,
     );
@@ -71,13 +74,13 @@ export function scoreCountryByCriteria(
   }
 
   // 4. English Proficiency
-  if (criteria.english !== undefined) {
+  if (Option.isSome(criteria.english)) {
     const englishScore = 10;
     maxPossibleScore += englishScore;
     const messagePass = "Matches your English language preference";
     const messageFail = "Does not match your English language preference";
 
-    const allowedUsages = getEnglishUsageFromCriteria(criteria.english);
+    const allowedUsages = getEnglishUsageFromCriteria(criteria.english.value);
     const doesMatchEnglish = allowedUsages.includes(country.englishUsage);
 
     if (doesMatchEnglish) {
@@ -89,13 +92,15 @@ export function scoreCountryByCriteria(
   }
 
   // 5. Tax Environment
-  if (criteria.tax !== undefined) {
+  if (Option.isSome(criteria.tax)) {
     const taxScore = 10;
     maxPossibleScore += taxScore;
     const messagePass = "Matches your tax environment preference";
     const messageFail = "Does not match your tax environment preference";
 
-    const allowedTaxEnvironments = getTaxEnvironmentFromCriteria(criteria.tax);
+    const allowedTaxEnvironments = getTaxEnvironmentFromCriteria(
+      criteria.tax.value,
+    );
     const doesMatchTax = allowedTaxEnvironments.includes(
       country.ratings.taxEnvironment.label,
     );
@@ -109,15 +114,15 @@ export function scoreCountryByCriteria(
   }
 
   // 6. Budget
-  if (criteria.budget !== undefined) {
+  if (Option.isSome(criteria.budget)) {
     const budgetScore = 20;
     maxPossibleScore += budgetScore;
     const messagePass = "Fits within your target monthly budget";
     const messageFail = "Exceeds your target monthly budget";
 
-    const maxBudget = getBudgetFromSlug(criteria.budget);
-    const isCoupleOrFamily =
-      criteria.household === "couple" || criteria.household === "family";
+    const maxBudget = getBudgetFromSlug(criteria.budget.value);
+    const household = Option.getOrUndefined(criteria.household);
+    const isCoupleOrFamily = household === "couple" || household === "family";
     const cost = isCoupleOrFamily
       ? country.expenditure.couple
       : country.expenditure.single;

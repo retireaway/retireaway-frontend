@@ -1,165 +1,151 @@
-import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
+import * as Wouter from "wouter";
+
+const STAGES = [
+  {
+    number: "01",
+    name: "Define",
+    badge: "Free",
+    description:
+      "Explore 62 destination guides, answer the 17-question matchmaker quiz, compare two favourites head to head, and build your shortlist.",
+    href: "/explore",
+    cta: "Start exploring",
+    isHighlighted: true,
+  },
+  {
+    number: "02",
+    name: "Prepare",
+    badge: undefined,
+    description:
+      "Model 30-year inflation-adjusted costs in your currency, review residency visas and tax rules, and connect with vetted local specialists.",
+    href: "/compare",
+    cta: "Compare options",
+    isHighlighted: false,
+  },
+  {
+    number: "03",
+    name: "Move",
+    badge: undefined,
+    description:
+      "Turn your chosen destination into an actionable plan with document, visa, banking, insurance, and housing tasks tracked step by step.",
+    href: "/plans",
+    cta: "View planning",
+    isHighlighted: false,
+  },
+  {
+    number: "04",
+    name: "Settle",
+    badge: undefined,
+    description:
+      "Complete local registrations, healthcare enrollment, and ongoing financial check-ins as you settle into life in your new home.",
+    href: "/workspace",
+    cta: "Open workspace",
+    isHighlighted: false,
+  },
+] as const;
 
 export function Journey() {
   return (
-    <section id="journey" className="bg-brand-text">
-      <div className="mx-auto max-w-310 px-6 py-20 lg:px-8 lg:py-24">
-        <p className="text-xs font-normal tracking-widest text-brand-surface/50 uppercase">
-          The journey
-        </p>
+    <section
+      id="journey"
+      className="scroll-mt-8 border-b border-dashed border-brand-base/30 bg-brand-text px-5 py-16 text-brand-surface sm:px-8 lg:px-12 lg:py-20"
+    >
+      <div className="mx-auto max-w-6xl">
+        <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+          <div>
+            <span className="font-roboto-mono text-[10px] tracking-wider text-brand-surface/55 uppercase">
+              The 4 Stages
+            </span>
+            <h2 className="mt-1.5 max-w-xl text-2xl font-normal tracking-tight text-brand-surface sm:text-3xl">
+              Your retirement journey, structured from day one
+            </h2>
+          </div>
 
-        <div className="h-2" />
-
-        <div className="flex flex-wrap items-start justify-between gap-6 lg:gap-8">
-          <h2 className="max-w-140 text-2xl leading-snug font-semibold tracking-tight text-brand-surface lg:text-4xl">
-            Your retirement journey, all in one place
-          </h2>
-
-          <p className="max-w-120 text-sm leading-relaxed text-brand-surface/70 lg:mt-2 lg:text-base">
-            From choosing a place to preparing for retirement and settling in,
-            keep your decisions and next steps connected.
+          <p className="max-w-md text-xs leading-relaxed text-brand-surface/70 sm:text-sm">
+            Every plan inside RetireAway follows four clear stages so big
+            decisions break down into manageable steps.
           </p>
         </div>
 
-        <div className="h-12 lg:h-16" />
+        {/* 4-column dashed dark grid */}
+        <div className="mt-10 grid grid-cols-1 border border-dashed border-brand-surface/20 md:grid-cols-2 lg:grid-cols-4">
+          {STAGES.map((stage, index) => {
+            const isTabletRight = index % 2 === 1;
+            const isDesktopLast = index === STAGES.length - 1;
+            const isTabletTop = index < 2;
 
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
-          <JourneyCardChooseYourPlace
-            number="01"
-            title="Choose your place"
-            description="Compare destinations, check how they fit your priorities, plan a visit and talk to people who know them. From London to Dorset, New York to Florida, or the UK to Thailand."
-          />
-          <JourneyCard
-            number="02"
-            title="Plan your finances"
-            description="Organise your savings, investments, pensions and income. Keep track of the financial goals and questions connected to your retirement plans."
-          />
-          <JourneyCard
-            number="03"
-            title="Get ready"
-            description="Bring together the tasks involved in preparing: housing, healthcare, banking and insurance. Add visa or residency steps where they apply."
-          />
-          <JourneyCard
-            number="04"
-            title="Retire and settle in"
-            description="Put your plan into action. Manage the move if you’re relocating, set up your home and essential services, and keep track of your finances and ongoing tasks as you settle into retirement."
-          />
+            return (
+              <div
+                key={stage.number}
+                className={`flex flex-col border-dashed border-brand-surface/20 p-6 ${
+                  stage.isHighlighted ? "bg-brand-surface/10" : "bg-brand-surface/3"
+                } ${isTabletRight ? "md:border-r-0" : "md:border-r"} ${
+                  isDesktopLast ? "lg:border-r-0" : "lg:border-r"
+                } ${index === STAGES.length - 1 ? "" : "border-b"} ${
+                  isTabletTop ? "md:border-b lg:border-b-0" : "md:border-b-0"
+                }`}
+              >
+                <div className="flex items-center justify-between font-roboto-mono text-[11px]">
+                  <span className="text-brand-surface/45">{stage.number}</span>
+                  {stage.badge !== undefined && (
+                    <span className="text-[10px] tracking-wider text-brand-primary-light uppercase">
+                      {stage.badge}
+                    </span>
+                  )}
+                </div>
+
+                <h3 className="mt-3 text-lg font-medium tracking-tight text-brand-surface">
+                  {stage.name}
+                </h3>
+
+                <p className="mt-2.5 flex-1 text-xs leading-relaxed text-brand-surface/70 sm:text-sm">
+                  {stage.description}
+                </p>
+
+                <div className="mt-6 border-t border-brand-surface/15 pt-4">
+                  <Wouter.Link
+                    href={stage.href}
+                    className={`inline-flex items-center gap-1.5 font-roboto-mono text-xs font-medium underline underline-offset-4 transition-colors ${
+                      stage.isHighlighted
+                        ? "text-brand-primary-light hover:text-white"
+                        : "text-brand-surface/80 hover:text-white"
+                    }`}
+                  >
+                    <span>{stage.cta}</span>
+                    <Lucide.ArrowRight className="size-3.5" />
+                  </Wouter.Link>
+                </div>
+              </div>
+            );
+          })}
         </div>
 
-        <div className="h-12 lg:h-16" />
-
-        <div className="flex flex-wrap items-center gap-6 rounded-xl bg-brand-surface/5 p-6 lg:gap-8 lg:p-8">
-          <p className="min-w-70 grow text-lg font-medium tracking-tight text-brand-surface lg:text-xl">
-            Already know where you want to live? Start building your plan. Still
-            exploring? Compare your options.
+        {/* Dual-path bar */}
+        <div className="mt-8 flex flex-col items-start justify-between gap-5 border border-brand-surface/15 bg-brand-surface/5 p-6 lg:flex-row lg:items-center">
+          <p className="max-w-xl text-sm font-medium leading-relaxed text-brand-surface sm:text-base">
+            Already have a destination in mind? Create your plan right away.
+            Still narrowing down options? Run the matchmaker or compare places.
           </p>
 
           <div className="flex flex-wrap items-center gap-3">
-            <Wouter.Link href="/explore">
-              <div className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-brand-surface px-6 py-3.5">
-                <span className="text-sm font-semibold text-brand-text lg:text-base">
-                  I know where I want to live
-                </span>
-                <Lucide.MoveRight className="size-4 shrink-0" />
-              </div>
+            <Wouter.Link
+              href="/plans"
+              className="inline-flex h-10 items-center gap-2 rounded-full bg-brand-surface px-5 text-xs font-semibold text-brand-text transition-colors hover:bg-white"
+            >
+              <span>Build a plan</span>
+              <Lucide.ArrowRight className="size-3.5" />
             </Wouter.Link>
 
-            <Wouter.Link href="/compare">
-              <span className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-brand-surface/30 px-6 py-3.5">
-                <span className="text-sm font-semibold text-brand-surface lg:text-base">
-                  Help me compare places
-                </span>
-
-                <Lucide.MoveRight className="size-4 shrink-0 stroke-brand-surface" />
-              </span>
+            <Wouter.Link
+              href="/matchmaker/quiz"
+              className="inline-flex h-10 items-center gap-2 rounded-full border border-brand-surface/30 px-5 text-xs font-medium text-brand-surface transition-colors hover:border-brand-surface hover:bg-brand-surface/10"
+            >
+              <span>Take matchmaker quiz</span>
+              <Lucide.Sparkles className="size-3.5" />
             </Wouter.Link>
           </div>
         </div>
       </div>
     </section>
-  );
-}
-
-function JourneyCardChooseYourPlace({
-  number,
-  title,
-  description,
-}: {
-  number: string;
-  title: string;
-  description: string;
-}) {
-  return (
-    <div className="flex flex-col gap-4 rounded-xl border border-brand-primary-light/70 bg-brand-surface/7 p-4 lg:p-6">
-      <div className="flex items-center justify-between">
-        <span className="text-sm font-semibold text-brand-surface/40">
-          {number}
-        </span>
-        <span className="text-xs font-medium tracking-wider text-brand-primary-light uppercase">
-          Free
-        </span>
-      </div>
-
-      <h3 className="text-lg leading-tight font-medium tracking-tight text-brand-surface lg:text-lg">
-        {title}
-      </h3>
-
-      <p className="text-sm leading-relaxed text-brand-surface/70">
-        {description}
-      </p>
-
-      <div className="grow" />
-
-      <Wouter.Link
-        href="/explore"
-        className="inline-flex cursor-pointer items-center justify-between gap-4"
-      >
-        <p className="text-base font-semibold text-brand-primary-light">
-          Start free
-        </p>
-        <Lucide.MoveRight className="size-5 stroke-brand-primary-light" />
-      </Wouter.Link>
-    </div>
-  );
-}
-
-function JourneyCard({
-  number,
-  title,
-  description,
-}: {
-  number: string;
-  title: string;
-  description: string;
-}) {
-  return (
-    <div className="flex flex-col gap-4 rounded-xl border border-brand-surface/10 bg-brand-surface/5 p-4 lg:p-6">
-      <div className="flex items-center justify-between">
-        <span className="text-sm font-semibold text-brand-surface/40">
-          {number}
-        </span>
-      </div>
-
-      <h3 className="text-lg leading-tight font-medium tracking-tight text-brand-surface lg:text-lg">
-        {title}
-      </h3>
-
-      <p className="text-sm leading-relaxed text-brand-surface/70">
-        {description}
-      </p>
-
-      <div className="grow" />
-
-      <Wouter.Link
-        href="/user/onboard"
-        className="inline-flex cursor-pointer items-center justify-between gap-4"
-      >
-        <p className="text-base font-semibold text-brand-surface/70">
-          Get started
-        </p>
-        <Lucide.MoveRight className="size-5 stroke-brand-surface/70" />
-      </Wouter.Link>
-    </div>
   );
 }

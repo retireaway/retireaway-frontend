@@ -1,6 +1,11 @@
 import * as Lucide from "lucide-react";
 import * as React from "react";
 import * as Wouter from "wouter";
+import * as Option from "effect/Option";
+import {
+  isReadonlyArrayNonEmpty,
+  type NonEmptyReadonlyArray,
+} from "effect/Array";
 import { Household } from "./household";
 import { Age } from "./age";
 import { Timeline } from "./timeline";
@@ -19,11 +24,19 @@ import { Priorities } from "./priorities";
 import { PriorityHighest } from "./priority-highest";
 import { PriorityLowest } from "./priority-lowest";
 import { Disqualifiers } from "./disqualifiers";
-import { GlobalNavbar } from "#/components/global-navbar";
+import { AppFrame, type FrameCrumb } from "#/components/app-frame";
 import { useSession } from "#/contexts/session";
-import { saveMatchmakerResponses as saveMatchCriteria } from "#/lib/firebase";
+import { update as matchmakerUpdate } from "#/lib/api/profile/matchmaker";
 import { useMatcher } from "#/contexts/matcher";
 import type { MatchCriteria } from "#/types/match-criteria";
+
+const TOTAL_QUESTIONS = 17;
+
+function toNonEmptyOption<T>(
+  values: readonly T[],
+): Option.Option<NonEmptyReadonlyArray<T>> {
+  return Option.filter(Option.some(values), isReadonlyArrayNonEmpty);
+}
 
 // eslint-disable-next-line complexity
 export function Questions() {
@@ -41,63 +54,109 @@ export function Questions() {
 
       case "NotAuthenticated": {
         setCriteria(final);
-        setLocation("/matcher/rankings");
+        setLocation("/matchmaker");
         return undefined;
       }
 
       case "Authenticated": {
+        if (session.profile === undefined) {
+          setCriteria(final);
+          setLocation("/matchmaker");
+          return undefined;
+        }
+
         setIsSavingCriteria(true);
-        setTimeout(() => {
-          saveMatchCriteria(session.uid, final)
-            .then(() => {
-              setCriteria(final);
-              setLocation("/matcher/rankings");
-            })
-            .catch((error: unknown) => {
-              throw error;
-            })
-            .finally(() => {
-              setIsSavingCriteria(false);
-            });
-        }, 0);
+        matchmakerUpdate(session.uid, final)
+          .then(() => {
+            setCriteria(final);
+            setLocation("/matchmaker");
+          })
+          .catch((error: unknown) => {
+            console.error("failed to save match criteria", error);
+          })
+          .finally(() => {
+            setIsSavingCriteria(false);
+          });
         return undefined;
       }
     }
   }
 
+  const currentHousehold = Option.getOrUndefined(criteria.household);
+  const currentProperty = Option.getOrUndefined(criteria.property);
+  const currentPriorityHighest = Option.getOrUndefined(
+    criteria.priorityHighest,
+  );
+
+  const progressPercent = Math.round(
+    ((questionNumber + 1) / TOTAL_QUESTIONS) * 100,
+  );
+
+  const crumbs: readonly FrameCrumb[] = [
+    {
+      label: "Matchmaker",
+      onClick() {
+        setLocation("/matchmaker");
+      },
+    },
+    { label: "Quiz" },
+  ];
+
   return (
-    <div className="flex h-svh flex-col overflow-hidden bg-brand-surface">
-      <GlobalNavbar />
-      <div className="mx-auto grid h-full w-full grow grid-cols-1 overflow-y-hidden px-0 lg:grid-cols-2">
-        <Cover />
+    <AppFrame activeSection="Matchmaker" crumbs={crumbs}>
+      <div className="mx-auto flex w-full max-w-2xl flex-col">
+        {/* Step progress bar */}
+        <div className="mb-8 flex flex-col gap-2.5 border-b border-dashed border-brand-base/30 pb-5">
+          <div className="flex items-center justify-between font-roboto-mono text-[11px] text-brand-text-muted">
+            <span>
+              Question {questionNumber + 1} of {TOTAL_QUESTIONS}
+            </span>
+            <span>{progressPercent}%</span>
+          </div>
+          <div className="h-1 w-full bg-brand-base/10">
+            <div
+              className="h-1 bg-brand-primary transition-[width] duration-200"
+              style={{ width: `${String(progressPercent)}%` }}
+            />
+          </div>
+        </div>
 
         {isSavingCriteria && (
-          <Question>
-            <div className="flex grow items-center justify-center">
-              <Lucide.LoaderCircle className="animate-spin stroke-brand-text-light" />
-            </div>
-          </Question>
+          <div className="flex min-h-72 flex-col items-center justify-center gap-3 border border-dashed border-brand-base/30 bg-brand-surface/40 p-10">
+            <Lucide.LoaderCircle className="size-5 animate-spin stroke-brand-primary" />
+            <p className="font-roboto-mono text-xs text-brand-text-muted">
+              Saving your retirement persona...
+            </p>
+          </div>
         )}
 
         {!isSavingCriteria && (
-          <Question>
+          <div className="flex flex-col">
             {questionNumber === 0 && (
               <Household
-                defaultSelected={criteria.household}
+                defaultSelected={currentHousehold}
                 handleBack={(household) => {
                   const next =
-                    criteria.household === household
+                    currentHousehold === household
                       ? { ...criteria }
-                      : { ...criteria, household, budget: undefined };
+                      : {
+                          ...criteria,
+                          household: Option.fromNullishOr(household),
+                          budget: Option.none(),
+                        };
 
                   setCriteria(next);
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(household) => {
                   const next =
-                    criteria.household === household
+                    currentHousehold === household
                       ? { ...criteria }
-                      : { ...criteria, household, budget: undefined };
+                      : {
+                          ...criteria,
+                          household: Option.fromNullishOr(household),
+                          budget: Option.none(),
+                        };
 
                   setCriteria(next);
                   setQuestionNumber((value) => value + 1);
@@ -107,13 +166,13 @@ export function Questions() {
 
             {questionNumber === 1 && (
               <Age
-                defaultSelected={criteria.age}
+                defaultSelected={Option.getOrUndefined(criteria.age)}
                 handleBack={(age) => {
-                  setCriteria({ ...criteria, age });
+                  setCriteria({ ...criteria, age: Option.fromNullishOr(age) });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(age) => {
-                  setCriteria({ ...criteria, age });
+                  setCriteria({ ...criteria, age: Option.fromNullishOr(age) });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -121,13 +180,19 @@ export function Questions() {
 
             {questionNumber === 2 && (
               <Timeline
-                defaultSelected={criteria.timeline}
+                defaultSelected={Option.getOrUndefined(criteria.timeline)}
                 handleBack={(timeline) => {
-                  setCriteria({ ...criteria, timeline });
+                  setCriteria({
+                    ...criteria,
+                    timeline: Option.fromNullishOr(timeline),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(timeline) => {
-                  setCriteria({ ...criteria, timeline });
+                  setCriteria({
+                    ...criteria,
+                    timeline: Option.fromNullishOr(timeline),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -135,13 +200,22 @@ export function Questions() {
 
             {questionNumber === 3 && (
               <Continents
-                defaultSelected={criteria.continents ?? []}
+                defaultSelected={Option.getOrElse(
+                  criteria.continents,
+                  () => [],
+                )}
                 handleBack={(continents) => {
-                  setCriteria({ ...criteria, continents });
+                  setCriteria({
+                    ...criteria,
+                    continents: toNonEmptyOption(continents),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(continents) => {
-                  setCriteria({ ...criteria, continents });
+                  setCriteria({
+                    ...criteria,
+                    continents: toNonEmptyOption(continents),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -149,13 +223,19 @@ export function Questions() {
 
             {questionNumber === 4 && (
               <Climate
-                defaultSelected={criteria.climate}
+                defaultSelected={Option.getOrUndefined(criteria.climate)}
                 handleBack={(climate) => {
-                  setCriteria({ ...criteria, climate });
+                  setCriteria({
+                    ...criteria,
+                    climate: Option.fromNullishOr(climate),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(climate) => {
-                  setCriteria({ ...criteria, climate });
+                  setCriteria({
+                    ...criteria,
+                    climate: Option.fromNullishOr(climate),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -163,13 +243,19 @@ export function Questions() {
 
             {questionNumber === 5 && (
               <Setting
-                defaultSelected={criteria.setting}
+                defaultSelected={Option.getOrUndefined(criteria.setting)}
                 handleBack={(setting) => {
-                  setCriteria({ ...criteria, setting });
+                  setCriteria({
+                    ...criteria,
+                    setting: Option.fromNullishOr(setting),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(setting) => {
-                  setCriteria({ ...criteria, setting });
+                  setCriteria({
+                    ...criteria,
+                    setting: Option.fromNullishOr(setting),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -177,13 +263,19 @@ export function Questions() {
 
             {questionNumber === 6 && (
               <English
-                defaultSelected={criteria.english}
+                defaultSelected={Option.getOrUndefined(criteria.english)}
                 handleBack={(english) => {
-                  setCriteria({ ...criteria, english });
+                  setCriteria({
+                    ...criteria,
+                    english: Option.fromNullishOr(english),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(english) => {
-                  setCriteria({ ...criteria, english });
+                  setCriteria({
+                    ...criteria,
+                    english: Option.fromNullishOr(english),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -191,28 +283,40 @@ export function Questions() {
 
             {questionNumber === 7 && (
               <Community
-                defaultSelected={criteria.community}
+                defaultSelected={Option.getOrUndefined(criteria.community)}
                 handleBack={(community) => {
-                  setCriteria({ ...criteria, community });
+                  setCriteria({
+                    ...criteria,
+                    community: Option.fromNullishOr(community),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(community) => {
-                  setCriteria({ ...criteria, community });
+                  setCriteria({
+                    ...criteria,
+                    community: Option.fromNullishOr(community),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
             )}
 
-            {questionNumber === 8 && criteria.household !== undefined && (
+            {questionNumber === 8 && currentHousehold !== undefined && (
               <Budget
-                household={criteria.household}
-                defaultSelected={criteria.budget}
+                household={currentHousehold}
+                defaultSelected={Option.getOrUndefined(criteria.budget)}
                 handleBack={(budget) => {
-                  setCriteria({ ...criteria, budget });
+                  setCriteria({
+                    ...criteria,
+                    budget: Option.fromNullishOr(budget),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(budget) => {
-                  setCriteria({ ...criteria, budget });
+                  setCriteria({
+                    ...criteria,
+                    budget: Option.fromNullishOr(budget),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -220,16 +324,16 @@ export function Questions() {
 
             {questionNumber === 9 && (
               <Property
-                defaultSelected={criteria.property}
+                defaultSelected={currentProperty}
                 handleBack={(property) => {
                   const next =
-                    criteria.property === property
+                    currentProperty === property
                       ? { ...criteria }
                       : {
                           ...criteria,
-                          property,
-                          rent: undefined,
-                          purchase: undefined,
+                          property: Option.fromNullishOr(property),
+                          rent: Option.none(),
+                          purchase: Option.none(),
                         };
 
                   setCriteria(next);
@@ -237,13 +341,13 @@ export function Questions() {
                 }}
                 handleNext={(property) => {
                   const next =
-                    criteria.property === property
+                    currentProperty === property
                       ? { ...criteria }
                       : {
                           ...criteria,
-                          property,
-                          rent: undefined,
-                          purchase: undefined,
+                          property: Option.fromNullishOr(property),
+                          rent: Option.none(),
+                          purchase: Option.none(),
                         };
 
                   setCriteria(next);
@@ -252,29 +356,41 @@ export function Questions() {
               />
             )}
 
-            {questionNumber === 10 && criteria.property === "rent" && (
+            {questionNumber === 10 && currentProperty === "rent" && (
               <PropertyBudgetRent
-                defaultSelected={criteria.rent}
+                defaultSelected={Option.getOrUndefined(criteria.rent)}
                 handleBack={(rent) => {
-                  setCriteria({ ...criteria, rent });
+                  setCriteria({
+                    ...criteria,
+                    rent: Option.fromNullishOr(rent),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(rent) => {
-                  setCriteria({ ...criteria, rent });
+                  setCriteria({
+                    ...criteria,
+                    rent: Option.fromNullishOr(rent),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
             )}
 
-            {questionNumber === 10 && criteria.property === "purchase" && (
+            {questionNumber === 10 && currentProperty === "purchase" && (
               <PropertyBudgetPurchase
-                defaultSelected={criteria.purchase}
+                defaultSelected={Option.getOrUndefined(criteria.purchase)}
                 handleBack={(purchase) => {
-                  setCriteria({ ...criteria, purchase });
+                  setCriteria({
+                    ...criteria,
+                    purchase: Option.fromNullishOr(purchase),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(purchase) => {
-                  setCriteria({ ...criteria, purchase });
+                  setCriteria({
+                    ...criteria,
+                    purchase: Option.fromNullishOr(purchase),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -282,13 +398,19 @@ export function Questions() {
 
             {questionNumber === 11 && (
               <Visa
-                defaultSelected={criteria.visa}
+                defaultSelected={Option.getOrUndefined(criteria.visa)}
                 handleBack={(visa) => {
-                  setCriteria({ ...criteria, visa });
+                  setCriteria({
+                    ...criteria,
+                    visa: Option.fromNullishOr(visa),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(visa) => {
-                  setCriteria({ ...criteria, visa });
+                  setCriteria({
+                    ...criteria,
+                    visa: Option.fromNullishOr(visa),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -296,13 +418,13 @@ export function Questions() {
 
             {questionNumber === 12 && (
               <Tax
-                defaultSelected={criteria.tax}
+                defaultSelected={Option.getOrUndefined(criteria.tax)}
                 handleBack={(tax) => {
-                  setCriteria({ ...criteria, tax });
+                  setCriteria({ ...criteria, tax: Option.fromNullishOr(tax) });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(tax) => {
-                  setCriteria({ ...criteria, tax });
+                  setCriteria({ ...criteria, tax: Option.fromNullishOr(tax) });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -310,13 +432,22 @@ export function Questions() {
 
             {questionNumber === 13 && (
               <Priorities
-                defaultSelected={criteria.priorities ?? []}
+                defaultSelected={Option.getOrElse(
+                  criteria.priorities,
+                  () => [],
+                )}
                 handleBack={(priorities) => {
-                  setCriteria({ ...criteria, priorities });
+                  setCriteria({
+                    ...criteria,
+                    priorities: toNonEmptyOption(priorities),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(priorities) => {
-                  setCriteria({ ...criteria, priorities });
+                  setCriteria({
+                    ...criteria,
+                    priorities: toNonEmptyOption(priorities),
+                  });
                   setQuestionNumber((value) => value + 1);
                 }}
               />
@@ -324,16 +455,17 @@ export function Questions() {
 
             {questionNumber === 14 && (
               <PriorityHighest
-                priorities={criteria?.priorities}
-                defaultSelected={criteria.priorityHighest}
+                priorities={Option.getOrUndefined(criteria.priorities)}
+                defaultSelected={currentPriorityHighest}
                 handleBack={(priorityHighest) => {
                   const next =
-                    criteria.priorityHighest === priorityHighest
+                    currentPriorityHighest === priorityHighest
                       ? { ...criteria }
                       : {
                           ...criteria,
-                          priorityHighest,
-                          priorityLowest: undefined,
+                          priorityHighest:
+                            Option.fromNullishOr(priorityHighest),
+                          priorityLowest: Option.none(),
                         };
 
                   setCriteria(next);
@@ -341,12 +473,13 @@ export function Questions() {
                 }}
                 handleNext={(priorityHighest) => {
                   const next =
-                    criteria.priorityHighest === priorityHighest
+                    currentPriorityHighest === priorityHighest
                       ? { ...criteria }
                       : {
                           ...criteria,
-                          priorityHighest,
-                          priorityLowest: undefined,
+                          priorityHighest:
+                            Option.fromNullishOr(priorityHighest),
+                          priorityLowest: Option.none(),
                         };
 
                   setCriteria(next);
@@ -355,62 +488,56 @@ export function Questions() {
               />
             )}
 
-            {questionNumber === 15 &&
-              criteria.priorityHighest !== undefined && (
-                <PriorityLowest
-                  priorities={criteria?.priorities?.filter(
-                    (item) => item !== criteria.priorityHighest,
-                  )}
-                  defaultSelected={criteria.priorityLowest}
-                  handleBack={(priorityLowest) => {
-                    setCriteria({ ...criteria, priorityLowest });
-                    setQuestionNumber((value) => value - 1);
-                  }}
-                  handleNext={(priorityLowest) => {
-                    setCriteria({ ...criteria, priorityLowest });
-                    setQuestionNumber((value) => value + 1);
-                  }}
-                />
-              )}
+            {questionNumber === 15 && currentPriorityHighest !== undefined && (
+              <PriorityLowest
+                priorities={Option.getOrElse(
+                  criteria.priorities,
+                  () => [],
+                ).filter((item) => item !== currentPriorityHighest)}
+                defaultSelected={Option.getOrUndefined(criteria.priorityLowest)}
+                handleBack={(priorityLowest) => {
+                  setCriteria({
+                    ...criteria,
+                    priorityLowest: Option.fromNullishOr(priorityLowest),
+                  });
+                  setQuestionNumber((value) => value - 1);
+                }}
+                handleNext={(priorityLowest) => {
+                  setCriteria({
+                    ...criteria,
+                    priorityLowest: Option.fromNullishOr(priorityLowest),
+                  });
+                  setQuestionNumber((value) => value + 1);
+                }}
+              />
+            )}
 
             {questionNumber === 16 && (
               <Disqualifiers
-                defaultSelected={criteria.disqualifiers ?? []}
+                defaultSelected={Option.getOrElse(
+                  criteria.disqualifiers,
+                  () => [],
+                )}
                 handleBack={(disqualifiers) => {
-                  setCriteria({ ...criteria, disqualifiers });
+                  setCriteria({
+                    ...criteria,
+                    disqualifiers: toNonEmptyOption(disqualifiers),
+                  });
                   setQuestionNumber((value) => value - 1);
                 }}
                 handleNext={(disqualifiers) => {
-                  const next = { ...criteria, disqualifiers };
+                  const next = {
+                    ...criteria,
+                    disqualifiers: toNonEmptyOption(disqualifiers),
+                  };
                   setCriteria(next);
                   handleComplete(next);
                 }}
               />
             )}
-          </Question>
+          </div>
         )}
       </div>
-    </div>
-  );
-}
-
-function Cover() {
-  return (
-    <div className="hidden flex-col p-8 lg:flex">
-      <div className="relative grow overflow-hidden rounded-none border-0 border-brand-base/30 shadow-lg">
-        <img
-          className="absolute top-0 left-0 size-full object-cover object-center"
-          src="/images/matcher/household/question_hero_banner.jpg"
-        />
-      </div>
-    </div>
-  );
-}
-
-function Question({ children }: React.PropsWithChildren) {
-  return (
-    <div className="mx-auto flex h-full flex-col justify-start overflow-y-auto border-brand-base/20 px-4 py-8 sm:px-8 sm:py-12 lg:mr-24 lg:max-w-none lg:border-l lg:px-8 lg:py-16">
-      {children}
-    </div>
+    </AppFrame>
   );
 }

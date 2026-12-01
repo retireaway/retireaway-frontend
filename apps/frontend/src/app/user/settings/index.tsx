@@ -7,7 +7,7 @@ import { Form } from "@base-ui/react/form";
 import { Field } from "@base-ui/react/field";
 import { ScrollArea } from "@base-ui/react/scroll-area";
 import { Page } from "#/components/page";
-import { updateProfile } from "#/lib/firebase";
+import { update as profileUpdate } from "#/lib/api/profile";
 import { useSession } from "#/contexts/session";
 import COUNTRIES from "#/data/countries.json";
 import type { CountryT } from "#/types/country";
@@ -38,7 +38,7 @@ export function Settings() {
         return undefined;
       }
 
-      updateProfile(session.uid, formValues)
+      profileUpdate(session.uid, formValues)
         .then(async () => {
           setStatus(() => "Success");
           navigate("/user/dashboard");

@@ -1,105 +1,140 @@
-import * as Wouter from "wouter";
 import * as Lucide from "lucide-react";
+import * as Wouter from "wouter";
+import { useSession } from "#/contexts/session";
 
 export function Hero() {
+  const session = useSession();
+  const isSignedIn = session.tag === "Authenticated";
+  const primaryHref = isSignedIn ? "/workspace" : "/auth/login";
+  const primaryLabel = isSignedIn ? "Open workspace" : "Start your plan";
+
   return (
-    <section id="overview" className="mx-auto max-w-310 px-8">
-      <div className="grid grid-cols-1 items-center gap-20 md:grid-cols-[repeat(auto-fit,minmax(340px,1fr))]">
-        <div className="flex flex-col items-start gap-6">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-primary/10 px-3 py-1.5 text-xs font-medium text-brand-primary">
-            <span className="size-1.5 rounded-full bg-brand-primary"></span>
-            Your retirement, in one place
+    <section
+      id="overview"
+      className="border-b border-dashed border-brand-base/30 px-5 py-12 sm:px-8 lg:px-12 lg:py-16"
+    >
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+        {/* Copy Column */}
+        <div className="flex flex-col items-start">
+          <span className="inline-flex items-center gap-2 border border-brand-primary/25 bg-brand-primary/5 px-3 py-1 font-roboto-mono text-[10px] font-medium tracking-wider text-brand-primary uppercase">
+            <span className="size-1.5 rounded-full bg-brand-primary" />
+            Your retirement, in one workspace
           </span>
 
-          <h1 className="max-w-7xl text-4xl leading-10 font-semibold tracking-tighter text-balance md:text-5xl md:leading-14 lg:text-6xl lg:leading-16">
-            Organise, track and manage{" "}
+          <h1 className="mt-5 text-3xl leading-[1.12] font-normal tracking-tight text-balance text-brand-text sm:text-4xl lg:text-5xl">
+            Organise, compare and manage{" "}
             <span className="text-brand-primary">your retirement plan.</span>
           </h1>
 
-          <p className="max-w-140 text-base leading-relaxed text-brand-text-muted">
-            Retirement involves big decisions about money, health, lifestyle and
-            where you want to live. RetireAway brings your destination research,
-            planning, tracking and communications together in one workspace, so
-            you can see where you are, stay on track and retire with confidence.
+          <p className="mt-5 max-w-xl text-sm leading-relaxed text-brand-text-muted sm:text-base">
+            Retirement involves big decisions across living costs, visas, taxes,
+            healthcare, and where to live. RetireAway brings 62 destination
+            guides, head-to-head comparisons, 30-year cost projections, vetted
+            local specialists, and a 4-stage planning workspace into one place.
           </p>
 
-          <div className="flex flex-wrap gap-3">
-            <Wouter.Link href="/user/onboard">
-              <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-brand-primary px-7 py-4 text-base font-semibold text-brand-surface no-underline shadow-[0_12px_26px_-14px_rgba(28,59,48,0.75)] transition-colors hover:bg-brand-primary-dark">
-                Start your plan
-              </span>
+          <div className="mt-7 flex flex-wrap items-center gap-3">
+            <Wouter.Link
+              href={primaryHref}
+              className="inline-flex h-11 items-center gap-2 rounded-full bg-brand-primary px-6 text-sm font-medium text-white transition-opacity hover:opacity-90"
+            >
+              <span>{primaryLabel}</span>
+              <Lucide.ArrowRight className="size-4" />
             </Wouter.Link>
-            <Wouter.Link href="/explore">
-              <span className="inline-flex cursor-pointer items-center gap-2.5 rounded-full border border-brand-base/20 bg-brand-surface-light px-7 py-4 text-base font-semibold text-brand-text no-underline transition-colors hover:border-brand-primary">
-                Explore places
-              </span>
+
+            <Wouter.Link
+              href="/explore"
+              className="inline-flex h-11 items-center gap-2 rounded-full border border-brand-base/25 bg-brand-surface-light px-6 text-sm font-medium text-brand-text transition-colors hover:border-brand-primary hover:text-brand-primary"
+            >
+              <Lucide.Telescope className="size-4" />
+              <span>Explore destinations</span>
             </Wouter.Link>
+          </div>
+
+          <div className="mt-5 flex flex-wrap items-center gap-4 font-roboto-mono text-xs text-brand-text-muted">
+            <Wouter.Link
+              href="/matchmaker/quiz"
+              className="inline-flex items-center gap-1.5 text-brand-primary underline underline-offset-4 hover:text-brand-primary-dark"
+            >
+              <Lucide.Sparkles className="size-3.5" />
+              <span>Take the 17-question matchmaker quiz</span>
+            </Wouter.Link>
+            <span aria-hidden="true" className="text-brand-text-lighter">
+              ·
+            </span>
+            <span>No password required</span>
           </div>
         </div>
 
-        <div className="relative">
-          <div className="relative min-h-95 overflow-hidden rounded-2xl bg-black md:h-132">
+        {/* Visual Column: Framed Photo + Inset Plan Preview */}
+        <div className="flex flex-col gap-4">
+          <div className="relative aspect-[16/10] w-full overflow-hidden border border-brand-base/20 bg-brand-surface">
             <img
-              className="absolute top-0 left-0 size-full object-cover object-[70%_center] opacity-95 lg:object-[start_center]"
               src="/images/retireaway-home-primary.png"
+              alt="Couple planning retirement abroad"
+              className="size-full object-cover object-[70%_center]"
             />
           </div>
 
-          <div className="absolute right-auto -bottom-1/3 -left-4 flex w-9/10 max-w-xs flex-col gap-4 rounded-lg border border-brand-base/20 bg-brand-surface-light p-4 shadow-xl lg:-bottom-12 lg:-left-12 lg:p-6">
-            <div className="flex items-center justify-between gap-3">
-              <span className="text-sm font-semibold tracking-tight text-brand-text">
-                Your Portugal plan
+          {/* Realistic Workspace Plan Card */}
+          <div className="border border-brand-base/20 bg-brand-surface-light p-4 sm:p-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <img
+                  src="https://flagcdn.com/pt.svg"
+                  alt="Portugal"
+                  className="size-4 rounded-full border border-brand-base/25 object-cover"
+                />
+                <span className="text-sm font-semibold tracking-tight text-brand-text">
+                  My Portugal Plan
+                </span>
+              </div>
+              <span className="font-roboto-mono text-[10px] tracking-wider text-brand-primary uppercase">
+                Stage 2 of 4 · Prepare
               </span>
-              <span className="text-xs tracking-wide text-brand-text-lighter uppercase">
-                Stage 2 of 5
-              </span>
             </div>
 
-            <div className="grid grid-cols-4 gap-1.5">
-              <span className="h-1.5 rounded-sm bg-brand-primary"></span>
-              <span className="h-1.5 rounded-sm bg-brand-base/10"></span>
-              <span className="h-1.5 rounded-sm bg-brand-base/10"></span>
-              <span className="h-1.5 rounded-sm bg-brand-base/10"></span>
+            {/* 4-stage progress bar */}
+            <div className="mt-3 grid grid-cols-4 gap-1.5">
+              <div className="h-1.5 bg-brand-primary" />
+              <div className="h-1.5 bg-brand-primary/45" />
+              <div className="h-1.5 bg-brand-base/15" />
+              <div className="h-1.5 bg-brand-base/15" />
             </div>
 
-            <div className="flex flex-col gap-3">
-              <div className="flex items-center gap-3">
-                <span className="flex size-5 items-center justify-center rounded-full bg-brand-primary text-brand-surface">
-                  <Lucide.Check className="size-3 shrink-0" />
+            <ul className="mt-4 divide-y divide-dashed divide-brand-base/25 border-t border-dashed border-brand-base/25 text-xs">
+              <li className="flex items-center justify-between gap-3 py-2">
+                <span className="flex items-center gap-2.5 text-brand-text-lighter line-through">
+                  <Lucide.Check className="size-3.5 shrink-0 stroke-brand-primary" />
+                  Confirm passive income threshold
                 </span>
-                <span className="text-sm text-brand-text-lighter line-through">
-                  Proof of income — uploaded
+                <span className="font-roboto-mono text-[10px] text-brand-text-lighter">
+                  Done
                 </span>
-              </div>
-              <div className="flex items-center gap-3">
-                <span className="flex size-5 items-center justify-center rounded-full bg-brand-primary text-brand-surface">
-                  <Lucide.Check className="size-3 shrink-0" />
+              </li>
+              <li className="flex items-center justify-between gap-3 py-2">
+                <span className="flex items-center gap-2.5 font-medium text-brand-text">
+                  <span className="size-2 shrink-0 rounded-full bg-brand-primary" />
+                  Apply for NIF & Portuguese bank account
                 </span>
-                <span className="text-sm text-brand-text-lighter line-through">
-                  NIF number — appointment booked
+                <span className="font-roboto-mono text-[10px] text-brand-primary">
+                  Active
                 </span>
-              </div>
-              <div className="flex items-center justify-between gap-3">
-                <span className="flex items-center gap-3">
-                  <span className="size-5 rounded-full border-2 border-brand-base/30"></span>
-                  <span className="text-sm font-medium text-brand-text">
-                    Police certificate
-                  </span>
+              </li>
+              <li className="flex items-center justify-between gap-3 py-2">
+                <span className="flex items-center gap-2.5 text-brand-text-muted">
+                  <span className="size-2 shrink-0 rounded-full border border-brand-base/40" />
+                  Assemble D7 visa dossier & insurance
                 </span>
+                <span className="font-roboto-mono text-[10px] text-brand-accent">
+                  High
+                </span>
+              </li>
+            </ul>
 
-                <span className="rounded-full bg-brand-accent/10 px-2 py-1 text-xs font-semibold whitespace-nowrap text-brand-accent">
-                  start by Sep 14
-                </span>
-              </div>
-              <div className="flex items-center gap-3">
-                <span className="size-5 rounded-full border-[1.5px] border-brand-base/30"></span>
-                <span className="text-sm font-medium text-brand-text">
-                  Health insurance certificate
-                </span>
-              </div>
-            </div>
-            <div className="mt-1 border-t border-brand-base/10 pt-3 text-xs text-brand-text-muted">
-              Next: intro call with your immigration adviser
+            <div className="mt-2 flex items-center justify-between gap-2 border-t border-brand-base/15 pt-3 font-roboto-mono text-[10px] text-brand-text-muted">
+              <span>Linked specialist: FRESH Portugal</span>
+              <span className="text-brand-primary">Immigration & Tax</span>
             </div>
           </div>
         </div>

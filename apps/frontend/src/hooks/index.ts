@@ -6,7 +6,10 @@ import type { SpecialistT } from "#/types/specialist";
 import COUNTRIES from "#/data/countries.json" with { type: "json" };
 import SPECIALISTS from "#/data/specialists.json" with { type: "json" };
 import { useSession } from "#/contexts/session";
-import { remove, save } from "#/lib/firebase";
+import {
+  create as savedCreate,
+  remove as savedRemove,
+} from "#/lib/api/profile/saved";
 
 export function useParametersCountry(): CountryT {
   const { country: slug } = Wouter.useParams();
@@ -22,8 +25,9 @@ export function useParametersCountry(): CountryT {
 }
 
 export function useParametersSpecialist(): SpecialistT {
-  const { slug } = Wouter.useParams();
-  assert.isDefined(slug, "missing paramter :slug");
+  const parameters = Wouter.useParams();
+  const slug = parameters["specialist"] ?? parameters["slug"];
+  assert.isDefined(slug, "missing parameter :specialist");
 
   const specialist: SpecialistT = React.useMemo(() => {
     const specialist = SPECIALISTS.find((item) => item.slug === slug);
@@ -63,7 +67,9 @@ export function useToggleSave(id: string, type: T) {
     setLoading(true);
 
     setTimeout(() => {
-      (isSaved ? remove(session.uid, id) : save(session.uid, id, type))
+      (isSaved
+        ? savedRemove(session.uid, id)
+        : savedCreate(session.uid, id, type))
         .catch(() => {
           const operation = isSaved ? "Remove" : "Save";
           console.error(`operation:${operation},type:${type},target:${id}`);
