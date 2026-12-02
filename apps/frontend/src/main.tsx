@@ -1,14 +1,23 @@
-import { assert } from "chai";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
-import { App } from "./app";
+import { AppProvider } from "#/app/provider";
+import { AppRouter } from "#/app/router";
+import { assertConfigConstantsValid } from "#/config/constants";
+import { assertDefined } from "#/utils/assert";
 
-const root = document.querySelector("#root");
-assert.exists(root, "root element missing");
+function mountApp(): void {
+  assertConfigConstantsValid();
+  const rootElement = document.querySelector("#root");
+  assertDefined(rootElement, "root element #root must exist in index.html");
 
-createRoot(root).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
+  createRoot(rootElement).render(
+    <StrictMode>
+      <AppProvider>
+        <AppRouter />
+      </AppProvider>
+    </StrictMode>,
+  );
+}
+
+mountApp();
