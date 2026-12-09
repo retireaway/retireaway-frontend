@@ -5,6 +5,10 @@ import {
   TASK_NAME_LENGTH_MAX,
 } from "#/config/constants";
 import { ValidationError } from "#/types/errors";
+import {
+  formatIsoCalendarDate,
+  parseIsoCalendarDateResult,
+} from "#/utils/task-deadline";
 
 export function validatePlanName(
   rawName: string,
@@ -32,8 +36,13 @@ export function validatePlanName(
 export function validateTaskFields(
   rawName: string,
   rawDescription: string,
+  rawDeadline?: string,
 ): Result.Result<
-  { readonly name: string; readonly description: string },
+  {
+    readonly name: string;
+    readonly description: string;
+    readonly deadline: string | undefined;
+  },
   ValidationError
 > {
   const trimmedName = rawName.trim();
@@ -66,8 +75,18 @@ export function validateTaskFields(
     );
   }
 
-  return Result.succeed({
+  const trimmedDeadline = rawDeadline?.trim() ?? "";
+  if (trimmedDeadline.length === 0) {
+    return Result.succeed({
+      name: trimmedName,
+      description: trimmedDescription,
+      deadline: undefined,
+    });
+  }
+
+  return Result.map(parseIsoCalendarDateResult(trimmedDeadline), (parsed) => ({
     name: trimmedName,
     description: trimmedDescription,
-  });
+    deadline: formatIsoCalendarDate(parsed),
+  }));
 }

@@ -3,7 +3,12 @@ import * as Result from "effect/Result";
 import * as React from "react";
 import * as Wouter from "wouter";
 import { AppFrame, type FrameCrumb } from "#/components/layouts/app-frame";
-import { buildDefaultTasksForCountrySlug } from "#/data/catalog";
+import {
+  buildDefaultTasksForCountrySlug,
+  resolveTaskCategory,
+} from "#/data/catalog";
+import { AttachmentForm } from "#/features/plans/components/attachment-form";
+import { CategoryTasksView } from "#/features/plans/components/category-tasks-view";
 import { PlanDetailView } from "#/features/plans/components/plan-detail-view";
 import {
   PlanCreateForm,
@@ -15,17 +20,21 @@ import { TaskDetailView } from "#/features/plans/components/task-detail-view";
 import { TaskForm } from "#/features/plans/components/task-form";
 import {
   createPlanEffect,
+  createTaskAttachmentEffect,
   createTaskEffect,
   removePlanEffect,
+  removeTaskAttachmentEffect,
   removeTaskEffect,
   updatePlanEffect,
+  updateTaskAttachmentEffect,
   updateTaskEffect,
 } from "#/lib/api/profile-service";
 import { type AppServices, runAppEffect } from "#/lib/runtime";
 import type { ProfileError } from "#/types/errors";
 import type { Profile } from "#/types/profile";
-import type { Plan, Task, TaskStage } from "#/types/workspace";
+import type { Plan, Task, TaskCategory, TaskStage } from "#/types/workspace";
 import { getStageMetadata } from "#/utils/plan-stages";
+import { getCategoryMetadata } from "#/utils/task-categories";
 
 type PlansViewState =
   | { readonly tag: "Plans" }
@@ -36,16 +45,33 @@ type PlansViewState =
   | { readonly tag: "Plan"; readonly planId: string }
   | { readonly tag: "PlanEdit"; readonly planId: string }
   | { readonly tag: "Stage"; readonly planId: string; readonly stage: TaskStage }
+  | {
+      readonly tag: "Category";
+      readonly planId: string;
+      readonly category: TaskCategory;
+    }
   | { readonly tag: "Task"; readonly planId: string; readonly taskId: string }
   | {
       readonly tag: "TaskCreate";
       readonly planId: string;
       readonly stage: TaskStage;
+      readonly initialCategory?: TaskCategory | undefined;
     }
   | {
       readonly tag: "TaskEdit";
       readonly planId: string;
       readonly taskId: string;
+    }
+  | {
+      readonly tag: "AttachmentCreate";
+      readonly planId: string;
+      readonly taskId: string;
+    }
+  | {
+      readonly tag: "AttachmentEdit";
+      readonly planId: string;
+      readonly taskId: string;
+      readonly attachmentId: string;
     };
 
 type PlanScopedViewState = Exclude<
@@ -54,7 +80,10 @@ type PlanScopedViewState = Exclude<
 >;
 
 function buildTaskScopedBreadcrumbs(
-  view: Extract<PlanScopedViewState, { readonly tag: "Task" | "TaskEdit" }>,
+  view: Extract<
+    PlanScopedViewState,
+    { readonly tag: "Task" | "TaskEdit" | "AttachmentCreate" | "AttachmentEdit" }
+  >,
   plan: Plan,
   onNavigate: (next: PlansViewState) => void,
 ): readonly FrameCrumb[] {
@@ -85,6 +114,13 @@ function buildTaskScopedBreadcrumbs(
     return [plansCrumb, planCrumb, stageCrumb, { label: task.name }];
   }
 
+  const leafLabel =
+    view.tag === "TaskEdit"
+      ? "Edit"
+      : view.tag === "AttachmentCreate"
+        ? "New Attachment"
+        : "Edit Attachment";
+
   return [
     plansCrumb,
     planCrumb,
@@ -95,7 +131,7 @@ function buildTaskScopedBreadcrumbs(
         onNavigate({ tag: "Task", planId: plan.id, taskId: task.id });
       },
     },
-    { label: "Edit" },
+    { label: leafLabel },
   ];
 }
 
@@ -134,6 +170,14 @@ function buildScopedBreadcrumbs(
       ];
     }
 
+    case "Category": {
+      return [
+        plansCrumb,
+        planCrumb,
+        { label: getCategoryMetadata(view.category).name },
+      ];
+    }
+
     case "TaskCreate": {
       return [
         plansCrumb,
@@ -149,7 +193,9 @@ function buildScopedBreadcrumbs(
     }
 
     case "Task":
-    case "TaskEdit": {
+    case "TaskEdit":
+    case "AttachmentCreate":
+    case "AttachmentEdit": {
       return buildTaskScopedBreadcrumbs(view, plan, onNavigate);
     }
   }
@@ -215,6 +261,47 @@ type ExistingTaskViewProps = {
   readonly executeMutation: ExecuteMutationFn;
 };
 
+function TaskEditFormView({
+  uid,
+  planId,
+  task,
+  isBusy,
+  errorMessage,
+  onNavigate,
+  executeMutation,
+}: Omit<ExistingTaskViewProps, "mode">): React.JSX.Element {
+  return (
+    <TaskForm
+      mode="edit"
+      stage={task.stage}
+      initialName={task.name}
+      initialDescription={task.description}
+      initialPriority={task.priority}
+      initialCategory={resolveTaskCategory(task)}
+      initialDeadline={task.deadline}
+      isBusy={isBusy}
+      serverErrorMessage={errorMessage}
+      onCancel={() => {
+        onNavigate({ tag: "Task", planId, taskId: task.id });
+      }}
+      onSubmit={({ name, description, priority, category, deadline }) => {
+        executeMutation(
+          updateTaskEffect(uid, planId, task.id, {
+            name,
+            description,
+            priority,
+            category: category ?? null,
+            deadline: deadline ?? null,
+          }),
+          () => {
+            onNavigate({ tag: "Task", planId, taskId: task.id });
+          },
+        );
+      }}
+    />
+  );
+}
+
 function ExistingTaskView({
   uid,
   planId,
@@ -225,49 +312,141 @@ function ExistingTaskView({
   onNavigate,
   executeMutation,
 }: ExistingTaskViewProps): React.JSX.Element {
-  if (mode === "detail") {
+  if (mode === "edit") {
     return (
-      <TaskDetailView
+      <TaskEditFormView
+        uid={uid}
+        planId={planId}
         task={task}
         isBusy={isBusy}
         errorMessage={errorMessage}
-        onEdit={() => {
-          onNavigate({ tag: "TaskEdit", planId, taskId: task.id });
-        }}
-        onDelete={() => {
-          executeMutation(removeTaskEffect(uid, planId, task.id), () => {
-            onNavigate({ tag: "Stage", planId, stage: task.stage });
-          });
-        }}
-        onAdvanceStatus={() => {
-          advanceTaskStatus(uid, planId, task, executeMutation);
-        }}
+        onNavigate={onNavigate}
+        executeMutation={executeMutation}
       />
     );
   }
 
   return (
-    <TaskForm
+    <TaskDetailView
+      task={task}
+      isBusy={isBusy}
+      errorMessage={errorMessage}
+      onEdit={() => {
+        onNavigate({ tag: "TaskEdit", planId, taskId: task.id });
+      }}
+      onDelete={() => {
+        executeMutation(removeTaskEffect(uid, planId, task.id), () => {
+          onNavigate({ tag: "Stage", planId, stage: task.stage });
+        });
+      }}
+      onAdvanceStatus={() => {
+        advanceTaskStatus(uid, planId, task, executeMutation);
+      }}
+      onAddAttachment={() => {
+        onNavigate({ tag: "AttachmentCreate", planId, taskId: task.id });
+      }}
+      onEditAttachment={(attachmentId) => {
+        onNavigate({
+          tag: "AttachmentEdit",
+          planId,
+          taskId: task.id,
+          attachmentId,
+        });
+      }}
+      onDeleteAttachment={(attachmentId) => {
+        executeMutation(
+          removeTaskAttachmentEffect({
+            profileId: uid,
+            planId,
+            taskId: task.id,
+            attachmentId,
+          }),
+          () => undefined,
+        );
+      }}
+    />
+  );
+}
+
+type TaskAttachmentFormViewProps = {
+  readonly uid: string;
+  readonly planId: string;
+  readonly task: Task;
+  readonly view: Extract<
+    PlanScopedViewState,
+    { readonly tag: "AttachmentCreate" | "AttachmentEdit" }
+  >;
+  readonly isBusy: boolean;
+  readonly errorMessage: string | undefined;
+  readonly onNavigate: (next: PlansViewState) => void;
+  readonly executeMutation: ExecuteMutationFn;
+  readonly fallback: React.JSX.Element;
+};
+
+function TaskAttachmentFormView({
+  uid,
+  planId,
+  task,
+  view,
+  isBusy,
+  errorMessage,
+  onNavigate,
+  executeMutation,
+  fallback,
+}: TaskAttachmentFormViewProps): React.JSX.Element {
+  const returnToTask = () => {
+    onNavigate({ tag: "Task", planId, taskId: task.id });
+  };
+
+  if (view.tag === "AttachmentCreate") {
+    return (
+      <AttachmentForm
+        mode="create"
+        taskName={task.name}
+        isBusy={isBusy}
+        serverErrorMessage={errorMessage}
+        onCancel={returnToTask}
+        onSubmit={(values) => {
+          executeMutation(
+            createTaskAttachmentEffect(
+              { profileId: uid, planId, taskId: task.id },
+              values,
+            ),
+            returnToTask,
+          );
+        }}
+      />
+    );
+  }
+
+  const attachment = task.attachments?.[view.attachmentId];
+  if (attachment === undefined) {
+    return fallback;
+  }
+
+  return (
+    <AttachmentForm
       mode="edit"
-      stage={task.stage}
-      initialName={task.name}
-      initialDescription={task.description}
-      initialPriority={task.priority}
+      taskName={task.name}
+      initialTitle={attachment.title}
+      initialBody={attachment.body}
+      initialTags={attachment.tags}
+      initialLinks={attachment.links}
       isBusy={isBusy}
       serverErrorMessage={errorMessage}
-      onCancel={() => {
-        onNavigate({ tag: "Task", planId, taskId: task.id });
-      }}
-      onSubmit={({ name, description, priority }) => {
+      onCancel={returnToTask}
+      onSubmit={(values) => {
         executeMutation(
-          updateTaskEffect(uid, planId, task.id, {
-            name,
-            description,
-            priority,
-          }),
-          () => {
-            onNavigate({ tag: "Task", planId, taskId: task.id });
-          },
+          updateTaskAttachmentEffect(
+            {
+              profileId: uid,
+              planId,
+              taskId: task.id,
+              attachmentId: attachment.id,
+            },
+            values,
+          ),
+          returnToTask,
         );
       }}
     />
@@ -279,7 +458,14 @@ type PlanTaskViewsProps = {
   readonly plan: Plan;
   readonly view: Extract<
     PlanScopedViewState,
-    { readonly tag: "TaskCreate" | "Task" | "TaskEdit" }
+    {
+      readonly tag:
+        | "TaskCreate"
+        | "Task"
+        | "TaskEdit"
+        | "AttachmentCreate"
+        | "AttachmentEdit";
+    }
   >;
   readonly isBusy: boolean;
   readonly errorMessage: string | undefined;
@@ -287,6 +473,56 @@ type PlanTaskViewsProps = {
   readonly executeMutation: ExecuteMutationFn;
   readonly fallback: React.JSX.Element;
 };
+
+function TaskCreateFormView({
+  uid,
+  planId,
+  view,
+  isBusy,
+  errorMessage,
+  onNavigate,
+  executeMutation,
+}: {
+  readonly uid: string;
+  readonly planId: string;
+  readonly view: Extract<PlanScopedViewState, { readonly tag: "TaskCreate" }>;
+  readonly isBusy: boolean;
+  readonly errorMessage: string | undefined;
+  readonly onNavigate: (next: PlansViewState) => void;
+  readonly executeMutation: ExecuteMutationFn;
+}): React.JSX.Element {
+  return (
+    <TaskForm
+      mode="create"
+      stage={view.stage}
+      initialCategory={view.initialCategory}
+      isBusy={isBusy}
+      serverErrorMessage={errorMessage}
+      onCancel={() => {
+        onNavigate(
+          view.initialCategory === undefined
+            ? { tag: "Stage", planId, stage: view.stage }
+            : { tag: "Category", planId, category: view.initialCategory },
+        );
+      }}
+      onSubmit={({ name, description, priority, category, deadline }) => {
+        executeMutation(
+          createTaskEffect(uid, planId, {
+            name,
+            description,
+            stage: view.stage,
+            priority,
+            category,
+            deadline,
+          }),
+          (created) => {
+            onNavigate({ tag: "Task", planId, taskId: created.id });
+          },
+        );
+      }}
+    />
+  );
+}
 
 function PlanTaskViews({
   uid,
@@ -300,27 +536,14 @@ function PlanTaskViews({
 }: PlanTaskViewsProps): React.JSX.Element {
   if (view.tag === "TaskCreate") {
     return (
-      <TaskForm
-        mode="create"
-        stage={view.stage}
+      <TaskCreateFormView
+        uid={uid}
+        planId={plan.id}
+        view={view}
         isBusy={isBusy}
-        serverErrorMessage={errorMessage}
-        onCancel={() => {
-          onNavigate({ tag: "Stage", planId: plan.id, stage: view.stage });
-        }}
-        onSubmit={({ name, description, priority }) => {
-          executeMutation(
-            createTaskEffect(uid, plan.id, {
-              name,
-              description,
-              stage: view.stage,
-              priority,
-            }),
-            (created) => {
-              onNavigate({ tag: "Task", planId: plan.id, taskId: created.id });
-            },
-          );
-        }}
+        errorMessage={errorMessage}
+        onNavigate={onNavigate}
+        executeMutation={executeMutation}
       />
     );
   }
@@ -328,6 +551,22 @@ function PlanTaskViews({
   const task = plan.tasks[view.taskId];
   if (task === undefined) {
     return fallback;
+  }
+
+  if (view.tag === "AttachmentCreate" || view.tag === "AttachmentEdit") {
+    return (
+      <TaskAttachmentFormView
+        uid={uid}
+        planId={plan.id}
+        task={task}
+        view={view}
+        isBusy={isBusy}
+        errorMessage={errorMessage}
+        onNavigate={onNavigate}
+        executeMutation={executeMutation}
+        fallback={fallback}
+      />
+    );
   }
 
   return (
@@ -380,6 +619,9 @@ function PlanRecordView({
         onOpenStage={(stage) => {
           onNavigate({ tag: "Stage", planId: plan.id, stage });
         }}
+        onOpenCategory={(category) => {
+          onNavigate({ tag: "Category", planId: plan.id, category });
+        }}
         onCreateTask={(stage) => {
           onNavigate({ tag: "TaskCreate", planId: plan.id, stage });
         }}
@@ -418,6 +660,58 @@ type PlanScopedViewsProps = {
   readonly fallback: React.JSX.Element;
 };
 
+function PlanFilteredTasksView({
+  plan,
+  view,
+  onNavigate,
+}: {
+  readonly plan: Plan;
+  readonly view: Extract<
+    PlanScopedViewState,
+    { readonly tag: "Stage" | "Category" }
+  >;
+  readonly onNavigate: (next: PlansViewState) => void;
+}): React.JSX.Element {
+  const tasks = Object.values(plan.tasks);
+
+  if (view.tag === "Stage") {
+    return (
+      <StageTasksView
+        stage={view.stage}
+        tasks={tasks}
+        onSelectTask={(taskId) => {
+          onNavigate({ tag: "Task", planId: plan.id, taskId });
+        }}
+        onCreateTask={() => {
+          onNavigate({
+            tag: "TaskCreate",
+            planId: plan.id,
+            stage: view.stage,
+          });
+        }}
+      />
+    );
+  }
+
+  return (
+    <CategoryTasksView
+      category={view.category}
+      tasks={tasks}
+      onSelectTask={(taskId) => {
+        onNavigate({ tag: "Task", planId: plan.id, taskId });
+      }}
+      onCreateTask={() => {
+        onNavigate({
+          tag: "TaskCreate",
+          planId: plan.id,
+          stage: "Prepare",
+          initialCategory: view.category,
+        });
+      }}
+    />
+  );
+}
+
 function PlanScopedViews({
   uid,
   profile,
@@ -449,28 +743,22 @@ function PlanScopedViews({
       );
     }
 
-    case "Stage": {
+    case "Stage":
+    case "Category": {
       return (
-        <StageTasksView
-          stage={view.stage}
-          tasks={Object.values(plan.tasks)}
-          onSelectTask={(taskId) => {
-            onNavigate({ tag: "Task", planId: plan.id, taskId });
-          }}
-          onCreateTask={() => {
-            onNavigate({
-              tag: "TaskCreate",
-              planId: plan.id,
-              stage: view.stage,
-            });
-          }}
+        <PlanFilteredTasksView
+          plan={plan}
+          view={view}
+          onNavigate={onNavigate}
         />
       );
     }
 
     case "TaskCreate":
     case "Task":
-    case "TaskEdit": {
+    case "TaskEdit":
+    case "AttachmentCreate":
+    case "AttachmentEdit": {
       return (
         <PlanTaskViews
           uid={uid}

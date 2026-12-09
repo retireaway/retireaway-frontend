@@ -20,19 +20,40 @@ import type {
   SavedKind,
   SavedMetadata,
 } from "#/types/profile";
-import type { Plan, Task, TaskDefault } from "#/types/workspace";
+import type {
+  Plan,
+  Task,
+  TaskAttachment,
+  TaskDefault,
+} from "#/types/workspace";
 import { assertNonEmptyString, assertNonNegativeFinite } from "#/utils/assert";
 
 export type TaskCreateInput = Pick<
   Task,
   "name" | "description" | "stage" | "priority"
 > & {
+  readonly category?: Task["category"] | undefined;
+  readonly deadline?: string | undefined;
   readonly specialists?: readonly string[] | undefined;
 };
 
 export type TaskUpdateInput = Partial<
   Pick<Task, "name" | "description" | "priority" | "status">
+> & {
+  readonly category?: Task["category"] | null | undefined;
+  readonly deadline?: string | null | undefined;
+};
+
+export type TaskAttachmentInput = Pick<
+  TaskAttachment,
+  "title" | "body" | "tags" | "links"
 >;
+
+export type TaskAttachmentTarget = {
+  readonly profileId: string;
+  readonly planId: string;
+  readonly taskId: string;
+};
 
 export type ProfileServiceShape = {
   readonly createProfile: (
@@ -85,6 +106,17 @@ export type ProfileServiceShape = {
     profileId: string,
     planId: string,
     taskId: string,
+  ) => Effect.Effect<void, ProfileError>;
+  readonly createTaskAttachment: (
+    target: TaskAttachmentTarget,
+    input: TaskAttachmentInput,
+  ) => Effect.Effect<TaskAttachment, ProfileError>;
+  readonly updateTaskAttachment: (
+    target: TaskAttachmentTarget & { readonly attachmentId: string },
+    input: TaskAttachmentInput,
+  ) => Effect.Effect<void, ProfileError>;
+  readonly removeTaskAttachment: (
+    target: TaskAttachmentTarget & { readonly attachmentId: string },
   ) => Effect.Effect<void, ProfileError>;
 };
 
@@ -196,6 +228,9 @@ function makeCreatePlan(
             stage: item.stage,
             status: "Todo",
             priority: item.priority,
+            ...(typeof item.category === "string" && {
+              category: item.category,
+            }),
             specialists: item.specialists,
             createdAt: timestamp,
             updatedAt: timestamp,
@@ -246,6 +281,8 @@ function makeCreateTask(
         stage: input.stage,
         status: "Todo",
         priority: input.priority,
+        ...(typeof input.category === "string" && { category: input.category }),
+        ...(typeof input.deadline === "string" && { deadline: input.deadline }),
         specialists: input.specialists ?? [],
         createdAt: timestamp,
         updatedAt: timestamp,
@@ -398,6 +435,19 @@ function makeUpdateTask({
   assertNonEmptyString(planId, "planId");
   assertNonEmptyString(taskId, "taskId");
   const prefix = `plans.${planId}.tasks.${taskId}`;
+  const categoryPatch =
+    fields.category === undefined
+      ? {}
+      : {
+          [`${prefix}.category`]: fields.category ?? Firestore.deleteField(),
+        };
+  const deadlinePatch =
+    fields.deadline === undefined
+      ? {}
+      : {
+          [`${prefix}.deadline`]: fields.deadline ?? Firestore.deleteField(),
+        };
+
   return currentIsoTimestampEffect().pipe(
     Effect.flatMap((timestamp) =>
       writeFirestoreUpdate(
@@ -412,6 +462,8 @@ function makeUpdateTask({
           [`${prefix}.description`]: fields.description,
           [`${prefix}.priority`]: fields.priority,
           [`${prefix}.status`]: fields.status,
+          ...categoryPatch,
+          ...deadlinePatch,
         },
       ),
     ),
@@ -437,6 +489,109 @@ function makeRemoveTask(
           updatedAt: timestamp,
           [`plans.${planId}.updatedAt`]: timestamp,
           [`plans.${planId}.tasks.${taskId}`]: Firestore.deleteField(),
+        },
+      ),
+    ),
+  );
+}
+
+function makeCreateTaskAttachment(
+  firebase: FirebaseClientShape,
+  target: TaskAttachmentTarget,
+  input: TaskAttachmentInput,
+): Effect.Effect<TaskAttachment, ProfileError> {
+  assertNonEmptyString(target.profileId, "profileId");
+  assertNonEmptyString(target.planId, "planId");
+  assertNonEmptyString(target.taskId, "taskId");
+  assertNonEmptyString(input.title, "attachment title");
+
+  return currentIsoTimestampEffect().pipe(
+    Effect.flatMap((timestamp) => {
+      const attachmentId = crypto.randomUUID();
+      const attachment: TaskAttachment = {
+        id: attachmentId,
+        title: input.title,
+        body: input.body,
+        tags: input.tags,
+        links: input.links,
+        createdAt: timestamp,
+        updatedAt: timestamp,
+      };
+      const taskPrefix = `plans.${target.planId}.tasks.${target.taskId}`;
+
+      return writeFirestoreUpdate(
+        firebase.profileDocRef(target.profileId),
+        "AttachmentCreate",
+        "Unable to save attachment.",
+        {
+          updatedAt: timestamp,
+          [`plans.${target.planId}.updatedAt`]: timestamp,
+          [`${taskPrefix}.updatedAt`]: timestamp,
+          [`${taskPrefix}.attachments.${attachmentId}`]: attachment,
+        },
+      ).pipe(Effect.as(attachment));
+    }),
+  );
+}
+
+function makeUpdateTaskAttachment(
+  firebase: FirebaseClientShape,
+  target: TaskAttachmentTarget & { readonly attachmentId: string },
+  input: TaskAttachmentInput,
+): Effect.Effect<void, ProfileError> {
+  assertNonEmptyString(target.profileId, "profileId");
+  assertNonEmptyString(target.planId, "planId");
+  assertNonEmptyString(target.taskId, "taskId");
+  assertNonEmptyString(target.attachmentId, "attachmentId");
+  assertNonEmptyString(input.title, "attachment title");
+
+  const taskPrefix = `plans.${target.planId}.tasks.${target.taskId}`;
+  const attachmentPrefix = `${taskPrefix}.attachments.${target.attachmentId}`;
+
+  return currentIsoTimestampEffect().pipe(
+    Effect.flatMap((timestamp) =>
+      writeFirestoreUpdate(
+        firebase.profileDocRef(target.profileId),
+        "AttachmentUpdate",
+        "Unable to update attachment.",
+        {
+          updatedAt: timestamp,
+          [`plans.${target.planId}.updatedAt`]: timestamp,
+          [`${taskPrefix}.updatedAt`]: timestamp,
+          [`${attachmentPrefix}.updatedAt`]: timestamp,
+          [`${attachmentPrefix}.title`]: input.title,
+          [`${attachmentPrefix}.body`]: input.body,
+          [`${attachmentPrefix}.tags`]: input.tags,
+          [`${attachmentPrefix}.links`]: input.links,
+        },
+      ),
+    ),
+  );
+}
+
+function makeRemoveTaskAttachment(
+  firebase: FirebaseClientShape,
+  target: TaskAttachmentTarget & { readonly attachmentId: string },
+): Effect.Effect<void, ProfileError> {
+  assertNonEmptyString(target.profileId, "profileId");
+  assertNonEmptyString(target.planId, "planId");
+  assertNonEmptyString(target.taskId, "taskId");
+  assertNonEmptyString(target.attachmentId, "attachmentId");
+
+  const taskPrefix = `plans.${target.planId}.tasks.${target.taskId}`;
+
+  return currentIsoTimestampEffect().pipe(
+    Effect.flatMap((timestamp) =>
+      writeFirestoreUpdate(
+        firebase.profileDocRef(target.profileId),
+        "AttachmentRemove",
+        "Unable to delete attachment.",
+        {
+          updatedAt: timestamp,
+          [`plans.${target.planId}.updatedAt`]: timestamp,
+          [`${taskPrefix}.updatedAt`]: timestamp,
+          [`${taskPrefix}.attachments.${target.attachmentId}`]:
+            Firestore.deleteField(),
         },
       ),
     ),
@@ -469,6 +624,12 @@ function buildProfileService(
       makeUpdateTask({ firebase, profileId, planId, taskId, fields }),
     removeTask: (profileId, planId, taskId) =>
       makeRemoveTask(firebase, profileId, planId, taskId),
+    createTaskAttachment: (target, input) =>
+      makeCreateTaskAttachment(firebase, target, input),
+    updateTaskAttachment: (target, input) =>
+      makeUpdateTaskAttachment(firebase, target, input),
+    removeTaskAttachment: (target) =>
+      makeRemoveTaskAttachment(firebase, target),
   });
 }
 
@@ -590,5 +751,31 @@ export function removeTaskEffect(
 ): Effect.Effect<void, ProfileError, ProfileService> {
   return Effect.service(ProfileService).pipe(
     Effect.flatMap((service) => service.removeTask(profileId, planId, taskId)),
+  );
+}
+
+export function createTaskAttachmentEffect(
+  target: TaskAttachmentTarget,
+  input: TaskAttachmentInput,
+): Effect.Effect<TaskAttachment, ProfileError, ProfileService> {
+  return Effect.service(ProfileService).pipe(
+    Effect.flatMap((service) => service.createTaskAttachment(target, input)),
+  );
+}
+
+export function updateTaskAttachmentEffect(
+  target: TaskAttachmentTarget & { readonly attachmentId: string },
+  input: TaskAttachmentInput,
+): Effect.Effect<void, ProfileError, ProfileService> {
+  return Effect.service(ProfileService).pipe(
+    Effect.flatMap((service) => service.updateTaskAttachment(target, input)),
+  );
+}
+
+export function removeTaskAttachmentEffect(
+  target: TaskAttachmentTarget & { readonly attachmentId: string },
+): Effect.Effect<void, ProfileError, ProfileService> {
+  return Effect.service(ProfileService).pipe(
+    Effect.flatMap((service) => service.removeTaskAttachment(target)),
   );
 }

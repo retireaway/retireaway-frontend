@@ -19,6 +19,10 @@ import {
   getActivePlanStage,
   sortByCreatedAtDescending,
 } from "#/utils/plan-stages";
+import {
+  compareTasksByUrgency,
+  getTaskDeadlineInfo,
+} from "#/utils/task-deadline";
 
 function PlanPreviewRow({ plan }: { readonly plan: Plan }) {
   const country = Option.getOrUndefined(findCountryById(plan.country));
@@ -122,38 +126,6 @@ export function PlansBentoTile({ plans }: { readonly plans: readonly Plan[] }) {
   );
 }
 
-function computePriorityRank(priority: Task["priority"]): number {
-  switch (priority) {
-    case "High": {
-      return 3;
-    }
-
-    case "Moderate": {
-      return 2;
-    }
-
-    case "Low": {
-      return 1;
-    }
-  }
-}
-
-function computeStatusRank(status: Task["status"]): number {
-  switch (status) {
-    case "Active": {
-      return 3;
-    }
-
-    case "Todo": {
-      return 2;
-    }
-
-    case "Done": {
-      return 1;
-    }
-  }
-}
-
 type PlanTaskEntry = {
   readonly plan: Plan;
   readonly task: Task;
@@ -163,19 +135,7 @@ function compareOpenTaskEntries(
   first: PlanTaskEntry,
   second: PlanTaskEntry,
 ): number {
-  const statusDelta =
-    computeStatusRank(second.task.status) -
-    computeStatusRank(first.task.status);
-  if (statusDelta !== 0) {
-    return statusDelta;
-  }
-
-  const priorityDelta =
-    computePriorityRank(second.task.priority) -
-    computePriorityRank(first.task.priority);
-  return priorityDelta === 0
-    ? first.task.name.localeCompare(second.task.name)
-    : priorityDelta;
+  return compareTasksByUrgency(first.task, second.task);
 }
 
 function summarizeWorkspaceTasks(plans: readonly Plan[]): {
@@ -210,6 +170,18 @@ function summarizeWorkspaceTasks(plans: readonly Plan[]): {
 }
 
 function TaskPreviewRow({ plan, task }: PlanTaskEntry) {
+  const deadlineInfo = getTaskDeadlineInfo(task.deadline, task.status);
+  const rightToneClass =
+    deadlineInfo === undefined
+      ? task.priority === "High"
+        ? "text-brand-accent"
+        : "text-brand-text-light"
+      : deadlineInfo.urgency === "Overdue"
+        ? "text-brand-accent"
+        : deadlineInfo.urgency === "DueSoon"
+          ? "text-brand-primary"
+          : "text-brand-text-light";
+
   return (
     <li>
       <Wouter.Link
@@ -234,14 +206,12 @@ function TaskPreviewRow({ plan, task }: PlanTaskEntry) {
           </div>
         </div>
 
-        <span
-          className={`shrink-0 font-roboto-mono text-[10px] ${
-            task.priority === "High"
-              ? "text-brand-accent"
-              : "text-brand-text-light"
-          }`}
-        >
-          {task.status === "Active" ? "Active" : task.priority}
+        <span className={`shrink-0 font-roboto-mono text-[10px] ${rightToneClass}`}>
+          {deadlineInfo === undefined
+            ? task.status === "Active"
+              ? "Active"
+              : task.priority
+            : deadlineInfo.relativeLabel}
         </span>
       </Wouter.Link>
     </li>

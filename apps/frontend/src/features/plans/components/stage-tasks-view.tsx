@@ -4,10 +4,8 @@ import { EmptyState } from "#/components/ui/empty-state";
 import { PageHeader } from "#/components/ui/page-header";
 import { TaskRow } from "#/features/plans/components/task-row";
 import type { Task, TaskStage } from "#/types/workspace";
-import {
-  getStageMetadata,
-  sortByCreatedAtDescending,
-} from "#/utils/plan-stages";
+import { getStageMetadata } from "#/utils/plan-stages";
+import { compareTasksByUrgency } from "#/utils/task-deadline";
 
 export function StageTasksView({
   stage,
@@ -23,7 +21,7 @@ export function StageTasksView({
   const metadata = getStageMetadata(stage);
   const stageTasks = tasks
     .filter((task) => task.stage === stage)
-    .toSorted(sortByCreatedAtDescending);
+    .toSorted(compareTasksByUrgency);
 
   return (
     <div>

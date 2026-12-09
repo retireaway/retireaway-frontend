@@ -5,14 +5,12 @@ import { Button } from "#/components/ui/button";
 import { Callout } from "#/components/ui/callout";
 import { Flag } from "#/components/ui/flag";
 import { PageTitle } from "#/components/ui/typography";
-import { findCountryById } from "#/data/catalog";
+import { findCountryById, resolveTaskCategory } from "#/data/catalog";
 import { TaskRow } from "#/features/plans/components/task-row";
-import type { Plan, Task, TaskStage } from "#/types/workspace";
-import {
-  PLAN_STAGES,
-  sortByCreatedAtDescending,
-  type StageMetadata,
-} from "#/utils/plan-stages";
+import type { Plan, Task, TaskCategory, TaskStage } from "#/types/workspace";
+import { PLAN_STAGES, type StageMetadata } from "#/utils/plan-stages";
+import { TASK_CATEGORIES } from "#/utils/task-categories";
+import { compareTasksByUrgency } from "#/utils/task-deadline";
 
 function PlanStagePreviewHeader({
   stage,
@@ -87,7 +85,7 @@ function PlanStagePreviewSection({
 }) {
   const stageTasks = tasks
     .filter((task) => task.stage === stage.id)
-    .toSorted(sortByCreatedAtDescending);
+    .toSorted(compareTasksByUrgency);
   const previewTasks = stageTasks.slice(0, 3);
   const hasMoreTasks = stageTasks.length > 3;
 
@@ -210,6 +208,41 @@ function PlanDetailMetaBar({
   );
 }
 
+function PlanCategoryChips({
+  tasks,
+  onOpenCategory,
+}: {
+  readonly tasks: readonly Task[];
+  readonly onOpenCategory: (category: TaskCategory) => void;
+}) {
+  return (
+    <div
+      aria-label="Filter tasks by category"
+      className="mt-5 flex flex-wrap items-center gap-2 border-t border-dashed border-brand-base/25 pt-4"
+    >
+      {TASK_CATEGORIES.map((category) => {
+        const count = tasks.filter(
+          (task) => resolveTaskCategory(task) === category.id,
+        ).length;
+
+        return (
+          <button
+            key={category.id}
+            type="button"
+            onClick={() => {
+              onOpenCategory(category.id);
+            }}
+            className="inline-flex cursor-pointer items-center gap-1.5 border border-brand-base/25 bg-brand-surface-light px-3 py-1.5 font-roboto-mono text-[11px] text-brand-text-muted transition-colors hover:border-brand-primary hover:text-brand-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent"
+          >
+            <span>{category.name}</span>
+            <span className="text-[10px] text-brand-text-light">{count}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
 export function PlanDetailView({
   plan,
   isBusy,
@@ -217,6 +250,7 @@ export function PlanDetailView({
   onEditPlan,
   onDeletePlan,
   onOpenStage,
+  onOpenCategory,
   onCreateTask,
   onOpenTask,
 }: {
@@ -226,6 +260,7 @@ export function PlanDetailView({
   readonly onEditPlan: () => void;
   readonly onDeletePlan: () => void;
   readonly onOpenStage: (stage: TaskStage) => void;
+  readonly onOpenCategory: (category: TaskCategory) => void;
   readonly onCreateTask: (stage: TaskStage) => void;
   readonly onOpenTask: (taskId: string) => void;
 }) {
@@ -241,6 +276,8 @@ export function PlanDetailView({
         onEditPlan={onEditPlan}
         onDeletePlan={onDeletePlan}
       />
+
+      <PlanCategoryChips tasks={allTasks} onOpenCategory={onOpenCategory} />
 
       {errorMessage !== undefined && (
         <Callout variant="error" className="mt-4">

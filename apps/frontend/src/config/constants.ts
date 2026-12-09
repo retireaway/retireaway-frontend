@@ -39,6 +39,19 @@ export const AUTH_RESEND_COOLDOWN_SECONDS = 15;
 export const SHARE_FEEDBACK_DURATION_MS = 2000;
 export const SAVE_TOGGLE_DEBOUNCE_MS = 350;
 
+export const TASK_DEADLINE_YEAR_MIN = 2000;
+export const TASK_DEADLINE_YEAR_MAX = 2150;
+export const TASK_DEADLINE_DUE_SOON_DAYS = 7;
+
+export const ATTACHMENT_COUNT_PER_TASK_MAX = 25;
+export const ATTACHMENT_TITLE_LENGTH_MAX = 140;
+export const ATTACHMENT_BODY_LENGTH_MAX = 4000;
+export const ATTACHMENT_TAGS_COUNT_MAX = 10;
+export const ATTACHMENT_TAG_LENGTH_MAX = 32;
+export const ATTACHMENT_LINKS_COUNT_MAX = 10;
+export const ATTACHMENT_LINK_LABEL_LENGTH_MAX = 80;
+export const ATTACHMENT_LINK_URL_LENGTH_MAX = 500;
+
 export const CURRENCY_CODE_DEFAULT = "USD";
 export const LOCALE_DEFAULT = "en-US";
 
@@ -63,5 +76,21 @@ export function assertConfigConstantsValid(): void {
   assert(
     ASSET_GROWTH_RATE_PERCENT_MAX > ASSET_GROWTH_RATE_PERCENT_MIN,
     "maximum asset growth rate must exceed minimum",
+  );
+  assert(
+    TASK_DEADLINE_YEAR_MAX > TASK_DEADLINE_YEAR_MIN,
+    "maximum deadline year must exceed minimum",
+  );
+  assert(
+    TASK_DEADLINE_DUE_SOON_DAYS > 0,
+    "due-soon threshold must be positive",
+  );
+  assert(
+    ATTACHMENT_COUNT_PER_TASK_MAX > 0 && ATTACHMENT_TITLE_LENGTH_MAX > 0,
+    "attachment limits must be positive",
+  );
+  assert(
+    ATTACHMENT_TAGS_COUNT_MAX > 0 && ATTACHMENT_LINKS_COUNT_MAX > 0,
+    "attachment tag and link caps must be positive",
   );
 }

@@ -8,10 +8,12 @@ import { MetricGrid } from "#/components/ui/metric-grid";
 import { Spinner } from "#/components/ui/spinner";
 import { Eyebrow, MutedText, PageTitle } from "#/components/ui/typography";
 import { paths } from "#/config/paths";
-import { findSpecialistsByIds } from "#/data/catalog";
+import { findSpecialistsByIds, resolveTaskCategory } from "#/data/catalog";
+import { TaskAttachmentsSection } from "#/features/plans/components/task-attachments-section";
 import type { SpecialistT } from "#/types/specialist";
 import type { Task } from "#/types/workspace";
 import { getStageMetadata } from "#/utils/plan-stages";
+import { getTaskDeadlineInfo } from "#/utils/task-deadline";
 
 function TaskStatusButton({
   status,
@@ -159,6 +161,7 @@ function TaskDetailActionsBar({
 
 function TaskMetricsGrid({ task }: { readonly task: Task }) {
   const stageMeta = getStageMetadata(task.stage);
+  const deadlineInfo = getTaskDeadlineInfo(task.deadline, task.status);
   const statusToneClass =
     task.status === "Active"
       ? "text-brand-primary"
@@ -171,25 +174,39 @@ function TaskMetricsGrid({ task }: { readonly task: Task }) {
       : task.priority === "Moderate"
         ? "text-brand-text-light"
         : "text-brand-text-muted";
+  const deadlineToneClass =
+    deadlineInfo === undefined
+      ? "text-brand-text-lighter"
+      : deadlineInfo.urgency === "Overdue"
+        ? "text-brand-accent"
+        : deadlineInfo.urgency === "DueSoon"
+          ? "text-brand-primary"
+          : "text-brand-text-muted";
 
   return (
-    <MetricGrid.Root className="mt-6 max-w-sm grid-cols-3">
-      <MetricGrid.Cell className="border-r">
+    <MetricGrid.Root className="mt-6 max-w-xl grid-cols-2 sm:grid-cols-4">
+      <MetricGrid.Cell className="border-r border-b sm:border-b-0">
         <MetricGrid.Label>Status</MetricGrid.Label>
         <MetricGrid.Value className={statusToneClass}>
           {task.status}
         </MetricGrid.Value>
       </MetricGrid.Cell>
-      <MetricGrid.Cell className="border-r">
+      <MetricGrid.Cell className="border-b sm:border-r sm:border-b-0">
         <MetricGrid.Label>Priority</MetricGrid.Label>
         <MetricGrid.Value className={priorityToneClass}>
           {task.priority}
         </MetricGrid.Value>
       </MetricGrid.Cell>
-      <MetricGrid.Cell>
+      <MetricGrid.Cell className="border-r">
         <MetricGrid.Label>Stage</MetricGrid.Label>
         <MetricGrid.Value className="text-brand-text-muted">
           {stageMeta.name}
+        </MetricGrid.Value>
+      </MetricGrid.Cell>
+      <MetricGrid.Cell>
+        <MetricGrid.Label>Deadline</MetricGrid.Label>
+        <MetricGrid.Value className={deadlineToneClass}>
+          {deadlineInfo === undefined ? "None" : deadlineInfo.relativeLabel}
         </MetricGrid.Value>
       </MetricGrid.Cell>
     </MetricGrid.Root>
@@ -203,6 +220,9 @@ export function TaskDetailView({
   onEdit,
   onDelete,
   onAdvanceStatus,
+  onAddAttachment,
+  onEditAttachment,
+  onDeleteAttachment,
 }: {
   readonly task: Task;
   readonly isBusy: boolean;
@@ -210,11 +230,21 @@ export function TaskDetailView({
   readonly onEdit: () => void;
   readonly onDelete: () => void;
   readonly onAdvanceStatus: () => void;
+  readonly onAddAttachment: () => void;
+  readonly onEditAttachment: (attachmentId: string) => void;
+  readonly onDeleteAttachment: (attachmentId: string) => void;
 }) {
   const specialists = findSpecialistsByIds(task.specialists);
+  const category = resolveTaskCategory(task);
+  const attachments = Object.values(task.attachments ?? {});
 
   return (
     <div className="max-w-2xl">
+      {category !== undefined && (
+        <Eyebrow className="mb-1.5 block text-brand-primary">
+          {category}
+        </Eyebrow>
+      )}
       <PageTitle>{task.name}</PageTitle>
 
       <TaskDetailActionsBar
@@ -244,6 +274,14 @@ export function TaskDetailView({
           {errorMessage}
         </Callout>
       )}
+
+      <TaskAttachmentsSection
+        attachments={attachments}
+        isBusy={isBusy}
+        onAddAttachment={onAddAttachment}
+        onEditAttachment={onEditAttachment}
+        onDeleteAttachment={onDeleteAttachment}
+      />
 
       <LinkedSpecialistsSection specialists={specialists} />
     </div>

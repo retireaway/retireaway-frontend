@@ -10,7 +10,7 @@ import type { CurrencyT } from "#/types/currency";
 import { NotFoundError } from "#/types/errors";
 import type { ResourceT } from "#/types/resource";
 import type { SpecialistT } from "#/types/specialist";
-import type { TaskDefault } from "#/types/workspace";
+import type { Task, TaskCategory, TaskDefault } from "#/types/workspace";
 import { assert, assertNonEmptyString } from "#/utils/assert";
 
 // Lazily initialized O(1) lookup catalog over static reference datasets.
@@ -29,6 +29,7 @@ type CatalogIndex = {
   readonly currencies: readonly CurrencyT[];
   readonly currencyByCode: ReadonlyMap<string, CurrencyT>;
   readonly defaultTasks: readonly TaskDefault[];
+  readonly defaultTaskCategoryByName: ReadonlyMap<string, TaskCategory>;
 };
 
 let cachedCatalog: CatalogIndex | undefined;
@@ -47,6 +48,13 @@ function buildCatalogIndex(): CatalogIndex {
     first.name.localeCompare(second.name),
   );
 
+  const defaultTaskCategoryByName = new Map<string, TaskCategory>();
+  for (const task of defaultTasks) {
+    if (task.category !== undefined) {
+      defaultTaskCategoryByName.set(task.name, task.category);
+    }
+  }
+
   return {
     countries,
     countriesAlphabetical,
@@ -60,6 +68,7 @@ function buildCatalogIndex(): CatalogIndex {
     currencies,
     currencyByCode: new Map(currencies.map((item) => [item.code, item])),
     defaultTasks,
+    defaultTaskCategoryByName,
   };
 }
 
@@ -162,6 +171,12 @@ export function findResourcesForTargetId(
   assertNonEmptyString(targetId, "targetId");
   return getCatalogIndex().resources.filter(
     (resource) => resource.target.id === targetId,
+  );
+}
+
+export function resolveTaskCategory(task: Task): TaskCategory | undefined {
+  return (
+    task.category ?? getCatalogIndex().defaultTaskCategoryByName.get(task.name)
   );
 }
 
