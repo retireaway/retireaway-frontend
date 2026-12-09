@@ -89,14 +89,14 @@ function WorkspacePageHeader({
 
       <PageHeader.Actions>
         <Wouter.Link
-          href={paths.explore.hub.getHref()}
+          href={paths.user.getHref()}
           className={buttonVariants({
             variant: "outlineSquare",
             size: "md",
           })}
         >
-          <Lucide.Telescope className="size-3.5" />
-          Explore
+          <Lucide.User className="size-3.5" />
+          Account
         </Wouter.Link>
 
         <Wouter.Link

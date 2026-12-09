@@ -14,6 +14,7 @@ import { paths } from "#/config/paths";
 import {
   findResourcesForTargetId,
   findSpecialistsForCountrySlug,
+  getAllCountries,
   getCountryBySlugResult,
 } from "#/data/catalog";
 import { DestinationCostSidebar } from "#/features/explore/components/destination-cost-sidebar";
@@ -23,14 +24,22 @@ import {
   DestinationProsConsSection,
   DestinationVisasTaxSection,
 } from "#/features/explore/components/destination-detail-sections";
+import { DestinationMatchAnalysisSection } from "#/features/explore/components/destination-match-analysis-section";
 import { ExploreResourceCard } from "#/features/explore/components/resource-card";
 import { ExploreSpecialistCard } from "#/features/explore/components/specialist-card";
 import { useShareLink } from "#/hooks/use-share-link";
 import { useCompare } from "#/lib/contexts/compare-context";
+import { useMatcher } from "#/lib/contexts/matcher-context";
 import { useSession } from "#/lib/contexts/session-context";
 import type { CountryT } from "#/types/country";
+import type { MatchCriteria } from "#/types/match-criteria";
+import type { MatchScore } from "#/types/match-score";
 import type { ResourceT } from "#/types/resource";
 import type { SpecialistT } from "#/types/specialist";
+import {
+  hasAnyMatchCriteria,
+  scoreCountryByCriteria,
+} from "#/utils/matcher";
 
 function DestinationHeroHeading({ country }: { readonly country: CountryT }) {
   return (
@@ -157,7 +166,42 @@ function sortResourcesForCountry(countryId: string): readonly ResourceT[] {
   });
 }
 
-function DestinationMainColumns({ country }: { readonly country: CountryT }) {
+type DestinationMatchSummary = {
+  readonly matchResult: MatchScore;
+  readonly rank: number | undefined;
+  readonly totalRanked: number;
+};
+
+function computeDestinationMatchSummary(
+  country: CountryT,
+  criteria: MatchCriteria,
+): DestinationMatchSummary | undefined {
+  if (!hasAnyMatchCriteria(criteria)) {
+    return undefined;
+  }
+
+  const ranked = getAllCountries()
+    .map((item) => scoreCountryByCriteria(item, criteria))
+    .filter((entry) => entry.score > 0)
+    .toSorted((first, second) => second.score - first.score);
+
+  const matchResult = scoreCountryByCriteria(country, criteria);
+  const rankIndex = ranked.findIndex((entry) => entry.country.id === country.id);
+
+  return {
+    matchResult,
+    rank: rankIndex === -1 ? undefined : rankIndex + 1,
+    totalRanked: ranked.length,
+  };
+}
+
+function DestinationMainColumns({
+  country,
+  matchSummary,
+}: {
+  readonly country: CountryT;
+  readonly matchSummary: DestinationMatchSummary | undefined;
+}) {
   return (
     <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[1fr_340px]">
       <div className="flex min-w-0 flex-col gap-12">
@@ -174,6 +218,15 @@ function DestinationMainColumns({ country }: { readonly country: CountryT }) {
         <div className="lg:hidden">
           <DestinationCostSidebar country={country} />
         </div>
+
+        {matchSummary !== undefined && (
+          <DestinationMatchAnalysisSection
+            country={country}
+            matchResult={matchSummary.matchResult}
+            rank={matchSummary.rank}
+            totalRanked={matchSummary.totalRanked}
+          />
+        )}
 
         <DestinationProsConsSection country={country} />
         <DestinationVisasTaxSection country={country} />
@@ -257,17 +310,31 @@ function DestinationResourcesSection({
   );
 }
 
-function buildDestinationAnchorLinks(
-  country: CountryT,
-  hasSpecialists: boolean,
-  hasResources: boolean,
-): ReadonlyArray<{ readonly href: string; readonly label: string }> {
+function buildDestinationAnchorLinks({
+  country,
+  hasMatchAnalysis,
+  hasSpecialists,
+  hasResources,
+}: {
+  readonly country: CountryT;
+  readonly hasMatchAnalysis: boolean;
+  readonly hasSpecialists: boolean;
+  readonly hasResources: boolean;
+}): ReadonlyArray<{ readonly href: string; readonly label: string }> {
   const hasVisasOrTax =
     (country.visas !== undefined && country.visas.length > 0) ||
     country.taxRates !== undefined;
 
   return [
     { href: "#overview", label: "Overview" },
+    ...(hasMatchAnalysis
+      ? [
+          {
+            href: `#${paths.explore.destination.sections.matchAnalysis}`,
+            label: "Match Analysis",
+          },
+        ]
+      : []),
     { href: "#pros-cons", label: "Pros & Cons" },
     ...(hasVisasOrTax ? [{ href: "#visas-tax", label: "Visas & Tax" }] : []),
     { href: "#cities", label: "Cities" },
@@ -276,9 +343,55 @@ function buildDestinationAnchorLinks(
   ];
 }
 
+function DestinationSectionNav({
+  anchorLinks,
+}: {
+  readonly anchorLinks: ReadonlyArray<{
+    readonly href: string;
+    readonly label: string;
+  }>;
+}) {
+  return (
+    <nav
+      aria-label="Page sections"
+      className="mt-4 flex items-center gap-5 overflow-x-auto border-b border-brand-base/15 pb-3"
+    >
+      {anchorLinks.map((item) => (
+        <a
+          key={item.href}
+          href={item.href}
+          className="shrink-0 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-primary"
+        >
+          {item.label}
+        </a>
+      ))}
+    </nav>
+  );
+}
+
+function useScrollToLocationHash(
+  countrySlug: string,
+  hasMatchAnalysis: boolean,
+) {
+  React.useEffect(() => {
+    const hashId = globalThis.location.hash.slice(1);
+    if (hashId.length === 0) {
+      return;
+    }
+
+    const element = document.querySelector(`#${CSS.escape(hashId)}`);
+    element?.scrollIntoView({ behavior: "smooth" });
+  }, [countrySlug, hasMatchAnalysis]);
+}
+
 function DestinationDetailBody({ country }: { readonly country: CountryT }) {
   const [, navigate] = Wouter.useLocation();
+  const [criteria] = useMatcher();
 
+  const matchSummary = React.useMemo(
+    () => computeDestinationMatchSummary(country, criteria),
+    [country, criteria],
+  );
   const relatedSpecialists = React.useMemo(
     () => findSpecialistsForCountrySlug(country.slug),
     [country.slug],
@@ -287,11 +400,14 @@ function DestinationDetailBody({ country }: { readonly country: CountryT }) {
     () => sortResourcesForCountry(country.id),
     [country.id],
   );
-  const anchorLinks = buildDestinationAnchorLinks(
+  const anchorLinks = buildDestinationAnchorLinks({
     country,
-    relatedSpecialists.length > 0,
-    relatedResources.length > 0,
-  );
+    hasMatchAnalysis: matchSummary !== undefined,
+    hasSpecialists: relatedSpecialists.length > 0,
+    hasResources: relatedResources.length > 0,
+  });
+
+  useScrollToLocationHash(country.slug, matchSummary !== undefined);
 
   return (
     <AppFrame
@@ -314,23 +430,8 @@ function DestinationDetailBody({ country }: { readonly country: CountryT }) {
       isWide
     >
       <DestinationHeroHeader country={country} />
-
-      <nav
-        aria-label="Page sections"
-        className="mt-4 flex items-center gap-5 overflow-x-auto border-b border-brand-base/15 pb-3"
-      >
-        {anchorLinks.map((item) => (
-          <a
-            key={item.href}
-            href={item.href}
-            className="shrink-0 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-primary"
-          >
-            {item.label}
-          </a>
-        ))}
-      </nav>
-
-      <DestinationMainColumns country={country} />
+      <DestinationSectionNav anchorLinks={anchorLinks} />
+      <DestinationMainColumns country={country} matchSummary={matchSummary} />
 
       {relatedSpecialists.length > 0 && (
         <DestinationSpecialistsSection

@@ -111,38 +111,11 @@ function MarketingTopbar({ isSignedIn }: { readonly isSignedIn: boolean }) {
         aria-label="Landing navigation"
         className="flex w-full items-stretch overflow-x-auto border-t border-dashed border-brand-base/25 md:w-auto md:border-t-0"
       >
-        <a
-          href="#features"
-          className="hidden shrink-0 items-center border-l border-dashed border-brand-base/30 px-4 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-text lg:flex"
-        >
-          Features
-        </a>
-        <a
-          href="#workspace-preview"
-          className="hidden shrink-0 items-center border-l border-dashed border-brand-base/30 px-4 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-text lg:flex"
-        >
-          Workspace
-        </a>
-        <a
-          href="#journey"
-          className="hidden shrink-0 items-center border-l border-dashed border-brand-base/30 px-4 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-text xl:flex"
-        >
-          4 Stages
-        </a>
-
-        <Wouter.Link
-          href={paths.explore.hub.getHref()}
-          className="flex shrink-0 items-center gap-1.5 px-4 py-3 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-text md:border-l md:border-dashed md:border-brand-base/30 md:py-0"
-        >
-          <Lucide.Telescope className="size-3.5" />
-          Explore
-        </Wouter.Link>
-
         <Wouter.Link
           href={paths.matchmaker.rankings.getHref()}
-          className="flex shrink-0 items-center gap-1.5 border-l border-dashed border-brand-base/30 px-4 py-3 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-text md:py-0"
+          className="flex shrink-0 items-center gap-1.5 px-4 py-3 font-roboto-mono text-xs text-brand-text-muted transition-colors hover:text-brand-text md:border-l md:border-dashed md:border-brand-base/30 md:py-0"
         >
-          <Lucide.Sparkles className="size-3.5" />
+          <Lucide.Sparkles className="size-3.5 fill-brand-accent/25 stroke-brand-primary" />
           Matchmaker
         </Wouter.Link>
 

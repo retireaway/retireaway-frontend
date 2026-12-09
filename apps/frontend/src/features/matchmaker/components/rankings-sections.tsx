@@ -18,6 +18,7 @@ import { formatFromUsd } from "#/utils/currency";
 const LOCKED_TABLE_LIMIT = 3;
 const UNLOCKED_TABLE_LIMIT = 10;
 const LOCKED_RUNNER_UP_SLICE_END = 4;
+const UNLOCKED_RUNNER_UP_SLICE_END = 7;
 
 function buildStartPlanHref(countrySlug: string, isLocked: boolean): string {
   const planHref = paths.plans.getHref({ createSlug: countrySlug });
@@ -25,16 +26,31 @@ function buildStartPlanHref(countrySlug: string, isLocked: boolean): string {
 }
 
 function RankingsRowActions({
+  matchAnalysisHref,
   startPlanHref,
   isComparing,
   onToggleCompare,
 }: {
+  readonly matchAnalysisHref: string;
   readonly startPlanHref: string;
   readonly isComparing: boolean;
   readonly onToggleCompare: () => void;
 }) {
   return (
     <div className="inline-flex items-center gap-3 font-roboto-mono text-[11px]">
+      <Wouter.Link
+        href={matchAnalysisHref}
+        className={buttonVariants({
+          variant: "inlineMuted",
+          size: "inline",
+          className: "text-[11px]",
+        })}
+      >
+        Analysis
+      </Wouter.Link>
+      <span aria-hidden="true" className="text-brand-text-lighter">
+        ·
+      </span>
       <Button
         variant={isComparing ? "inlinePrimary" : "inlineMuted"}
         size="inline"
@@ -110,6 +126,10 @@ function RankingsTableRow({
       </td>
       <td className="px-3.5 py-3 text-right whitespace-nowrap">
         <RankingsRowActions
+          matchAnalysisHref={paths.explore.destination.getHref(
+            country.slug,
+            paths.explore.destination.sections.matchAnalysis,
+          )}
           startPlanHref={buildStartPlanHref(country.slug, isLocked)}
           isComparing={isComparing}
           onToggleCompare={onToggleCompare}
@@ -321,6 +341,10 @@ function RunnerUpMatchCard({
 }) {
   const { country, score, pass, fail } = entry;
   const destinationHref = paths.explore.destination.getHref(country.slug);
+  const matchAnalysisHref = paths.explore.destination.getHref(
+    country.slug,
+    paths.explore.destination.sections.matchAnalysis,
+  );
 
   return (
     <Card.Root
@@ -364,13 +388,45 @@ function RunnerUpMatchCard({
         <RunnerUpNotesList pass={pass} fail={fail} />
 
         <RunnerUpCardFooter
-          destinationHref={destinationHref}
+          destinationHref={matchAnalysisHref}
           startPlanHref={buildStartPlanHref(country.slug, isLocked)}
           isComparing={isComparing}
           onToggleCompare={onToggleCompare}
         />
       </Card.Body>
     </Card.Root>
+  );
+}
+
+function RunnerUpUnlockBanner({
+  hiddenCount,
+}: {
+  readonly hiddenCount: number;
+}) {
+  return (
+    <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border border-dashed border-brand-base/35 bg-brand-surface/50 px-5 py-5">
+      <div>
+        <p className="text-sm font-medium text-brand-text">
+          Sign in to unlock {hiddenCount} more matched destinations
+        </p>
+        <p className="mt-1 text-xs text-brand-text-muted">
+          Save your retirement persona, view your full top-10 table, and build
+          personalized relocation checklists.
+        </p>
+      </div>
+
+      <Wouter.Link
+        href={paths.auth.login.getHref(paths.matchmaker.rankings.getHref())}
+        className={buttonVariants({
+          variant: "primary",
+          size: "md",
+          className: "px-5",
+        })}
+      >
+        <Lucide.LockOpen className="size-3.5" />
+        Sign in — free
+      </Wouter.Link>
+    </div>
   );
 }
 
@@ -385,7 +441,7 @@ export function RunnerUpMatchGrid({
   const [currency] = useCurrency();
   const runnerUps = rankings.slice(
     1,
-    isLocked ? LOCKED_RUNNER_UP_SLICE_END : undefined,
+    isLocked ? LOCKED_RUNNER_UP_SLICE_END : UNLOCKED_RUNNER_UP_SLICE_END,
   );
 
   if (runnerUps.length === 0) {
@@ -393,15 +449,17 @@ export function RunnerUpMatchGrid({
   }
 
   const hiddenCount = Math.max(0, rankings.length - LOCKED_RUNNER_UP_SLICE_END);
+  const totalRunnerUps = rankings.length - 1;
 
   return (
     <section>
       <div>
         <h2 className="font-roboto-mono text-xs font-medium tracking-wider text-brand-text uppercase">
-          Runner-up Destinations ({rankings.length - 1})
+          Runner-up Destinations ({runnerUps.length})
         </h2>
         <p className="mt-1 text-xs text-brand-text-muted">
-          Additional countries scored against your retirement persona.
+          Top {runnerUps.length} of {totalRunnerUps} runner-up matches against
+          your retirement persona.
         </p>
       </div>
 
@@ -423,29 +481,7 @@ export function RunnerUpMatchGrid({
       </ul>
 
       {isLocked && hiddenCount > 0 && (
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border border-dashed border-brand-base/35 bg-brand-surface/50 px-5 py-5">
-          <div>
-            <p className="text-sm font-medium text-brand-text">
-              Sign in to unlock {hiddenCount} more matched destinations
-            </p>
-            <p className="mt-1 text-xs text-brand-text-muted">
-              Save your retirement persona, view your full top-10 table, and
-              build personalized relocation checklists.
-            </p>
-          </div>
-
-          <Wouter.Link
-            href={paths.auth.login.getHref(paths.matchmaker.rankings.getHref())}
-            className={buttonVariants({
-              variant: "primary",
-              size: "md",
-              className: "px-5",
-            })}
-          >
-            <Lucide.LockOpen className="size-3.5" />
-            Sign in — free
-          </Wouter.Link>
-        </div>
+        <RunnerUpUnlockBanner hiddenCount={hiddenCount} />
       )}
     </section>
   );

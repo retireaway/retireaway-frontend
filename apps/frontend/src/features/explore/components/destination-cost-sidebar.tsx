@@ -79,12 +79,21 @@ function MatchmakerFitScoreDetails({
         </ul>
       )}
 
-      <div className="mt-3.5 border-t border-brand-base/15 pt-2.5">
+      <div className="mt-3.5 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-brand-base/15 pt-2.5 font-roboto-mono text-xs">
+        <a
+          href={`#${paths.explore.destination.sections.matchAnalysis}`}
+          className="text-brand-primary underline underline-offset-4 hover:text-brand-primary-dark"
+        >
+          Full match analysis
+        </a>
+        <span aria-hidden="true" className="text-brand-text-lighter">
+          ·
+        </span>
         <Wouter.Link
           href={paths.matchmaker.rankings.getHref()}
-          className="font-roboto-mono text-xs text-brand-primary underline underline-offset-4 hover:text-brand-primary-dark"
+          className="text-brand-text-muted underline underline-offset-4 hover:text-brand-primary"
         >
-          View full matchmaker rankings
+          All rankings
         </Wouter.Link>
       </div>
     </>
@@ -260,8 +269,8 @@ export function DestinationCostSidebar({
 
   return (
     <div className="flex flex-col gap-5">
-      <DestinationCostBreakdownCard country={country} />
       <MatchmakerFitCard country={country} matchResult={matchResult} />
+      <DestinationCostBreakdownCard country={country} />
       {country.internationalLiving === true && (
         <InternationalLivingFieldReportsCard country={country} />
       )}

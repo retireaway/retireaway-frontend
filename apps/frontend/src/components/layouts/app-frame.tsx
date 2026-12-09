@@ -73,20 +73,20 @@ function navItemClass(isActive: boolean, isFirstItem = false): string {
 }
 
 function AppTopbarSessionLink({
-  isUserActive,
+  isWorkspaceActive,
 }: {
-  readonly isUserActive: boolean;
+  readonly isWorkspaceActive: boolean;
 }) {
   const session = useSession();
 
   if (session.tag === "Authenticated") {
     return (
       <Wouter.Link
-        href={paths.user.getHref()}
-        className={`ml-auto md:ml-0 ${navItemClass(isUserActive)}`}
+        href={paths.workspace.getHref()}
+        className={`ml-auto md:ml-0 ${navItemClass(isWorkspaceActive)}`}
       >
-        <Lucide.User className="size-3.5" />
-        <span>{session.profile?.name.split(" ", 1)[0] ?? "Account"}</span>
+        <Lucide.Birdhouse className="size-3.5" />
+        <span>Workspace</span>
       </Wouter.Link>
     );
   }
@@ -94,7 +94,7 @@ function AppTopbarSessionLink({
   return (
     <Wouter.Link
       href={paths.auth.login.getHref()}
-      className="ml-auto flex shrink-0 items-center gap-2 border-l border-dashed border-brand-base/30 px-4 py-3 font-roboto-mono text-xs font-medium text-brand-primary transition-colors hover:bg-brand-surface md:ml-0 md:py-0"
+      className="ml-auto flex shrink-0 items-center gap-1.5 border-l border-dashed border-brand-base/30 bg-brand-primary px-4 py-3 font-roboto-mono text-xs font-medium text-brand-surface transition-opacity hover:opacity-90 md:ml-0 md:py-0"
     >
       <Lucide.LogIn className="size-3.5" />
       Sign in
@@ -102,19 +102,13 @@ function AppTopbarSessionLink({
   );
 }
 
-function AppTopbarNav({
+function AuthenticatedTopbarLinks({
   activeSection,
 }: {
   readonly activeSection?: FrameSection | undefined;
 }) {
-  const compare = useCompare();
-  const compareCount = compare.selectedCountries.length;
-
   return (
-    <nav
-      aria-label="Primary navigation"
-      className="flex w-full items-stretch overflow-x-auto border-t border-dashed border-brand-base/25 md:w-auto md:border-t-0"
-    >
+    <>
       <Wouter.Link
         href={paths.plans.getHref()}
         className={navItemClass(activeSection === "Plans", true)}
@@ -124,19 +118,39 @@ function AppTopbarNav({
       </Wouter.Link>
 
       <Wouter.Link
+        href={paths.matchmaker.rankings.getHref()}
+        className={navItemClass(activeSection === "Matchmaker")}
+      >
+        <Lucide.Sparkles className="size-3.5" />
+        Matchmaker
+      </Wouter.Link>
+
+      <Wouter.Link
         href={paths.explore.hub.getHref()}
         className={navItemClass(activeSection === "Explore")}
       >
         <Lucide.Telescope className="size-3.5" />
         Explore
       </Wouter.Link>
+    </>
+  );
+}
 
+function UnauthenticatedTopbarLinks({
+  activeSection,
+  compareCount,
+}: {
+  readonly activeSection?: FrameSection | undefined;
+  readonly compareCount: number;
+}) {
+  return (
+    <>
       <Wouter.Link
-        href={paths.matchmaker.rankings.getHref()}
-        className={navItemClass(activeSection === "Matchmaker")}
+        href={paths.explore.hub.getHref()}
+        className={navItemClass(activeSection === "Explore", true)}
       >
-        <Lucide.Sparkles className="size-3.5" />
-        Matchmaker
+        <Lucide.Telescope className="size-3.5" />
+        Explore
       </Wouter.Link>
 
       <Wouter.Link
@@ -151,16 +165,35 @@ function AppTopbarNav({
           </span>
         )}
       </Wouter.Link>
+    </>
+  );
+}
 
-      <Wouter.Link
-        href={paths.saved.getHref()}
-        className={navItemClass(activeSection === "Saved")}
-      >
-        <Lucide.Bookmark className="size-3.5" />
-        Saved
-      </Wouter.Link>
+function AppTopbarNav({
+  activeSection,
+}: {
+  readonly activeSection?: FrameSection | undefined;
+}) {
+  const session = useSession();
+  const compare = useCompare();
 
-      <AppTopbarSessionLink isUserActive={activeSection === "User"} />
+  return (
+    <nav
+      aria-label="Primary navigation"
+      className="flex w-full items-stretch overflow-x-auto border-t border-dashed border-brand-base/25 md:w-auto md:border-t-0"
+    >
+      {session.tag === "Authenticated" ? (
+        <AuthenticatedTopbarLinks activeSection={activeSection} />
+      ) : (
+        <UnauthenticatedTopbarLinks
+          activeSection={activeSection}
+          compareCount={compare.selectedCountries.length}
+        />
+      )}
+
+      <AppTopbarSessionLink
+        isWorkspaceActive={activeSection === "Workspace"}
+      />
     </nav>
   );
 }
@@ -182,12 +215,12 @@ export function AppFrame({
         <div className="flex h-14 items-stretch md:h-auto">
           <div className="flex items-center border-r border-dashed border-brand-base/30 px-4 md:px-5">
             <Wouter.Link
-              href={paths.workspace.getHref()}
+              href={paths.home.getHref()}
               className="flex items-center gap-0.5 text-brand-text transition-opacity hover:opacity-80"
             >
-              <Lucide.Birdhouse className="size-5 shrink-0 stroke-brand-primary" />
+              <Lucide.Bird className="size-5 shrink-0 stroke-brand-primary" />
               <span className="text-base font-semibold tracking-tight">
-                Work<span className="text-brand-primary">space</span>
+                Retire<span className="text-brand-primary">Away</span>
               </span>
             </Wouter.Link>
           </div>

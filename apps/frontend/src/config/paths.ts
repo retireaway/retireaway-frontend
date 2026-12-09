@@ -84,9 +84,13 @@ export const paths = {
     },
     destination: {
       path: "/explore/destinations/:country",
-      getHref(countrySlug: string) {
+      sections: {
+        matchAnalysis: "match-analysis",
+      } as const,
+      getHref(countrySlug: string, hash?: string) {
         assertNonEmptyString(countrySlug, "destination countrySlug");
-        return `/explore/destinations/${encodeURIComponent(countrySlug)}`;
+        const base = `/explore/destinations/${encodeURIComponent(countrySlug)}`;
+        return hash !== undefined && hash.length > 0 ? `${base}#${hash}` : base;
       },
     },
     specialists: {
