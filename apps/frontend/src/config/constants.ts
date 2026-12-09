@@ -16,6 +16,10 @@ export const RETIREMENT_DURATION_YEARS_MAX = 60;
 export const RETIREMENT_DURATION_YEARS_DEFAULT = 30;
 
 export const ANNUAL_RETURN_RATE_DEFAULT = 0.06;
+export const CALCULATOR_ASSETS_COUNT_MAX = 20;
+export const ASSET_GROWTH_RATE_PERCENT_MIN = -50;
+export const ASSET_GROWTH_RATE_PERCENT_MAX = 100;
+export const ASSET_GROWTH_RATE_PERCENT_DEFAULT = 6;
 
 export const PLAN_NAME_LENGTH_MAX = 120;
 export const TASK_NAME_LENGTH_MAX = 160;
@@ -51,5 +55,13 @@ export function assertConfigConstantsValid(): void {
   assert(
     EXPLORE_RESOURCES_EXPANDED_COUNT_MAX > EXPLORE_RESOURCES_COLLAPSED_COUNT_MAX,
     "expanded resource limit must exceed collapsed limit",
+  );
+  assert(
+    CALCULATOR_ASSETS_COUNT_MAX > 0,
+    "calculator asset cap must be positive",
+  );
+  assert(
+    ASSET_GROWTH_RATE_PERCENT_MAX > ASSET_GROWTH_RATE_PERCENT_MIN,
+    "maximum asset growth rate must exceed minimum",
   );
 }

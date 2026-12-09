@@ -121,7 +121,7 @@ export const OPTIONS_TIMELINE: ReadonlyArray<QuizOption<MatchTimeline>> = [
     slug: "year-3-5",
     title: "3–5 years",
     subtitle:
-      "Strategic forward planning; building language skills, tracking long-term trends, and growing nest eggs.",
+      "Strategic forward planning; building language skills, tracking long-term trends, and growing retirement funds.",
   },
   {
     slug: "undecided",

@@ -7,6 +7,8 @@ import { MetricGrid } from "#/components/ui/metric-grid";
 import { Eyebrow, SectionTitle } from "#/components/ui/typography";
 import { paths } from "#/config/paths";
 import {
+  CALCULATOR_LIFESTYLE_LABELS,
+  type CalculatorLifestyle,
   calculateSavingsProjection,
   type SavingsProjection,
 } from "#/features/calculator/utils/calculator-math";
@@ -24,27 +26,98 @@ const BREAKDOWN_CATEGORIES = [
   { label: "Healthcare & Misc", share: 0.1, color: "#c7b6a1" },
 ] as const;
 
+function SummaryMetricsStrip({
+  targetMonthlyAtRetirementUsd,
+  projectedRetirementFundUsd,
+  shortfallUsd,
+  surplusUsd,
+  isFullyFunded,
+  retirementAge,
+  targetCountryName,
+  currency,
+}: {
+  readonly targetMonthlyAtRetirementUsd: number;
+  readonly projectedRetirementFundUsd: number;
+  readonly shortfallUsd: number;
+  readonly surplusUsd: number;
+  readonly isFullyFunded: boolean;
+  readonly retirementAge: number;
+  readonly targetCountryName: string;
+  readonly currency: CurrencyT;
+}) {
+  const surplusDisplay =
+    surplusUsd > 0
+      ? `+${formatFromUsd(surplusUsd, currency, "Compact")}`
+      : formatFromUsd(0, currency, "Exact");
+
+  return (
+    <MetricGrid.Root className="grid-cols-1 border-x-0 border-b-0 sm:grid-cols-3">
+      <MetricGrid.Cell className="border-b px-4 py-3.5 sm:border-r sm:border-b-0">
+        <MetricGrid.Label>
+          {targetCountryName} at age {retirementAge}
+        </MetricGrid.Label>
+        <MetricGrid.Value className="mt-1">
+          {formatFromUsd(targetMonthlyAtRetirementUsd, currency, "Exact")}/mo
+        </MetricGrid.Value>
+      </MetricGrid.Cell>
+      <MetricGrid.Cell className="border-b px-4 py-3.5 sm:border-r sm:border-b-0">
+        <MetricGrid.Label>
+          Retirement fund at age {retirementAge}
+        </MetricGrid.Label>
+        <MetricGrid.Value className="mt-1">
+          {formatFromUsd(projectedRetirementFundUsd, currency, "Compact")}
+        </MetricGrid.Value>
+      </MetricGrid.Cell>
+      <MetricGrid.Cell
+        className={
+          isFullyFunded
+            ? "bg-brand-primary px-4 py-3.5"
+            : "bg-brand-accent px-4 py-3.5"
+        }
+      >
+        <MetricGrid.Label className="text-white/80">
+          {isFullyFunded ? "Projected surplus" : "Projected deficit"}
+        </MetricGrid.Label>
+        <MetricGrid.Value className="mt-1 text-white">
+          {isFullyFunded
+            ? surplusDisplay
+            : `-${formatFromUsd(shortfallUsd, currency, "Compact")}`}
+        </MetricGrid.Value>
+      </MetricGrid.Cell>
+    </MetricGrid.Root>
+  );
+}
+
 export function SummaryCard({
   totalUsd,
-  monthlyAdjustedUsd,
-  currentMonthlyUsd,
+  targetMonthlyAtRetirementUsd,
+  projectedRetirementFundUsd,
+  shortfallUsd,
+  surplusUsd,
+  isFullyFunded,
+  retirementAge,
   retirementDuration,
+  lifestyle,
   targetCountryName,
-  sourceCountryName,
   targetCountryInflationRate,
 }: {
   readonly totalUsd: number;
-  readonly monthlyAdjustedUsd: number;
-  readonly currentMonthlyUsd: number;
+  readonly targetMonthlyAtRetirementUsd: number;
+  readonly projectedRetirementFundUsd: number;
+  readonly shortfallUsd: number;
+  readonly surplusUsd: number;
+  readonly isFullyFunded: boolean;
+  readonly retirementAge: number;
   readonly retirementDuration: number;
+  readonly lifestyle: CalculatorLifestyle;
   readonly targetCountryName: string;
-  readonly sourceCountryName: string;
   readonly targetCountryInflationRate: number;
 }) {
   const [currency] = useCurrency();
   const inflationPercent = Number(
     (targetCountryInflationRate * 100).toFixed(1),
   );
+  const lifestyleLabel = CALCULATOR_LIFESTYLE_LABELS[lifestyle].toLowerCase();
 
   return (
     <section className="border border-brand-base/20 bg-brand-surface-light">
@@ -57,7 +130,7 @@ export function SummaryCard({
           <strong className="font-medium text-brand-text">
             {targetCountryName}
           </strong>{" "}
-          at your current standard of living, you will need approximately
+          with a {lifestyleLabel} lifestyle, you will need approximately
         </p>
 
         <p className="mt-5 font-roboto-mono text-4xl font-medium tracking-tight text-brand-text sm:text-6xl">
@@ -70,30 +143,16 @@ export function SummaryCard({
         </p>
       </div>
 
-      <MetricGrid.Root className="grid-cols-1 border-x-0 border-b-0 sm:grid-cols-3">
-        <MetricGrid.Cell className="border-b px-4 py-3.5 sm:border-r sm:border-b-0">
-          <MetricGrid.Label>
-            Current spend ({sourceCountryName})
-          </MetricGrid.Label>
-          <MetricGrid.Value className="mt-1">
-            {formatFromUsd(currentMonthlyUsd, currency, "Exact")}/mo
-          </MetricGrid.Value>
-        </MetricGrid.Cell>
-        <MetricGrid.Cell className="border-b px-4 py-3.5 sm:border-r sm:border-b-0">
-          <MetricGrid.Label>
-            Equivalent in {targetCountryName}
-          </MetricGrid.Label>
-          <MetricGrid.Value className="mt-1 text-brand-primary">
-            {formatFromUsd(monthlyAdjustedUsd, currency, "Exact")}/mo
-          </MetricGrid.Value>
-        </MetricGrid.Cell>
-        <MetricGrid.Cell className="px-4 py-3.5">
-          <MetricGrid.Label>Local Inflation</MetricGrid.Label>
-          <MetricGrid.Value className="mt-1">
-            {inflationPercent}% / yr
-          </MetricGrid.Value>
-        </MetricGrid.Cell>
-      </MetricGrid.Root>
+      <SummaryMetricsStrip
+        targetMonthlyAtRetirementUsd={targetMonthlyAtRetirementUsd}
+        projectedRetirementFundUsd={projectedRetirementFundUsd}
+        shortfallUsd={shortfallUsd}
+        surplusUsd={surplusUsd}
+        isFullyFunded={isFullyFunded}
+        retirementAge={retirementAge}
+        targetCountryName={targetCountryName}
+        currency={currency}
+      />
     </section>
   );
 }
@@ -109,7 +168,7 @@ function FundedSavingsBanner({
   readonly projection: SavingsProjection;
   readonly currency: CurrencyT;
 }) {
-  const { yearsToRetire, futureNestEggUsd, surplusUsd } = projection;
+  const { yearsToRetire, futureRetirementFundUsd, surplusUsd } = projection;
 
   return (
     <section className="border border-brand-primary bg-brand-primary p-6 text-brand-surface sm:p-8">
@@ -128,10 +187,10 @@ function FundedSavingsBanner({
           {formatFromUsd(currentSavingsUsd, currency, "Exact")}
         </strong>{" "}
         saved today growing at an assumed 6% annual return over {yearsToRetire}{" "}
-        {yearsToRetire === 1 ? "year" : "years"}, your projected nest egg
+        {yearsToRetire === 1 ? "year" : "years"}, your projected retirement fund
         reaches{" "}
         <strong className="font-medium text-white">
-          {formatFromUsd(futureNestEggUsd, currency, "Compact")}
+          {formatFromUsd(futureRetirementFundUsd, currency, "Compact")}
         </strong>
         —leaving a projected buffer of{" "}
         <strong className="font-medium text-white">
@@ -165,7 +224,11 @@ function SavingsDeficitStrip({
       <MetricGrid.Cell className="border-b px-4 py-3 sm:border-r sm:border-b-0">
         <MetricGrid.Label>Projected at Age {retirementAge}</MetricGrid.Label>
         <MetricGrid.Value className="mt-1 text-xs">
-          {formatFromUsd(projection.futureNestEggUsd, currency, "Compact")}
+          {formatFromUsd(
+            projection.futureRetirementFundUsd,
+            currency,
+            "Compact",
+          )}
         </MetricGrid.Value>
       </MetricGrid.Cell>
       <MetricGrid.Cell className="px-4 py-3">

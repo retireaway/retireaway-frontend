@@ -18,7 +18,7 @@ function SpecListRow({
   value,
   className,
 }: {
-  readonly label: string;
+  readonly label: React.ReactNode;
   readonly value: React.ReactNode;
   readonly className?: string;
 }) {

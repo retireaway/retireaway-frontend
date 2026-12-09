@@ -3,35 +3,34 @@ import * as Result from "effect/Result";
 import * as Lucide from "lucide-react";
 import * as React from "react";
 import * as Wouter from "wouter";
-import { CalculatorDestinationRail } from "./destination-rail";
+import {
+  FinancialDetailsSection,
+  RetirementDetailsSection,
+} from "./calculator-form-sections";
+import { CalculatorInputDestinationRail } from "./destination-rail";
 import { AppFrame, type FrameCrumb } from "#/components/layouts/app-frame";
 import { Button, buttonVariants } from "#/components/ui/button";
 import { Callout } from "#/components/ui/callout";
 import { EmptyState } from "#/components/ui/empty-state";
-import { Field, NumberInput } from "#/components/ui/field";
-import { Flag } from "#/components/ui/flag";
 import { PageHeader } from "#/components/ui/page-header";
-import { SegmentedControl } from "#/components/ui/segmented-control";
 import {
-  AGE_YEARS_MIN,
-  RETIREMENT_AGE_YEARS_MAX,
+  ASSET_GROWTH_RATE_PERCENT_DEFAULT,
   RETIREMENT_DURATION_YEARS_DEFAULT,
-  RETIREMENT_DURATION_YEARS_MAX,
-  RETIREMENT_DURATION_YEARS_MIN,
 } from "#/config/constants";
 import { paths } from "#/config/paths";
 import {
-  findCountryById,
   findCountryBySlug,
   getAllCountriesAlphabetical,
   getCountryBySlugResult,
 } from "#/data/catalog";
 import type { CalculatorHeadCount } from "#/features/calculator/utils/calculator-math";
 import {
+  type CalculatorAssetDraft,
   type CalculatorEncodedPayload,
   type CalculatorFormDraft,
   decodeCalculatorDraftOption,
   encodeCalculatorInputsResult,
+  isCalculatorLifestyle,
   validateCalculatorFormResult,
 } from "#/features/calculator/utils/calculator-query";
 import { useCurrency } from "#/lib/contexts/currency-context";
@@ -44,6 +43,7 @@ import { fromUsd } from "#/utils/currency";
 const DEFAULT_CURRENT_AGE = 55;
 const DEFAULT_RETIREMENT_AGE = 65;
 const DEFAULT_EXPENDITURE_USD = 4000;
+const DEFAULT_MONTHLY_CONTRIBUTION_USD = 0;
 const DEFAULT_SAVINGS_USD = 250_000;
 
 function usdToRoundedInputString(
@@ -100,6 +100,38 @@ function resolveSourceCountryId(
   );
 }
 
+function resolveInitialAssets(
+  decoded: CalculatorEncodedPayload | undefined,
+  profile: Profile | undefined,
+  currency: CurrencyT,
+): readonly CalculatorAssetDraft[] {
+  if (decoded?.assets !== undefined) {
+    return decoded.assets.map((item, index) => {
+      const parsedUsd = Number(item.value);
+      const safeUsd = Number.isFinite(parsedUsd) && parsedUsd >= 0 ? parsedUsd : 0;
+      return {
+        id: `asset-${String(index)}`,
+        value: usdToRoundedInputString(safeUsd, currency),
+        annualGrowthRatePercent: item.growthRatePercent,
+      };
+    });
+  }
+
+  const savingsUsd = resolveNumericFallback(
+    decoded?.currentSavings,
+    profile?.savings,
+    DEFAULT_SAVINGS_USD,
+  );
+
+  return [
+    {
+      id: "asset-0",
+      value: usdToRoundedInputString(savingsUsd, currency),
+      annualGrowthRatePercent: String(ASSET_GROWTH_RATE_PERCENT_DEFAULT),
+    },
+  ];
+}
+
 function createInitialCalculatorDraft(
   decoded: CalculatorEncodedPayload | undefined,
   profile: Profile | undefined,
@@ -117,10 +149,10 @@ function createInitialCalculatorDraft(
     profile?.expenditure,
     DEFAULT_EXPENDITURE_USD,
   );
-  const savingsUsd = resolveNumericFallback(
-    decoded?.currentSavings,
-    profile?.savings,
-    DEFAULT_SAVINGS_USD,
+  const contributionUsd = resolveNumericFallback(
+    decoded?.monthlyContribution,
+    undefined,
+    DEFAULT_MONTHLY_CONTRIBUTION_USD,
   );
 
   return {
@@ -133,8 +165,12 @@ function createInitialCalculatorDraft(
     retirementDuration:
       decoded?.retirementDuration ?? String(RETIREMENT_DURATION_YEARS_DEFAULT),
     headCount: resolveInitialHeadCount(decoded?.headCount, profile),
+    lifestyle: isCalculatorLifestyle(decoded?.lifestyle)
+      ? decoded.lifestyle
+      : "medium",
     expenditure: usdToRoundedInputString(expenditureUsd, currency),
-    currentSavings: usdToRoundedInputString(savingsUsd, currency),
+    monthlyContribution: usdToRoundedInputString(contributionUsd, currency),
+    assets: resolveInitialAssets(decoded, profile, currency),
   };
 }
 
@@ -177,192 +213,6 @@ export function CalculatorNotFoundView() {
   );
 }
 
-function LocationAndHouseholdFields({
-  sourceCountryId,
-  headCount,
-  onChangeSourceCountry,
-  onChangeHeadCount,
-}: {
-  readonly sourceCountryId: string;
-  readonly headCount: CalculatorHeadCount;
-  readonly onChangeSourceCountry: (nextId: string) => void;
-  readonly onChangeHeadCount: (nextHeadCount: CalculatorHeadCount) => void;
-}) {
-  const selectedSource = Option.getOrUndefined(
-    findCountryById(sourceCountryId),
-  );
-
-  return (
-    <fieldset className="flex flex-col gap-5">
-      <legend className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-text-light uppercase">
-        01 · Current Location &amp; Household
-      </legend>
-
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        <Field.Root>
-          <Field.Label>Where do you currently live?</Field.Label>
-          <div className="flex h-11 items-center gap-2.5 border border-brand-base/25 bg-brand-surface-light px-3 focus-within:border-brand-primary">
-            {selectedSource !== undefined && (
-              <Flag
-                code={selectedSource.code}
-                label={selectedSource.name}
-                size="xs"
-              />
-            )}
-            <select
-              required
-              value={sourceCountryId}
-              onChange={(event) => {
-                onChangeSourceCountry(event.target.value);
-              }}
-              className="w-0 flex-1 bg-transparent text-sm text-brand-text outline-none"
-            >
-              <option value="" disabled>
-                Select country...
-              </option>
-              {getAllCountriesAlphabetical().map((item) => (
-                <option key={item.id} value={item.id}>
-                  {item.name}
-                </option>
-              ))}
-            </select>
-          </div>
-        </Field.Root>
-
-        <Field.Group>
-          <Field.Label>Who are you planning for?</Field.Label>
-          <SegmentedControl.Root
-            value={headCount}
-            onValueChange={(nextValue) => {
-              onChangeHeadCount(nextValue === "single" ? "single" : "couple");
-            }}
-          >
-            <SegmentedControl.Item itemValue="single">
-              Just me
-            </SegmentedControl.Item>
-            <SegmentedControl.Item itemValue="couple">
-              Partner &amp; I
-            </SegmentedControl.Item>
-          </SegmentedControl.Root>
-        </Field.Group>
-      </div>
-    </fieldset>
-  );
-}
-
-function TimelineFields({
-  draft,
-  onPatchDraft,
-}: {
-  readonly draft: CalculatorFormDraft;
-  readonly onPatchDraft: (patch: Partial<CalculatorFormDraft>) => void;
-}) {
-  return (
-    <fieldset className="flex flex-col gap-5 border-t border-brand-base/15 pt-7">
-      <legend className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-text-light uppercase">
-        02 · Retirement Timeline
-      </legend>
-
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        <Field.Root>
-          <Field.Label>Current age</Field.Label>
-          <NumberInput
-            required
-            min={AGE_YEARS_MIN}
-            max={100}
-            value={draft.currentAge}
-            onChange={(event) => {
-              onPatchDraft({ currentAge: event.target.value });
-            }}
-          />
-        </Field.Root>
-
-        <Field.Root>
-          <Field.Label>Target retirement age</Field.Label>
-          <NumberInput
-            required
-            min={AGE_YEARS_MIN}
-            max={RETIREMENT_AGE_YEARS_MAX}
-            value={draft.retirementAge}
-            onChange={(event) => {
-              onPatchDraft({ retirementAge: event.target.value });
-            }}
-          />
-        </Field.Root>
-
-        <Field.Root>
-          <Field.Label>Years in retirement</Field.Label>
-          <NumberInput
-            required
-            min={RETIREMENT_DURATION_YEARS_MIN}
-            max={RETIREMENT_DURATION_YEARS_MAX}
-            value={draft.retirementDuration}
-            onChange={(event) => {
-              onPatchDraft({ retirementDuration: event.target.value });
-            }}
-          />
-        </Field.Root>
-      </div>
-    </fieldset>
-  );
-}
-
-function FinanceFields({
-  draft,
-  currencyCode,
-  targetCountryName,
-  onPatchDraft,
-}: {
-  readonly draft: CalculatorFormDraft;
-  readonly currencyCode: string;
-  readonly targetCountryName: string;
-  readonly onPatchDraft: (patch: Partial<CalculatorFormDraft>) => void;
-}) {
-  const upperCode = currencyCode.toUpperCase();
-
-  return (
-    <fieldset className="flex flex-col gap-5 border-t border-brand-base/15 pt-7">
-      <legend className="font-roboto-mono text-[10px] font-medium tracking-wider text-brand-text-light uppercase">
-        03 · Spending &amp; Savings ({upperCode})
-      </legend>
-
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        <Field.Root>
-          <Field.Label>Current monthly spending ({upperCode})</Field.Label>
-          <NumberInput
-            required
-            min={1}
-            step="any"
-            value={draft.expenditure}
-            onChange={(event) => {
-              onPatchDraft({ expenditure: event.target.value });
-            }}
-          />
-          <Field.Hint>
-            Used to scale your lifestyle to {targetCountryName}
-          </Field.Hint>
-        </Field.Root>
-
-        <Field.Root>
-          <Field.Label>Current retirement savings ({upperCode})</Field.Label>
-          <NumberInput
-            required
-            min={0}
-            step="any"
-            value={draft.currentSavings}
-            onChange={(event) => {
-              onPatchDraft({ currentSavings: event.target.value });
-            }}
-          />
-          <Field.Hint>
-            Projected at 6% annual return until retirement
-          </Field.Hint>
-        </Field.Root>
-      </div>
-    </fieldset>
-  );
-}
-
 function buildCalculatorFormCrumbs(
   country: CountryT,
   navigate: (href: string) => void,
@@ -397,9 +247,8 @@ function CalculatorPageHeader({ country }: { readonly country: CountryT }) {
         <PageHeader.Eyebrow>Retirement Cost Calculator</PageHeader.Eyebrow>
         <PageHeader.Title>Estimate retiring in {country.name}</PageHeader.Title>
         <PageHeader.Description className="text-xs sm:text-sm">
-          Adjust your current monthly spending to {country.name}&apos;s cost of
-          living and model inflation-adjusted retirement costs and savings
-          needs.
+          Enter your current financial baseline and retirement preferences to
+          model retiring in {country.name}.
         </PageHeader.Description>
       </PageHeader.Heading>
 
@@ -412,17 +261,26 @@ function CalculatorPageHeader({ country }: { readonly country: CountryT }) {
 
 function CalculatorFormElement({
   country,
-  currencyCode,
+  currency,
   draft,
   errorMessage,
   onPatchDraft,
+  onAddAsset,
+  onUpdateAsset,
+  onRemoveAsset,
   onSubmit,
 }: {
   readonly country: CountryT;
-  readonly currencyCode: string;
+  readonly currency: CurrencyT;
   readonly draft: CalculatorFormDraft;
   readonly errorMessage: string | undefined;
   readonly onPatchDraft: (patch: Partial<CalculatorFormDraft>) => void;
+  readonly onAddAsset: () => void;
+  readonly onUpdateAsset: (
+    assetId: string,
+    patch: Partial<CalculatorAssetDraft>,
+  ) => void;
+  readonly onRemoveAsset: (assetId: string) => void;
   readonly onSubmit: (event: React.SyntheticEvent<HTMLFormElement>) => void;
 }) {
   return (
@@ -434,22 +292,17 @@ function CalculatorFormElement({
         <Callout variant="error">{errorMessage}</Callout>
       )}
 
-      <LocationAndHouseholdFields
-        sourceCountryId={draft.sourceCountryId}
-        headCount={draft.headCount}
-        onChangeSourceCountry={(sourceCountryId) => {
-          onPatchDraft({ sourceCountryId });
-        }}
-        onChangeHeadCount={(headCount) => {
-          onPatchDraft({ headCount });
-        }}
+      <FinancialDetailsSection
+        draft={draft}
+        currency={currency}
+        onPatchDraft={onPatchDraft}
+        onAddAsset={onAddAsset}
+        onUpdateAsset={onUpdateAsset}
+        onRemoveAsset={onRemoveAsset}
       />
 
-      <TimelineFields draft={draft} onPatchDraft={onPatchDraft} />
-
-      <FinanceFields
+      <RetirementDetailsSection
         draft={draft}
-        currencyCode={currencyCode}
         targetCountryName={country.name}
         onPatchDraft={onPatchDraft}
       />
@@ -467,6 +320,68 @@ function CalculatorFormElement({
       </div>
     </form>
   );
+}
+
+function appendEmptyAsset(draft: CalculatorFormDraft): CalculatorFormDraft {
+  return {
+    ...draft,
+    assets: [
+      ...draft.assets,
+      {
+        id: crypto.randomUUID(),
+        value: "0",
+        annualGrowthRatePercent: String(ASSET_GROWTH_RATE_PERCENT_DEFAULT),
+      },
+    ],
+  };
+}
+
+function updateAssetInDraft(
+  draft: CalculatorFormDraft,
+  assetId: string,
+  patch: Partial<CalculatorAssetDraft>,
+): CalculatorFormDraft {
+  return {
+    ...draft,
+    assets: draft.assets.map((item) =>
+      item.id === assetId ? { ...item, ...patch } : item,
+    ),
+  };
+}
+
+function removeAssetFromDraft(
+  draft: CalculatorFormDraft,
+  assetId: string,
+): CalculatorFormDraft {
+  return {
+    ...draft,
+    assets: draft.assets.filter((item) => item.id !== assetId),
+  };
+}
+
+function submitCalculatorDraft(
+  draft: CalculatorFormDraft,
+  currency: CurrencyT,
+  country: CountryT,
+  handlers: {
+    readonly onError: (message: string) => void;
+    readonly onSuccess: (resultsHref: string) => void;
+  },
+): void {
+  const outcome = validateCalculatorFormResult(draft, currency, country).pipe(
+    Result.flatMap(encodeCalculatorInputsResult),
+  );
+
+  Result.match(outcome, {
+    onFailure(error) {
+      handlers.onError(error.message);
+    },
+    onSuccess(encodedQuery) {
+      handlers.onSuccess(
+        paths.calculator.results.getHref(country.slug, encodedQuery),
+      );
+    },
+  });
 }
 
 function CalculatorFormBody({ country }: { readonly country: CountryT }) {
@@ -489,19 +404,11 @@ function CalculatorFormBody({ country }: { readonly country: CountryT }) {
 
   function handleSubmit(event: React.SyntheticEvent<HTMLFormElement>): void {
     event.preventDefault();
-    const outcome = validateCalculatorFormResult(
-      draft,
-      currency,
-      country,
-    ).pipe(Result.flatMap(encodeCalculatorInputsResult));
-
-    Result.match(outcome, {
-      onFailure(error) {
-        setErrorMessage(error.message);
-      },
-      onSuccess(encodedQuery) {
+    submitCalculatorDraft(draft, currency, country, {
+      onError: setErrorMessage,
+      onSuccess(resultsHref) {
         setErrorMessage(undefined);
-        navigate(paths.calculator.results.getHref(country.slug, encodedQuery));
+        navigate(resultsHref);
       },
     });
   }
@@ -516,7 +423,7 @@ function CalculatorFormBody({ country }: { readonly country: CountryT }) {
 
       <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[320px_1fr]">
         <aside className="lg:sticky lg:top-8 lg:self-start">
-          <CalculatorDestinationRail
+          <CalculatorInputDestinationRail
             country={country}
             onSwitchCountry={(nextSlug) => {
               navigate(paths.calculator.form.getHref(nextSlug));
@@ -526,11 +433,20 @@ function CalculatorFormBody({ country }: { readonly country: CountryT }) {
 
         <CalculatorFormElement
           country={country}
-          currencyCode={currency.code}
+          currency={currency}
           draft={draft}
           errorMessage={errorMessage}
           onPatchDraft={(patch) => {
             setDraft((previous) => ({ ...previous, ...patch }));
+          }}
+          onAddAsset={() => {
+            setDraft(appendEmptyAsset);
+          }}
+          onUpdateAsset={(assetId, patch) => {
+            setDraft((previous) => updateAssetInDraft(previous, assetId, patch));
+          }}
+          onRemoveAsset={(assetId) => {
+            setDraft((previous) => removeAssetFromDraft(previous, assetId));
           }}
           onSubmit={handleSubmit}
         />
