@@ -37,6 +37,15 @@
   --color-brand-accent: #b4442e;
 }
 
+:root {
+  --frame-topbar-height: 3.5rem;
+  --frame-sticky-offset: 5rem;
+}
+
+html {
+  scroll-padding-top: var(--frame-sticky-offset);
+}
+
 body {
   font-family: "Poppins", sans-serif;
   position: relative;

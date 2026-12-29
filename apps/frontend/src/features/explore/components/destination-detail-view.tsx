@@ -234,7 +234,7 @@ function DestinationMainColumns({
       </div>
 
       <aside className="hidden lg:block">
-        <div className="sticky top-8">
+        <div className="sticky top-(--frame-sticky-offset)">
           <DestinationCostSidebar country={country} />
         </div>
       </aside>

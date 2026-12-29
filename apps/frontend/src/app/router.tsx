@@ -21,11 +21,7 @@ import {
   MatchmakerQuizRoute,
   MatchmakerRankingsRoute,
 } from "./routes/matchmaker";
-import {
-  LegacyCountryRedirect,
-  LegacySpecialistRedirect,
-  NotFoundRoute,
-} from "./routes/not-found";
+import { NotFoundRoute } from "./routes/not-found";
 import { PlansRoute } from "./routes/plans";
 import { SavedRoute } from "./routes/saved";
 import { UserRoute } from "./routes/user";
@@ -60,15 +56,6 @@ const CORE_ROUTES = [
   { path: paths.calculator.form.path, Component: CalculatorFormRoute },
 ] as const;
 
-const STATIC_REDIRECTS = [
-  { from: "/home", to: paths.home.getHref() },
-  { from: "/calculator", to: paths.calculator.form.getHref("portugal") },
-  { from: "/user/dashboard", to: paths.workspace.getHref() },
-  { from: "/user/settings", to: paths.user.getHref() },
-  { from: "/matcher", to: paths.matchmaker.quiz.getHref() },
-  { from: "/matcher/rankings", to: paths.matchmaker.rankings.getHref() },
-] as const;
-
 export function AppRouter() {
   return (
     <Wouter.Router>
@@ -78,20 +65,6 @@ export function AppRouter() {
             <Component />
           </Wouter.Route>
         ))}
-
-        {STATIC_REDIRECTS.map(({ from, to }) => (
-          <Wouter.Route key={from} path={from}>
-            <Wouter.Redirect to={to} replace />
-          </Wouter.Route>
-        ))}
-
-        <Wouter.Route path="/country/:country">
-          <LegacyCountryRedirect />
-        </Wouter.Route>
-
-        <Wouter.Route path="/specialist/:slug">
-          <LegacySpecialistRedirect />
-        </Wouter.Route>
 
         <Wouter.Route>
           <NotFoundRoute />

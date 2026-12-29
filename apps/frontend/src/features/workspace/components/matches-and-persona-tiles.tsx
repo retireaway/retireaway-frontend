@@ -3,7 +3,7 @@ import * as Lucide from "lucide-react";
 import * as Wouter from "wouter";
 import { Badge } from "#/components/ui/badge";
 import { BentoGrid } from "#/components/ui/bento-grid";
-import { buttonVariants } from "#/components/ui/button";
+import { Button, buttonVariants } from "#/components/ui/button";
 import { Card } from "#/components/ui/card";
 import { Flag } from "#/components/ui/flag";
 import { MetricGrid } from "#/components/ui/metric-grid";
@@ -23,72 +23,212 @@ import {
   SINGLE_BUDGET_OPTIONS,
   type QuizOption,
 } from "#/data/matchmaker-options";
+import { useCompare } from "#/lib/contexts/compare-context";
 import { useCurrency } from "#/lib/contexts/currency-context";
 import type { CurrencyT } from "#/types/currency";
 import type { MatchCriteria } from "#/types/match-criteria";
 import type { MatchScore } from "#/types/match-score";
 import { formatCurrency, formatFromUsd } from "#/utils/currency";
 
+function TopMatchNotesList({
+  pass,
+  fail,
+}: {
+  readonly pass: MatchScore["pass"];
+  readonly fail: MatchScore["fail"];
+}) {
+  return (
+    <ul className="mt-3.5 flex flex-1 flex-col gap-1 text-[11px] text-brand-text-muted">
+      {pass.slice(0, 2).map((item) => (
+        <li key={item.title} className="flex items-start gap-1.5">
+          <Lucide.Check className="mt-0.5 size-3 shrink-0 stroke-brand-primary" />
+          <span className="line-clamp-1">{item.description}</span>
+        </li>
+      ))}
+      {fail.slice(0, 1).map((item) => (
+        <li key={item.title} className="flex items-start gap-1.5">
+          <Lucide.Minus className="mt-0.5 size-3 shrink-0 stroke-brand-accent" />
+          <span className="line-clamp-1">{item.description}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function TopMatchCardFooter({
+  matchAnalysisHref,
+  startPlanHref,
+  isComparing,
+  onToggleCompare,
+}: {
+  readonly matchAnalysisHref: string;
+  readonly startPlanHref: string;
+  readonly isComparing: boolean;
+  readonly onToggleCompare: () => void;
+}) {
+  return (
+    <Card.Footer className="mt-4 pt-3">
+      <Button
+        variant={isComparing ? "inlinePrimary" : "inlineMuted"}
+        size="inline"
+        onClick={onToggleCompare}
+        className="text-[11px]"
+      >
+        {isComparing ? "Comparing" : "Compare"}
+      </Button>
+      <div className="flex items-center gap-3">
+        <Wouter.Link
+          href={matchAnalysisHref}
+          className={buttonVariants({
+            variant: "inlineMuted",
+            size: "inline",
+            className: "text-[11px]",
+          })}
+        >
+          Guide
+        </Wouter.Link>
+        <Wouter.Link
+          href={startPlanHref}
+          className={buttonVariants({
+            variant: "primary",
+            size: "xs",
+            className: "gap-1 px-3 text-[11px]",
+          })}
+        >
+          <Lucide.Plus className="size-3" />
+          Plan
+        </Wouter.Link>
+      </div>
+    </Card.Footer>
+  );
+}
+
+function TopMatchCardMedia({
+  destinationHref,
+  countrySlug,
+  countryName,
+  rankNumber,
+  score,
+}: {
+  readonly destinationHref: string;
+  readonly countrySlug: string;
+  readonly countryName: string;
+  readonly rankNumber: number;
+  readonly score: number;
+}) {
+  return (
+    <Card.Media className="aspect-[2/1]">
+      <Wouter.Link href={destinationHref} className="block size-full">
+        <img
+          loading="lazy"
+          src={`/images/countries/${countrySlug}/${countrySlug}.webp`}
+          alt={countryName}
+          className="size-full object-cover object-center transition-transform duration-300 hover:scale-[1.02]"
+        />
+      </Wouter.Link>
+      <div className="pointer-events-none absolute top-2.5 left-2.5 flex items-center gap-1.5">
+        <Badge variant="pillSurface" className="bg-brand-surface-light/95">
+          #{rankNumber}
+        </Badge>
+        <Badge variant="pillPrimary">{score}%</Badge>
+      </div>
+    </Card.Media>
+  );
+}
+
+function TopMatchCostGrid({
+  singleUsd,
+  coupleUsd,
+  currency,
+}: {
+  readonly singleUsd: number;
+  readonly coupleUsd: number;
+  readonly currency: CurrencyT;
+}) {
+  return (
+    <MetricGrid.Root className="mt-3.5 grid-cols-2">
+      <MetricGrid.Cell className="border-r px-2.5 py-1.5">
+        <MetricGrid.Label>Single / mo</MetricGrid.Label>
+        <MetricGrid.Value className="text-xs">
+          {formatFromUsd(singleUsd, currency, "Exact")}
+        </MetricGrid.Value>
+      </MetricGrid.Cell>
+      <MetricGrid.Cell className="px-2.5 py-1.5">
+        <MetricGrid.Label>Couple / mo</MetricGrid.Label>
+        <MetricGrid.Value className="text-xs">
+          {formatFromUsd(coupleUsd, currency, "Exact")}
+        </MetricGrid.Value>
+      </MetricGrid.Cell>
+    </MetricGrid.Root>
+  );
+}
+
 function TopMatchPreviewCard({
   entry,
   rankNumber,
   currency,
+  isComparing,
+  onToggleCompare,
 }: {
   readonly entry: MatchScore;
   readonly rankNumber: number;
   readonly currency: CurrencyT;
+  readonly isComparing: boolean;
+  readonly onToggleCompare: () => void;
 }) {
-  const destinationHref = paths.explore.destination.getHref(entry.country.slug);
+  const { country, score, pass, fail } = entry;
+  const destinationHref = paths.explore.destination.getHref(country.slug);
+  const matchAnalysisHref = paths.explore.destination.getHref(
+    country.slug,
+    paths.explore.destination.sections.matchAnalysis,
+  );
 
   return (
-    <Card.Root className="h-full">
-      <Card.Media aspect="wide">
-        <Wouter.Link href={destinationHref} className="block size-full">
-          <img
-            loading="lazy"
-            src={`/images/countries/${entry.country.slug}/${entry.country.slug}.webp`}
-            alt={entry.country.name}
-            className="size-full object-cover object-center transition-transform duration-300 hover:scale-[1.03]"
-          />
-        </Wouter.Link>
-        <div className="pointer-events-none absolute top-2 left-2 flex items-center gap-1">
-          <Badge variant="pillSurface" className="h-5 px-2 py-0">
-            #{rankNumber}
-          </Badge>
-          <Badge variant="pillPrimary" className="h-5 px-2 py-0">
-            {entry.score}%
-          </Badge>
-        </div>
-      </Card.Media>
+    <Card.Root
+      className={
+        isComparing
+          ? "h-full border-brand-primary ring-1 ring-brand-primary/30"
+          : "h-full"
+      }
+    >
+      <TopMatchCardMedia
+        destinationHref={destinationHref}
+        countrySlug={country.slug}
+        countryName={country.name}
+        rankNumber={rankNumber}
+        score={score}
+      />
 
-      <Card.Body className="p-3 sm:p-3">
-        <div className="flex items-center gap-2">
-          <Flag code={entry.country.code} label={entry.country.name} size="sm" />
-          <Wouter.Link
-            href={destinationHref}
-            className="truncate text-xs font-semibold text-brand-text hover:text-brand-primary"
-          >
-            {entry.country.name}
-          </Wouter.Link>
+      <Card.Body className="p-4">
+        <div className="flex items-center gap-2.5">
+          <Flag code={country.code} label={country.name} size="md" />
+          <div className="min-w-0">
+            <Wouter.Link
+              href={destinationHref}
+              className="block truncate text-sm font-semibold tracking-tight text-brand-text hover:text-brand-primary"
+            >
+              {country.name}
+            </Wouter.Link>
+            <div className="font-roboto-mono text-[10px] text-brand-text-light">
+              {country.region} · {country.climate}
+            </div>
+          </div>
         </div>
-        <p className="mt-1 font-roboto-mono text-[10px] text-brand-text-light">
-          {formatFromUsd(entry.country.expenditure.couple, currency, "Exact")}
-          /mo couple
-        </p>
-        <div className="mt-auto flex items-center justify-between gap-2 pt-3 font-roboto-mono text-[10px]">
-          <Wouter.Link
-            href={destinationHref}
-            className="text-brand-text-muted underline underline-offset-4 hover:text-brand-text"
-          >
-            Guide
-          </Wouter.Link>
-          <Wouter.Link
-            href={paths.plans.getHref({ createSlug: entry.country.slug })}
-            className="text-brand-primary underline underline-offset-4 hover:text-brand-primary-dark"
-          >
-            + Plan
-          </Wouter.Link>
-        </div>
+
+        <TopMatchCostGrid
+          singleUsd={country.expenditure.single}
+          coupleUsd={country.expenditure.couple}
+          currency={currency}
+        />
+
+        <TopMatchNotesList pass={pass} fail={fail} />
+
+        <TopMatchCardFooter
+          matchAnalysisHref={matchAnalysisHref}
+          startPlanHref={paths.plans.getHref({ createSlug: country.slug })}
+          isComparing={isComparing}
+          onToggleCompare={onToggleCompare}
+        />
       </Card.Body>
     </Card.Root>
   );
@@ -101,11 +241,12 @@ export function MatchesBentoTile({
   readonly hasCriteria: boolean;
   readonly topMatches: readonly MatchScore[];
 }) {
+  const compare = useCompare();
   const [currency] = useCurrency();
   const totalCountriesCount = getAllCountries().length;
 
   return (
-    <BentoGrid.Tile>
+    <BentoGrid.Tile className="p-5">
       <BentoGrid.TileHeader>
         <div>
           <Eyebrow>Matchmaker</Eyebrow>
@@ -126,7 +267,7 @@ export function MatchesBentoTile({
       </BentoGrid.TileHeader>
 
       {hasCriteria && topMatches.length > 0 ? (
-        <ul className="mt-4 grid flex-1 grid-cols-1 gap-3 sm:grid-cols-3">
+        <ul className="mt-5 grid flex-1 grid-cols-1 gap-4 sm:grid-cols-2">
           {topMatches
             .slice(0, WORKSPACE_MATCHES_PREVIEW_COUNT_MAX)
             .map((entry, index) => (
@@ -135,6 +276,10 @@ export function MatchesBentoTile({
                   entry={entry}
                   rankNumber={index + 1}
                   currency={currency}
+                  isComparing={compare.isCountrySelected(entry.country.id)}
+                  onToggleCompare={() => {
+                    compare.toggleCountry(entry.country);
+                  }}
                 />
               </li>
             ))}
@@ -226,21 +371,7 @@ function PersonaCriteriaSummary({
     .slice(0, 3);
 
   return (
-    <div className="mt-4 flex flex-1 flex-col gap-3.5">
-      <MetricGrid.Root className="grid-cols-2">
-        {cells.map((cell, index) => (
-          <MetricGrid.Cell
-            key={cell.label}
-            className={`${index % 2 === 0 ? "border-r" : ""} ${index < 4 ? "border-b" : ""}`}
-          >
-            <MetricGrid.Label>{cell.label}</MetricGrid.Label>
-            <MetricGrid.Value className="truncate font-sans text-xs">
-              {cell.value}
-            </MetricGrid.Value>
-          </MetricGrid.Cell>
-        ))}
-      </MetricGrid.Root>
-
+    <div className="mt-4 flex flex-1 flex-col gap-5">
       {(regions.length > 0 || priorities.length > 0) && (
         <div className="flex flex-wrap gap-1.5">
           {regions.map((region) => (
@@ -255,6 +386,19 @@ function PersonaCriteriaSummary({
           ))}
         </div>
       )}
+
+      <dl className="divide-y divide-dashed divide-brand-base/25 border-y border-dashed border-brand-base/25">
+        {cells.map((cell) => (
+          <div key={cell.label} className="flex flex-col gap-0.5 py-3">
+            <dt className="font-roboto-mono text-[10px] tracking-wider text-brand-text-light uppercase">
+              {cell.label}
+            </dt>
+            <dd className="text-xs font-medium text-brand-text">
+              {cell.value}
+            </dd>
+          </div>
+        ))}
+      </dl>
     </div>
   );
 }

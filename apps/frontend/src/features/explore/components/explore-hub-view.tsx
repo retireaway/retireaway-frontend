@@ -77,7 +77,6 @@ function computeExploreRankings(
   countries: readonly CountryT[],
   criteria: MatchCriteria,
   hasCriteria: boolean,
-  savedCountryIds: ReadonlySet<string>,
 ) {
   const scores = new Map<string, number>();
   let topMatch: { readonly country: CountryT; readonly score: number } | undefined;
@@ -93,12 +92,6 @@ function computeExploreRankings(
   }
 
   const sorted = [...countries].toSorted((first, second) => {
-    const savedRankFirst = savedCountryIds.has(first.id) ? 1 : 0;
-    const savedRankSecond = savedCountryIds.has(second.id) ? 1 : 0;
-    if (savedRankFirst !== savedRankSecond) {
-      return savedRankSecond - savedRankFirst;
-    }
-
     if (hasCriteria) {
       const scoreDelta =
         (scores.get(second.id) ?? 0) - (scores.get(first.id) ?? 0);
@@ -596,9 +589,8 @@ export function ExploreHubView() {
     [session],
   );
   const { rankedDestinations, matchScores, topMatch } = React.useMemo(
-    () =>
-      computeExploreRankings(countries, criteria, hasCriteria, savedCountryIds),
-    [countries, criteria, hasCriteria, savedCountryIds],
+    () => computeExploreRankings(countries, criteria, hasCriteria),
+    [countries, criteria, hasCriteria],
   );
   const prioritizedSlugs = React.useMemo(
     () => new Set(rankedDestinations.map((item) => item.slug)),
@@ -634,7 +626,7 @@ export function ExploreHubView() {
         totalCountriesCount={countries.length}
         rankedDestinations={rankedDestinations}
         hasCriteria={hasCriteria}
-        isPersonalized={hasCriteria || savedCountryIds.size > 0}
+        isPersonalized={hasCriteria}
         matchScores={matchScores}
         savedCountryIds={savedCountryIds}
       />

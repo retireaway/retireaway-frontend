@@ -33,7 +33,7 @@ export function CompareFloatingPill() {
   return (
     <Wouter.Link
       href={paths.compare.getHref()}
-      className="fixed right-4 bottom-4 z-50 inline-flex h-10 items-center gap-2 rounded-full border border-brand-primary bg-brand-primary px-4 font-roboto-mono text-xs font-medium text-white transition-opacity hover:opacity-95"
+      className="fixed right-4 bottom-4 z-30 inline-flex h-10 items-center gap-2 rounded-full border border-brand-primary bg-brand-primary px-4 font-roboto-mono text-xs font-medium text-white transition-opacity hover:opacity-95"
     >
       <Lucide.GitCompareArrows className="size-3.5 shrink-0" />
       <span className="hidden max-w-52 truncate sm:inline">{matchupLabel}</span>

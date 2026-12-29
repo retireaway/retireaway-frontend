@@ -18,35 +18,42 @@ function FrameShell({
         className,
       )}
     >
-      <div className="grid min-h-svh grid-cols-1 grid-rows-[auto_1fr] md:grid-cols-[28px_1fr_28px] md:grid-rows-[28px_56px_1fr_28px]">
+      <div className="grid min-h-svh grid-cols-1 md:grid-cols-[28px_1fr_28px] md:grid-rows-[28px_1fr_28px]">
         {/* Top gutters */}
         <div className="hidden border-r border-b border-dashed border-brand-base/30 md:col-start-1 md:row-start-1 md:block" />
         <div className="hidden border-b border-dashed border-brand-base/30 md:col-start-2 md:row-start-1 md:block" />
         <div className="hidden border-b border-l border-dashed border-brand-base/30 md:col-start-3 md:row-start-1 md:block" />
 
         {/* Left & right side gutters */}
-        <div className="hidden border-r border-dashed border-brand-base/30 md:col-start-1 md:row-span-2 md:row-start-2 md:block" />
-        <div className="hidden border-l border-dashed border-brand-base/30 md:col-start-3 md:row-span-2 md:row-start-2 md:block" />
+        <div className="hidden border-r border-dashed border-brand-base/30 md:col-start-1 md:row-start-2 md:block" />
+        <div className="hidden border-l border-dashed border-brand-base/30 md:col-start-3 md:row-start-2 md:block" />
 
-        {children}
+        {/* Center content column: holds sticky Topbar + flexible Body/Main */}
+        <div className="flex min-h-svh min-w-0 flex-col md:col-start-2 md:row-start-2 md:min-h-0">
+          {children}
+        </div>
 
         {/* Bottom gutters */}
-        <div className="hidden border-t border-r border-dashed border-brand-base/30 md:col-start-1 md:row-start-4 md:block" />
-        <div className="hidden border-t border-dashed border-brand-base/30 md:col-start-2 md:row-start-4 md:block" />
-        <div className="hidden border-t border-l border-dashed border-brand-base/30 md:col-start-3 md:row-start-4 md:block" />
+        <div className="hidden border-t border-r border-dashed border-brand-base/30 md:col-start-1 md:row-start-3 md:block" />
+        <div className="hidden border-t border-dashed border-brand-base/30 md:col-start-2 md:row-start-3 md:block" />
+        <div className="hidden border-t border-l border-dashed border-brand-base/30 md:col-start-3 md:row-start-3 md:block" />
       </div>
     </div>
   );
 }
 
 function FrameTopbar({
+  isSticky = true,
   className,
   ...props
-}: React.ComponentProps<"header">) {
+}: React.ComponentProps<"header"> & {
+  readonly isSticky?: boolean;
+}) {
   return (
     <header
       className={cn(
-        "flex flex-wrap items-stretch border-b border-dashed border-brand-base/30 bg-brand-surface-light md:col-start-2 md:row-start-2 md:flex-nowrap",
+        "flex min-h-(--frame-topbar-height) shrink-0 flex-wrap items-stretch border-b border-dashed border-brand-base/30 bg-brand-surface-light md:flex-nowrap",
+        isSticky && "sticky top-0 z-40",
         className,
       )}
       {...props}
@@ -58,12 +65,7 @@ function FrameBody({
   className,
   ...props
 }: React.ComponentProps<"div">) {
-  return (
-    <div
-      className={cn("md:col-start-2 md:row-start-3", className)}
-      {...props}
-    />
-  );
+  return <div className={cn("flex-1", className)} {...props} />;
 }
 
 function FrameMain({
@@ -82,11 +84,7 @@ function FrameMain({
 
   return (
     <main
-      className={cn(
-        "flex w-full flex-col md:col-start-2 md:row-start-3",
-        widthClass,
-        className,
-      )}
+      className={cn("flex w-full flex-1 flex-col", widthClass, className)}
       {...props}
     />
   );

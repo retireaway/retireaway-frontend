@@ -422,7 +422,7 @@ function CalculatorFormBody({ country }: { readonly country: CountryT }) {
       <CalculatorPageHeader country={country} />
 
       <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[320px_1fr]">
-        <aside className="lg:sticky lg:top-8 lg:self-start">
+        <aside className="lg:sticky lg:top-(--frame-sticky-offset) lg:self-start">
           <CalculatorInputDestinationRail
             country={country}
             onSwitchCountry={(nextSlug) => {

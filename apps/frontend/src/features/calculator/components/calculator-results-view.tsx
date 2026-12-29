@@ -314,7 +314,7 @@ function CalculatorResultsBody({
       <CalculatorResultsHeader inputs={inputs} editHref={editHref} />
 
       <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[320px_1fr]">
-        <aside className="flex flex-col gap-5 lg:sticky lg:top-8 lg:self-start">
+        <aside className="flex flex-col gap-5 lg:sticky lg:top-(--frame-sticky-offset) lg:self-start">
           <CalculatorResultsDestinationCard country={inputs.targetCountry} />
           <AssumptionsSidebarCard inputs={inputs} />
         </aside>

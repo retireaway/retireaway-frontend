@@ -51,7 +51,7 @@ export const paths = {
     },
   },
   plans: {
-    path: "/plans",
+    path: "/workspace/plans",
     getHref(options?: {
       readonly createSlug?: string | undefined;
       readonly openCreateEmpty?: boolean | undefined;
@@ -59,10 +59,10 @@ export const paths = {
       readonly taskId?: string | undefined;
     }) {
       if (options?.openCreateEmpty === true) {
-        return "/plans?create=";
+        return "/workspace/plans?create=";
       }
 
-      return `/plans${buildQuerySuffix([
+      return `/workspace/plans${buildQuerySuffix([
         ["create", options?.createSlug],
         ["plan", options?.planId],
         ["task", options?.taskId],
@@ -128,15 +128,15 @@ export const paths = {
     },
   },
   saved: {
-    path: "/saved",
+    path: "/workspace/saved",
     getHref() {
-      return "/saved";
+      return "/workspace/saved";
     },
   },
   user: {
-    path: "/user",
+    path: "/workspace/account",
     getHref() {
-      return "/user";
+      return "/workspace/account";
     },
   },
   calculator: {

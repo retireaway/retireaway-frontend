@@ -2,6 +2,7 @@ import { Menu } from "@base-ui/react/menu";
 import * as Lucide from "lucide-react";
 import * as React from "react";
 import * as Wouter from "wouter";
+import { MobileTopbarWithDialog } from "#/components/layouts/mobile-nav-dialog";
 import { type BreadcrumbEntry, Breadcrumbs } from "#/components/ui/breadcrumbs";
 import { Flag } from "#/components/ui/flag";
 import { Frame } from "#/components/ui/frame";
@@ -180,7 +181,7 @@ function AppTopbarNav({
   return (
     <nav
       aria-label="Primary navigation"
-      className="flex w-full items-stretch overflow-x-auto border-t border-dashed border-brand-base/25 md:w-auto md:border-t-0"
+      className="hidden md:flex md:w-auto md:items-stretch"
     >
       {session.tag === "Authenticated" ? (
         <AuthenticatedTopbarLinks activeSection={activeSection} />
@@ -212,8 +213,10 @@ export function AppFrame({
   return (
     <Frame.Shell>
       <Frame.Topbar>
-        <div className="flex h-14 items-stretch md:h-auto">
-          <div className="flex items-center border-r border-dashed border-brand-base/30 px-4 md:px-5">
+        <MobileTopbarWithDialog activeSection={activeSection} />
+
+        <div className="hidden items-stretch md:flex">
+          <div className="flex items-center border-r border-dashed border-brand-base/30 px-5">
             <Wouter.Link
               href={paths.home.getHref()}
               className="flex items-center gap-0.5 text-brand-text transition-opacity hover:opacity-80"

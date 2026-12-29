@@ -28,7 +28,9 @@ async function initializeFirebaseBundle(): Promise<FirebaseClientShape> {
 
   const auth = Auth.getAuth(app);
   if (import.meta.env.DEV) {
-    Auth.connectAuthEmulator(auth, "http://127.0.0.1:9099");
+    Auth.connectAuthEmulator(auth, "http://127.0.0.1:9099", {
+      disableWarnings: true,
+    });
   }
 
   await auth.authStateReady();

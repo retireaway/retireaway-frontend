@@ -91,14 +91,12 @@ function filterAndSortCountries({
   filters,
   searchQuery,
   sortMode,
-  savedCountryIds,
   matchScores,
 }: {
   readonly countries: readonly CountryT[];
   readonly filters: CountryFilterValues;
   readonly searchQuery: string;
   readonly sortMode: SortMode;
-  readonly savedCountryIds: ReadonlySet<string>;
   readonly matchScores: ReadonlyMap<string, number>;
 }): readonly CountryT[] {
   const filtered = countries.filter((item) =>
@@ -113,12 +111,6 @@ function filterAndSortCountries({
 
     if (sortMode === "name-asc") {
       return first.name.localeCompare(second.name);
-    }
-
-    const savedFirst = savedCountryIds.has(first.id) ? 1 : 0;
-    const savedSecond = savedCountryIds.has(second.id) ? 1 : 0;
-    if (savedFirst !== savedSecond) {
-      return savedSecond - savedFirst;
     }
 
     const scoreDelta =
@@ -161,10 +153,9 @@ function useDestinationsDirectoryResults({
         filters,
         searchQuery,
         sortMode,
-        savedCountryIds,
         matchScores,
       }),
-    [countries, filters, matchScores, savedCountryIds, searchQuery, sortMode],
+    [countries, filters, matchScores, searchQuery, sortMode],
   );
 
   return {
@@ -361,7 +352,7 @@ export function DestinationsDirectoryView() {
         totalCount={countries.length}
         resultsCount={searchResults.length}
         sortMode={sortMode}
-        hasPersonalizedSort={hasCriteria || savedCountryIds.size > 0}
+        hasPersonalizedSort={hasCriteria}
         onSortModeChange={setSortMode}
       />
 
